@@ -599,6 +599,7 @@ export const warayLesson7: StructuredLesson = {
           "ini",
         ],
         display: "Ano nga kolor ini?",
+        meaning: "What color is this?",
       },
       {
         id: "2",
@@ -613,6 +614,7 @@ export const warayLesson7: StructuredLesson = {
           "langit",
         ],
         display: "Asul an langit.",
+        meaning: "The sky is blue.",
       },
       {
         id: "3",
@@ -627,6 +629,7 @@ export const warayLesson7: StructuredLesson = {
           "banwa",
         ],
         display: "Berde an banwa.",
+        meaning: "The grass is green.",
       },
       {
         id: "4",
@@ -641,6 +644,7 @@ export const warayLesson7: StructuredLesson = {
           "bulak",
         ],
         display: "Dilaw an bulak.",
+        meaning: "The flower is yellow.",
       },
       {
         id: "5",
@@ -657,6 +661,7 @@ export const warayLesson7: StructuredLesson = {
           "ini",
         ],
         display: "Ano nga porma ini?",
+        meaning: "What shape is this?",
       },
     ],
   },

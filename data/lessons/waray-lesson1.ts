@@ -547,6 +547,7 @@ export const warayLesson1: StructuredLesson = {
           "ako",
         ],
         display: "Taga Samar ako.",
+        meaning: "I am from Samar.",
       },
       {
         id: "2",
@@ -563,6 +564,7 @@ export const warayLesson1: StructuredLesson = {
           "ngaran",
         ],
         display: "Ano an imo ngaran?",
+        meaning: "What is your name?",
       },
       {
         id: "3",
@@ -593,6 +595,7 @@ export const warayLesson1: StructuredLesson = {
           "ka",
         ],
         display: "Kumusta ka?",
+        meaning: "How are you?",
       },
       {
         id: "5",
@@ -607,6 +610,7 @@ export const warayLesson1: StructuredLesson = {
           "aga",
         ],
         display: "Maupay nga aga",
+        meaning: "Good morning",
       },
     ],
   },

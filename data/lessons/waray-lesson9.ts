@@ -593,6 +593,7 @@ export const warayLesson9: StructuredLesson = {
           "ngaran",
         ],
         display: "Ano an imo ngaran?",
+        meaning: "What is your name?",
       },
       {
         id: "2",
@@ -607,6 +608,7 @@ export const warayLesson9: StructuredLesson = {
           "ka",
         ],
         display: "Taga diin ka?",
+        meaning: "Where are you from?",
       },
       {
         id: "3",
@@ -623,6 +625,7 @@ export const warayLesson9: StructuredLesson = {
           "balay",
         ],
         display: "Hain an iyo balay?",
+        meaning: "Where is your house?",
       },
       {
         id: "4",
@@ -637,6 +640,7 @@ export const warayLesson9: StructuredLesson = {
           "makadto",
         ],
         display: "San-o ka makadto?",
+        meaning: "When will you go?",
       },
       {
         id: "5",
@@ -657,6 +661,7 @@ export const warayLesson9: StructuredLesson = {
           "dinhi",
         ],
         display: "Kay ano nga aada ka dinhi?",
+        meaning: "Why are you here?",
       },
     ],
   },

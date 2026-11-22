@@ -1317,6 +1317,7 @@ export const tagalogLesson14: StructuredLesson = {
           "tubig",
         ],
         display: "Umiinom siya ng tubig.",
+        meaning: "He/She is drinking water.",
       },
       {
         id: "3",

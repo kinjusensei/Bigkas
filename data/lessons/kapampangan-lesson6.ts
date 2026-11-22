@@ -611,15 +611,16 @@ export const kapampanganLesson6: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "ku / adobo / buri / ing", "Buri ku ing adobo."),
-      arrange("2", "masalui / ing / pamangan", "Masalui ing pamangan."),
-      arrange("3", "ku / na / mabayat", "Mabayat na ku."),
+      arrange("1", "ku / adobo / buri / ing", "Buri ku ing adobo.", "I want adobo."),
+      arrange("2", "masalui / ing / pamangan", "Masalui ing pamangan.", "The food is delicious."),
+      arrange("3", "ku / na / mabayat", "Mabayat na ku.", "I'm hungry."),
       arrange(
         "4",
         "danum / baso / metung / ning / pasaup / ku / a / a",
         "Pasaup ku ning metung a baso a danum.",
+        "Please give me a glass of water.",
       ),
-      arrange("5", "paburitu / sinigang / ku / ing", "Paburitu ku ing sinigang."),
+      arrange("5", "paburitu / sinigang / ku / ing", "Paburitu ku ing sinigang.", "My favorite is sinigang."),
     ],
   },
 

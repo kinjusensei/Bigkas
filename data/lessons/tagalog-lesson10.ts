@@ -551,9 +551,9 @@ export const tagalogLesson10: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino sentence.",
     items: [
-      arrange("1", "si / Ito / Ana", "Ito si Ana."),
-      arrange("2", "ko / Siya / kaibigan / ang", "Siya ang kaibigan ko."),
-      arrange("3", "Mabait / Carlo / si", "Mabait si Carlo."),
+      arrange("1", "si / Ito / Ana", "Ito si Ana.", "This is Ana."),
+      arrange("2", "ko / Siya / kaibigan / ang", "Siya ang kaibigan ko.", "He/She is my friend."),
+      arrange("3", "Mabait / Carlo / si", "Mabait si Carlo.", "Carlo is kind."),
       arrange("4", "ang / Sila / pamilya / ko", "Sila ang pamilya ko."),
       arrange(
         "5",

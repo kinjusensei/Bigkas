@@ -607,6 +607,7 @@ export const warayLesson18: StructuredLesson = {
           "butang",
         ],
         display: "Pira ini nga butang?",
+        meaning: "How much is this item?",
       },
       {
         id: "2",
@@ -623,6 +624,7 @@ export const warayLesson18: StructuredLesson = {
           "hini",
         ],
         display: "Pira an presyo hini?",
+        meaning: "What is the price of this?",
       },
       {
         id: "3",
@@ -639,6 +641,7 @@ export const warayLesson18: StructuredLesson = {
           "ini",
         ],
         display: "Karuyag ko paliton ini.",
+        meaning: "I want to buy this.",
       },
       {
         id: "4",
@@ -653,6 +656,7 @@ export const warayLesson18: StructuredLesson = {
           "ini",
         ],
         display: "Karuyag ko ini.",
+        meaning: "I want this.",
       },
       {
         id: "5",
@@ -669,6 +673,7 @@ export const warayLesson18: StructuredLesson = {
           "kamo",
         ],
         display: "May iba pa kamo?",
+        meaning: "Do you have another one?",
       },
     ],
   },

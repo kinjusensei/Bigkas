@@ -407,8 +407,8 @@ export const tagalogLesson7: StructuredLesson = {
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
       arrange("1", "pula / bola / ang", "Pula ang bola."),
-      arrange("2", "kulay / ito / anong", "Anong kulay ito?"),
-      arrange("3", "hugis / bilog / ang / nito", "Bilog ang hugis nito."),
+      arrange("2", "kulay / ito / anong", "Anong kulay ito?", "What color is this?"),
+      arrange("3", "hugis / bilog / ang / nito", "Bilog ang hugis nito.", "Its shape is round."),
       arrange("4", "ko / asul / bag / ang", "Asul ang bag ko."),
       arrange("5", "maliit / kahon / ang", "Maliit ang kahon."),
     ],

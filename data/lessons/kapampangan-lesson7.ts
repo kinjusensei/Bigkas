@@ -484,8 +484,8 @@ export const kapampanganLesson7: StructuredLesson = {
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
       arrange("1", "pula / bula / ing / ya", "Pula ya ing bula."),
-      arrange("2", "kulay / ini / nanung", "Nanung kulay ini?"),
-      arrange("3", "hugis / bilog / ing / na", "Bilog ing hugis na."),
+      arrange("2", "kulay / ini / nanung", "Nanung kulay ini?", "What color is this?"),
+      arrange("3", "hugis / bilog / ing / na", "Bilog ing hugis na.", "Its shape is round."),
       arrange("4", "ku / asul / bag / ing", "Asul ing bag ku."),
       arrange("5", "maliit / kahun / ing / ya", "Maliit ya ing kahun."),
     ],

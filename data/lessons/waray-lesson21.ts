@@ -582,6 +582,7 @@ export const warayLesson21: StructuredLesson = {
           "ini",
         ],
         display: "Para ha akon, maupay ini.",
+        meaning: "In my opinion, this is good.",
       },
       {
         id: "2",
@@ -600,6 +601,7 @@ export const warayLesson21: StructuredLesson = {
           "ini",
         ],
         display: "Para ha akon, importante ini.",
+        meaning: "I think this is important.",
       },
       {
         id: "3",
@@ -620,6 +622,7 @@ export const warayLesson21: StructuredLesson = {
           "edukasyon",
         ],
         display: "Natoo ako nga importante an edukasyon.",
+        meaning: "I believe that education is important.",
       },
       {
         id: "4",
@@ -642,6 +645,7 @@ export const warayLesson21: StructuredLesson = {
           "buruhaton",
         ],
         display: "Para ha akon, makapainteres ini nga buruhaton.",
+        meaning: "I think this activity is interesting.",
       },
       {
         id: "5",
@@ -664,6 +668,7 @@ export const warayLesson21: StructuredLesson = {
           "balay",
         ],
         display: "Mas karuyag ko an pag-adal ha balay.",
+        meaning: "I prefer studying at home.",
       },
     ],
   },

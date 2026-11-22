@@ -597,6 +597,7 @@ export const warayLesson6: StructuredLesson = {
           "kumaon",
         ],
         display: "Karuyag ko kumaon.",
+        meaning: "I want to eat.",
       },
       {
         id: "2",
@@ -615,6 +616,7 @@ export const warayLesson6: StructuredLesson = {
           "tubig",
         ],
         display: "Karuyag ko uminom hin tubig.",
+        meaning: "I want to drink water.",
       },
       {
         id: "3",
@@ -631,6 +633,7 @@ export const warayLesson6: StructuredLesson = {
           "isda",
         ],
         display: "Naruruyag ako hin isda.",
+        meaning: "I like fish.",
       },
       {
         id: "4",
@@ -647,6 +650,7 @@ export const warayLesson6: StructuredLesson = {
           "mangga",
         ],
         display: "Naruruyag ako hin mangga.",
+        meaning: "I like mangoes.",
       },
       {
         id: "5",
@@ -661,6 +665,7 @@ export const warayLesson6: StructuredLesson = {
           "pagkaon",
         ],
         display: "Lami an pagkaon.",
+        meaning: "The food is delicious.",
       },
     ],
   },

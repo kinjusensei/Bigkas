@@ -593,6 +593,7 @@ export const warayLesson11: StructuredLesson = {
           "adlaw",
         ],
         display: "Kumusta an imo adlaw?",
+        meaning: "How was your day?",
       },
       {
         id: "2",
@@ -615,6 +616,7 @@ export const warayLesson11: StructuredLesson = {
           "adlaw",
         ],
         display: "Ano an imo ginbuhat yana nga adlaw?",
+        meaning: "What did you do today?",
       },
       {
         id: "3",
@@ -631,6 +633,7 @@ export const warayLesson11: StructuredLesson = {
           "ginbubuhat",
         ],
         display: "Ano an imo ginbubuhat?",
+        meaning: "What are you doing?",
       },
       {
         id: "4",
@@ -645,6 +648,7 @@ export const warayLesson11: StructuredLesson = {
           "ako",
         ],
         display: "Mauuli na ako.",
+        meaning: "I am going home.",
       },
       {
         id: "5",
@@ -661,6 +665,7 @@ export const warayLesson11: StructuredLesson = {
           "eskwelahan",
         ],
         display: "Makadto ako ha eskwelahan.",
+        meaning: "I am going to school.",
       },
     ],
   },

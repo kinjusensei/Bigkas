@@ -727,6 +727,7 @@ export const warayLesson12: StructuredLesson = {
           "eskwelahan",
         ],
         display: "Hain an eskwelahan?",
+        meaning: "Where is the school?",
       },
       {
         id: "2",
@@ -741,6 +742,7 @@ export const warayLesson12: StructuredLesson = {
           "merkado",
         ],
         display: "Hain an merkado?",
+        meaning: "Where is the market?",
       },
       {
         id: "3",
@@ -757,6 +759,7 @@ export const warayLesson12: StructuredLesson = {
           "didto",
         ],
         display: "Paonan-o ako makadto didto?",
+        meaning: "How can I get there?",
       },
       {
         id: "4",
@@ -775,6 +778,7 @@ export const warayLesson12: StructuredLesson = {
           "dinhi",
         ],
         display: "Hirayo ba ito tikang dinhi?",
+        meaning: "Is it far from here?",
       },
       {
         id: "5",
@@ -789,6 +793,7 @@ export const warayLesson12: StructuredLesson = {
           "ito",
         ],
         display: "Hirani ba ito?",
+        meaning: "Is it near?",
       },
     ],
   },

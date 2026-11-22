@@ -589,6 +589,7 @@ export const warayLesson29: StructuredLesson = {
           "terminal",
         ],
         display: "Hain an terminal?",
+        meaning: "Where is the terminal?",
       },
       {
         id: "2",
@@ -605,6 +606,7 @@ export const warayLesson29: StructuredLesson = {
           "didto",
         ],
         display: "Paonan-o ako makakadto didto?",
+        meaning: "How can I get there?",
       },
       {
         id: "3",
@@ -619,6 +621,7 @@ export const warayLesson29: StructuredLesson = {
           "plete",
         ],
         display: "Pira an plete?",
+        meaning: "How much is the fare?",
       },
       {
         id: "4",
@@ -635,6 +638,7 @@ export const warayLesson29: StructuredLesson = {
           "lumusad",
         ],
         display: "Hain ako dapat lumusad?",
+        meaning: "Where should I get off?",
       },
       {
         id: "5",
@@ -657,6 +661,7 @@ export const warayLesson29: StructuredLesson = {
           "kita",
         ],
         display: "Alayon, sumati ako kon makaabot na kita.",
+        meaning: "Please tell me when we arrive.",
       },
     ],
   },

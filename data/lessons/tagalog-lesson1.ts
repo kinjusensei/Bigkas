@@ -280,7 +280,11 @@ export const tagalogLesson1: StructuredLesson = {
       "Read the conversation below. Pay attention to how the speakers greet each other and introduce themselves.",
     situation: "Two students meet for the first time at school.",
     lines: [
-      { speaker: "Ana", text: "Magandang umaga!", audioUrl: require("../../assets/audio/Tagalog/magandang umaga.aac") },
+      {
+        speaker: "Ana",
+        text: "Magandang umaga!",
+        audioUrl: require("../../assets/audio/Tagalog/magandang umaga.aac"),
+      },
       { speaker: "Mark", text: "Magandang umaga rin!" },
       { speaker: "Ana", text: "Ako si Ana. Ano ang pangalan mo?" },
       { speaker: "Mark", text: "Ako si Mark. Ikinagagalak kitang makilala." },
@@ -314,6 +318,12 @@ export const tagalogLesson1: StructuredLesson = {
       { id: "4", term: "Magandang gabi", answer: "Good evening" },
       { id: "5", term: "Kamusta?", answer: "How are you?" },
     ],
+    distractors: [
+      "Good afternoon",
+      "Good day",
+      "You're welcome",
+      "See you later",
+    ],
   },
 
   // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 B, 5 C)
@@ -340,39 +350,6 @@ export const tagalogLesson1: StructuredLesson = {
           { key: "B", text: "How old are you?" },
           { key: "C", text: "What is your name?" },
           { key: "D", text: "How are you?" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which sentence correctly introduces your name?",
-        options: [
-          { key: "A", text: "Ako si Maria." },
-          { key: "B", text: "Kamusta si Maria?" },
-          { key: "C", text: "Paalam si Maria." },
-          { key: "D", text: "Salamat si Maria." },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: 'What is the meaning of "Salamat"?',
-        options: [
-          { key: "A", text: "Goodbye" },
-          { key: "B", text: "Thank you" },
-          { key: "C", text: "Good morning" },
-          { key: "D", text: "Excuse me" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Which expression is appropriate when ending a conversation?",
-        options: [
-          { key: "A", text: "Kamusta?" },
-          { key: "B", text: "Magandang hapon" },
-          { key: "C", text: "Paalam" },
-          { key: "D", text: "Ano ang pangalan mo?" },
         ],
         answerKey: "C",
       },
@@ -429,13 +406,8 @@ export const tagalogLesson1: StructuredLesson = {
         hint: "Fine",
         answer: "Mabuti",
       },
-      {
-        id: "5",
-        sentence: "___________! Magkita tayo bukas.",
-        hint: "Goodbye",
-        answer: "Paalam",
-      },
     ],
+    distractors: ["Magandang gabi", "kaibigan", "Siya si", "Masaya"],
   },
 
   // VII. Activity 3 — tiles as listed in the document.
@@ -447,33 +419,17 @@ export const tagalogLesson1: StructuredLesson = {
     items: [
       {
         id: "1",
-        words: ["si", "Ako", "Pedro"],
+        words: ["si", "Ako", "Pedro", "Saan", "Ka"],
         answer: ["Ako", "si", "Pedro"],
         display: "Ako si Pedro.",
+        meaning: "I am Pedro.",
       },
       {
         id: "2",
-        words: ["pangalan", "Ano", "mo", "ang"],
+        words: ["pangalan", "Ano", "mo", "ang", "sila", "kayo"],
         answer: ["Ano", "ang", "pangalan", "mo"],
         display: "Ano ang pangalan mo?",
-      },
-      {
-        id: "3",
-        words: ["ako", "Pampanga", "Taga-"],
-        answer: ["Taga-", "Pampanga", "ako"],
-        display: "Taga-Pampanga ako.",
-      },
-      {
-        id: "4",
-        words: ["ka", "kamusta"],
-        answer: ["kamusta", "ka"],
-        display: "Kamusta ka?",
-      },
-      {
-        id: "5",
-        words: ["makilala", "Ikinagagalak", "kitang"],
-        answer: ["Ikinagagalak", "kitang", "makilala"],
-        display: "Ikinagagalak kitang makilala.",
+        meaning: "What is your name?",
       },
     ],
   },

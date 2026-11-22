@@ -615,6 +615,7 @@ export const warayLesson20: StructuredLesson = {
           "sangkay",
         ],
         display: "Maduruto an akon sangkay.",
+        meaning: "My friend is hardworking.",
       },
       {
         id: "2",
@@ -635,6 +636,7 @@ export const warayLesson20: StructuredLesson = {
           "lalaki",
         ],
         display: "Hataas an akon bugto nga lalaki.",
+        meaning: "My brother is tall.",
       },
       {
         id: "3",
@@ -657,6 +659,7 @@ export const warayLesson20: StructuredLesson = {
           "babaye",
         ],
         display: "Bata pa an akon bugto nga babaye.",
+        meaning: "My sister is young.",
       },
       {
         id: "4",
@@ -671,6 +674,7 @@ export const warayLesson20: StructuredLesson = {
           "balay",
         ],
         display: "Dako an balay.",
+        meaning: "The house is big.",
       },
       {
         id: "5",
@@ -685,6 +689,7 @@ export const warayLesson20: StructuredLesson = {
           "lugar",
         ],
         display: "Matahom an lugar.",
+        meaning: "The place is beautiful.",
       },
     ],
   },

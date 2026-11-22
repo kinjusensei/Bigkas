@@ -380,6 +380,7 @@ export const warayLesson16: StructuredLesson = {
           "nagsusurat",
         ],
         display: "Nagbabasa ako ngan nagsusurat.",
+        meaning: "I am reading and writing.",
       },
       {
         id: "2",
@@ -402,6 +403,7 @@ export const warayLesson16: StructuredLesson = {
           "pagkaon",
         ],
         display: "Karuyag ko kumaon, pero waray pa pagkaon.",
+        meaning: "I want to eat, but there is no food yet.",
       },
       {
         id: "3",
@@ -422,6 +424,7 @@ export const warayLesson16: StructuredLesson = {
           "hira",
         ],
         display: "Nag-aadal hiya kay may eksam hira.",
+        meaning: "He/She is studying because they have an exam.",
       },
       {
         id: "4",
@@ -440,6 +443,7 @@ export const warayLesson16: StructuredLesson = {
           "kami",
         ],
         display: "Bisan kon uran, makadto kami.",
+        meaning: "Even if it rains, we will go.",
       },
       {
         id: "5",
@@ -460,6 +464,7 @@ export const warayLesson16: StructuredLesson = {
           "kami",
         ],
         display: "Nag-aadal ako kay may eksam kami.",
+        meaning: "I am studying because we have an exam.",
       },
     ],
   },

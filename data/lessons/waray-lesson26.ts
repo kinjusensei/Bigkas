@@ -651,6 +651,7 @@ export const warayLesson26: StructuredLesson = {
           "niya",
         ],
         display: "Maupay an buot niya.",
+        meaning: "He/She is kind-hearted.",
       },
       {
         id: "2",
@@ -667,6 +668,7 @@ export const warayLesson26: StructuredLesson = {
           "buot",
         ],
         display: "Marig-on an iya buot.",
+        meaning: "He/She is strong-willed.",
       },
       {
         id: "3",
@@ -683,6 +685,7 @@ export const warayLesson26: StructuredLesson = {
           "buot",
         ],
         display: "Maluya an iya buot.",
+        meaning: "He/She feels discouraged.",
       },
       {
         id: "4",
@@ -703,6 +706,7 @@ export const warayLesson26: StructuredLesson = {
           "paglaom",
         ],
         display: "Diri hiya basta-basta nawawad-an hin paglaom.",
+        meaning: "He/She does not easily lose hope.",
       },
       {
         id: "5",
@@ -719,6 +723,7 @@ export const warayLesson26: StructuredLesson = {
           "naeksperyensyahan",
         ],
         display: "Damo an iya naeksperyensyahan.",
+        meaning: "He/She has experienced many things.",
       },
     ],
   },

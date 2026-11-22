@@ -881,6 +881,7 @@ export const tagalogLesson15: StructuredLesson = {
           "pagkain",
         ],
         display: "Masarap ang pagkain.",
+        meaning: "The food is delicious.",
       },
       {
         id: "2",
@@ -893,6 +894,7 @@ export const tagalogLesson15: StructuredLesson = {
           "Si Ana",
         ],
         display: "Nag-aaral si Ana.",
+        meaning: "Ana is studying.",
       },
       {
         id: "3",

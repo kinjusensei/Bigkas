@@ -589,6 +589,7 @@ export const warayLesson13: StructuredLesson = {
           "ako",
         ],
         display: "May pakiana ako.",
+        meaning: "I have a question.",
       },
       {
         id: "2",
@@ -605,6 +606,7 @@ export const warayLesson13: StructuredLesson = {
           "magpakiana",
         ],
         display: "Pwede ba ako magpakiana?",
+        meaning: "May I ask something?",
       },
       {
         id: "3",
@@ -627,6 +629,7 @@ export const warayLesson13: StructuredLesson = {
           "impormasyon",
         ],
         display: "Mahimo mo ba ako tagan hin impormasyon?",
+        meaning: "Can you give me information?",
       },
       {
         id: "4",
@@ -643,6 +646,7 @@ export const warayLesson13: StructuredLesson = {
           "hini",
         ],
         display: "Ano an kahulogan hini?",
+        meaning: "What does this mean?",
       },
       {
         id: "5",
@@ -661,6 +665,7 @@ export const warayLesson13: StructuredLesson = {
           "igsaysay",
         ],
         display: "Mahimo mo ba ini igsaysay?",
+        meaning: "Can you explain this?",
       },
     ],
   },

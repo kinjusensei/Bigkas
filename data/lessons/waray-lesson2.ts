@@ -736,6 +736,7 @@ export const warayLesson2: StructuredLesson = {
           "ito",
         ],
         display: "Oo, husto ito.",
+        meaning: "Yes, that's right.",
       },
       {
         id: "2",
@@ -750,6 +751,7 @@ export const warayLesson2: StructuredLesson = {
           "nauyon",
         ],
         display: "Diri ako nauyon.",
+        meaning: "I don't agree.",
       },
       {
         id: "3",
@@ -764,6 +766,7 @@ export const warayLesson2: StructuredLesson = {
           "tinuod",
         ],
         display: "Diri ito tinuod.",
+        meaning: "That's not true.",
       },
       {
         id: "4",
@@ -780,6 +783,7 @@ export const warayLesson2: StructuredLesson = {
           "ito",
         ],
         display: "Oo, karuyag ko ito.",
+        meaning: "Yes, I want it.",
       },
       {
         id: "5",
@@ -794,6 +798,7 @@ export const warayLesson2: StructuredLesson = {
           "ko",
         ],
         display: "Oo, kaya ko.",
+        meaning: "Yes, I can.",
       },
     ],
   },

@@ -411,6 +411,7 @@ export const warayLesson14: StructuredLesson = {
           "nagbabasa",
         ],
         display: "Diri ako nagbabasa.",
+        meaning: "I am not reading.",
       },
       {
         id: "2",
@@ -425,6 +426,7 @@ export const warayLesson14: StructuredLesson = {
           "nagluluto",
         ],
         display: "Diri hiya nagluluto.",
+        meaning: "He/She is not cooking.",
       },
       {
         id: "3",
@@ -439,6 +441,7 @@ export const warayLesson14: StructuredLesson = {
           "nag-uuyag",
         ],
         display: "Diri kami nag-uuyag.",
+        meaning: "We are not playing.",
       },
       {
         id: "4",
@@ -453,6 +456,7 @@ export const warayLesson14: StructuredLesson = {
           "kumaon",
         ],
         display: "Karuyag ko kumaon.",
+        meaning: "I want to eat.",
       },
       {
         id: "5",
@@ -467,6 +471,7 @@ export const warayLesson14: StructuredLesson = {
           "magbasa",
         ],
         display: "Karuyag ko magbasa.",
+        meaning: "I want to read.",
       },
     ],
   },

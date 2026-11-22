@@ -621,6 +621,7 @@ export const warayLesson3: StructuredLesson = {
           "aada",
         ],
         display: "Pira an imo aada?",
+        meaning: "How many do you have?",
       },
       {
         id: "2",
@@ -635,6 +636,7 @@ export const warayLesson3: StructuredLesson = {
           "tawo",
         ],
         display: "Pira an tawo?",
+        meaning: "How many people are there?",
       },
       {
         id: "3",
@@ -653,6 +655,7 @@ export const warayLesson3: StructuredLesson = {
           "edad",
         ],
         display: "Pira na an imo edad?",
+        meaning: "How old are you?",
       },
       {
         id: "4",
@@ -667,6 +670,7 @@ export const warayLesson3: StructuredLesson = {
           "ako",
         ],
         display: "Disiotso anyos ako.",
+        meaning: "I am eighteen years old.",
       },
       {
         id: "5",
@@ -681,6 +685,7 @@ export const warayLesson3: StructuredLesson = {
           "ako",
         ],
         display: "Baynte anyos ako.",
+        meaning: "I am twenty years old.",
       },
     ],
   },

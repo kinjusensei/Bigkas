@@ -313,7 +313,12 @@ export const tagalogLesson2: StructuredLesson = {
       { id: "2", term: "Hindi ko alam", answer: "I don't know" },
       { id: "3", term: "Ingat ka", answer: "Take care" },
       { id: "4", term: "Sang-ayon ako", answer: "I agree" },
-      { id: "5", term: "Pasensya na", answer: "I'm sorry" },
+    ],
+    distractors: [
+      "Okay lang",
+      "I dont know",
+      "See you next time",
+      "See you later",
     ],
   },
 
@@ -367,17 +372,6 @@ export const tagalogLesson2: StructuredLesson = {
         ],
         answerKey: "A",
       },
-      {
-        id: 5,
-        prompt: "Your friend invites you to join an activity, and you agree.",
-        options: [
-          { key: "A", text: "Hindi ako sang-ayon." },
-          { key: "B", text: "Sige, sasama ako." },
-          { key: "C", text: "Paumanhin." },
-          { key: "D", text: "Hindi ko maintindihan." },
-        ],
-        answerKey: "B",
-      },
     ],
   },
 
@@ -400,24 +394,8 @@ export const tagalogLesson2: StructuredLesson = {
         sentence: "________ na! Hindi ko sinasadya.",
         answer: "Pasensya",
       },
-      {
-        id: "3",
-        sentence: "________ naman.",
-        hint: "You're welcome.",
-        answer: "Walang anuman",
-      },
-      {
-        id: "4",
-        sentence: "________ po ba akong magtanong?",
-        answer: "Maaari",
-      },
-      {
-        id: "5",
-        sentence: "________ ka.",
-        hint: "Take care.",
-        answer: "Ingat",
-      },
     ],
+    distractors: ["Salamat", "Pasensya", "Walang anuman", "Maaari", "Ingat"],
   },
 
   // VII. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 B, 5 C, 6 B,
@@ -445,74 +423,6 @@ export const tagalogLesson2: StructuredLesson = {
           { key: "B", text: "Sige" },
           { key: "C", text: "Opo" },
           { key: "D", text: "Siguro" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt:
-          "Which expression is appropriate when you accidentally hurt someone's feelings?",
-        options: [
-          { key: "A", text: "Pasensya na" },
-          { key: "B", text: "Maraming salamat" },
-          { key: "C", text: "Ingat ka" },
-          { key: "D", text: "Tama ka" },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: 'What does "Hindi ko maintindihan" mean?',
-        options: [
-          { key: "A", text: "I don't know you." },
-          { key: "B", text: "I don't understand." },
-          { key: "C", text: "I don't agree." },
-          { key: "D", text: "I don't want it." },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Which expression politely asks for someone's help?",
-        options: [
-          { key: "A", text: "Ingat ka." },
-          { key: "B", text: "Talaga?" },
-          { key: "C", text: "Maaari mo ba akong tulungan?" },
-          { key: "D", text: "Walang anuman." },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: 'What is the purpose of using "po" in Filipino conversations?',
-        options: [
-          { key: "A", text: "To express anger." },
-          { key: "B", text: "To show respect or politeness." },
-          { key: "C", text: "To indicate the past tense." },
-          { key: "D", text: "To ask for directions." },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt:
-          'Someone tells you, "Ingat ka!" What is an appropriate response?',
-        options: [
-          { key: "A", text: "Ikaw rin!" },
-          { key: "B", text: "Hindi ko alam." },
-          { key: "C", text: "Pasensya na." },
-          { key: "D", text: "Hindi ako sang-ayon." },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: 'Which expression means "I agree"?',
-        options: [
-          { key: "A", text: "Hindi ko maintindihan." },
-          { key: "B", text: "Pasensya na." },
-          { key: "C", text: "Sang-ayon ako." },
-          { key: "D", text: "Hindi ko alam." },
         ],
         answerKey: "C",
       },

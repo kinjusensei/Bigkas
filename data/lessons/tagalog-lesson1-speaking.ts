@@ -24,19 +24,5 @@ export const tagalogLesson1Speaking: LessonSpeaking = {
       meaning: "Good morning",
       audioUrl: require("../../assets/audio/Tagalog/magandang umaga.aac"),
     },
-    { id: "2", text: "Kamusta ka?", meaning: "How are you?" },
-    { id: "3", text: "Ako si Maria.", meaning: "I am Maria." },
-    { id: "4", text: "Taga-Pampanga ako.", meaning: "I am from Pampanga." },
-    {
-      id: "5",
-      text: "Ikinagagalak kitang makilala.",
-      meaning: "Nice to meet you.",
-    },
-    {
-      id: "6",
-      text: "Salamat sa iyong tulong.",
-      meaning: "Thank you for your help.",
-    },
-    { id: "7", text: "Paalam! Ingat ka!", meaning: "Goodbye! Take care!" },
   ],
 };

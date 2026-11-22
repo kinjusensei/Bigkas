@@ -382,6 +382,7 @@ export const warayLesson17: StructuredLesson = {
           "pagkaon",
         ],
         display: "Ano an iyo pagkaon?",
+        meaning: "What food do you have?",
       },
       {
         id: "2",
@@ -398,6 +399,7 @@ export const warayLesson17: StructuredLesson = {
           "yana",
         ],
         display: "Ano an aada yana?",
+        meaning: "What is available today?",
       },
       {
         id: "3",
@@ -414,6 +416,7 @@ export const warayLesson17: StructuredLesson = {
           "kamo",
         ],
         display: "May isda ba kamo?",
+        meaning: "Do you have fish?",
       },
       {
         id: "4",
@@ -430,6 +433,7 @@ export const warayLesson17: StructuredLesson = {
           "kamo",
         ],
         display: "May manok ba kamo?",
+        meaning: "Do you have chicken?",
       },
       {
         id: "5",
@@ -444,6 +448,7 @@ export const warayLesson17: StructuredLesson = {
           "ini",
         ],
         display: "Aada ba ini?",
+        meaning: "Is this available?",
       },
     ],
   },

@@ -577,6 +577,7 @@ export const warayLesson4: StructuredLesson = {
           "yana",
         ],
         display: "Ano nga adlaw yana?",
+        meaning: "What day is it today?",
       },
       {
         id: "2",
@@ -593,6 +594,7 @@ export const warayLesson4: StructuredLesson = {
           "yana",
         ],
         display: "Ano nga bulan yana?",
+        meaning: "What month is it now?",
       },
       {
         id: "3",
@@ -609,6 +611,7 @@ export const warayLesson4: StructuredLesson = {
           "oras",
         ],
         display: "Pira na an oras?",
+        meaning: "What time is it?",
       },
       {
         id: "4",
@@ -623,6 +626,7 @@ export const warayLesson4: StructuredLesson = {
           "buwas",
         ],
         display: "Kitaay kita buwas.",
+        meaning: "See you tomorrow.",
       },
       {
         id: "5",
@@ -637,6 +641,7 @@ export const warayLesson4: StructuredLesson = {
           "buwas",
         ],
         display: "Makadto ako buwas.",
+        meaning: "I will go tomorrow.",
       },
     ],
   },

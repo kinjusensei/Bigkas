@@ -1,9 +1,9 @@
 import {
-  LessonAssessmentQuestion,
-  LessonExpressionGroup,
-  LessonFillBlankItem,
-  LessonSpeaking,
-  StructuredLesson,
+    LessonAssessmentQuestion,
+    LessonExpressionGroup,
+    LessonFillBlankItem,
+    LessonSpeaking,
+    StructuredLesson,
 } from "../../types/structuredLesson";
 
 // Tagalog Lesson 3 — copied from "Tagalog 3.pdf". The Tagalog is as
@@ -470,7 +470,6 @@ export const tagalogLesson3: StructuredLesson = {
       { id: "2", term: "10", answer: "Sampu" },
       { id: "3", term: "3", answer: "Tatlo" },
       { id: "4", term: "8", answer: "Walo" },
-      { id: "5", term: "2", answer: "Dalawa" },
     ],
   },
 
@@ -484,29 +483,6 @@ export const tagalogLesson3: StructuredLesson = {
         "12",
         ["Labindalawa", "Labinlima", "Labing-isa", "Labintatlo"],
         "Labindalawa",
-      ),
-      recognition(
-        3,
-        "25",
-        [
-          "Dalawampu't lima",
-          "Tatlumpu't lima",
-          "Dalawampu't tatlo",
-          "Labinlima",
-        ],
-        "Dalawampu't lima",
-      ),
-      recognition(
-        4,
-        "70",
-        ["Animnapu", "Walumpu", "Pitumpu", "Siyamnapu"],
-        "Pitumpu",
-      ),
-      recognition(
-        5,
-        "100",
-        ["Isang libo", "Isang daan", "Sampu", "Limampu"],
-        "Isang daan",
       ),
     ],
   },
@@ -542,94 +518,6 @@ export const tagalogLesson3: StructuredLesson = {
           { key: "B", text: "Labing-anim" },
           { key: "C", text: "Labinlima" },
           { key: "D", text: "Labintatlo" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: 'What number does "Dalawampu\'t lima" represent?',
-        options: [
-          { key: "A", text: "20" },
-          { key: "B", text: "25" },
-          { key: "C", text: "35" },
-          { key: "D", text: "45" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What is the Tagalog word for 70?",
-        options: [
-          { key: "A", text: "Animnapu" },
-          { key: "B", text: "Walumpu" },
-          { key: "C", text: "Siyamnapu" },
-          { key: "D", text: "Pitumpu" },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
-        prompt: "Which expression asks about the price of an item?",
-        options: [
-          { key: "A", text: "Ilang taon ka na?" },
-          { key: "B", text: "Ilan ito?" },
-          { key: "C", text: "Magkano ito?" },
-          { key: "D", text: "Kamusta ka?" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "What is the correct Tagalog translation of 100?",
-        options: [
-          { key: "A", text: "Isang libo" },
-          { key: "B", text: "Isang daan" },
-          { key: "C", text: "Sampu" },
-          { key: "D", text: "Limampu" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What is the Tagalog translation of 42?",
-        options: [
-          { key: "A", text: "Apatnapu't dalawa" },
-          { key: "B", text: "Dalawampu't apat" },
-          { key: "C", text: "Tatlumpu't dalawa" },
-          { key: "D", text: "Apatnapu't apat" },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: 'What does "Ilang taon ka na?" mean?',
-        options: [
-          { key: "A", text: "How much is this?" },
-          { key: "B", text: "How many do you have?" },
-          { key: "C", text: "How old are you?" },
-          { key: "D", text: "Where are you from?" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "What is the correct Tagalog translation of 89?",
-        options: [
-          { key: "A", text: "Siyamnapu't walo" },
-          { key: "B", text: "Walumpu't siyam" },
-          { key: "C", text: "Pitumpu't siyam" },
-          { key: "D", text: "Walumpu't walo" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What is the sum of lima and lima?",
-        options: [
-          { key: "A", text: "Walo" },
-          { key: "B", text: "Siyam" },
-          { key: "C", text: "Sampu" },
-          { key: "D", text: "Labing-isa" },
         ],
         answerKey: "C",
       },

@@ -104,6 +104,7 @@ export const warayLesson15: StructuredLesson = {
           "hin libro",
         ],
         display: "Nagbabasa ako hin libro.",
+        meaning: "I am reading a book.",
       },
       {
         id: "2",
@@ -118,6 +119,7 @@ export const warayLesson15: StructuredLesson = {
           "nagluluto",
         ],
         display: "Diri hiya nagluluto.",
+        meaning: "She is not cooking.",
       },
       {
         id: "3",
@@ -130,6 +132,7 @@ export const warayLesson15: StructuredLesson = {
           "an imo libro",
         ],
         display: "Hain an imo libro?",
+        meaning: "Where is your book?",
       },
       {
         id: "4",

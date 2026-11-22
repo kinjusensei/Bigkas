@@ -537,15 +537,16 @@ export const kapampanganLesson9: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan question.",
     items: [
-      arrange("1", "lagyu / ing / Nanu / mu", "Nanu ing lagyu mu?"),
-      arrange("2", "matira / ka / Nukarin", "Nukarin ka matira?"),
+      arrange("1", "lagyu / ing / Nanu / mu", "Nanu ing lagyu mu?", "What is your name?"),
+      arrange("2", "matira / ka / Nukarin", "Nukarin ka matira?", "Where do you live?"),
       arrange(
         "3",
         "kaarawan / Kapilan / ing / mu",
         "Kapilan ing kaarawan mu?",
+        "When is your birthday?",
       ),
-      arrange("4", "ing / Sinu / maestra / mu", "Sinu ing maestra mu?"),
-      arrange("5", "ini / Magkanu", "Magkanu ini?"),
+      arrange("4", "ing / Sinu / maestra / mu", "Sinu ing maestra mu?", "Who is your teacher?"),
+      arrange("5", "ini / Magkanu", "Magkanu ini?", "How much is this?"),
     ],
   },
 

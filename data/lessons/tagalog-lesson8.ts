@@ -433,23 +433,26 @@ export const tagalogLesson8: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino sentence.",
     items: [
-      arrange("1", "ang / Malaki / elepante", "Malaki ang elepante."),
+      arrange("1", "ang / Malaki / elepante", "Malaki ang elepante.", "The elephant is big."),
       arrange(
         "2",
         "sa / Lumalangoy / isda / tubig / ang",
         "Lumalangoy ang isda sa tubig.",
+        "The fish swims in the water.",
       ),
       arrange(
         "3",
         "puno / Maraming / kagubatan / sa",
         "Maraming puno sa kagubatan.",
+        "There are many trees in the forest.",
       ),
       arrange(
         "4",
         "ang / Mabilis / kabayo / tumakbo",
         "Mabilis tumakbo ang kabayo.",
+        "The horse runs fast.",
       ),
-      arrange("5", "pakpak / ang / May / ibon", "May pakpak ang ibon."),
+      arrange("5", "pakpak / ang / May / ibon", "May pakpak ang ibon.", "The bird has wings."),
     ],
   },
 

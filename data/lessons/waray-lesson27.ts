@@ -559,6 +559,7 @@ export const warayLesson27: StructuredLesson = {
           "buligan",
         ],
         display: "Pwede mo ba ako buligan?",
+        meaning: "Can you help me?",
       },
       {
         id: "2",
@@ -581,6 +582,7 @@ export const warayLesson27: StructuredLesson = {
           "buruhaton",
         ],
         display: "Kinahanglan ko hin bulig hini nga buruhaton.",
+        meaning: "I need help with this task.",
       },
       {
         id: "3",
@@ -603,6 +605,7 @@ export const warayLesson27: StructuredLesson = {
           "akon",
         ],
         display: "Mahimo mo ba ini igsaysay ha akon?",
+        meaning: "Can you explain this to me?",
       },
       {
         id: "4",
@@ -623,6 +626,7 @@ export const warayLesson27: StructuredLesson = {
           "instruksyon",
         ],
         display: "Diri ko nasasabtan an mga instruksyon.",
+        meaning: "I do not understand the instructions.",
       },
       {
         id: "5",
@@ -641,6 +645,7 @@ export const warayLesson27: StructuredLesson = {
           "ito",
         ],
         display: "Mahimo mo ba utrahon ito?",
+        meaning: "Can you repeat that?",
       },
     ],
   },

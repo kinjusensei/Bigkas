@@ -1253,6 +1253,7 @@ export const tagalogLesson13: StructuredLesson = {
           "bayad",
         ],
         display: "Magkano ang bayad?",
+        meaning: "How much is the fee?",
       },
       {
         id: "4",
@@ -1269,6 +1270,7 @@ export const tagalogLesson13: StructuredLesson = {
           "ulitin",
         ],
         display: "Maaari po bang ulitin?",
+        meaning: "Could you repeat that?",
       },
     ],
   },

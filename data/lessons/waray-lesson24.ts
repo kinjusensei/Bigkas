@@ -602,6 +602,7 @@ export const warayLesson24: StructuredLesson = {
           "eskwelahan",
         ],
         display: "Dako ngan matahom an eskwelahan.",
+        meaning: "The school is large and beautiful.",
       },
       {
         id: "2",
@@ -622,6 +623,7 @@ export const warayLesson24: StructuredLesson = {
           "sangkay",
         ],
         display: "Buotan ngan maduruto an akon sangkay.",
+        meaning: "My friend is kind and hardworking.",
       },
       {
         id: "3",
@@ -644,6 +646,7 @@ export const warayLesson24: StructuredLesson = {
           "kahapon",
         ],
         display: "Makapainteres an libro nga akon ginpalit kahapon.",
+        meaning: "The book that I bought yesterday is interesting.",
       },
       {
         id: "4",
@@ -664,6 +667,7 @@ export const warayLesson24: StructuredLesson = {
           "nag-aram",
         ],
         display: "Mahimyang an lugar diin kami nag-aram.",
+        meaning: "The place where we studied was peaceful.",
       },
       {
         id: "5",
@@ -684,6 +688,7 @@ export const warayLesson24: StructuredLesson = {
           "balay",
         ],
         display: "Kon mag-uran, magpapabilin kita ha balay.",
+        meaning: "If it rains, we will stay at home.",
       },
     ],
   },

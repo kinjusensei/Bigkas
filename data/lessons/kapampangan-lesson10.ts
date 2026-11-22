@@ -615,9 +615,9 @@ export const kapampanganLesson10: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "si / Oyni / Ana", "Oyni si Ana."),
-      arrange("2", "ku / Ya / abe / ing", "Ya ing abe ku."),
-      arrange("3", "Mayap / Carlo / si", "Mayap si Carlo."),
+      arrange("1", "si / Oyni / Ana", "Oyni si Ana.", "This is Ana."),
+      arrange("2", "ku / Ya / abe / ing", "Ya ing abe ku.", "He/She is my friend."),
+      arrange("3", "Mayap / Carlo / si", "Mayap si Carlo.", "Carlo is kind."),
       arrange("4", "ing / Ila / pamilya / ku", "Ila ing pamilya ku."),
       arrange(
         "5",

@@ -602,6 +602,7 @@ export const warayLesson10: StructuredLesson = {
           "ini",
         ],
         display: "Sangkay ko ini.",
+        meaning: "This is my friend.",
       },
       {
         id: "2",
@@ -616,6 +617,7 @@ export const warayLesson10: StructuredLesson = {
           "ini",
         ],
         display: "Nanay ko ini.",
+        meaning: "This is my mother.",
       },
       {
         id: "3",
@@ -630,6 +632,7 @@ export const warayLesson10: StructuredLesson = {
           "ini",
         ],
         display: "Tatay ko ini.",
+        meaning: "This is my father.",
       },
       {
         id: "4",
@@ -644,6 +647,7 @@ export const warayLesson10: StructuredLesson = {
           "ini",
         ],
         display: "Bugto ko ini.",
+        meaning: "This is my brother or sister.",
       },
       {
         id: "5",
@@ -658,6 +662,7 @@ export const warayLesson10: StructuredLesson = {
           "hiya",
         ],
         display: "Sangkay ko hiya.",
+        meaning: "He or she is my friend.",
       },
     ],
   },

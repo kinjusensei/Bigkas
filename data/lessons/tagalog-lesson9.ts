@@ -486,11 +486,11 @@ export const tagalogLesson9: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino question.",
     items: [
-      arrange("1", "pangalan / ang / Ano / mo", "Ano ang pangalan mo?"),
-      arrange("2", "nakatira / ka / Saan", "Saan ka nakatira?"),
+      arrange("1", "pangalan / ang / Ano / mo", "Ano ang pangalan mo?", "What is your name?"),
+      arrange("2", "nakatira / ka / Saan", "Saan ka nakatira?", "Where do you live?"),
       arrange("3", "kaarawan / Kailan / ang / mo", "Kailan ang kaarawan mo?"),
-      arrange("4", "ang / Sino / guro / mo", "Sino ang guro mo?"),
-      arrange("5", "ito / Magkano", "Magkano ito?"),
+      arrange("4", "ang / Sino / guro / mo", "Sino ang guro mo?", "Who is your teacher?"),
+      arrange("5", "ito / Magkano", "Magkano ito?", "How much is this?"),
     ],
   },
 

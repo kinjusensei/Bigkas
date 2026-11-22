@@ -524,15 +524,16 @@ export const tagalogLesson6: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "ko / adobo / gusto / ng", "Gusto ko ng adobo."),
-      arrange("2", "masarap / ang / pagkain", "Masarap ang pagkain."),
-      arrange("3", "ako / na / gutom", "Gutom na ako."),
+      arrange("1", "ko / adobo / gusto / ng", "Gusto ko ng adobo.", "I want adobo."),
+      arrange("2", "masarap / ang / pagkain", "Masarap ang pagkain.", "The food is delicious."),
+      arrange("3", "ako / na / gutom", "Gutom na ako.", "I'm hungry."),
       arrange(
         "4",
         "tubig / basong / isang / ng / pahingi",
         "Pahingi ng isang basong tubig.",
+        "Please give me a glass of water.",
       ),
-      arrange("5", "paborito / sinigang / ko / ang", "Paborito ko ang sinigang."),
+      arrange("5", "paborito / sinigang / ko / ang", "Paborito ko ang sinigang.", "My favorite is sinigang."),
     ],
   },
 

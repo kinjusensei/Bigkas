@@ -599,6 +599,7 @@ export const warayLesson8: StructuredLesson = {
           "hayop",
         ],
         display: "Ano ini nga hayop?",
+        meaning: "What animal is this?",
       },
       {
         id: "2",
@@ -613,6 +614,7 @@ export const warayLesson8: StructuredLesson = {
           "ako",
         ],
         display: "May kuring ako.",
+        meaning: "I have a cat.",
       },
       {
         id: "3",
@@ -627,6 +629,7 @@ export const warayLesson8: StructuredLesson = {
           "tamsi",
         ],
         display: "Naglupad an tamsi.",
+        meaning: "The bird is flying.",
       },
       {
         id: "4",
@@ -645,6 +648,7 @@ export const warayLesson8: StructuredLesson = {
           "isda",
         ],
         display: "Aada ha tubig an isda.",
+        meaning: "The fish is in the water.",
       },
       {
         id: "5",
@@ -659,6 +663,7 @@ export const warayLesson8: StructuredLesson = {
           "aso",
         ],
         display: "Dako an aso.",
+        meaning: "The dog is big.",
       },
     ],
   },

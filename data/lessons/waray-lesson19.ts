@@ -613,6 +613,7 @@ export const warayLesson19: StructuredLesson = {
           "adlaw",
         ],
         display: "Ano an imo ginbubuhat kada adlaw?",
+        meaning: "What do you do every day?",
       },
       {
         id: "2",
@@ -627,6 +628,7 @@ export const warayLesson19: StructuredLesson = {
           "nabuhat",
         ],
         display: "San-o ka nabuhat?",
+        meaning: "When do you wake up?",
       },
       {
         id: "3",
@@ -643,6 +645,7 @@ export const warayLesson19: StructuredLesson = {
           "sayo",
         ],
         display: "Nabuhat ako hin sayo.",
+        meaning: "I wake up early.",
       },
       {
         id: "4",
@@ -659,6 +662,7 @@ export const warayLesson19: StructuredLesson = {
           "pamahaw",
         ],
         display: "Nangungumaon ako hin pamahaw.",
+        meaning: "I eat breakfast.",
       },
       {
         id: "5",
@@ -675,6 +679,7 @@ export const warayLesson19: StructuredLesson = {
           "eskwelahan",
         ],
         display: "Makanhi ako ha eskwelahan.",
+        meaning: "I go to school.",
       },
     ],
   },

@@ -601,6 +601,7 @@ export const warayLesson23: StructuredLesson = {
           "opinyon",
         ],
         display: "Nauyon ako ha imo opinyon.",
+        meaning: "I agree with your opinion.",
       },
       {
         id: "2",
@@ -617,6 +618,7 @@ export const warayLesson23: StructuredLesson = {
           "hito",
         ],
         display: "Husto ka mahitungod hito.",
+        meaning: "You are right about that.",
       },
       {
         id: "3",
@@ -637,6 +639,7 @@ export const warayLesson23: StructuredLesson = {
           "ito",
         ],
         display: "Para ha akon, importante liwat ito.",
+        meaning: "I also think that it is important.",
       },
       {
         id: "4",
@@ -653,6 +656,7 @@ export const warayLesson23: StructuredLesson = {
           "panhunahuna",
         ],
         display: "Pariho an akon panhunahuna.",
+        meaning: "I have the same opinion.",
       },
       {
         id: "5",
@@ -671,6 +675,7 @@ export const warayLesson23: StructuredLesson = {
           "suhestyon",
         ],
         display: "Nasuporta ako ha imo suhestyon.",
+        meaning: "I support your suggestion.",
       },
     ],
   },

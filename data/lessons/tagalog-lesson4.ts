@@ -452,11 +452,11 @@ export const tagalogLesson4: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "ngayon / Lunes", "Lunes ngayon."),
-      arrange("2", "kaarawan / Mayo / sa / ko / ang", "Sa Mayo ang kaarawan ko."),
-      arrange("3", "klase / alas-otso / ang / ko", "Alas-otso ang klase ko."),
-      arrange("4", "bukas / magkikita / tayo", "Magkikita tayo bukas."),
-      arrange("5", "ngayon / petsa / anong", "Anong petsa ngayon?"),
+      arrange("1", "ngayon / Lunes", "Lunes ngayon.", "Today is Monday.", ["anong","ko"]),
+      arrange("2", "kaarawan / Mayo / sa / ko / ang", "Sa Mayo ang kaarawan ko.", "My birthday is in May.", ["ni","tayo"]),
+      arrange("3", "klase / alas-otso / ang / ko", "Alas-otso ang klase ko.", "My class is at eight.", ["ni","petsa"]),
+      arrange("4", "bukas / magkikita / tayo", "Magkikita tayo bukas.", "We will meet tomorrow.", ["kahapon","ang"]),
+      arrange("5", "ngayon / petsa / anong", "Anong petsa ngayon?", "What is the date today?", ["sa","ko"]),
     ],
   },
 

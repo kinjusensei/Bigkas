@@ -1270,6 +1270,7 @@ export const tagalogLesson12: StructuredLesson = {
           "ospital",
         ],
         display: "Saan matatagpuan ang ospital?",
+        meaning: "Where is the hospital located?",
       },
       {
         id: "2",
@@ -1286,6 +1287,7 @@ export const tagalogLesson12: StructuredLesson = {
           "kanan",
         ],
         display: "Lumiko ka sa kanan.",
+        meaning: "Turn right.",
       },
       {
         id: "3",
@@ -1322,6 +1324,7 @@ export const tagalogLesson12: StructuredLesson = {
           "kalsada",
         ],
         display: "Tumawid ka sa kalsada.",
+        meaning: "Cross the road.",
       },
     ],
   },

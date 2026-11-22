@@ -1229,6 +1229,7 @@ export const tagalogLesson11: StructuredLesson = {
           "mamaya",
         ],
         display: "Mag-aaral ako mamaya.",
+        meaning: "I will study later.",
       },
       {
         id: "2",

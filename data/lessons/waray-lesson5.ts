@@ -602,6 +602,7 @@ export const warayLesson5: StructuredLesson = {
           "pamilya",
         ],
         display: "Amo ini an akon pamilya.",
+        meaning: "This is my family.",
       },
       {
         id: "2",
@@ -620,6 +621,7 @@ export const warayLesson5: StructuredLesson = {
           "tatay",
         ],
         display: "Amo ini an akon tatay.",
+        meaning: "This is my father.",
       },
       {
         id: "3",
@@ -638,6 +640,7 @@ export const warayLesson5: StructuredLesson = {
           "nanay",
         ],
         display: "Amo ini an akon nanay.",
+        meaning: "This is my mother.",
       },
       {
         id: "4",
@@ -654,6 +657,7 @@ export const warayLesson5: StructuredLesson = {
           "bugto",
         ],
         display: "Pira an imo bugto?",
+        meaning: "How many siblings do you have?",
       },
       {
         id: "5",
@@ -670,6 +674,7 @@ export const warayLesson5: StructuredLesson = {
           "bugto",
         ],
         display: "Duha an akon bugto.",
+        meaning: "I have two siblings.",
       },
     ],
   },

@@ -483,19 +483,21 @@ export const kapampanganLesson4: StructuredLesson = {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "ngeni / Lunes / ya", "Lunes ya ngeni."),
+      arrange("1", "ngeni / Lunes / ya", "Lunes ya ngeni.", "Today is Monday."),
       arrange(
         "2",
         "kaarawan / Mayu / keng / ku / ing / ya",
         "Keng Mayu ya ing kaarawan ku.",
+        "My birthday is in May.",
       ),
       arrange(
         "3",
         "klase / alas-otsu / ing / ku / ya",
         "Alas-otsu ya ing klase ku.",
+        "My class is at eight.",
       ),
-      arrange("4", "bukas / magkikita / tamu", "Magkikita tamu bukas."),
-      arrange("5", "ngeni / petsa / nanung / ya", "Nanung petsa ya ngeni?"),
+      arrange("4", "bukas / magkikita / tamu", "Magkikita tamu bukas.", "We will meet tomorrow."),
+      arrange("5", "ngeni / petsa / nanung / ya", "Nanung petsa ya ngeni?", "What is the date today?"),
     ],
   },
 

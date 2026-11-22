@@ -741,6 +741,7 @@ export const warayLesson25: StructuredLesson = {
           "kahapon",
         ],
         display: "Nagbasa ako hin libro kahapon.",
+        meaning: "I read a book yesterday.",
       },
       {
         id: "2",
@@ -759,6 +760,7 @@ export const warayLesson25: StructuredLesson = {
           "kagab-i",
         ],
         display: "Nagluto hiya hin panihapon kagab-i.",
+        meaning: "She cooked dinner last night.",
       },
       {
         id: "3",
@@ -777,6 +779,7 @@ export const warayLesson25: StructuredLesson = {
           "eksam",
         ],
         display: "Nag-aram kami para ha eksam.",
+        meaning: "We studied for the examination.",
       },
       {
         id: "4",
@@ -795,6 +798,7 @@ export const warayLesson25: StructuredLesson = {
           "kanina",
         ],
         display: "Naglimpyo hiya han balay kanina.",
+        meaning: "He cleaned the house earlier.",
       },
       {
         id: "5",
@@ -809,6 +813,7 @@ export const warayLesson25: StructuredLesson = {
           "kahapon",
         ],
         display: "Nag-uyag hira kahapon.",
+        meaning: "They played yesterday.",
       },
     ],
   },

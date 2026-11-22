@@ -621,6 +621,7 @@ export const warayLesson22: StructuredLesson = {
           "mahibaro",
         ],
         display: "Nag-aadal ako kay karuyag ko mahibaro.",
+        meaning: "I study because I want to learn.",
       },
       {
         id: "2",
@@ -641,6 +642,7 @@ export const warayLesson22: StructuredLesson = {
           "mapaso",
         ],
         display: "Kinahanglan naton hin tubig kay mapaso.",
+        meaning: "We need water because it is hot.",
       },
       {
         id: "3",
@@ -659,6 +661,7 @@ export const warayLesson22: StructuredLesson = {
           "dalan",
         ],
         display: "Nag-uran, salit nabasa an dalan.",
+        meaning: "It rained, so the road became wet.",
       },
       {
         id: "4",
@@ -681,6 +684,7 @@ export const warayLesson22: StructuredLesson = {
           "nakalabay",
         ],
         display: "Binaha an dalan, salit diri kami nakalabay.",
+        meaning: "The road was flooded, so we could not pass.",
       },
       {
         id: "5",
@@ -703,6 +707,7 @@ export const warayLesson22: StructuredLesson = {
           "libro",
         ],
         display: "Pananglitan, mahimo kita magbasa hin mga libro.",
+        meaning: "For example, we can read books.",
       },
     ],
   },

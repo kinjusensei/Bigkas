@@ -70,11 +70,14 @@ export const matchPairs = (terms: string[], choices: string[], key: string) => {
 
 // Arrange the Words: tiles as the document lists them ("a / b / c") and
 // the answer key's sentence. The tile order is the sentence's words in
-// order (case and end punctuation ignored).
+// order (case and end punctuation ignored). Optional: the English of the
+// sentence (shown as the question) and extra wrong tiles for this item.
 export const arrange = (
   id: string,
   tiles: string,
   display: string,
+  meaning?: string,
+  distractors?: string[],
 ): LessonArrangeItem => {
   const tileWords = tiles.split(" / ").map((word) => word.trim());
   const answerWords = display.replace(/[.?!]$/, "").split(" ");
@@ -83,7 +86,14 @@ export const arrange = (
       tileWords.find((tile) => tile.toLowerCase() === word.toLowerCase()) ??
       word,
   );
-  return { id, words: tileWords, answer, display };
+  return {
+    id,
+    words: tileWords,
+    answer,
+    display,
+    ...(meaning !== undefined ? { meaning } : {}),
+    ...(distractors ? { distractors } : {}),
+  };
 };
 
 // Fill in the blanks sharing one heading and word bank.
