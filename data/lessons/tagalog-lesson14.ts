@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 14 — imported from "Lesson Plan.pdf", pages 227–249.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson14.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "1",
+      text: "Ano ang ginagawa mo tuwing umaga?",
+      meaning: "What do you do every morning?",
+    },
+    // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "2",
+      text: "Gumigising ako nang maaga at naghahanda ng almusal.",
+      meaning: "I wake up early and prepare breakfast.",
+    },
+    // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "3",
+      text: "Siyempre! Maaari kang sumama sa amin.",
+      meaning: "Of course! You can join us.",
+    },
+  ],
+};
 
 export const tagalogLesson14: StructuredLesson = {
   lessonId: "tagalog_14",
@@ -806,105 +842,37 @@ export const tagalogLesson14: StructuredLesson = {
       },
       {
         id: "2",
-        term: "Ikaw",
-        answer: "Yours / Your (depending on context)",
-      },
-      {
-        id: "3",
         term: "Siya",
         answer: "He / She",
       },
       {
-        id: "4",
-        term: "Kami",
-        answer: "We, excluding the listener",
-      },
-      {
-        id: "5",
-        term: "Tayo",
-        answer: "We, including the listener",
-      },
-      {
-        id: "6",
+        id: "3",
         term: "Kayo",
         answer: "You (plural or respectful singular)",
       },
       {
-        id: "7",
+        id: "4",
         term: "Sila",
         answer: "They",
       },
       {
-        id: "8",
-        term: "Namin",
-        answer: "Our, excluding the listener",
-      },
-      {
-        id: "9",
+        id: "5",
         term: "Natin",
         answer: "Ours, including the listener",
       },
-      {
-        id: "10",
-        term: "Akin",
-        answer: "Mine",
-      },
     ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Mine", "We, including the listener", "Our, excluding the listener"],
   },
   choiceActivity: {
     title: "Choose the Correct Pronoun",
     questions: [
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 1,
-        prompt: "______ ay nag-aaral para sa pagsusulit.",
-        options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Namin",
-          },
-          {
-            key: "C",
-            text: "Akin",
-          },
-          {
-            key: "D",
-            text: "Kanila",
-          },
-        ],
-        answerKey: "A",
-        title: "Choose the Correct Pronoun",
-      },
-      {
-        id: 2,
-        prompt: "Sina Pedro at Ana ay magkapatid. ______ ay nakatira sa Maynila.",
-        options: [
-          {
-            key: "A",
-            text: "Kami",
-          },
-          {
-            key: "B",
-            text: "Sila",
-          },
-          {
-            key: "C",
-            text: "Ikaw",
-          },
-          {
-            key: "D",
-            text: "Tayo",
-          },
-        ],
-        answerKey: "B",
-        title: "Choose the Correct Pronoun",
-      },
-      {
-        id: 3,
-        prompt: "Ikaw at ako ay pupunta sa aklatan. ______ ay mag-aaral doon.",
+        prompt: "Ikaw at ako ay pupunta sa aklatan. ______ ay mag-aaral doon. (You and I are going to the library. We will study there.)",
         options: [
           {
             key: "A",
@@ -926,33 +894,11 @@ export const tagalogLesson14: StructuredLesson = {
         answerKey: "C",
         title: "Choose the Correct Pronoun",
       },
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
-        id: 4,
-        prompt: "Ang bag na ito ay pag-aari ko. ______ ang bag na ito.",
-        options: [
-          {
-            key: "A",
-            text: "Akin",
-          },
-          {
-            key: "B",
-            text: "Nila",
-          },
-          {
-            key: "C",
-            text: "Namin",
-          },
-          {
-            key: "D",
-            text: "Kanya",
-          },
-        ],
-        answerKey: "A",
-        title: "Choose the Correct Pronoun",
-      },
-      {
-        id: 5,
-        prompt: "Ako at ang aking mga kaibigan ay aalis, ngunit hindi ka kasama. ______ ay aalis mamaya.",
+        id: 2,
+        prompt: "Ako at ang aking mga kaibigan ay aalis, ngunit hindi ka kasama. ______ ay aalis mamaya. (My friends and I are leaving, but you are not coming along. We are leaving later.)",
         options: [
           {
             key: "A",
@@ -975,132 +921,7 @@ export const tagalogLesson14: StructuredLesson = {
         title: "Choose the Correct Pronoun",
       },
       {
-        id: 6,
-        prompt: "______ ako ng almusal tuwing umaga.",
-        options: [
-          {
-            key: "A",
-            text: "Kumain",
-          },
-          {
-            key: "B",
-            text: "Kumakain",
-          },
-          {
-            key: "C",
-            text: "Matulog",
-          },
-          {
-            key: "D",
-            text: "Tumakbo",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Correct Verb",
-        instructions: "Choose the correct verb to complete each sentence.",
-      },
-      {
-        id: 7,
-        prompt: "______ siya ng tubig pagkatapos mag-ehersisyo.",
-        options: [
-          {
-            key: "A",
-            text: "Umiinom",
-          },
-          {
-            key: "B",
-            text: "Nagbabasa",
-          },
-          {
-            key: "C",
-            text: "Natutulog",
-          },
-          {
-            key: "D",
-            text: "Nagsusulat",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Correct Verb",
-        instructions: "Choose the correct verb to complete each sentence.",
-      },
-      {
-        id: 8,
-        prompt: "______ sila ng libro sa aklatan.",
-        options: [
-          {
-            key: "A",
-            text: "Nagbabasa",
-          },
-          {
-            key: "B",
-            text: "Nagluluto",
-          },
-          {
-            key: "C",
-            text: "Tumatakbo",
-          },
-          {
-            key: "D",
-            text: "Umalis",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Correct Verb",
-        instructions: "Choose the correct verb to complete each sentence.",
-      },
-      {
-        id: 9,
-        prompt: "______ kami ng aming silid tuwing Sabado.",
-        options: [
-          {
-            key: "A",
-            text: "Naglilinis",
-          },
-          {
-            key: "B",
-            text: "Kumakain",
-          },
-          {
-            key: "C",
-            text: "Umiinom",
-          },
-          {
-            key: "D",
-            text: "Dumating",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Correct Verb",
-        instructions: "Choose the correct verb to complete each sentence.",
-      },
-      {
-        id: 10,
-        prompt: "______ ako ng liham para sa aking kaibigan.",
-        options: [
-          {
-            key: "A",
-            text: "Nagsusulat",
-          },
-          {
-            key: "B",
-            text: "Natutulog",
-          },
-          {
-            key: "C",
-            text: "Naglalakad",
-          },
-          {
-            key: "D",
-            text: "Sumakay",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Correct Verb",
-        instructions: "Choose the correct verb to complete each sentence.",
-      },
-      {
-        id: 11,
+        id: 3,
         prompt: "Kumain ako ng tanghalian.",
         options: [
           {
@@ -1121,7 +942,7 @@ export const tagalogLesson14: StructuredLesson = {
         instructions: "Choose whether the sentence expresses a completed, ongoing/habitual, or contemplated action.",
       },
       {
-        id: 12,
+        id: 4,
         prompt: "Nagbabasa siya ng libro.",
         options: [
           {
@@ -1142,7 +963,7 @@ export const tagalogLesson14: StructuredLesson = {
         instructions: "Choose whether the sentence expresses a completed, ongoing/habitual, or contemplated action.",
       },
       {
-        id: 13,
+        id: 5,
         prompt: "Pupunta kami sa paaralan bukas.",
         options: [
           {
@@ -1162,270 +983,54 @@ export const tagalogLesson14: StructuredLesson = {
         title: "Identify the Verb Aspect",
         instructions: "Choose whether the sentence expresses a completed, ongoing/habitual, or contemplated action.",
       },
-      {
-        id: 14,
-        prompt: "Uminom sila ng tubig.",
-        options: [
-          {
-            key: "A",
-            text: "Completed",
-          },
-          {
-            key: "B",
-            text: "Ongoing",
-          },
-          {
-            key: "C",
-            text: "Contemplated",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Verb Aspect",
-        instructions: "Choose whether the sentence expresses a completed, ongoing/habitual, or contemplated action.",
-      },
-      {
-        id: 15,
-        prompt: "Mag-aaral tayo mamaya.",
-        options: [
-          {
-            key: "A",
-            text: "Completed",
-          },
-          {
-            key: "B",
-            text: "Ongoing",
-          },
-          {
-            key: "C",
-            text: "Contemplated",
-          },
-        ],
-        answerKey: "C",
-        title: "Identify the Verb Aspect",
-        instructions: "Choose whether the sentence expresses a completed, ongoing/habitual, or contemplated action.",
-      },
-    ],
-  },
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Choose the correct word from the word bank.",
-    items: [
-      {
-        id: "5-1",
-        sentence: "______ ay magkaibigan mula pagkabata.",
-        answer: "Siya",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Siya",
-          "Kami",
-          "Tayo",
-          "Nag-aaral",
-          "Kumakain",
-        ],
-      },
-      {
-        id: "5-2",
-        sentence: "______ ay pupunta sa parke.",
-        hint: "The speaker includes the listener.",
-        answer: "Tayo",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Siya",
-          "Kami",
-          "Tayo",
-          "Nag-aaral",
-          "Kumakain",
-        ],
-      },
-      {
-        id: "5-3",
-        sentence: "______ ako para sa pagsusulit.",
-        answer: "Nag-aaral",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Siya",
-          "Kami",
-          "Tayo",
-          "Nag-aaral",
-          "Kumakain",
-        ],
-      },
-      {
-        id: "5-4",
-        sentence: "______ ng almusal ang aking kapatid.",
-        answer: "Kumakain",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Siya",
-          "Kami",
-          "Tayo",
-          "Nag-aaral",
-          "Kumakain",
-        ],
-      },
-      {
-        id: "5-5",
-        sentence: "______ ay aalis mamaya.",
-        hint: "The speaker excludes the listener.",
-        answer: "Kami",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Siya",
-          "Kami",
-          "Tayo",
-          "Nag-aaral",
-          "Kumakain",
-        ],
-      },
     ],
   },
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form correct Filipino sentences.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+      // lesson author.
       {
         id: "1",
-        words: [
-          "ako",
-          "Nag-aaral",
-          "araw-araw",
-        ],
-        answer: [
-          "Nag-aaral",
-          "ako",
-          "araw-araw",
-        ],
-        display: "Nag-aaral ako araw-araw.",
+        words: ["ba", "sumama", "Maaari", "akong"],
+        answer: ["Maaari", "ba", "akong", "sumama"],
+        display: "Maaari ba akong sumama?",
+        meaning: "Can I come along?",
+        situation: "Your friends are going to the park on Saturday. Ask if you can join them.",
+        distractors: ["kami", "tayo"],
       },
+      // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+      // lesson author.
       {
         id: "2",
-        words: [
-          "ng",
-          "Umiinom",
-          "tubig",
-          "siya",
-        ],
-        answer: [
-          "Umiinom",
-          "siya",
-          "ng",
-          "tubig",
-        ],
-        display: "Umiinom siya ng tubig.",
-        meaning: "He/She is drinking water.",
+        words: ["oras", "aalis", "Anong", "tayo"],
+        answer: ["Anong", "oras", "tayo", "aalis"],
+        display: "Anong oras tayo aalis?",
+        meaning: "What time will we leave?",
+        situation: "You're going on a trip with your friends. Ask what time all of you will leave.",
+        distractors: ["sila", "saan"],
       },
+      // Added for Intermediate mode, from Dialogue 3; to be confirmed by the
+      // lesson author.
       {
         id: "3",
-        words: [
-          "sa",
-          "kami",
-          "Pumunta",
-          "palengke",
-        ],
-        answer: [
-          "Pumunta",
-          "kami",
-          "sa",
-          "palengke",
-        ],
-        display: "Pumunta kami sa palengke.",
-      },
-      {
-        id: "4",
-        words: [
-          "tayo",
-          "maglalaro",
-          "Mamaya",
-        ],
-        answer: [
-          "maglalaro",
-          "tayo",
-          "Mamaya",
-        ],
-        display: "Maglalaro tayo mamaya.",
+        words: ["ang", "ng", "Sino", "gumawa", "proyekto"],
+        answer: ["Sino", "ang", "gumawa", "ng", "proyekto"],
+        display: "Sino ang gumawa ng proyekto?",
+        meaning: "Who made the project?",
+        situation: "You're a teacher looking at a finished class project. Ask who made it.",
+        distractors: ["saan", "kailan"],
       },
     ],
   },
   assessment: {
     instructions: "Choose the correct answer.",
-    passPercent: 70,
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
-        prompt: "Which pronoun means “I”?",
-        options: [
-          {
-            key: "A",
-            text: "Siya",
-          },
-          {
-            key: "B",
-            text: "Ako",
-          },
-          {
-            key: "C",
-            text: "Kami",
-          },
-          {
-            key: "D",
-            text: "Sila",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which pronoun includes the person being spoken to?",
-        options: [
-          {
-            key: "A",
-            text: "Kami",
-          },
-          {
-            key: "B",
-            text: "Namin",
-          },
-          {
-            key: "C",
-            text: "Tayo",
-          },
-          {
-            key: "D",
-            text: "Amin",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "What is the correct pronoun when referring to a person whose gender is not specified?",
-        options: [
-          {
-            key: "A",
-            text: "Siya",
-          },
-          {
-            key: "B",
-            text: "Kami",
-          },
-          {
-            key: "C",
-            text: "Tayo",
-          },
-          {
-            key: "D",
-            text: "Kayo",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
         prompt: "Which sentence means “I am eating breakfast”?",
         options: [
           {
@@ -1448,53 +1053,7 @@ export const tagalogLesson14: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 5,
-        prompt: "Which word means “They”?",
-        options: [
-          {
-            key: "A",
-            text: "Ikaw",
-          },
-          {
-            key: "B",
-            text: "Siya",
-          },
-          {
-            key: "C",
-            text: "Sila",
-          },
-          {
-            key: "D",
-            text: "Ako",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "Which sentence uses a completed-action verb form?",
-        options: [
-          {
-            key: "A",
-            text: "Kumakain ako.",
-          },
-          {
-            key: "B",
-            text: "Kakain ako.",
-          },
-          {
-            key: "C",
-            text: "Kumain ako.",
-          },
-          {
-            key: "D",
-            text: "Kumakanta ako.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
+        id: 2,
         prompt: "What does “Akin ang bag na ito” mean?",
         options: [
           {
@@ -1517,53 +1076,7 @@ export const tagalogLesson14: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 8,
-        prompt: "Which sentence correctly expresses “We will study together,” including the listener?",
-        options: [
-          {
-            key: "A",
-            text: "Kami ay mag-aaral nang sama-sama.",
-          },
-          {
-            key: "B",
-            text: "Tayo ay mag-aaral nang sama-sama.",
-          },
-          {
-            key: "C",
-            text: "Sila ay mag-aaral nang sama-sama.",
-          },
-          {
-            key: "D",
-            text: "Siya ay mag-aaral nang sama-sama.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "Which sentence means “She is drinking water”?",
-        options: [
-          {
-            key: "A",
-            text: "Umiinom siya ng tubig.",
-          },
-          {
-            key: "B",
-            text: "Kumakain siya ng tubig.",
-          },
-          {
-            key: "C",
-            text: "Nagbabasa siya ng tubig.",
-          },
-          {
-            key: "D",
-            text: "Natutulog siya ng tubig.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 3,
         prompt: "Which pronoun form commonly expresses “our” while excluding the listener?",
         options: [
           {
@@ -1587,6 +1100,8 @@ export const tagalogLesson14: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Arrange the Words",
@@ -1639,15 +1154,29 @@ export const tagalogLesson14: StructuredLesson = {
         label: "Complete Vocabulary Learning",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
-        label: "Complete Guided Conversations + Complete Speaking Practice",
-        xp: 30,
+        label: "Complete Guided Conversations",
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "sentences",
         label: "Complete Pronoun and Verb Exercises",
-        xp: 15,
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
       },
       {
         section: "assessment",
@@ -1655,12 +1184,13 @@ export const tagalogLesson14: StructuredLesson = {
         xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Grammar Builder Badge",
       description: "Awarded to learners who successfully demonstrate their understanding of Filipino pronouns and common verbs.",
     },
-    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Identify and use common Filipino personal pronouns.",

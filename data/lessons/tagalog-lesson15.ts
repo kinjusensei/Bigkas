@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 15 — imported from "Lesson Plan.pdf", pages 250–272.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson15.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "1",
+      text: "Malinis at maayos po ang ating silid-aralan.",
+      meaning: "Our classroom is clean and organized.",
+    },
+    // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "2",
+      text: "Gusto ko ring matutong magluto ng adobo.",
+      meaning: "I also want to learn how to cook adobo.",
+    },
+    // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "3",
+      text: "Tuturuan kita kapag may oras ako.",
+      meaning: "I will teach you when I have time.",
+    },
+  ],
+};
 
 export const tagalogLesson15: StructuredLesson = {
   lessonId: "tagalog_15",
@@ -677,13 +713,49 @@ export const tagalogLesson15: StructuredLesson = {
       ],
     },
   ],
+  matchActivity: {
+    title: "Match the Descriptive Words",
+    instructions: "Match each Filipino word with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Mabait",
+        answer: "Kind",
+      },
+      {
+        id: "2",
+        term: "Matalino",
+        answer: "Intelligent",
+      },
+      {
+        id: "3",
+        term: "Mabagal",
+        answer: "Slow",
+      },
+      {
+        id: "4",
+        term: "Tahimik",
+        answer: "Quiet",
+      },
+      {
+        id: "5",
+        term: "Marumi",
+        answer: "Dirty",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Noisy", "Fast", "Clean"],
+  },
   choiceActivity: {
     title: "Complete the Sentence",
     instructions: "Choose the correct word to complete each sentence.",
     questions: [
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 1,
-        prompt: "______ ako ng libro tuwing gabi.",
+        prompt: "______ ako ng libro tuwing gabi. (I read a book every night.)",
         options: [
           {
             key: "A",
@@ -704,9 +776,11 @@ export const tagalogLesson15: StructuredLesson = {
         ],
         answerKey: "A",
       },
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 2,
-        prompt: "Hindi ______ gutom ngayon.",
+        prompt: "Hindi ______ gutom ngayon. (I am not hungry now.)",
         options: [
           {
             key: "A",
@@ -727,9 +801,11 @@ export const tagalogLesson15: StructuredLesson = {
         ],
         answerKey: "A",
       },
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 3,
-        prompt: "Malinis ______ silid-aralan.",
+        prompt: "Malinis ______ silid-aralan. (The classroom is clean.)",
         options: [
           {
             key: "A",
@@ -750,9 +826,11 @@ export const tagalogLesson15: StructuredLesson = {
         ],
         answerKey: "B",
       },
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 4,
-        prompt: "Pumunta kami ______ palengke.",
+        prompt: "Pumunta kami ______ palengke. (We went to the market.)",
         options: [
           {
             key: "A",
@@ -773,9 +851,11 @@ export const tagalogLesson15: StructuredLesson = {
         ],
         answerKey: "C",
       },
+      // Intermediate mode: English added to the prompt; to be confirmed by
+      // the lesson author.
       {
         id: 5,
-        prompt: "Gusto kong sumama, ______ marami pa akong gagawin.",
+        prompt: "Gusto kong sumama, ______ marami pa akong gagawin. (I want to come along, but I still have a lot to do.)",
         options: [
           {
             key: "A",
@@ -798,151 +878,52 @@ export const tagalogLesson15: StructuredLesson = {
       },
     ],
   },
-  fillInBlanks: {
-    title: "Choose the Correct Marker",
-    instructions: "Choose between ang, ng, and sa.",
-    items: [
-      {
-        id: "2-1",
-        sentence: "Kumain ako ______ mansanas.",
-        answer: "ng",
-        title: "Choose the Correct Marker",
-        instructions: "Choose between ang, ng, and sa.",
-        wordBank: [
-          "ng",
-          "Ang",
-          "sa",
-        ],
-      },
-      {
-        id: "2-2",
-        sentence: "______ bata ay nag-aaral.",
-        answer: "Ang",
-        title: "Choose the Correct Marker",
-        instructions: "Choose between ang, ng, and sa.",
-        wordBank: [
-          "ng",
-          "Ang",
-          "sa",
-        ],
-      },
-      {
-        id: "2-3",
-        sentence: "Pumunta sila ______ paaralan.",
-        answer: "sa",
-        title: "Choose the Correct Marker",
-        instructions: "Choose between ang, ng, and sa.",
-        wordBank: [
-          "ng",
-          "Ang",
-          "sa",
-        ],
-      },
-      {
-        id: "2-4",
-        sentence: "Nagbabasa siya ______ libro.",
-        answer: "ng",
-        title: "Choose the Correct Marker",
-        instructions: "Choose between ang, ng, and sa.",
-        wordBank: [
-          "ng",
-          "Ang",
-          "sa",
-        ],
-      },
-      {
-        id: "2-5",
-        sentence: "Ibinigay ko ang regalo ______ aking kaibigan.",
-        answer: "sa",
-        title: "Choose the Correct Marker",
-        instructions: "Choose between ang, ng, and sa.",
-        wordBank: [
-          "ng",
-          "Ang",
-          "sa",
-        ],
-      },
-    ],
-  },
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form correct Filipino sentences.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+      // lesson author.
       {
         id: "1",
-        words: [
-          "ang",
-          "Masarap",
-          "pagkain",
-        ],
-        answer: [
-          "Masarap",
-          "ang",
-          "pagkain",
-        ],
-        display: "Masarap ang pagkain.",
-        meaning: "The food is delicious.",
+        words: ["ang", "nito", "Sino", "naglinis"],
+        answer: ["Sino", "ang", "naglinis", "nito"],
+        display: "Sino ang naglinis nito?",
+        meaning: "Who cleaned it?",
+        situation: "Your classroom looks spotless this morning. Ask who cleaned it.",
+        distractors: ["saan", "kailan"],
       },
+      // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+      // lesson author.
       {
         id: "2",
-        words: [
-          "nag-aaral",
-          "Si Ana",
-        ],
-        answer: [
-          "nag-aaral",
-          "Si Ana",
-        ],
-        display: "Nag-aaral si Ana.",
-        meaning: "Ana is studying.",
+        words: ["ako", "adobo", "Nagluto", "ng"],
+        answer: ["Nagluto", "ako", "ng", "adobo"],
+        display: "Nagluto ako ng adobo.",
+        meaning: "I cooked adobo.",
+        situation: "Your friend asks what dish you made. Say that you cooked adobo.",
+        distractors: ["sa", "ang"],
       },
+      // Added for Intermediate mode, from Dialogue 3; to be confirmed by the
+      // lesson author.
       {
         id: "3",
-        words: [
-          "ba",
-          "Pupunta",
-          "bukas",
-          "ka",
-        ],
-        answer: [
-          "Pupunta",
-          "ka",
-          "ba",
-          "bukas",
-        ],
-        display: "Pupunta ka ba bukas?",
+        words: ["ba", "manood", "Maaari", "akong"],
+        answer: ["Maaari", "ba", "akong", "manood"],
+        display: "Maaari ba akong manood?",
+        meaning: "Can I watch?",
+        situation: "Your friend's group will perform at a competition tomorrow. Ask if you can watch.",
+        distractors: ["ikaw", "sila"],
       },
     ],
   },
   assessment: {
     instructions: "Choose the correct answer.",
-    passPercent: 70,
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
-        prompt: "What is a pangungusap?",
-        options: [
-          {
-            key: "A",
-            text: "A letter",
-          },
-          {
-            key: "B",
-            text: "A sentence",
-          },
-          {
-            key: "C",
-            text: "A number",
-          },
-          {
-            key: "D",
-            text: "A sound",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
         prompt: "Which part of a sentence tells something about the topic?",
         options: [
           {
@@ -965,76 +946,7 @@ export const tagalogLesson15: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 3,
-        prompt: "Which sentence means “The child is eating an apple”?",
-        options: [
-          {
-            key: "A",
-            text: "Kumakain ng mansanas ang bata.",
-          },
-          {
-            key: "B",
-            text: "Ang mansanas ay natutulog.",
-          },
-          {
-            key: "C",
-            text: "Kumakain ang bata sa paaralan.",
-          },
-          {
-            key: "D",
-            text: "Ang bata ay malungkot.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which marker commonly indicates location or direction?",
-        options: [
-          {
-            key: "A",
-            text: "Ang",
-          },
-          {
-            key: "B",
-            text: "Ng",
-          },
-          {
-            key: "C",
-            text: "Sa",
-          },
-          {
-            key: "D",
-            text: "Si",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "Which sentence is negative?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aaral ako.",
-          },
-          {
-            key: "B",
-            text: "Hindi ako gutom.",
-          },
-          {
-            key: "C",
-            text: "Masaya siya.",
-          },
-          {
-            key: "D",
-            text: "Pupunta kami.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
+        id: 2,
         prompt: "What does “Huwag kang tumakbo” mean?",
         options: [
           {
@@ -1057,76 +969,7 @@ export const tagalogLesson15: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 7,
-        prompt: "Which word expresses contrast?",
-        options: [
-          {
-            key: "A",
-            text: "At",
-          },
-          {
-            key: "B",
-            text: "Dahil",
-          },
-          {
-            key: "C",
-            text: "Pero",
-          },
-          {
-            key: "D",
-            text: "Kaya",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 8,
-        prompt: "Which sentence is interrogative?",
-        options: [
-          {
-            key: "A",
-            text: "Masarap ang pagkain.",
-          },
-          {
-            key: "B",
-            text: "Nag-aaral siya.",
-          },
-          {
-            key: "C",
-            text: "Hindi ako aalis.",
-          },
-          {
-            key: "D",
-            text: "Pupunta ka ba?",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 9,
-        prompt: "Which sentence correctly uses “ng”?",
-        options: [
-          {
-            key: "A",
-            text: "Kumain ako ng tinapay.",
-          },
-          {
-            key: "B",
-            text: "Kumain ako sa tinapay.",
-          },
-          {
-            key: "C",
-            text: "Kumain ako ang tinapay.",
-          },
-          {
-            key: "D",
-            text: "Kumain ako si tinapay.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 3,
         prompt: "Which sentence means “I did not go to school because I was sick”?",
         options: [
           {
@@ -1150,6 +993,8 @@ export const tagalogLesson15: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Topic and Predicate",
@@ -1254,15 +1099,29 @@ export const tagalogLesson15: StructuredLesson = {
         label: "Complete Vocabulary Learning",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete Guided Conversations",
-        xp: 15,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "sentences",
         label: "Complete Sentence Structure Exercises + Complete Sentence Construction Challenge",
-        xp: 30,
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
       },
       {
         section: "assessment",
@@ -1270,12 +1129,13 @@ export const tagalogLesson15: StructuredLesson = {
         xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Sentence Builder Badge",
       description: "Awarded to learners who successfully construct understandable Filipino sentences using appropriate markers, pronouns, verbs, and descriptive words.",
     },
-    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Identify the basic components of Filipino sentences.",

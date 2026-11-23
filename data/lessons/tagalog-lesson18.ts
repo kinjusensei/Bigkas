@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 18 — imported from "Lesson Plan.pdf", pages 314–338.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson18.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "1",
+      text: "May iba pa po ba kayong kailangan?",
+      meaning: "Do you need anything else?",
+    },
+    // Added for Intermediate mode, from Conversation 2; to be confirmed by
+    // the lesson author.
+    {
+      id: "2",
+      text: "Sakto po ang sukat.",
+      meaning: "The size fits perfectly.",
+    },
+    // Added for Intermediate mode, from Conversation 2; to be confirmed by
+    // the lesson author.
+    {
+      id: "3",
+      text: "Nasa kaliwa po ang fitting room.",
+      meaning: "The fitting room is on the left.",
+    },
+  ],
+};
 
 export const tagalogLesson18: StructuredLesson = {
   lessonId: "tagalog_18",
@@ -996,9 +1032,208 @@ export const tagalogLesson18: StructuredLesson = {
       ],
     },
   ],
+  matchActivity: {
+    title: "Match the Vocabulary",
+    instructions: "Match each Filipino word with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Piraso",
+        answer: "Piece",
+      },
+      {
+        id: "2",
+        term: "Resibo",
+        answer: "Receipt",
+      },
+      {
+        id: "3",
+        term: "Timbang",
+        answer: "Weight",
+      },
+      {
+        id: "4",
+        term: "Bayad",
+        answer: "Payment",
+      },
+      {
+        id: "5",
+        term: "Sukat",
+        answer: "Size or measurement",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Quantity", "Color", "Pair"],
+  },
+  choiceActivity: {
+    title: "Choose the Correct Answer",
+    instructions: "Choose the correct answer.",
+    questions: [
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 2).
+      {
+        id: 1,
+        prompt: "Which expression asks for a discount?",
+        options: [
+          {
+            key: "A",
+            text: "Magkano po ito?",
+          },
+          {
+            key: "B",
+            text: "Mayroon po ba kayo nito?",
+          },
+          {
+            key: "C",
+            text: "Maaari po bang humingi ng diskuwento?",
+          },
+          {
+            key: "D",
+            text: "Saan po ang tindahan?",
+          },
+        ],
+        answerKey: "C",
+      },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 4).
+      {
+        id: 2,
+        prompt: "Which word means \"change\" in a shopping transaction?",
+        options: [
+          {
+            key: "A",
+            text: "Sukli",
+          },
+          {
+            key: "B",
+            text: "Sukat",
+          },
+          {
+            key: "C",
+            text: "Presyo",
+          },
+          {
+            key: "D",
+            text: "Piraso",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Intermediate mode, from the extra "Choose the Correct
+      // Expression" (item 1, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 3,
+        prompt: "You want to ask how much a shirt costs.",
+        options: [
+          {
+            key: "A",
+            text: "Magkano po ang kamiseta?",
+          },
+          {
+            key: "B",
+            text: "Saan po ang kamiseta?",
+          },
+          {
+            key: "C",
+            text: "Kailan po ang kamiseta?",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Correct Expression",
+      },
+      // Added for Intermediate mode, from the extra "Choose the Correct
+      // Expression" (item 2, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "You want to ask whether another color is available.",
+        options: [
+          {
+            key: "A",
+            text: "May iba pa po ba kayong kulay?",
+          },
+          {
+            key: "B",
+            text: "Magkano po lahat?",
+          },
+          {
+            key: "C",
+            text: "Gusto ko po ng tubig.",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Correct Expression",
+      },
+      // Added for Intermediate mode, from the extra "Choose the Correct
+      // Expression" (item 5, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 5,
+        prompt: "You want to say that you will buy the item.",
+        options: [
+          {
+            key: "A",
+            text: "Hindi ko po alam.",
+          },
+          {
+            key: "B",
+            text: "Kukunin ko na po ito.",
+          },
+          {
+            key: "C",
+            text: "Saan po kayo pupunta?",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Correct Expression",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
+      {
+        id: "1",
+        words: ["po", "Magkano", "lahat"],
+        answer: ["Magkano", "po", "lahat"],
+        display: "Magkano po lahat?",
+        meaning: "How much is everything?",
+        situation: "You've finished choosing vegetables at the market. Ask the seller for the total.",
+        distractors: ["ito", "saan"],
+      },
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
+      {
+        id: "2",
+        words: ["rin", "ng", "kilo", "patatas", "Pahingi", "po", "isang", "ng"],
+        answer: ["Pahingi", "rin", "po", "ng", "isang", "kilo", "ng", "patatas"],
+        display: "Pahingi rin po ng isang kilo ng patatas.",
+        meaning: "I would also like one kilogram of potatoes.",
+        situation: "You've bought tomatoes, and you also want one kilogram of potatoes. Tell the seller.",
+        distractors: ["kalahating", "bigas"],
+      },
+      // Added for Intermediate mode, from Conversation 2; to be confirmed by
+      // the lesson author.
+      {
+        id: "3",
+        words: ["ko", "bang", "ang", "itim", "Maaari", "po", "subukan", "kulay"],
+        answer: ["Maaari", "ko", "po", "bang", "subukan", "ang", "kulay", "itim"],
+        display: "Maaari ko po bang subukan ang kulay itim?",
+        meaning: "May I try the black one?",
+        situation: "You like a shirt, and the store has it in black. Ask if you can try on the black one.",
+        distractors: ["puti", "asul"],
+      },
+    ],
+  },
   assessment: {
-    instructions: "Answer all 15 questions.",
-    passPercent: 70,
+    instructions: "Answer all 3 questions.",
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
@@ -1026,30 +1261,6 @@ export const tagalogLesson18: StructuredLesson = {
       },
       {
         id: 2,
-        prompt: "Which expression asks for a discount?",
-        options: [
-          {
-            key: "A",
-            text: "Magkano po ito?",
-          },
-          {
-            key: "B",
-            text: "Mayroon po ba kayo nito?",
-          },
-          {
-            key: "C",
-            text: "Maaari po bang humingi ng diskuwento?",
-          },
-          {
-            key: "D",
-            text: "Saan po ang tindahan?",
-          },
-        ],
-        answerKey: "C",
-        title: "Part A: Multiple Choice",
-      },
-      {
-        id: 3,
         prompt: "What does kalahating kilo mean?",
         options: [
           {
@@ -1073,31 +1284,7 @@ export const tagalogLesson18: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 4,
-        prompt: "Which word means \"change\" in a shopping transaction?",
-        options: [
-          {
-            key: "A",
-            text: "Sukli",
-          },
-          {
-            key: "B",
-            text: "Sukat",
-          },
-          {
-            key: "C",
-            text: "Presyo",
-          },
-          {
-            key: "D",
-            text: "Piraso",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A: Multiple Choice",
-      },
-      {
-        id: 5,
+        id: 3,
         prompt: "What does mas mura mean?",
         options: [
           {
@@ -1122,6 +1309,8 @@ export const tagalogLesson18: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Match the Vocabulary",
@@ -1253,28 +1442,50 @@ export const tagalogLesson18: StructuredLesson = {
   ],
   rewards: {
     items: [
+      // Adjusted for Intermediate mode
       {
         section: "vocabulary",
         label: "Complete the vocabulary lesson + Complete the shopping expression exercises",
-        xp: 25,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Finish the guided conversation activity + Complete the shopping role-playing activity",
-        xp: 25,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercise",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "assessment",
         label: "Pass the lesson assessment",
-        xp: 20,
+        xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Smart Shopper Badge",
       description: "Awarded when the learner completes the lesson and successfully performs a shopping conversation using appropriate Filipino expressions.",
     },
-    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 70% in the assessment. Complete the shopping role-playing activity.",
+    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 66% in the assessment. Complete the shopping role-playing activity.",
   },
   expectedOutcomes: [
     "Recognize common shopping vocabulary.",

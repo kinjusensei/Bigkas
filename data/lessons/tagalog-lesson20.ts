@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 20 — imported from "Lesson Plan.pdf", pages 363–387.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson20.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "1",
+      text: "Mukhang masaya siyang kasama.",
+      meaning: "She seems like someone who is fun to be with.",
+    },
+    // Added for Intermediate mode, from Conversation 2; to be confirmed by
+    // the lesson author.
+    {
+      id: "2",
+      text: "Mas gusto ko ang parke sa sentro dahil mas malawak ito.",
+      meaning: "I prefer the park in the town center because it is more spacious.",
+    },
+    // Added for Intermediate mode, from Conversation 3; to be confirmed by
+    // the lesson author.
+    {
+      id: "3",
+      text: "Oo, mas magaan ito kaysa sa dati mong bag.",
+      meaning: "Yes, it is lighter than your old bag.",
+    },
+  ],
+};
 
 export const tagalogLesson20: StructuredLesson = {
   lessonId: "tagalog_20",
@@ -930,10 +966,46 @@ export const tagalogLesson20: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
+  matchActivity: {
+    title: "Vocabulary Matching",
+    instructions: "Match each Filipino adjective with its correct English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Matibay",
+        answer: "Durable",
+      },
+      {
+        id: "2",
+        term: "Tahimik",
+        answer: "Quiet",
+      },
+      {
+        id: "3",
+        term: "Malawak",
+        answer: "Spacious",
+      },
+      {
+        id: "4",
+        term: "Matulungin",
+        answer: "Helpful",
+      },
+      {
+        id: "5",
+        term: "Marupok",
+        answer: "Fragile",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Narrow", "Heavy", "Noisy"],
+  },
+  choiceActivity: {
+    title: "Choose the Correct Answer",
     instructions: "Choose the correct answer.",
-    passPercent: 70,
     questions: [
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 1).
       {
         id: 1,
         prompt: "What is the Filipino term for an adjective?",
@@ -957,36 +1029,40 @@ export const tagalogLesson20: StructuredLesson = {
         ],
         answerKey: "B",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 15).
       {
         id: 2,
-        prompt: "Which word means “hardworking”?",
+        prompt: "Which is the best way to describe an object in detail?",
         options: [
           {
             key: "A",
-            text: "Masipag",
+            text: "Give only its name.",
           },
           {
             key: "B",
-            text: "Maingay",
+            text: "Describe its qualities, size, condition, and usefulness.",
           },
           {
             key: "C",
-            text: "Marupok",
+            text: "Compare it with unrelated objects.",
           },
           {
             key: "D",
-            text: "Malayo",
+            text: "Use words without forming sentences.",
           },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 9).
       {
         id: 3,
-        prompt: "What does malawak mean?",
+        prompt: "What does matao mean?",
         options: [
           {
             key: "A",
-            text: "Narrow",
+            text: "Peaceful",
           },
           {
             key: "B",
@@ -994,109 +1070,113 @@ export const tagalogLesson20: StructuredLesson = {
           },
           {
             key: "C",
-            text: "Spacious",
+            text: "Clean",
           },
           {
             key: "D",
-            text: "Fragile",
+            text: "Cold",
           },
         ],
-        answerKey: "C",
+        answerKey: "B",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 12).
       {
         id: 4,
-        prompt: "Which expression means “more beautiful than”?",
+        prompt: "What does palakaibigan mean?",
         options: [
           {
             key: "A",
-            text: "Pinakamaganda",
+            text: "Friendly",
           },
           {
             key: "B",
-            text: "Mas maganda kaysa sa",
+            text: "Quiet",
           },
           {
             key: "C",
-            text: "Hindi maganda",
+            text: "Intelligent",
           },
           {
             key: "D",
-            text: "Magandang lugar",
+            text: "Impatient",
           },
         ],
-        answerKey: "B",
+        answerKey: "A",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 13).
       {
         id: 5,
-        prompt: "What does matibay mean?",
+        prompt: "Which sentence describes a place?",
         options: [
           {
             key: "A",
-            text: "Fragile",
+            text: "Masipag ang estudyante.",
           },
           {
             key: "B",
-            text: "Durable",
+            text: "Malinis ang parke.",
           },
           {
             key: "C",
-            text: "Dirty",
+            text: "Mabait ang kapatid.",
           },
           {
             key: "D",
-            text: "Soft",
+            text: "Matangkad ang lalaki.",
           },
         ],
         answerKey: "B",
       },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
       {
-        id: 6,
-        prompt: "Which sentence describes a person's personality?",
-        options: [
-          {
-            key: "A",
-            text: "Mahaba ang buhok niya.",
-          },
-          {
-            key: "B",
-            text: "Mabait at matulungin siya.",
-          },
-          {
-            key: "C",
-            text: "Asul ang damit niya.",
-          },
-          {
-            key: "D",
-            text: "Matangkad siya.",
-          },
-        ],
-        answerKey: "B",
+        id: "1",
+        words: ["ang", "niya", "Ano", "ugali"],
+        answer: ["Ano", "ang", "ugali", "niya"],
+        display: "Ano ang ugali niya?",
+        meaning: "What is her personality like?",
+        situation: "Your friend mentions a new classmate. Ask what that classmate's personality is like.",
+        distractors: ["hitsura", "sino"],
       },
+      // Added for Intermediate mode, from Conversation 2; to be confirmed by
+      // the lesson author.
       {
-        id: 7,
-        prompt: "Which linker correctly completes the expression: “mabait ___ bata”?",
-        options: [
-          {
-            key: "A",
-            text: "ng",
-          },
-          {
-            key: "B",
-            text: "na",
-          },
-          {
-            key: "C",
-            text: "sa",
-          },
-          {
-            key: "D",
-            text: "ang",
-          },
-        ],
-        answerKey: "B",
+        id: "2",
+        words: ["ang", "gusto", "Alin", "mas", "mo"],
+        answer: ["Alin", "ang", "mas", "gusto", "mo"],
+        display: "Alin ang mas gusto mo?",
+        meaning: "Which one do you prefer?",
+        situation: "Your friend has visited both parks in town. Ask which one they prefer.",
+        distractors: ["sino", "saan"],
       },
+      // Added for Intermediate mode, from Conversation 3; to be confirmed by
+      // the lesson author.
       {
-        id: 8,
+        id: "3",
+        words: ["ang", "mo", "bagong", "ko", "Ano", "masasabi", "sa", "bag"],
+        answer: ["Ano", "ang", "masasabi", "mo", "sa", "bagong", "bag", "ko"],
+        display: "Ano ang masasabi mo sa bagong bag ko?",
+        meaning: "What do you think of my new bag?",
+        situation: "You just bought a new bag. Ask your friend what they think of it.",
+        distractors: ["lumang", "sino"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Choose the correct answer.",
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
+    questions: [
+      {
+        id: 1,
         prompt: "Which expression means “the most beautiful”?",
         options: [
           {
@@ -1119,30 +1199,7 @@ export const tagalogLesson20: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 9,
-        prompt: "What does matao mean?",
-        options: [
-          {
-            key: "A",
-            text: "Peaceful",
-          },
-          {
-            key: "B",
-            text: "Crowded",
-          },
-          {
-            key: "C",
-            text: "Clean",
-          },
-          {
-            key: "D",
-            text: "Cold",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
+        id: 2,
         prompt: "Which sentence correctly compares two objects?",
         options: [
           {
@@ -1165,76 +1222,7 @@ export const tagalogLesson20: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 11,
-        prompt: "Which word describes something that is fragile?",
-        options: [
-          {
-            key: "A",
-            text: "Matibay",
-          },
-          {
-            key: "B",
-            text: "Marupok",
-          },
-          {
-            key: "C",
-            text: "Magaan",
-          },
-          {
-            key: "D",
-            text: "Makinis",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 12,
-        prompt: "What does palakaibigan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Friendly",
-          },
-          {
-            key: "B",
-            text: "Quiet",
-          },
-          {
-            key: "C",
-            text: "Intelligent",
-          },
-          {
-            key: "D",
-            text: "Impatient",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 13,
-        prompt: "Which sentence describes a place?",
-        options: [
-          {
-            key: "A",
-            text: "Masipag ang estudyante.",
-          },
-          {
-            key: "B",
-            text: "Malinis ang parke.",
-          },
-          {
-            key: "C",
-            text: "Mabait ang kapatid.",
-          },
-          {
-            key: "D",
-            text: "Matangkad ang lalaki.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 14,
+        id: 3,
         prompt: "Which expression means “not as big as”?",
         options: [
           {
@@ -1256,31 +1244,10 @@ export const tagalogLesson20: StructuredLesson = {
         ],
         answerKey: "C",
       },
-      {
-        id: 15,
-        prompt: "Which is the best way to describe an object in detail?",
-        options: [
-          {
-            key: "A",
-            text: "Give only its name.",
-          },
-          {
-            key: "B",
-            text: "Describe its qualities, size, condition, and usefulness.",
-          },
-          {
-            key: "C",
-            text: "Compare it with unrelated objects.",
-          },
-          {
-            key: "D",
-            text: "Use words without forming sentences.",
-          },
-        ],
-        answerKey: "B",
-      },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Vocabulary Matching",
@@ -1375,22 +1342,43 @@ export const tagalogLesson20: StructuredLesson = {
         label: "Complete the vocabulary section",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete the guided conversations + Finish Activities 1–3 + Finish Activities 4–6",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercise",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "assessment",
         label: "Pass the lesson assessment",
-        xp: 20,
+        xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Descriptive Communicator Badge",
     },
-    completionRequirement: "Finish the vocabulary and lesson proper sections. Complete the guided conversation activities. Complete the required practice exercises. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Finish the vocabulary and lesson proper sections. Complete the guided conversation activities. Complete the required practice exercises. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Intermediate Level Milestone: Completion of Lessons 11–20.",

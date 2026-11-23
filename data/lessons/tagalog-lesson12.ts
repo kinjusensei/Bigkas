@@ -4,6 +4,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson12.md.
 
 export const tagalogLesson12: StructuredLesson = {
   lessonId: "tagalog_12",
@@ -929,80 +934,39 @@ export const tagalogLesson12: StructuredLesson = {
     pairs: [
       {
         id: "1",
-        term: "Kanan",
-        answer: "Right",
-      },
-      {
-        id: "2",
         term: "Kaliwa",
         answer: "Left",
       },
       {
-        id: "3",
+        id: "2",
         term: "Tuwid",
         answer: "Straight",
       },
       {
-        id: "4",
-        term: "Likod",
-        answer: "Behind",
-      },
-      {
-        id: "5",
+        id: "3",
         term: "Harap",
         answer: "Front",
       },
       {
-        id: "6",
+        id: "4",
         term: "Hilaga",
         answer: "North",
       },
       {
-        id: "7",
+        id: "5",
         term: "Timog",
         answer: "South",
       },
-      {
-        id: "8",
-        term: "Silangan",
-        answer: "East",
-      },
-      {
-        id: "9",
-        term: "Kanluran",
-        answer: "West",
-      },
     ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Right", "Behind", "West"],
   },
   choiceActivity: {
     title: "Choose the Correct Location Expression",
     questions: [
       {
         id: 1,
-        prompt: "The store is beside the school.",
-        options: [
-          {
-            key: "A",
-            text: "Sa likod ng paaralan",
-          },
-          {
-            key: "B",
-            text: "Sa tabi ng paaralan",
-          },
-          {
-            key: "C",
-            text: "Sa harap ng paaralan",
-          },
-          {
-            key: "D",
-            text: "Sa loob ng paaralan",
-          },
-        ],
-        answerKey: "B",
-        title: "Choose the Correct Location Expression",
-      },
-      {
-        id: 2,
         prompt: "The hospital is across from the park.",
         options: [
           {
@@ -1026,7 +990,7 @@ export const tagalogLesson12: StructuredLesson = {
         title: "Choose the Correct Location Expression",
       },
       {
-        id: 3,
+        id: 2,
         prompt: "The parking area is behind the building.",
         options: [
           {
@@ -1050,7 +1014,7 @@ export const tagalogLesson12: StructuredLesson = {
         title: "Choose the Correct Location Expression",
       },
       {
-        id: 4,
+        id: 3,
         prompt: "The pharmacy is near the market.",
         options: [
           {
@@ -1074,7 +1038,7 @@ export const tagalogLesson12: StructuredLesson = {
         title: "Choose the Correct Location Expression",
       },
       {
-        id: 5,
+        id: 4,
         prompt: "You are facing north. You need to go east. Which way should you turn?",
         options: [
           {
@@ -1099,57 +1063,7 @@ export const tagalogLesson12: StructuredLesson = {
         instructions: "Read each situation and select the correct instruction.",
       },
       {
-        id: 6,
-        prompt: "The library is behind the school. How would you describe its location?",
-        options: [
-          {
-            key: "A",
-            text: "Nasa harap ng paaralan ang aklatan.",
-          },
-          {
-            key: "B",
-            text: "Nasa likod ng paaralan ang aklatan.",
-          },
-          {
-            key: "C",
-            text: "Nasa tabi ng paaralan ang aklatan.",
-          },
-          {
-            key: "D",
-            text: "Nasa loob ng paaralan ang aklatan.",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Correct Direction",
-        instructions: "Read each situation and select the correct instruction.",
-      },
-      {
-        id: 7,
-        prompt: "You need to cross the road. What should you do?",
-        options: [
-          {
-            key: "A",
-            text: "Lumiko",
-          },
-          {
-            key: "B",
-            text: "Umakyat",
-          },
-          {
-            key: "C",
-            text: "Tumawid",
-          },
-          {
-            key: "D",
-            text: "Umuwi",
-          },
-        ],
-        answerKey: "C",
-        title: "Identify the Correct Direction",
-        instructions: "Read each situation and select the correct instruction.",
-      },
-      {
-        id: 8,
+        id: 5,
         prompt: "The destination is at the end of the road. What expression should you use?",
         options: [
           {
@@ -1175,303 +1089,68 @@ export const tagalogLesson12: StructuredLesson = {
       },
     ],
   },
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Choose the correct word from the word bank.",
-    items: [
-      {
-        id: "3-1",
-        sentence: "Dumiretso ka nang ______ hanggang sa kanto.",
-        answer: "tuwid",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "kanan",
-          "kaliwa",
-          "tuwid",
-          "tumawid",
-          "tabi",
-        ],
-      },
-      {
-        id: "3-2",
-        sentence: "Lumiko ka sa ______ upang makarating sa bangko.",
-        answer: "kanan",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "kanan",
-          "kaliwa",
-          "tuwid",
-          "tumawid",
-          "tabi",
-        ],
-      },
-      {
-        id: "3-3",
-        sentence: "Nasa ______ ng paaralan ang aklatan.",
-        answer: "tabi",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "kanan",
-          "kaliwa",
-          "tuwid",
-          "tumawid",
-          "tabi",
-        ],
-      },
-      {
-        id: "3-4",
-        sentence: "______ ka sa kalsada gamit ang pedestrian lane.",
-        answer: "tumawid",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "kanan",
-          "kaliwa",
-          "tuwid",
-          "tumawid",
-          "tabi",
-        ],
-      },
-      {
-        id: "3-5",
-        sentence: "Lumiko ka sa ______ pagkatapos ng tulay.",
-        answer: "kaliwa",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "kanan",
-          "kaliwa",
-          "tuwid",
-          "tumawid",
-          "tabi",
-        ],
-      },
-    ],
-  },
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Filipino sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+      // lesson author.
       {
         id: "1",
         words: [
-          "ospital",
+          "po",
           "ang",
+          "na",
           "Saan",
           "matatagpuan",
+          "pinakamalapit",
+          "ospital",
         ],
         answer: [
           "Saan",
+          "po",
           "matatagpuan",
           "ang",
+          "pinakamalapit",
+          "na",
           "ospital",
         ],
-        display: "Saan matatagpuan ang ospital?",
-        meaning: "Where is the hospital located?",
+        display: "Saan po matatagpuan ang pinakamalapit na ospital?",
+        meaning: "Where is the nearest hospital?",
+        situation: "You're new in town and someone feels sick. Ask a resident politely where the nearest hospital is.",
+        distractors: ["palengke", "sino"],
       },
+      // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+      // lesson author.
       {
         id: "2",
-        words: [
-          "kanan",
-          "sa",
-          "Lumiko",
-          "ka",
-        ],
-        answer: [
-          "Lumiko",
-          "ka",
-          "sa",
-          "kanan",
-        ],
-        display: "Lumiko ka sa kanan.",
-        meaning: "Turn right.",
+        words: ["pa", "ba", "Malayo", "po", "iyon"],
+        answer: ["Malayo", "pa", "po", "ba", "iyon"],
+        display: "Malayo pa po ba iyon?",
+        meaning: "Is it still far?",
+        situation: "A resident has just told you how to reach the hospital. Ask politely whether it is still far.",
+        distractors: ["malapit", "saan"],
       },
+      // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+      // lesson author.
       {
         id: "3",
-        words: [
-          "papunta",
-          "jeepney",
-          "Sumakay",
-          "ng",
-          "palengke",
-          "sa",
-        ],
-        answer: [
-          "Sumakay",
-          "ng",
-          "jeepney",
-          "papunta",
-          "sa",
-          "palengke",
-        ],
-        display: "Sumakay ng jeepney papunta sa palengke.",
-      },
-      {
-        id: "4",
-        words: [
-          "kalsada",
-          "sa",
-          "Tumawid",
-          "ka",
-        ],
-        answer: [
-          "Tumawid",
-          "ka",
-          "sa",
-          "kalsada",
-        ],
-        display: "Tumawid ka sa kalsada.",
-        meaning: "Cross the road.",
+        words: ["ako", "roon", "Paano", "makakapunta"],
+        answer: ["Paano", "ako", "makakapunta", "roon"],
+        display: "Paano ako makakapunta roon?",
+        meaning: "How can I get there?",
+        situation: "Your friend says the market is behind the municipal hall. Ask how you can get there.",
+        distractors: ["saan", "kailan"],
       },
     ],
   },
   assessment: {
     instructions: "Choose the correct answer.",
-    passPercent: 70,
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
-        prompt: "What does “Kaliwa” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Right",
-          },
-          {
-            key: "B",
-            text: "Left",
-          },
-          {
-            key: "C",
-            text: "Straight",
-          },
-          {
-            key: "D",
-            text: "Behind",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which expression means “Go straight”?",
-        options: [
-          {
-            key: "A",
-            text: "Lumiko",
-          },
-          {
-            key: "B",
-            text: "Dumiretso",
-          },
-          {
-            key: "C",
-            text: "Tumawid",
-          },
-          {
-            key: "D",
-            text: "Huminto",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "What does “Sa tapat ng” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Behind",
-          },
-          {
-            key: "B",
-            text: "Beside",
-          },
-          {
-            key: "C",
-            text: "Across from",
-          },
-          {
-            key: "D",
-            text: "Inside",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "Which sentence means “The pharmacy is beside the school”?",
-        options: [
-          {
-            key: "A",
-            text: "Nasa likod ng paaralan ang botika.",
-          },
-          {
-            key: "B",
-            text: "Nasa tabi ng paaralan ang botika.",
-          },
-          {
-            key: "C",
-            text: "Nasa loob ng paaralan ang botika.",
-          },
-          {
-            key: "D",
-            text: "Nasa tapat ng paaralan ang botika.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does “Palengke” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Hospital",
-          },
-          {
-            key: "B",
-            text: "Public market",
-          },
-          {
-            key: "C",
-            text: "School",
-          },
-          {
-            key: "D",
-            text: "Library",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "Which word means “Cross the road”?",
-        options: [
-          {
-            key: "A",
-            text: "Tumawid",
-          },
-          {
-            key: "B",
-            text: "Lumiko",
-          },
-          {
-            key: "C",
-            text: "Dumiretso",
-          },
-          {
-            key: "D",
-            text: "Umakyat",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
         prompt: "What does “Gaano kalayo?” mean?",
         options: [
           {
@@ -1494,30 +1173,7 @@ export const tagalogLesson12: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 8,
-        prompt: "Which direction is “Silangan”?",
-        options: [
-          {
-            key: "A",
-            text: "North",
-          },
-          {
-            key: "B",
-            text: "South",
-          },
-          {
-            key: "C",
-            text: "East",
-          },
-          {
-            key: "D",
-            text: "West",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
+        id: 2,
         prompt: "Which expression means “Get off at the station”?",
         options: [
           {
@@ -1540,7 +1196,7 @@ export const tagalogLesson12: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 10,
+        id: 3,
         prompt: "What does “Mula rito” mean?",
         options: [
           {
@@ -1579,21 +1235,12 @@ export const tagalogLesson12: StructuredLesson = {
         text: "Lumiko ka sa kanan.",
         meaning: "Turn right.",
       },
+      // Intermediate mode: meaning from assessment item 4's English; to be
+      // confirmed by the lesson author.
       {
         id: "3",
         text: "Nasa tabi ng paaralan ang botika.",
-      },
-      {
-        id: "4",
-        text: "Tumawid ka sa kabilang bahagi ng kalsada.",
-      },
-      {
-        id: "5",
-        text: "Sumakay ka ng jeepney papunta sa palengke.",
-      },
-      {
-        id: "6",
-        text: "Makikita mo ang ospital sa tapat ng parke.",
+        meaning: "The pharmacy is beside the school.",
       },
     ],
   },
@@ -1629,20 +1276,29 @@ export const tagalogLesson12: StructuredLesson = {
         label: "Complete Vocabulary Learning",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete Guided Conversations",
-        xp: 15,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "sentences",
         label: "Complete Practice Activities",
-        xp: 15,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "speaking",
         label: "Complete Listening and Speaking Practice",
-        xp: 15,
+        xp: 10,
       },
       {
         section: "assessment",
@@ -1650,12 +1306,13 @@ export const tagalogLesson12: StructuredLesson = {
         xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Direction Master Badge",
       description: "Awarded to learners who successfully complete the lesson and demonstrate the ability to understand and provide directions in Filipino.",
     },
-    completionRequirement: "Finish the vocabulary section. Complete the guided conversations. Complete the practice activities. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Finish the vocabulary section. Complete the guided conversations. Complete the practice activities. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Recognize common Filipino directional and location vocabulary.",

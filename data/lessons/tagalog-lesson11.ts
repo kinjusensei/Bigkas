@@ -4,6 +4,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson11.md.
 
 export const tagalogLesson11: StructuredLesson = {
   lessonId: "tagalog_11",
@@ -871,45 +876,33 @@ export const tagalogLesson11: StructuredLesson = {
     pairs: [
       {
         id: "1",
-        term: "Talaga?",
-        answer: "Really?",
-      },
-      {
-        id: "2",
         term: "Siyempre",
         answer: "Of course",
       },
       {
-        id: "3",
+        id: "2",
         term: "Sayang naman",
         answer: "That's unfortunate",
       },
       {
-        id: "4",
-        term: "Buti naman",
-        answer: "That's good / Fortunately",
-      },
-      {
-        id: "5",
-        term: "Walang problema",
-        answer: "No problem",
-      },
-      {
-        id: "6",
+        id: "3",
         term: "Paminsan-minsan",
         answer: "Sometimes",
       },
       {
-        id: "7",
+        id: "4",
         term: "Kadalasan",
         answer: "Usually",
       },
       {
-        id: "8",
+        id: "5",
         term: "Sa susunod na lang",
         answer: "Maybe next time",
       },
     ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Rarely", "Always", "Just a moment"],
   },
   choiceActivity: {
     title: "Choose the Correct Expression",
@@ -940,30 +933,6 @@ export const tagalogLesson11: StructuredLesson = {
       },
       {
         id: 2,
-        prompt: "Someone invites you to join them, and you agree. What can you say?",
-        options: [
-          {
-            key: "A",
-            text: "Sasama ako.",
-          },
-          {
-            key: "B",
-            text: "Hindi ako makakasama.",
-          },
-          {
-            key: "C",
-            text: "Wala akong alam.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko gusto.",
-          },
-        ],
-        answerKey: "A",
-        title: "Choose the Correct Expression",
-      },
-      {
-        id: 3,
         prompt: "Your friend tells you something surprising. What can you say?",
         options: [
           {
@@ -987,7 +956,7 @@ export const tagalogLesson11: StructuredLesson = {
         title: "Choose the Correct Expression",
       },
       {
-        id: 4,
+        id: 3,
         prompt: "You cannot attend an event because you have something important to finish. What is an\nappropriate response?",
         options: [
           {
@@ -1011,7 +980,7 @@ export const tagalogLesson11: StructuredLesson = {
         title: "Choose the Correct Expression",
       },
       {
-        id: 5,
+        id: 4,
         prompt: "Your friend asks if you have plans tomorrow, but you have not decided yet. What can you say?",
         options: [
           {
@@ -1035,57 +1004,7 @@ export const tagalogLesson11: StructuredLesson = {
         title: "Choose the Correct Expression",
       },
       {
-        id: 6,
-        prompt: "Your friend says, “Marami akong natapos na gawain ngayon.”",
-        options: [
-          {
-            key: "A",
-            text: "Buti naman!",
-          },
-          {
-            key: "B",
-            text: "Magkano iyon?",
-          },
-          {
-            key: "C",
-            text: "Saan ka nakatira?",
-          },
-          {
-            key: "D",
-            text: "Ilan ang libro mo?",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate answer.",
-      },
-      {
-        id: 7,
-        prompt: "Someone asks, “Gusto mo bang sumama sa amin?” You want to accept.",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako makakasama.",
-          },
-          {
-            key: "B",
-            text: "Oo, sasama ako.",
-          },
-          {
-            key: "C",
-            text: "Hindi ko alam.",
-          },
-          {
-            key: "D",
-            text: "Sa susunod na lang.",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate answer.",
-      },
-      {
-        id: 8,
+        id: 5,
         prompt: "Your friend says, “Hindi ako makakapunta bukas dahil may sakit ako.”",
         options: [
           {
@@ -1109,198 +1028,54 @@ export const tagalogLesson11: StructuredLesson = {
         title: "Identify the Appropriate Response",
         instructions: "Read each situation and choose the most appropriate answer.",
       },
-      {
-        id: 9,
-        prompt: "Someone asks, “Anong ginagawa mo tuwing gabi?”",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aaral ako tuwing gabi.",
-          },
-          {
-            key: "B",
-            text: "Sa Angeles City.",
-          },
-          {
-            key: "C",
-            text: "Si Maria.",
-          },
-          {
-            key: "D",
-            text: "Limang piso.",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate answer.",
-      },
-    ],
-  },
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Choose the correct word from the word bank.",
-    items: [
-      {
-        id: "3-1",
-        sentence: "______ akong gumigising nang maaga.",
-        answer: "Kadalasan",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Dahil",
-          "Pero",
-          "Mamaya",
-          "Kadalasan",
-          "Pagkatapos",
-        ],
-      },
-      {
-        id: "3-2",
-        sentence: "Mag-aaral ako ______ pagkatapos kumain.",
-        answer: "Mamaya",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Dahil",
-          "Pero",
-          "Mamaya",
-          "Kadalasan",
-          "Pagkatapos",
-        ],
-      },
-      {
-        id: "3-3",
-        sentence: "Gusto kong sumama, ______ marami pa akong gagawin.",
-        answer: "Pero",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Dahil",
-          "Pero",
-          "Mamaya",
-          "Kadalasan",
-          "Pagkatapos",
-        ],
-      },
-      {
-        id: "3-4",
-        sentence: "Nagpapahinga ako ______ ng trabaho.",
-        answer: "Pagkatapos",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Dahil",
-          "Pero",
-          "Mamaya",
-          "Kadalasan",
-          "Pagkatapos",
-        ],
-      },
-      {
-        id: "3-5",
-        sentence: "Hindi ako nakapunta ______ umulan nang malakas.",
-        answer: "Dahil",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Dahil",
-          "Pero",
-          "Mamaya",
-          "Kadalasan",
-          "Pagkatapos",
-        ],
-      },
     ],
   },
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Filipino sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // Added for Intermediate mode, from the lesson's Arrange the Words
+      // (meaning from Dialogue 2); to be confirmed by the lesson author.
       {
         id: "1",
-        words: [
-          "mamaya",
-          "Mag-aaral",
-          "ako",
-        ],
-        answer: [
-          "Mag-aaral",
-          "ako",
-          "mamaya",
-        ],
-        display: "Mag-aaral ako mamaya.",
-        meaning: "I will study later.",
+        words: ["tayo", "Sabado", "Magkita", "sa"],
+        answer: ["Magkita", "tayo", "sa", "Sabado"],
+        display: "Magkita tayo sa Sabado.",
+        meaning: "See you on Saturday!",
+        situation: "You and a friend have agreed to go to the park this weekend. Say you'll meet on Saturday.",
+        distractors: ["mamaya", "bukas"],
       },
+      // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+      // lesson author.
       {
         id: "2",
-        words: [
-          "tayo",
-          "Sabado",
-          "sa",
-          "Magkita",
-        ],
-        answer: [
-          "Magkita",
-          "tayo",
-          "sa",
-          "Sabado",
-        ],
-        display: "Magkita tayo sa Sabado.",
+        words: ["ba", "gawain", "Marami", "kayong"],
+        answer: ["Marami", "ba", "kayong", "gawain"],
+        display: "Marami ba kayong gawain?",
+        meaning: "Do you have a lot of assignments?",
+        situation: "Your friend says they've been busy with school. Ask if they have a lot of assignments.",
+        distractors: ["palagi", "bihira"],
+      },
+      // Added for Intermediate mode, from Dialogue 3; to be confirmed by the
+      // lesson author.
+      {
+        id: "3",
+        words: ["oras", "pumapasok", "Anong", "ka"],
+        answer: ["Anong", "oras", "ka", "pumapasok"],
+        display: "Anong oras ka pumapasok?",
+        meaning: "What time do you go to school?",
+        situation: "You're comparing routines with a classmate. Ask what time they go to school.",
+        distractors: ["saan", "ilan"],
       },
     ],
   },
   assessment: {
     instructions: "Choose the correct answer.",
-    passPercent: 70,
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
-        prompt: "What does “Talaga?” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Never mind",
-          },
-          {
-            key: "B",
-            text: "Really?",
-          },
-          {
-            key: "C",
-            text: "Goodbye",
-          },
-          {
-            key: "D",
-            text: "Thank you",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which expression means “Usually”?",
-        options: [
-          {
-            key: "A",
-            text: "Kadalasan",
-          },
-          {
-            key: "B",
-            text: "Bihira",
-          },
-          {
-            key: "C",
-            text: "Mamaya",
-          },
-          {
-            key: "D",
-            text: "Kanina",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
         prompt: "Which sentence means “I wake up early every day”?",
         options: [
           {
@@ -1323,53 +1098,7 @@ export const tagalogLesson11: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 4,
-        prompt: "What is an appropriate response when accepting an invitation?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako makakasama.",
-          },
-          {
-            key: "B",
-            text: "Sasama ako.",
-          },
-          {
-            key: "C",
-            text: "Sayang naman.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko alam.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does “Paminsan-minsan” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Always",
-          },
-          {
-            key: "B",
-            text: "Rarely",
-          },
-          {
-            key: "C",
-            text: "Sometimes",
-          },
-          {
-            key: "D",
-            text: "Never",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
+        id: 2,
         prompt: "Which expression is used to share an opinion?",
         options: [
           {
@@ -1392,7 +1121,7 @@ export const tagalogLesson11: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 7,
+        id: 3,
         prompt: "What does “Pagkatapos” mean?",
         options: [
           {
@@ -1410,75 +1139,6 @@ export const tagalogLesson11: StructuredLesson = {
           {
             key: "D",
             text: "Tomorrow",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Which sentence correctly expresses a future plan?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aral ako kahapon.",
-          },
-          {
-            key: "B",
-            text: "Mag-aaral ako mamaya.",
-          },
-          {
-            key: "C",
-            text: "Nag-aaral ako ngayon.",
-          },
-          {
-            key: "D",
-            text: "Natulog ako kagabi.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "Your friend says they are sick. What is an appropriate response?",
-        options: [
-          {
-            key: "A",
-            text: "Sana ay gumaling ka agad.",
-          },
-          {
-            key: "B",
-            text: "Talaga? Magkano?",
-          },
-          {
-            key: "C",
-            text: "Tara na!",
-          },
-          {
-            key: "D",
-            text: "Sige, aalis na ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Which expression means “Maybe next time”?",
-        options: [
-          {
-            key: "A",
-            text: "Siyempre",
-          },
-          {
-            key: "B",
-            text: "Sa susunod na lang",
-          },
-          {
-            key: "C",
-            text: "Walang problema",
-          },
-          {
-            key: "D",
-            text: "Buti naman",
           },
         ],
         answerKey: "B",
@@ -1502,30 +1162,8 @@ export const tagalogLesson11: StructuredLesson = {
       },
       {
         id: "3",
-        text: "Wala pa akong plano para bukas.",
-      },
-      {
-        id: "4",
         text: "Gusto mo bang sumama sa amin?",
         meaning: "Would you like to come with us?",
-      },
-      {
-        id: "5",
-        text: "Sa tingin ko, magandang ideya iyon.",
-      },
-      {
-        id: "6",
-        text: "Pasensya na, hindi ako makakasama.",
-        meaning: "Sorry, I cannot come along.",
-      },
-      {
-        id: "7",
-        text: "Nag-aaral ako tuwing gabi.",
-        meaning: "I study every evening.",
-      },
-      {
-        id: "8",
-        text: "Magkita tayo sa susunod na linggo.",
       },
     ],
   },
@@ -1559,20 +1197,29 @@ export const tagalogLesson11: StructuredLesson = {
         label: "Complete Vocabulary Learning",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete Guided Conversations",
-        xp: 15,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "sentences",
         label: "Complete Practice Activities",
-        xp: 15,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "speaking",
         label: "Complete Listening and Speaking Practice",
-        xp: 15,
+        xp: 10,
       },
       {
         section: "assessment",
@@ -1580,12 +1227,13 @@ export const tagalogLesson11: StructuredLesson = {
         xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Everyday Communicator Badge",
       description: "Awarded to learners who successfully complete the lesson and demonstrate the ability to participate in common everyday conversations.",
     },
-    completionRequirement: "Finish the vocabulary section. Complete the guided conversations. Complete the practice activities. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Finish the vocabulary section. Complete the guided conversations. Complete the practice activities. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Understand common Filipino conversational expressions.",

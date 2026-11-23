@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 16 — imported from "Lesson Plan.pdf", pages 273–290.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson16.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "1",
+      text: "Oo, nag-aral ako dahil may pagsusulit kami ngayon.",
+      meaning: "Yes, I studied because we have an examination today.",
+    },
+    // Added for Intermediate mode, from Conversation 2; to be confirmed by
+    // the lesson author.
+    {
+      id: "2",
+      text: "Tatapusin ko muna ang proyekto namin bago ako sumama.",
+      meaning: "I will finish our project first before joining you.",
+    },
+    // Added for Intermediate mode, from Conversation 3; to be confirmed by
+    // the lesson author.
+    {
+      id: "3",
+      text: "Naiintindihan ko, ngunit kailangan mo pa rin itong ipasa.",
+      meaning: "I understand, but you still need to submit it.",
+    },
+  ],
+};
 
 export const tagalogLesson16: StructuredLesson = {
   lessonId: "tagalog_16",
@@ -589,10 +625,46 @@ export const tagalogLesson16: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Choose or provide the correct answer. The assessment contains 15 questions.",
-    passPercent: 70,
+  matchActivity: {
+    title: "Match the Connecting Words",
+    instructions: "Match each Filipino word or expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "kung",
+        answer: "if/whether",
+      },
+      {
+        id: "2",
+        term: "pagkatapos",
+        answer: "after",
+      },
+      {
+        id: "3",
+        term: "sa huli",
+        answer: "finally/in the end",
+      },
+      {
+        id: "4",
+        term: "halimbawa",
+        answer: "for example",
+      },
+      {
+        id: "5",
+        term: "sa halip",
+        answer: "instead",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["on the other hand", "in addition", "because of this"],
+  },
+  choiceActivity: {
+    title: "Choose the Correct Answer",
+    instructions: "Choose the correct answer.",
     questions: [
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 1).
       {
         id: 1,
         prompt: "Which connector means \"because\"?",
@@ -615,10 +687,152 @@ export const tagalogLesson16: StructuredLesson = {
           },
         ],
         answerKey: "B",
-        title: "Part A: Multiple Choice",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 3).
       {
         id: 2,
+        prompt: "What is the meaning of habang?",
+        options: [
+          {
+            key: "A",
+            text: "Before",
+          },
+          {
+            key: "B",
+            text: "While",
+          },
+          {
+            key: "C",
+            text: "Because",
+          },
+          {
+            key: "D",
+            text: "Therefore",
+          },
+        ],
+        answerKey: "B",
+      },
+      // Added for Intermediate mode, from the vocabulary table, in the format
+      // of the extra "Identify the Connector"; to be confirmed by the lesson
+      // author.
+      {
+        id: 3,
+        prompt: "What is the meaning of kahit?",
+        options: [
+          {
+            key: "A",
+            text: "meanwhile",
+          },
+          {
+            key: "B",
+            text: "even if/even though",
+          },
+          {
+            key: "C",
+            text: "in order to",
+          },
+        ],
+        answerKey: "B",
+        title: "Identify the Connector",
+        instructions: "Choose the correct meaning of each Filipino connecting word.",
+      },
+      // Added for Intermediate mode, from the vocabulary table, in the format
+      // of the extra "Identify the Connector"; to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "What is the meaning of bago?",
+        options: [
+          {
+            key: "A",
+            text: "so/therefore",
+          },
+          {
+            key: "B",
+            text: "before",
+          },
+          {
+            key: "C",
+            text: "for/in order to",
+          },
+        ],
+        answerKey: "B",
+        title: "Identify the Connector",
+        instructions: "Choose the correct meaning of each Filipino connecting word.",
+      },
+      // Added for Intermediate mode, from the vocabulary table, in the format
+      // of the extra "Identify the Connector"; to be confirmed by the lesson
+      // author.
+      {
+        id: 5,
+        prompt: "What is the meaning of kapag?",
+        options: [
+          {
+            key: "A",
+            text: "when/whenever",
+          },
+          {
+            key: "B",
+            text: "in this way",
+          },
+          {
+            key: "C",
+            text: "first",
+          },
+        ],
+        answerKey: "A",
+        title: "Identify the Connector",
+        instructions: "Choose the correct meaning of each Filipino connecting word.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
+      {
+        id: "1",
+        words: ["ka", "kagabi", "Nag-aral", "ba"],
+        answer: ["Nag-aral", "ka", "ba", "kagabi"],
+        display: "Nag-aral ka ba kagabi?",
+        meaning: "Did you study last night?",
+        situation: "It's exam day and you meet your classmate. Ask if they studied last night.",
+        distractors: ["bukas", "habang"],
+      },
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
+      {
+        id: "2",
+        words: ["makakuha", "ng", "na", "Sana", "ka", "mataas", "marka"],
+        answer: ["Sana", "makakuha", "ka", "ng", "mataas", "na", "marka"],
+        display: "Sana makakuha ka ng mataas na marka.",
+        meaning: "I hope you get a high score.",
+        situation: "Your friend studied hard for today's exam. Wish them a high score.",
+        distractors: ["dahil", "kaya"],
+      },
+      // Added for Intermediate mode, from Conversation 2; to be confirmed by
+      // the lesson author.
+      {
+        id: "3",
+        words: ["ang", "mo", "Ano", "gagawin"],
+        answer: ["Ano", "ang", "gagawin", "mo"],
+        display: "Ano ang gagawin mo?",
+        meaning: "What are you going to do?",
+        situation: "Your friend can't join you tomorrow because they have something to finish. Ask what they're going to do.",
+        distractors: ["sino", "kailan"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Choose or provide the correct answer. The assessment contains 3 questions.",
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
+    questions: [
+      {
+        id: 1,
         prompt: "Which connector expresses contrast?",
         options: [
           {
@@ -642,31 +856,7 @@ export const tagalogLesson16: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 3,
-        prompt: "What is the meaning of habang?",
-        options: [
-          {
-            key: "A",
-            text: "Before",
-          },
-          {
-            key: "B",
-            text: "While",
-          },
-          {
-            key: "C",
-            text: "Because",
-          },
-          {
-            key: "D",
-            text: "Therefore",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Multiple Choice",
-      },
-      {
-        id: 4,
+        id: 2,
         prompt: "Which connector is commonly used to introduce a result?",
         options: [
           {
@@ -690,7 +880,7 @@ export const tagalogLesson16: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 5,
+        id: 3,
         prompt: "Which connector expresses purpose?",
         options: [
           {
@@ -715,6 +905,8 @@ export const tagalogLesson16: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Connector",
@@ -841,23 +1033,44 @@ export const tagalogLesson16: StructuredLesson = {
         label: "Complete the vocabulary lesson",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete the connector exercises + Finish the guided conversation activity + Complete the sentence construction activities",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercise",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "assessment",
         label: "Pass the lesson assessment",
-        xp: 20,
+        xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Complex Sentence Builder Badge",
       description: "Awarded when the learner completes the lesson and successfully constructs sentences using at least five different connecting words.",
     },
-    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 70% in the assessment. Complete the sentence construction activity.",
+    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 66% in the assessment. Complete the sentence construction activity.",
   },
   expectedOutcomes: [
     "Recognize common Filipino connecting words.",

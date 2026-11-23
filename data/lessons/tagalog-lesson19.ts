@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 19 — imported from "Lesson Plan.pdf", pages 339–362.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson19.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from E. Useful Expressions; to be
+    // confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Ano ang karaniwan mong ginagawa sa umaga?",
+      meaning: "What do you usually do in the morning?",
+    },
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "2",
+      text: "Nagsisipilyo ako, naliligo, at kumakain ng almusal.",
+      meaning: "I brush my teeth, take a bath, and eat breakfast.",
+    },
+    // Added for Intermediate mode, from E. Useful Expressions; to be
+    // confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Marami akong ginagawa ngayon.",
+      meaning: "I have a lot to do right now.",
+    },
+  ],
+};
 
 export const tagalogLesson19: StructuredLesson = {
   lessonId: "tagalog_19",
@@ -886,10 +922,46 @@ export const tagalogLesson19: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Answer all 15 questions.",
-    passPercent: 70,
+  matchActivity: {
+    title: "Match the Vocabulary",
+    instructions: "Match each Filipino word with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Maglinis",
+        answer: "To clean",
+      },
+      {
+        id: "2",
+        term: "Mag-aral",
+        answer: "To study",
+      },
+      {
+        id: "3",
+        term: "Matulog",
+        answer: "To sleep",
+      },
+      {
+        id: "4",
+        term: "Maligo",
+        answer: "To take a bath",
+      },
+      {
+        id: "5",
+        term: "Magluto",
+        answer: "To cook",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["To walk", "To run", "To read"],
+  },
+  choiceActivity: {
+    title: "Choose the Correct Answer",
+    instructions: "Choose the correct answer.",
     questions: [
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 1).
       {
         id: 1,
         prompt: "What does gumising mean?",
@@ -912,10 +984,152 @@ export const tagalogLesson19: StructuredLesson = {
           },
         ],
         answerKey: "B",
-        title: "Part A: Multiple Choice",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 5).
       {
         id: 2,
+        prompt: "Which word means \"to rest\"?",
+        options: [
+          {
+            key: "A",
+            text: "Magpahinga",
+          },
+          {
+            key: "B",
+            text: "Maglinis",
+          },
+          {
+            key: "C",
+            text: "Magluto",
+          },
+          {
+            key: "D",
+            text: "Magbihis",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Intermediate mode, from the extra "Identify the Frequency
+      // Expression" (item 1, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 3,
+        prompt: "Palagi",
+        options: [
+          {
+            key: "A",
+            text: "Rarely",
+          },
+          {
+            key: "B",
+            text: "Always",
+          },
+          {
+            key: "C",
+            text: "Sometimes",
+          },
+        ],
+        answerKey: "B",
+        title: "Identify the Frequency Expression",
+        instructions: "Choose the correct English meaning.",
+      },
+      // Added for Intermediate mode, from the extra "Identify the Frequency
+      // Expression" (item 2, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "Madalas",
+        options: [
+          {
+            key: "A",
+            text: "Often",
+          },
+          {
+            key: "B",
+            text: "Never",
+          },
+          {
+            key: "C",
+            text: "Once",
+          },
+        ],
+        answerKey: "A",
+        title: "Identify the Frequency Expression",
+        instructions: "Choose the correct English meaning.",
+      },
+      // Added for Intermediate mode, from the extra "Identify the Frequency
+      // Expression" (item 4, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 5,
+        prompt: "Paminsan-minsan",
+        options: [
+          {
+            key: "A",
+            text: "Occasionally",
+          },
+          {
+            key: "B",
+            text: "Every day",
+          },
+          {
+            key: "C",
+            text: "Never",
+          },
+        ],
+        answerKey: "A",
+        title: "Identify the Frequency Expression",
+        instructions: "Choose the correct English meaning.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Intermediate mode, from Conversation 1; to be confirmed by
+      // the lesson author.
+      {
+        id: "1",
+        words: ["ako", "bahay", "alas", "Umaalis", "ng", "nang", "siyete"],
+        answer: ["Umaalis", "ako", "ng", "bahay", "nang", "alas", "siyete"],
+        display: "Umaalis ako ng bahay nang alas siyete.",
+        meaning: "I leave the house at seven.",
+        situation: "Your friend asks when you leave for school. Say that you leave the house at seven.",
+        distractors: ["umaga", "kahapon"],
+      },
+      // Added for Intermediate mode, from Conversation 3; to be confirmed by
+      // the lesson author.
+      {
+        id: "2",
+        words: ["kadalas", "namamasyal", "Gaano", "kayong"],
+        answer: ["Gaano", "kadalas", "kayong", "namamasyal"],
+        display: "Gaano kadalas kayong namamasyal?",
+        meaning: "How often do you go out?",
+        situation: "Your friend says their family often goes out together. Ask how often they do it.",
+        distractors: ["kailan", "saan"],
+      },
+      // Added for Intermediate mode, from E. Useful Expressions; to be
+      // confirmed by the lesson author.
+      {
+        id: "3",
+        words: ["akong", "nang", "Karaniwan", "natutulog", "maaga"],
+        answer: ["Karaniwan", "akong", "natutulog", "nang", "maaga"],
+        display: "Karaniwan akong natutulog nang maaga.",
+        meaning: "I usually sleep early.",
+        situation: "Your friend asks about your bedtime. Say that you usually go to sleep early.",
+        distractors: ["bihira", "gabi"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Answer all 3 questions.",
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
+    questions: [
+      {
+        id: 1,
         prompt: "What is the meaning of araw-araw?",
         options: [
           {
@@ -939,7 +1153,7 @@ export const tagalogLesson19: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 3,
+        id: 2,
         prompt: "Which expression means \"rarely\"?",
         options: [
           {
@@ -963,7 +1177,7 @@ export const tagalogLesson19: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 4,
+        id: 3,
         prompt: "What does pagkatapos ng klase mean?",
         options: [
           {
@@ -986,32 +1200,10 @@ export const tagalogLesson19: StructuredLesson = {
         answerKey: "C",
         title: "Part A: Multiple Choice",
       },
-      {
-        id: 5,
-        prompt: "Which word means \"to rest\"?",
-        options: [
-          {
-            key: "A",
-            text: "Magpahinga",
-          },
-          {
-            key: "B",
-            text: "Maglinis",
-          },
-          {
-            key: "C",
-            text: "Magluto",
-          },
-          {
-            key: "D",
-            text: "Magbihis",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A: Multiple Choice",
-      },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Match the Vocabulary",
@@ -1145,23 +1337,44 @@ export const tagalogLesson19: StructuredLesson = {
         label: "Complete the vocabulary lesson",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete the daily routine exercises + Finish the guided conversation activity + Complete the personal routine paragraph",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercise",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "assessment",
         label: "Pass the lesson assessment",
-        xp: 20,
+        xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Daily Routine Master Badge",
       description: "Awarded when the learner completes the lesson and successfully describes a personal daily routine using appropriate Filipino vocabulary and time expressions.",
     },
-    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 70% in the assessment. Submit a short paragraph describing their daily routine.",
+    completionRequirement: "Finish all lesson sections. Complete the required practice activities. Obtain at least 66% in the assessment. Submit a short paragraph describing their daily routine.",
   },
   expectedOutcomes: [
     "Identify common daily activity vocabulary.",

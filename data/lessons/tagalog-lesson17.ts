@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 17 — imported from "Lesson Plan.pdf", pages 291–313.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson17.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "1",
+      text: "Ano po ang available na ulam?",
+      meaning: "What viands are available?",
+    },
+    // Added for Intermediate mode, from Conversation 1; to be confirmed by
+    // the lesson author.
+    {
+      id: "2",
+      text: "Walumpung piso po, kasama na ang kanin.",
+      meaning: "Eighty pesos, including rice.",
+    },
+    // Added for Intermediate mode, from Conversation 2; to be confirmed by
+    // the lesson author.
+    {
+      id: "3",
+      text: "Isang sinigang na baboy at isang kare-kare po.",
+      meaning: "One pork sinigang and one kare-kare, please.",
+    },
+  ],
+};
 
 export const tagalogLesson17: StructuredLesson = {
   lessonId: "tagalog_17",
@@ -838,10 +874,46 @@ export const tagalogLesson17: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Answer all 15 questions. The assessment checks vocabulary, expressions, and practical ordering skills.",
-    passPercent: 70,
+  matchActivity: {
+    title: "Match the Vocabulary",
+    instructions: "Match the Filipino words with their English meanings.",
+    pairs: [
+      {
+        id: "1",
+        term: "Resibo",
+        answer: "Receipt",
+      },
+      {
+        id: "2",
+        term: "Bayarin",
+        answer: "Bill",
+      },
+      {
+        id: "3",
+        term: "Tinidor",
+        answer: "Fork",
+      },
+      {
+        id: "4",
+        term: "Upuan",
+        answer: "Chair",
+      },
+      {
+        id: "5",
+        term: "Mangkok",
+        answer: "Bowl",
+      },
+    ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Knife", "Plate", "Drinking glass"],
+  },
+  choiceActivity: {
+    title: "Choose the Correct Answer",
+    instructions: "Choose the correct answer.",
     questions: [
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 1).
       {
         id: 1,
         prompt: "What does Pahingi po ng tubig mean?",
@@ -864,8 +936,9 @@ export const tagalogLesson17: StructuredLesson = {
           },
         ],
         answerKey: "B",
-        title: "Part A: Multiple Choice",
       },
+      // Intermediate mode: moved here from the lesson assessment (question
+      // 2).
       {
         id: 2,
         prompt: "Which expression asks for the price?",
@@ -888,10 +961,129 @@ export const tagalogLesson17: StructuredLesson = {
           },
         ],
         answerKey: "B",
-        title: "Part A: Multiple Choice",
       },
+      // Added for Intermediate mode, from the extra "Choose the Correct
+      // Expression" (item 1, answer inferred); to be confirmed by the lesson
+      // author.
       {
         id: 3,
+        prompt: "You want to ask for a menu.",
+        options: [
+          {
+            key: "A",
+            text: "Magkano po ito?",
+          },
+          {
+            key: "B",
+            text: "Maaari ko po bang makita ang menu?",
+          },
+          {
+            key: "C",
+            text: "Bill na po.",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Correct Expression",
+        instructions: "Choose the most appropriate Filipino expression for each situation.",
+      },
+      // Added for Intermediate mode, from the extra "Choose the Correct
+      // Expression" (item 5, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "You want to ask for the bill.",
+        options: [
+          {
+            key: "A",
+            text: "Bill na po.",
+          },
+          {
+            key: "B",
+            text: "Menu na po.",
+          },
+          {
+            key: "C",
+            text: "Tubig na po.",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Correct Expression",
+        instructions: "Choose the most appropriate Filipino expression for each situation.",
+      },
+      // Added for Intermediate mode, from the vocabulary table C (Words for
+      // Taste), in the style of the assessment question "Which word means
+      // "spoon"?"; to be confirmed by the lesson author.
+      {
+        id: 5,
+        prompt: "Which word means \"spicy\"?",
+        options: [
+          {
+            key: "A",
+            text: "Maalat",
+          },
+          {
+            key: "B",
+            text: "Matamis",
+          },
+          {
+            key: "C",
+            text: "Maanghang",
+          },
+          {
+            key: "D",
+            text: "Mapait",
+          },
+        ],
+        answerKey: "C",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Intermediate mode, from Conversation 2; to be confirmed by
+      // the lesson author.
+      {
+        id: "1",
+        words: ["pong", "ninyo", "Ano", "inumin"],
+        answer: ["Ano", "pong", "inumin", "ninyo"],
+        display: "Ano pong inumin ninyo?",
+        meaning: "What would you like to drink?",
+        situation: "You work as a server, and your customers have just ordered their food. Ask what they would like to drink.",
+        distractors: ["pagkain", "saan"],
+      },
+      // Added for Intermediate mode, from Conversation 3; to be confirmed by
+      // the lesson author.
+      {
+        id: "2",
+        words: ["po", "huwag", "maalat", "Puwede", "bang", "masyadong"],
+        answer: ["Puwede", "po", "bang", "huwag", "masyadong", "maalat"],
+        display: "Puwede po bang huwag masyadong maalat?",
+        meaning: "Could you make it not too salty?",
+        situation: "You're ordering chicken adobo but you don't like salty food. Ask the staff about it politely.",
+        distractors: ["matamis", "mapait"],
+      },
+      // Added for Intermediate mode, from Conversation 3; to be confirmed by
+      // the lesson author.
+      {
+        id: "3",
+        words: ["po", "Susubukan", "namin"],
+        answer: ["Susubukan", "po", "namin"],
+        display: "Susubukan po namin.",
+        meaning: "We will try.",
+        situation: "You work as a server, and a customer asks you to make the adobo less salty. Say politely that you will try.",
+        distractors: ["kami", "ako"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Answer all 3 questions. The assessment checks vocabulary, expressions, and practical ordering skills.",
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
+    questions: [
+      {
+        id: 1,
         prompt: "What does Ipabalot ko na lang po or Ipapabalot ko na lang po mean in this context?",
         options: [
           {
@@ -915,7 +1107,7 @@ export const tagalogLesson17: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 4,
+        id: 2,
         prompt: "Which word means \"spoon\"?",
         options: [
           {
@@ -939,7 +1131,7 @@ export const tagalogLesson17: StructuredLesson = {
         title: "Part A: Multiple Choice",
       },
       {
-        id: 5,
+        id: 3,
         prompt: "Which expression is used to ask for a recommendation?",
         options: [
           {
@@ -964,6 +1156,8 @@ export const tagalogLesson17: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Match the Vocabulary",
@@ -1096,28 +1290,50 @@ export const tagalogLesson17: StructuredLesson = {
   ],
   rewards: {
     items: [
+      // Adjusted for Intermediate mode
       {
         section: "vocabulary",
         label: "Complete the vocabulary lesson + Complete the ordering expression exercises",
-        xp: 25,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Finish the guided conversation activity + Complete the restaurant role-playing activity",
-        xp: 25,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercise",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "assessment",
         label: "Pass the lesson assessment",
-        xp: 20,
+        xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Restaurant Ready Badge",
       description: "Awarded when the learner completes the lesson and successfully performs a restaurant-ordering role-play using appropriate Filipino expressions.",
     },
-    completionRequirement: "Finish the vocabulary and lesson sections. Complete the required practice activities. Obtain at least 70% in the assessment. Complete the restaurant role-playing activity.",
+    completionRequirement: "Finish the vocabulary and lesson sections. Complete the required practice activities. Obtain at least 66% in the assessment. Complete the restaurant role-playing activity.",
   },
   expectedOutcomes: [
     "Recognize common restaurant-related vocabulary.",

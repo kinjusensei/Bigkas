@@ -1,9 +1,45 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 13 — imported from "Lesson Plan.pdf", pages 203–226.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Intermediate mode: 15 items (1 matching activity with 5 pairs, 5 multiple
+// choice, 3 Arrange the Words situations, 3 speaking sentences, 3 assessment
+// questions). Items left out are in
+// docs/intermediate-mode-removed/tagalog-lesson13.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "1",
+      text: "Ano-ano po ang mga kinakailangang dokumento?",
+      meaning: "What are the required documents?",
+    },
+    // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "2",
+      text: "Paano po ako makakapag-apply?",
+      meaning: "How can I apply?",
+    },
+    // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "3",
+      text: "Salamat po sa inyong oras.",
+      meaning: "Thank you for your time.",
+    },
+  ],
+};
 
 export const tagalogLesson13: StructuredLesson = {
   lessonId: "tagalog_13",
@@ -825,55 +861,33 @@ export const tagalogLesson13: StructuredLesson = {
     pairs: [
       {
         id: "1",
-        term: "Ano",
-        answer: "What",
-      },
-      {
-        id: "2",
-        term: "Sino",
-        answer: "Who",
-      },
-      {
-        id: "3",
         term: "Saan",
         answer: "Where",
       },
       {
-        id: "4",
+        id: "2",
         term: "Kailan",
         answer: "When",
       },
       {
-        id: "5",
-        term: "Bakit",
-        answer: "Why",
-      },
-      {
-        id: "6",
+        id: "3",
         term: "Paano",
         answer: "How",
       },
       {
-        id: "7",
+        id: "4",
         term: "Alin",
         answer: "Which",
       },
       {
-        id: "8",
-        term: "Ilan",
-        answer: "How many",
-      },
-      {
-        id: "9",
-        term: "Magkano",
-        answer: "How much",
-      },
-      {
-        id: "10",
+        id: "5",
         term: "Gaano",
         answer: "To what extent / How long",
       },
     ],
+    // Added for Intermediate mode, from the lesson's own words; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: ["Who", "How many", "Why"],
   },
   choiceActivity: {
     title: "Choose the Correct Question",
@@ -904,30 +918,6 @@ export const tagalogLesson13: StructuredLesson = {
       },
       {
         id: 2,
-        prompt: "You want to know the date of an event. What should you ask?",
-        options: [
-          {
-            key: "A",
-            text: "Bakit ito gaganapin?",
-          },
-          {
-            key: "B",
-            text: "Sino ang dadalo?",
-          },
-          {
-            key: "C",
-            text: "Kailan ito gaganapin?",
-          },
-          {
-            key: "D",
-            text: "Magkano ang bayad?",
-          },
-        ],
-        answerKey: "C",
-        title: "Choose the Correct Question",
-      },
-      {
-        id: 3,
         prompt: "You want to know the person in charge. What should you ask?",
         options: [
           {
@@ -951,56 +941,7 @@ export const tagalogLesson13: StructuredLesson = {
         title: "Choose the Correct Question",
       },
       {
-        id: 4,
-        prompt: "You want to know the steps of a process. What should you ask?",
-        options: [
-          {
-            key: "A",
-            text: "Ilan ang kailangan?",
-          },
-          {
-            key: "B",
-            text: "Paano ito ginagawa?",
-          },
-          {
-            key: "C",
-            text: "Kanino ito ibibigay?",
-          },
-          {
-            key: "D",
-            text: "Kailan ito natapos?",
-          },
-        ],
-        answerKey: "B",
-        title: "Choose the Correct Question",
-      },
-      {
-        id: 5,
-        prompt: "You want to ask a teacher about an assignment.",
-        options: [
-          {
-            key: "A",
-            text: "Hoy, ano iyon?",
-          },
-          {
-            key: "B",
-            text: "Maaari po ba akong magtanong tungkol sa takdang-aralin?",
-          },
-          {
-            key: "C",
-            text: "Hindi ko alam iyan.",
-          },
-          {
-            key: "D",
-            text: "Bilisan ninyo.",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Polite Expression",
-        instructions: "Choose the most appropriate expression for each situation.",
-      },
-      {
-        id: 6,
+        id: 3,
         prompt: "You did not understand the instructions.",
         options: [
           {
@@ -1025,7 +966,7 @@ export const tagalogLesson13: StructuredLesson = {
         instructions: "Choose the most appropriate expression for each situation.",
       },
       {
-        id: 7,
+        id: 4,
         prompt: "You want someone to explain a word.",
         options: [
           {
@@ -1050,7 +991,7 @@ export const tagalogLesson13: StructuredLesson = {
         instructions: "Choose the most appropriate expression for each situation.",
       },
       {
-        id: 8,
+        id: 5,
         prompt: "Initial Question: Kailan magsisimula ang programa?\nResponse: Sa Lunes.",
         options: [
           {
@@ -1074,258 +1015,54 @@ export const tagalogLesson13: StructuredLesson = {
         title: "Identify the Correct Follow-up Question",
         instructions: "Read the initial question and response. Choose the most appropriate follow-up question.",
       },
-      {
-        id: 9,
-        prompt: "Initial Question: Magkano ang bayad sa seminar?\nResponse: Limang daang piso.",
-        options: [
-          {
-            key: "A",
-            text: "Kasama na ba rito ang mga materyales?",
-          },
-          {
-            key: "B",
-            text: "Sino ang nagturo sa iyo?",
-          },
-          {
-            key: "C",
-            text: "Kailan ka umuwi?",
-          },
-          {
-            key: "D",
-            text: "Saan ka nakatira?",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Correct Follow-up Question",
-        instructions: "Read the initial question and response. Choose the most appropriate follow-up question.",
-      },
-      {
-        id: 10,
-        prompt: "Initial Question: Saan matatagpuan ang opisina?\nResponse: Sa ikalawang palapag.",
-        options: [
-          {
-            key: "A",
-            text: "Bakit ito mahal?",
-          },
-          {
-            key: "B",
-            text: "Ilan ang dumalo?",
-          },
-          {
-            key: "C",
-            text: "Paano magbayad?",
-          },
-          {
-            key: "D",
-            text: "Aling hagdan ang maaari kong gamitin?",
-          },
-        ],
-        answerKey: "D",
-        title: "Identify the Correct Follow-up Question",
-        instructions: "Read the initial question and response. Choose the most appropriate follow-up question.",
-      },
-    ],
-  },
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Choose the correct word from the word bank.",
-    items: [
-      {
-        id: "3-1",
-        sentence: "______ ang namamahala sa opisina?",
-        answer: "Sino",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Sino",
-          "Kailan",
-          "Magkano",
-          "Paano",
-          "Bakit",
-        ],
-      },
-      {
-        id: "3-2",
-        sentence: "______ magsisimula ang programa?",
-        answer: "Kailan",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Sino",
-          "Kailan",
-          "Magkano",
-          "Paano",
-          "Bakit",
-        ],
-      },
-      {
-        id: "3-3",
-        sentence: "______ ang bayad sa pagpapatala?",
-        answer: "Magkano",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Sino",
-          "Kailan",
-          "Magkano",
-          "Paano",
-          "Bakit",
-        ],
-      },
-      {
-        id: "3-4",
-        sentence: "______ ako makakapag-apply?",
-        answer: "Paano",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Sino",
-          "Kailan",
-          "Magkano",
-          "Paano",
-          "Bakit",
-        ],
-      },
-      {
-        id: "3-5",
-        sentence: "______ ipinagpaliban ang pagpupulong?",
-        answer: "Bakit",
-        title: "Fill in the Blanks",
-        instructions: "Choose the correct word from the word bank.",
-        wordBank: [
-          "Sino",
-          "Kailan",
-          "Magkano",
-          "Paano",
-          "Bakit",
-        ],
-      },
     ],
   },
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Filipino question or sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
+      // lesson author.
       {
         id: "1",
-        words: [
-          "pangalan",
-          "Ano",
-          "programa",
-          "ng",
-          "ang",
-        ],
-        answer: [
-          "Ano",
-          "ang",
-          "pangalan",
-          "ng",
-          "programa",
-        ],
-        display: "Ano ang pangalan ng programa?",
+        words: ["po", "huling", "ng", "Kailan", "ang", "araw", "pagpapatala"],
+        answer: ["Kailan", "po", "ang", "huling", "araw", "ng", "pagpapatala"],
+        display: "Kailan po ang huling araw ng pagpapatala?",
+        meaning: "When is the last day of enrollment?",
+        situation: "You're enrolling at a new school and want to know the deadline. Ask the staff politely.",
+        distractors: ["saan", "bayad"],
       },
+      // Added for Intermediate mode, from Dialogue 3; to be confirmed by the
+      // lesson author.
       {
         id: "2",
-        words: [
-          "gaganapin",
-          "Saan",
-          "ang",
-          "paligsahan",
-        ],
-        answer: [
-          "Saan",
-          "gaganapin",
-          "ang",
-          "paligsahan",
-        ],
-        display: "Saan gaganapin ang paligsahan?",
+        words: ["ba", "magparehistro", "Kailangan", "nating"],
+        answer: ["Kailangan", "ba", "nating", "magparehistro"],
+        display: "Kailangan ba nating magparehistro?",
+        meaning: "Do we need to register?",
+        situation: "Your friend tells you about a school competition. Ask whether the two of you need to sign up.",
+        distractors: ["saan", "kailan"],
       },
+      // Added for Intermediate mode, from Dialogue 3; to be confirmed by the
+      // lesson author.
       {
         id: "3",
-        words: [
-          "bayad",
-          "Magkano",
-          "ang",
-        ],
-        answer: [
-          "Magkano",
-          "ang",
-          "bayad",
-        ],
-        display: "Magkano ang bayad?",
-        meaning: "How much is the fee?",
-      },
-      {
-        id: "4",
-        words: [
-          "ulitin",
-          "bang",
-          "Maaari",
-          "po",
-        ],
-        answer: [
-          "Maaari",
-          "po",
-          "bang",
-          "ulitin",
-        ],
-        display: "Maaari po bang ulitin?",
-        meaning: "Could you repeat that?",
+        words: ["ito", "Saan", "gaganapin"],
+        answer: ["Saan", "ito", "gaganapin"],
+        display: "Saan ito gaganapin?",
+        meaning: "Where will it be held?",
+        situation: "You heard there's a competition on Saturday. Ask about its venue.",
+        distractors: ["kailan", "sino"],
       },
     ],
   },
   assessment: {
     instructions: "Choose the correct answer.",
-    passPercent: 70,
+    // Intermediate mode: 66% of 3 questions = 2 correct.
+    passPercent: 66,
     questions: [
       {
         id: 1,
-        prompt: "Which Filipino word means “Where”?",
-        options: [
-          {
-            key: "A",
-            text: "Sino",
-          },
-          {
-            key: "B",
-            text: "Saan",
-          },
-          {
-            key: "C",
-            text: "Kailan",
-          },
-          {
-            key: "D",
-            text: "Bakit",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "What does “Magkano ang bayad?” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Where is the payment?",
-          },
-          {
-            key: "B",
-            text: "Who will pay?",
-          },
-          {
-            key: "C",
-            text: "How much is the fee?",
-          },
-          {
-            key: "D",
-            text: "When is the payment?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
         prompt: "Which question asks for a reason?",
         options: [
           {
@@ -1348,76 +1085,7 @@ export const tagalogLesson13: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 4,
-        prompt: "Which is an appropriate polite expression when asking for information?",
-        options: [
-          {
-            key: "A",
-            text: "Hoy, sabihin mo nga.",
-          },
-          {
-            key: "B",
-            text: "Maaari po ba akong magtanong?",
-          },
-          {
-            key: "C",
-            text: "Wala akong pakialam.",
-          },
-          {
-            key: "D",
-            text: "Bilisan mo.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Which word means “Which”?",
-        options: [
-          {
-            key: "A",
-            text: "Alin",
-          },
-          {
-            key: "B",
-            text: "Ilan",
-          },
-          {
-            key: "C",
-            text: "Ano",
-          },
-          {
-            key: "D",
-            text: "Kanino",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "Someone gives you instructions that you do not understand. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Ayoko na.",
-          },
-          {
-            key: "B",
-            text: "Maaari po bang ulitin ang mga tagubilin?",
-          },
-          {
-            key: "C",
-            text: "Hindi kita papansinin.",
-          },
-          {
-            key: "D",
-            text: "Bahala ka na.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
+        id: 2,
         prompt: "Which question asks about the number of participants?",
         options: [
           {
@@ -1440,53 +1108,7 @@ export const tagalogLesson13: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 8,
-        prompt: "What does “Paano ako makakapag-apply?” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Who can apply?",
-          },
-          {
-            key: "B",
-            text: "How can I apply?",
-          },
-          {
-            key: "C",
-            text: "Where is the application?",
-          },
-          {
-            key: "D",
-            text: "When can I apply?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "Which question is the most appropriate follow-up after someone tells you that an event will begin\non Monday?",
-        options: [
-          {
-            key: "A",
-            text: "Anong oras ito magsisimula?",
-          },
-          {
-            key: "B",
-            text: "Magkano ang pagkain?",
-          },
-          {
-            key: "C",
-            text: "Sino ang may-ari nito?",
-          },
-          {
-            key: "D",
-            text: "Bakit ka umalis?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 3,
         prompt: "What does “Tama po ba ang pagkaintindi ko?” mean?",
         options: [
           {
@@ -1510,6 +1132,8 @@ export const tagalogLesson13: StructuredLesson = {
       },
     ],
   },
+  // Intermediate mode: speaking practice (3 sentences from the lesson).
+  speaking,
   extraActivities: [
     {
       title: "Arrange the Words",
@@ -1550,15 +1174,29 @@ export const tagalogLesson13: StructuredLesson = {
         label: "Complete Vocabulary Learning",
         xp: 10,
       },
+      // Adjusted for Intermediate mode
       {
         section: "conversation",
         label: "Complete Guided Conversations + Complete Information-Seeking Role-Play",
-        xp: 30,
+        xp: 10,
       },
+      // Adjusted for Intermediate mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 5,
+      },
+      // Adjusted for Intermediate mode
       {
         section: "sentences",
         label: "Complete Practice Activities",
-        xp: 15,
+        xp: 10,
+      },
+      // Adjusted for Intermediate mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 10,
       },
       {
         section: "assessment",
@@ -1566,12 +1204,13 @@ export const tagalogLesson13: StructuredLesson = {
         xp: 15,
       },
     ],
-    total: 70,
+    // Adjusted for Intermediate mode
+    total: 60,
     badge: {
       name: "Information Seeker Badge",
       description: "Awarded to learners who successfully demonstrate the ability to ask questions, request information, and clarify details in Filipino.",
     },
-    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 70% in the lesson assessment.",
+    completionRequirement: "Complete the vocabulary section. Finish the guided conversations. Complete the practice activities. Obtain at least 66% in the lesson assessment.",
   },
   expectedOutcomes: [
     "Use common Filipino question words correctly.",
