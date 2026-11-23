@@ -152,6 +152,10 @@ export interface LessonFillBlankItem {
   wordBank?: string[];
   // Extra wrong chips for this item only, added to the activity's.
   distractors?: string[];
+  // Advanced mode: the situation shown above the sentence ("Situation"),
+  // and the English of the full sentence, shown after the check.
+  situation?: string;
+  meaning?: string;
 }
 
 export interface LessonFillBlanks {

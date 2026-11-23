@@ -101,6 +101,10 @@ export default function FillBlanksSection({
   const after = match ? match[2] : "";
   const locked =
     state.status === "correct" || (!retry && state.status === "wrong");
+  // Situation items (Advanced mode): the situation sits above the sentence,
+  // and the English shows once the answer is locked.
+  const situation = item.situation?.trim();
+  const meaning = item.meaning?.trim();
 
   return (
     <>
@@ -114,6 +118,17 @@ export default function FillBlanksSection({
       <Text style={lessonStyles.label}>
         {item.title ? "ITEM" : "SENTENCE"} {position + 1} OF {group.length}
       </Text>
+
+      {situation ? (
+        <View
+          style={lessonStyles.card}
+          accessible
+          accessibilityLabel={`Situation: ${situation}`}
+        >
+          <Text style={styles.situationLabel}>Situation</Text>
+          <Text style={styles.situationText}>{situation}</Text>
+        </View>
+      ) : null}
 
       <View
         style={[
@@ -131,6 +146,9 @@ export default function FillBlanksSection({
           {after}
         </Text>
         {item.hint ? <Text style={styles.hint}>({item.hint})</Text> : null}
+        {situation && meaning && locked ? (
+          <Text style={styles.meaningAfter}>“{meaning}”</Text>
+        ) : null}
       </View>
 
       <View>
@@ -224,6 +242,27 @@ const styles = StyleSheet.create({
     color: LESSON_COLORS.darkPurple,
     fontWeight: "800",
     textDecorationLine: "underline",
+  },
+  situationLabel: {
+    color: LESSON_COLORS.textSecondary,
+    fontSize: 13,
+    fontWeight: "800",
+    letterSpacing: 0.5,
+    textTransform: "uppercase",
+  },
+  situationText: {
+    marginTop: 4,
+    color: LESSON_COLORS.text,
+    fontSize: 16,
+    fontWeight: "600",
+    lineHeight: 22,
+  },
+  // On the green or red card: #4A4960 stays above 7:1.
+  meaningAfter: {
+    marginTop: 8,
+    color: "#4A4960",
+    fontSize: 15,
+    fontWeight: "600",
   },
   hint: {
     marginTop: 6,
