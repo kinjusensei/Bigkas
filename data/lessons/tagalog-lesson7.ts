@@ -19,9 +19,6 @@ import {
 // table). Nothing in the Tagalog was changed.
 
 export const tagalogLesson7ReviewItems = [
-  'Activity 4: the tile "ay" (items 1 and 5) is not in the answer key\'s sentences ("Pula ang bola.", "Maliit ang kahon."), so it was left out.',
-  'Speaking: "Dilaw ang kulay ng aking lapis." has no English in the document; "My pencil is yellow." is inferred from "Dilaw ang aking lapis."',
-  'Speaking: "Bilog ang hugis ng orasan." has no English in the document; "The clock is round." is inferred from "Bilog ang orasan."',
 ];
 
 // 4. Vocabulary
@@ -324,9 +321,13 @@ export const tagalogLesson7: StructuredLesson = {
       ["Triangle", "Blue", "Red", "Yellow", "Circle"],
       "C D B E A",
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Green", "Black", "Square"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 C, 3 B, 4 C, 5 C)
+  // 8. Activity 2 (Easy mode: the document's items 1, 3 and 5; item 4
+  // ("Parihaba", a shape) was cut when Arrange the Words came back. Answer
+  // key: 1 B, 2 B, 3 C)
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -339,24 +340,12 @@ export const tagalogLesson7: StructuredLesson = {
       ),
       choice(
         2,
-        "Which shape has three sides?",
-        ["Bilog", "Kuwadrado", "Tatsulok", "Parihaba"],
-        "C",
-      ),
-      choice(
-        3,
         "What does puti mean?",
         ["Black", "White", "Gray", "Brown"],
         "B",
       ),
       choice(
-        4,
-        "What is the Tagalog word for rectangle?",
-        ["Bilog", "Tatsulok", "Parihaba", "Kuwadrado"],
-        "C",
-      ),
-      choice(
-        5,
+        3,
         "What does malaki mean?",
         ["Small", "Long", "Big", "Narrow"],
         "C",
@@ -364,19 +353,15 @@ export const tagalogLesson7: StructuredLesson = {
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (answers from the
-  // document's answer key).
+  // 8. Activities 3 and 5 share the fill-in step (Easy mode: one item from
+  // each; answers from the document's answer key).
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: [
       ...fills(
         "fill",
         [
-          ["Ang kulay ng saging ay karaniwang ________.", "Dilaw"],
           ["Ang kulay ng uling ay ________.", "Itim"],
-          ["Ang hugis na may tatlong gilid ay ________.", "Tatsulok"],
-          ["Ang hugis na walang tuwid na gilid ay ________.", "Bilog"],
-          ["Ang kabaligtaran ng malaki ay ________.", "Maliit"],
         ],
         {
           title: "Fill in the Blanks",
@@ -386,11 +371,7 @@ export const tagalogLesson7: StructuredLesson = {
       ...fills(
         "object",
         [
-          ["A coin ________", "Bilog"],
-          ["A triangular road warning sign ________", "Tatsulok"],
-          ["A standard rectangular sheet of paper ________", "Parihaba"],
           ["A square floor tile ________", "Kuwadrado"],
-          ["A round wall clock ________", "Bilog"],
         ],
         {
           title: "Identify the Object",
@@ -399,42 +380,37 @@ export const tagalogLesson7: StructuredLesson = {
         },
       ),
     ],
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Puti", "Berde", "Bituin"],
   },
 
-  // 8. Activity 4 (see the review items for the left-out tiles)
+  // 8. Activity 4 (Easy mode: item 3; English from the phrase tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson7.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "pula / bola / ang", "Pula ang bola."),
-      arrange("2", "kulay / ito / anong", "Anong kulay ito?", "What color is this?"),
-      arrange("3", "hugis / bilog / ang / nito", "Bilog ang hugis nito.", "Its shape is round."),
-      arrange("4", "ko / asul / bag / ang", "Asul ang bag ko."),
-      arrange("5", "maliit / kahon / ang", "Maliit ang kahon."),
+      arrange(
+        "1",
+        "hugis / bilog / ang / nito",
+        "Bilog ang hugis nito.",
+        "Its shape is round.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["kulay", "tatsulok"],
+      ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 D, 4 B, 5 A, 6 C, 7 B,
-  // 8 B, 9 A, 10 C)
+  // 9. Lesson Assessment (Easy mode: the document's questions 4 and 7;
+  // answer key: 1 B, 2 B)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Tagalog word for red?",
-        ["Dilaw", "Pula", "Berde", "Asul"],
-        "B",
-      ),
-      choice(2, "What does itim mean?", ["White", "Brown", "Black", "Gray"], "C"),
-      choice(
-        3,
-        "Which shape has four equal sides?",
-        ["Parihaba", "Tatsulok", "Bilog", "Kuwadrado"],
-        "D",
-      ),
-      choice(
-        4,
         "What does Anong kulay ito? mean?",
         [
           "What shape is this?",
@@ -445,84 +421,22 @@ export const tagalogLesson7: StructuredLesson = {
         "B",
       ),
       choice(
-        5,
-        "What is the Tagalog word for circle?",
-        ["Bilog", "Kuwadrado", "Tatsulok", "Parihaba"],
-        "A",
-      ),
-      choice(6, "What does maliit mean?", ["Big", "Wide", "Small", "Long"], "C"),
-      choice(
-        7,
+        2,
         "Which word means purple?",
         ["Kahel", "Lila", "Rosas", "Abo"],
         "B",
       ),
-      choice(
-        8,
-        "What does Tatsulok ang hugis nito mean?",
-        [
-          "Its color is yellow.",
-          "It is triangular in shape.",
-          "It is round in shape.",
-          "Its shape is rectangular.",
-        ],
-        "B",
-      ),
-      choice(
-        9,
-        "What is the Tagalog word for colorful?",
-        ["Makulay", "Malaki", "Makitid", "Makinis"],
-        "A",
-      ),
-      choice(
-        10,
-        "What does Paborito ko ang asul mean?",
-        [
-          "I dislike blue.",
-          "I want a blue object.",
-          "My favorite is blue.",
-          "My favorite shape is a circle.",
-        ],
-        "C",
-      ),
     ],
   },
 
-  // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
-  // meanings are from the vocabulary and phrase tables; two are inferred
-  // (see the review items).
+  // 8. Activity 6: Listening and Pronunciation (Parts A–D). Easy mode keeps
+  // one phrase; its English meaning is from the phrase tables. The other
+  // phrases are in docs/easy-mode-removed/tagalog-lesson7.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Pula", "Red"],
-      ["Asul", "Blue"],
-      ["Dilaw", "Yellow"],
-      ["Berde", "Green"],
-      ["Itim", "Black"],
-      ["Puti", "White"],
-      ["Kahel", "Orange"],
-      ["Lila", "Purple"],
-      ["Bilog", "Circle / Round"],
-      ["Kuwadrado", "Square"],
-      ["Parihaba", "Rectangle"],
-      ["Tatsulok", "Triangle"],
-      ["Oval", "Oval"],
-      ["Bituin", "Star"],
-      ["Puso", "Heart"],
-      ["Anong kulay ito?", "What color is this?"],
       ["Anong hugis ito?", "What shape is this?"],
-      ["Paborito ko ang asul.", "My favorite color is blue."],
-      ["Bilog ang hugis nito.", "Its shape is round."],
-      ["Malaki ang pulang bola.", "The red ball is big."],
-      ["Dilaw ang kulay ng aking lapis.", "My pencil is yellow."],
-      ["Mayroon akong itim na bag.", "I have a black bag."],
-      ["Bilog ang hugis ng orasan.", "The clock is round."],
-      ["Maliit ang asul na kahon.", "The blue box is small."],
-      [
-        "Pula ang bola at bilog ang hugis nito.",
-        "The ball is red and round.",
-      ],
     ]),
   },
 

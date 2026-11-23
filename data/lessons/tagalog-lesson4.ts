@@ -25,8 +25,6 @@ export const tagalogLesson4ReviewItems = [
   'Activity 5 Part B: "Diyembre" → "Disyembre" (as in the months table).',
   'Activity 5 Part D: "Sa disyembre" → "Sa Disyembre".',
   'Phrases B: "Anong buwan na ngayon." ends with a period in the document (kept as written; it is a question).',
-  'Activity 4: the tiles "ay" (item 1) and "ng" (item 5) are not in the answer key\'s sentences, so they were left out.',
-  'Speaking: "Abala ako ngayong hapon." has no English in the document; "I am busy this afternoon." is inferred from "Abala ako ngayong umaga."',
 ];
 
 // III. Vocabulary
@@ -378,9 +376,14 @@ export const tagalogLesson4: StructuredLesson = {
       ["Friday", "Sunday", "Monday", "Wednesday", "Saturday"],
       "C D A B E",
     ),
+    // Added for Easy mode, from the lesson's table of days (not in the
+    // pairs); to be confirmed by the lesson author.
+    distractors: ["Tuesday", "Thursday"],
   },
 
-  // VII. Activity 2 (answer key: 1 B, 2 C, 3 C, 4 D, 5 B)
+  // VII. Activity 2 (Easy mode: items 1–3; item 4 ("Bukas") was cut when
+  // Arrange the Words came back, since its sentence has "bukas". Answer
+  // key: 1 B, 2 C, 3 C)
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -408,27 +411,11 @@ export const tagalogLesson4: StructuredLesson = {
         ],
         "C",
       ),
-      choice(
-        4,
-        "What is the Tagalog word for tomorrow?",
-        ["Kahapon", "Ngayon", "Mamaya", "Bukas"],
-        "D",
-      ),
-      choice(
-        5,
-        "What does Alas-dose ng tanghali mean?",
-        [
-          "Twelve midnight",
-          "Twelve noon",
-          "Twelve in the morning",
-          "Twelve in the evening",
-        ],
-        "B",
-      ),
     ],
   },
 
-  // VII. Activity 3 (answers from the document's answer key)
+  // VII. Activity 3 (answers from the document's answer key; Easy mode:
+  // items 1 and 2)
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
@@ -436,90 +423,44 @@ export const tagalogLesson4: StructuredLesson = {
       [
         ["Ang araw pagkatapos ng Lunes ay _______.", "Martes"],
         ["Ang buwan pagkatapos ng Abril ay _______.", "Mayo"],
-        ["Ang araw bago ang Linggo ay _______.", "Sabado"],
-        ["Ang Tagalog word for yesterday is ________.", "Kahapon"],
-        ["Ang Tagalog word for month is _______.", "Buwan"],
       ],
       {
         title: "Fill in the Blanks",
         instructions: "Complete each sentence using the correct Tagalog word.",
       },
     ),
+    // Added for Easy mode, from the lesson's tables of days and months (none
+    // is an answer); to be confirmed by the lesson author.
+    distractors: ["Miyerkules", "Hunyo", "Marso"],
   },
 
-  // VII. Activity 4 (see the review items for the left-out tiles)
+  // VII. Activity 4 (Easy mode: item 4).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson4.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "ngayon / Lunes", "Lunes ngayon.", "Today is Monday.", ["anong","ko"]),
-      arrange("2", "kaarawan / Mayo / sa / ko / ang", "Sa Mayo ang kaarawan ko.", "My birthday is in May.", ["ni","tayo"]),
-      arrange("3", "klase / alas-otso / ang / ko", "Alas-otso ang klase ko.", "My class is at eight.", ["ni","petsa"]),
-      arrange("4", "bukas / magkikita / tayo", "Magkikita tayo bukas.", "We will meet tomorrow.", ["kahapon","ang"]),
-      arrange("5", "ngayon / petsa / anong", "Anong petsa ngayon?", "What is the date today?", ["sa","ko"]),
+      arrange(
+        "1",
+        "bukas / magkikita / tayo",
+        "Magkikita tayo bukas.",
+        "We will meet tomorrow.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["kahapon", "ang"],
+      ),
     ],
   },
 
-  // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 C, 4 C, 5 C, 6 B,
-  // 7 D, 8 B, 9 B, 10 C)
+  // VIII. Lesson Assessment (Easy mode: the document's questions 8 and 10;
+  // answer key: 1 B, 2 C)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Tagalog word for Tuesday?",
-        ["Lunes", "Martes", "Huwebes", "Sabado"],
-        "B",
-      ),
-      choice(
-        2,
-        "What is the Tagalog word for December?",
-        ["Nobyembre", "Oktubre", "Disyembre", "Setyembre"],
-        "C",
-      ),
-      choice(
-        3,
-        "What does Kahapon mean?",
-        ["Tomorrow", "Today", "Yesterday", "Later"],
-        "C",
-      ),
-      choice(
-        4,
-        "How do you ask someone what time it is?",
-        [
-          "Anong araw ngayon?",
-          "Anong buwan na ngayon?",
-          "Anong oras na?",
-          "Kailan ang kaarawan mo?",
-        ],
-        "C",
-      ),
-      choice(
-        5,
-        "What does Alas-otso ng gabi mean?",
-        [
-          "Eight in the morning",
-          "Eight in the afternoon",
-          "Eight in the evening",
-          "Eight at noon",
-        ],
-        "C",
-      ),
-      choice(
-        6,
-        "Which day comes before Friday?",
-        ["Miyerkules", "Huwebes", "Sabado", "Linggo"],
-        "B",
-      ),
-      choice(
-        7,
-        "What is the Tagalog word for month?",
-        ["Araw", "Taon", "Oras", "Buwan"],
-        "D",
-      ),
-      choice(
-        8,
         "What does Anong petsa ngayon? mean?",
         [
           "What day is it today?",
@@ -530,18 +471,7 @@ export const tagalogLesson4: StructuredLesson = {
         "B",
       ),
       choice(
-        9,
-        "What does Sa Mayo ang kaarawan ko mean?",
-        [
-          "My birthday was in May.",
-          "My birthday is in May.",
-          "My birthday is tomorrow.",
-          "My birthday is today.",
-        ],
-        "B",
-      ),
-      choice(
-        10,
+        2,
         "What does Alas-tres ng hapon mean?",
         [
           "Three in the morning",
@@ -555,45 +485,14 @@ export const tagalogLesson4: StructuredLesson = {
   },
 
   // VII. Activity 5: Listening and Pronunciation (Parts A–D). English
-  // meanings are from the vocabulary and phrase tables.
+  // meanings are from the vocabulary and phrase tables. Easy mode keeps the
+  // lesson's key question; the other 28 are in
+  // docs/easy-mode-removed/tagalog-lesson4.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and phrases, then repeat them aloud.",
-    phrases: phrases([
-      ["Lunes", "Monday"],
-      ["Martes", "Tuesday"],
-      ["Miyerkules", "Wednesday"],
-      ["Huwebes", "Thursday"],
-      ["Biyernes", "Friday"],
-      ["Sabado", "Saturday"],
-      ["Linggo", "Sunday"],
-      ["Enero", "January"],
-      ["Pebrero", "February"],
-      ["Marso", "March"],
-      ["Abril", "April"],
-      ["Mayo", "May"],
-      ["Hunyo", "June"],
-      ["Hulyo", "July"],
-      ["Agosto", "August"],
-      ["Setyembre", "September"],
-      ["Oktubre", "October"],
-      ["Nobyembre", "November"],
-      ["Disyembre", "December"],
-      ["Anong araw ngayon?", "What day is it today?"],
-      ["Anong petsa ngayon?", "What is the date today?"],
-      ["Anong oras na?", "What time is it?"],
-      ["Kailan ang kaarawan mo?", "When is your birthday?"],
-      ["Anong oras ang klase mo?", "What time is your class?"],
-      ["May klase ako sa Lunes.", "I have class on Monday."],
-      ["Sa Disyembre ang aming bakasyon.", "Our vacation is in December."],
-      [
-        "Alas-siyete ng umaga ang klase ko.",
-        "My class is at seven in the morning.",
-      ],
-      ["Magkikita tayo bukas.", "We will meet tomorrow."],
-      ["Abala ako ngayong hapon.", "I am busy this afternoon."],
-    ]),
+    phrases: phrases([["Anong araw ngayon?", "What day is it today?"]]),
   },
 
   // V. Practice (no answer key in the document).

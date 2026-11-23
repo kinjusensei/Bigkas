@@ -23,7 +23,6 @@ import {
 export const tagalogLesson10ReviewItems = [
   'Vocabulary D lists "Masayahin – Cheerful" twice; it is shown once.',
   "Activities 2 and 5 (both multiple choice) share the practice choice step.",
-  'Speaking: "Ipakikilala" has no English in the vocabulary tables; "Will introduce" is inferred from "Ipakikilala ko sa iyo si Mark. – I will introduce Mark to you."',
   "The document's Beginner Level summary and suggested final assessment are not part of this lesson and were not added.",
 ];
 
@@ -403,37 +402,26 @@ export const tagalogLesson10: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 C, 2 F, 3 D, 4 G, 5 A, 6 H, 7 E, 8 B)
+  // 8. Activity 1 (Easy mode: the document's items 1–5, with their meanings
+  // in a new order; answer key: 1 B, 2 D, 3 C, 4 E, 5 A). The other three
+  // meanings are the distractors.
   matchActivity: {
     title: "Match the Vocabulary",
     instructions: "Match each Filipino word with its English meaning.",
     pairs: matchPairs(
-      [
-        "Kaibigan",
-        "Kaklase",
-        "Magulang",
-        "Pinsan",
-        "Kapitbahay",
-        "Siya",
-        "Sila",
-        "Masipag",
-      ],
-      [
-        "Neighbor",
-        "Hardworking",
-        "Friend",
-        "Parent",
-        "They",
-        "Classmate",
-        "Cousin",
-        "He / She",
-      ],
-      "C F D G A H E B",
+      ["Kaibigan", "Kaklase", "Magulang", "Pinsan", "Kapitbahay"],
+      ["Neighbor", "Friend", "Parent", "Classmate", "Cousin"],
+      "B D C E A",
     ),
+    // Added for Easy mode, from Activity 1's left-out items; to be confirmed
+    // by the lesson author.
+    distractors: ["Hardworking", "They", "He / She"],
   },
 
-  // 8. Activities 2 and 5 (answer keys: 1 A, 2 C, 3 B, 4 C, 5 B and
-  // 1 A, 2 A, 3 A, 4 B)
+  // 8. Activities 2 and 5 (Easy mode: Activity 2's item 2 and Activity 5's
+  // items 2 and 4; Activity 2's item 3 ("Niya") is the fill-in step's, and
+  // Activity 5's item 1 was cut when Arrange the Words came back. Answer
+  // key: 1 C, 2 A, 3 B)
   choiceActivity: {
     title: "Choose the Correct Expression",
     instructions:
@@ -441,57 +429,12 @@ export const tagalogLesson10: StructuredLesson = {
     questions: [
       choice(
         1,
-        'Which expression means "This is my friend"?',
-        [
-          "Ito ang kaibigan ko.",
-          "Saan ang kaibigan ko?",
-          "Bakit ang kaibigan ko?",
-          "Kailan ang kaibigan ko?",
-        ],
-        "A",
-      ),
-      choice(
-        2,
         'Which pronoun means "He" or "She"?',
         ["Sila", "Kami", "Siya", "Tayo"],
         "C",
       ),
       choice(
-        3,
-        'What does "Niya" mean in the appropriate possessive context?',
-        ["My", "His / Her", "Their", "Our"],
-        "B",
-      ),
-      choice(
-        4,
-        "Which word describes someone who is hardworking?",
-        ["Tahimik", "Mahiyain", "Masipag", "Mabagal"],
-        "C",
-      ),
-      choice(
-        5,
-        'Which expression means "They are my friends"?',
-        [
-          "Siya ang kaibigan ko.",
-          "Sila ang mga kaibigan ko.",
-          "Ito ang kaibigan ko.",
-          "Kami ang kaibigan niya.",
-        ],
-        "B",
-      ),
-      choice(
-        6,
-        "You want to introduce your friend Ana to Mark.",
-        [
-          "Ito si Ana, kaibigan ko.",
-          "Saan si Ana?",
-          "Bakit si Ana?",
-          "Ilan si Ana?",
-        ],
-        "A",
-      ),
-      choice(
-        7,
+        2,
         "You want to introduce your older brother.",
         [
           "Ito ang kuya ko.",
@@ -502,18 +445,7 @@ export const tagalogLesson10: StructuredLesson = {
         "A",
       ),
       choice(
-        8,
-        "You want to describe your friend as kind.",
-        [
-          "Mabait ang kaibigan ko.",
-          "Malayo ang kaibigan ko.",
-          "Mahal ang kaibigan ko.",
-          "Mataas ang kaibigan ko.",
-        ],
-        "A",
-      ),
-      choice(
-        9,
+        3,
         "You are introducing two classmates.",
         [
           "Siya ang kaklase ko.",
@@ -526,15 +458,13 @@ export const tagalogLesson10: StructuredLesson = {
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key)
+  // 8. Activity 3 (Easy mode: the document's items 4 and 5; answers from
+  // the document's answer key)
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
-        ["Si Ana ay ______ ko.", "Kaibigan"],
-        ["______ ang aking kapatid.", "Siya"],
-        ["______ ang mga kaklase ko.", "Sila"],
         ["______ siyang mag-aral araw-araw.", "Masipag"],
         ["Ang pangalan ______ ay Mark.", "Niya"],
       ],
@@ -544,96 +474,44 @@ export const tagalogLesson10: StructuredLesson = {
         wordBank: ["Siya", "Sila", "Kaibigan", "Masipag", "Niya"],
       },
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Kaklase", "Kapitbahay"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: item 3; English from the phrase tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson10.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino sentence.",
     items: [
-      arrange("1", "si / Ito / Ana", "Ito si Ana.", "This is Ana."),
-      arrange("2", "ko / Siya / kaibigan / ang", "Siya ang kaibigan ko.", "He/She is my friend."),
-      arrange("3", "Mabait / Carlo / si", "Mabait si Carlo.", "Carlo is kind."),
-      arrange("4", "ang / Sila / pamilya / ko", "Sila ang pamilya ko."),
       arrange(
-        "5",
-        "pangalan / niya / Ang / Maria / ay",
-        "Ang pangalan niya ay Maria.",
+        "1",
+        "Mabait / Carlo / si",
+        "Mabait si Carlo.",
+        "Carlo is kind.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["Tahimik", "ni"],
       ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 C, 5 A, 6 B, 7 B,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the document's questions 6 and 9;
+  // question 8's answer "Ikinagagalak kitang makilala." is Lesson 1's
+  // arrange sentence. Answer key: 1 B, 2 B)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'What does "Kaibigan" mean?',
-        ["Teacher", "Friend", "Neighbor", "Relative"],
-        "B",
-      ),
-      choice(
-        2,
-        'Which Filipino pronoun means "They"?',
-        ["Siya", "Kami", "Sila", "Niya"],
-        "C",
-      ),
-      choice(
-        3,
-        "What is the correct expression for introducing someone named Ana?",
-        ["Ito si Ana.", "Saan si Ana?", "Bakit si Ana?", "Kailan si Ana?"],
-        "A",
-      ),
-      choice(
-        4,
-        'What does "Masipag" mean?',
-        ["Lazy", "Quiet", "Hardworking", "Shy"],
-        "C",
-      ),
-      choice(
-        5,
-        'Which sentence means "He/She is my sibling"?',
-        [
-          "Siya ang aking kapatid.",
-          "Siya ang aking guro.",
-          "Siya ang aking kapitbahay.",
-          "Siya ang aking kaibigan.",
-        ],
-        "A",
-      ),
-      choice(
-        6,
         "Which pronoun excludes the person being spoken to?",
         ["Tayo", "Kami", "Sila", "Siya"],
         "B",
       ),
       choice(
-        7,
-        'What does "Ang pangalan niya ay Carlo" mean?',
-        [
-          "My name is Carlo.",
-          "His/Her name is Carlo.",
-          "Their names are Carlo.",
-          "Carlo is my friend.",
-        ],
-        "B",
-      ),
-      choice(
-        8,
-        'Which expression is used to say "Nice to meet you"?',
-        [
-          "Paalam.",
-          "Sandali lang.",
-          "Ikinagagalak kitang makilala.",
-          "Hindi ko alam.",
-        ],
-        "C",
-      ),
-      choice(
-        9,
+        2,
         "Which sentence correctly describes a friendly person?",
         [
           "Masaya ang bahay.",
@@ -643,37 +521,19 @@ export const tagalogLesson10: StructuredLesson = {
         ],
         "B",
       ),
-      choice(
-        10,
-        'Which sentence means "They are my classmates"?',
-        [
-          "Siya ang kaklase ko.",
-          "Sila ang mga kaklase ko.",
-          "Ito ang guro ko.",
-          "Kami ang kanilang guro.",
-        ],
-        "B",
-      ),
     ],
   },
 
-  // 8. Activity 6: Listening and Pronunciation. English meanings are from
-  // the vocabulary and phrase tables; one is inferred (see the review
-  // items).
+  // 8. Activity 6: Listening and Pronunciation. Easy mode keeps one
+  // sentence; its English meaning is from the phrase tables. The others are
+  // in docs/easy-mode-removed/tagalog-lesson10.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and sentences, then repeat them aloud.",
     note: "Focus on clear pronunciation of each syllable, proper pacing, correct use of siya and sila, and natural pronunciation of complete sentences.",
     phrases: phrases([
-      ["Kamag-anak", "Relative"],
-      ["Kapitbahay", "Neighbor"],
-      ["Palakaibigan", "Friendly"],
-      ["Mapagkakatiwalaan", "Trustworthy"],
-      ["Ipakikilala", "Will introduce"],
       ["Ito ang kaibigan ko.", "This is my friend."],
-      ["Siya ang aking kapatid.", "He/She is my sibling."],
-      ["Ikinagagalak kitang makilala.", "Nice to meet you."],
     ]),
   },
 

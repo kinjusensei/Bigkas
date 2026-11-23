@@ -1,16 +1,12 @@
 import { LessonSpeaking } from "../../types/structuredLesson";
 
 // Tagalog Lesson 1 — Activity 4: Speaking Practice, from
-// docs/Lesson content.pdf. "Ako si Maria/" is corrected to "Ako si Maria."
+// docs/Lesson content.pdf. Easy mode keeps one phrase, the one with a
+// recording; the document's other six phrases are in
+// docs/easy-mode-removed/tagalog-lesson1.md.
 //
-// English meanings: "Magandang umaga!", "Kamusta ka?" and "Ikinagagalak
-// kitang makilala." are from the document. The others are inferred from
-// the document's patterns and are to be confirmed by the lesson author:
-// "I am Maria.", "I am from Pampanga.", "Thank you for your help.",
-// "Goodbye! Take care!".
-//
-// Respelling only where the document's pronunciation guide covers the
-// whole phrase.
+// The English meaning "Good morning" is from the document. Respelling only
+// where the document's pronunciation guide covers the whole phrase.
 export const tagalogLesson1Speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions: "Read the following sentences aloud.",

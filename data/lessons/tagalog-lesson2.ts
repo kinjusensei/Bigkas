@@ -3,6 +3,7 @@ import {
   LessonSpeaking,
   StructuredLesson,
 } from "../../types/structuredLesson";
+import { arrange } from "./lessonHelpers";
 
 // Tagalog Lesson 2 — copied from "Copy of Lesson Plan.pdf". Only these
 // typos were corrected: "Maganda and ideya" → "Maganda ang ideya",
@@ -128,31 +129,19 @@ const expressionGroups: LessonExpressionGroup[] = [
   },
 ];
 
-// VI. Activity 6: Speaking Practice. Meanings come from the vocabulary
-// tables, except "Opo, naiintindihan ko po." and "Sige, sasama ako.",
-// which are inferred and to be confirmed by the lesson author.
+// VI. Activity 6: Speaking Practice. The meaning comes from the vocabulary
+// tables. Easy mode keeps the key phrase; the document's other seven are
+// in docs/easy-mode-removed/tagalog-lesson2.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions:
     "Listen to the model pronunciation, then repeat the following expressions.",
-  note: "Speaking Challenge: Record yourself saying at least five expressions. Try to pronounce each word clearly and naturally.",
+  // Easy mode: the document's "Record yourself saying at least five
+  // expressions." is left out (one phrase). The phrase is the document's
+  // item 4, since item 1 ("Maraming salamat.") repeats fill-in item 1.
+  note: "Speaking Challenge: Try to pronounce each word clearly and naturally.",
   phrases: [
-    { id: "1", text: "Maraming salamat.", meaning: "Thank you very much." },
-    { id: "2", text: "Walang anuman.", meaning: "You're welcome." },
-    { id: "3", text: "Pasensya na po.", meaning: "I'm sorry. (Respectful)" },
-    { id: "4", text: "Hindi ko maintindihan.", meaning: "I don't understand." },
-    {
-      id: "5",
-      text: "Maaari po ba akong magtanong?",
-      meaning: "May I ask a question?",
-    },
-    {
-      id: "6",
-      text: "Opo, naiintindihan ko po.",
-      meaning: "Yes, I understand. (Respectful)",
-    },
-    { id: "7", text: "Sige, sasama ako.", meaning: "Okay, I'll come along." },
-    { id: "8", text: "Ingat ka!", meaning: "Take care!" },
+    { id: "1", text: "Hindi ko maintindihan.", meaning: "I don't understand." },
   ],
 };
 
@@ -304,54 +293,39 @@ export const tagalogLesson2: StructuredLesson = {
     },
   ],
 
-  // VI. Activity 1 (answers from the document's lettering)
+  // VI. Activity 1 (answers from the document's lettering). Easy mode
+  // replaces pair 3 ("Ingat ka → Take care") with "Walang problema → No
+  // problem" from the expression tables, because assessment question 2 asks
+  // for the reply to "Ingat ka!".
   matchActivity: {
     title: "Match the Expression",
     instructions: "Match each Tagalog expression with its English meaning.",
     pairs: [
       { id: "1", term: "Walang anuman", answer: "You're welcome" },
       { id: "2", term: "Hindi ko alam", answer: "I don't know" },
-      { id: "3", term: "Ingat ka", answer: "Take care" },
+      // Added for Easy mode, from the expression tables; to be confirmed by the lesson author.
+      { id: "3", term: "Walang problema", answer: "No problem" },
       { id: "4", term: "Sang-ayon ako", answer: "I agree" },
+      // Added for Easy mode, from the document's Activity 1 (item 5); to be confirmed by the lesson author.
+      { id: "5", term: "Pasensya na", answer: "I'm sorry" },
     ],
-    distractors: [
-      "Okay lang",
-      "I dont know",
-      "See you next time",
-      "See you later",
-    ],
+    // Added for Easy mode, from the lesson's expression tables (none of them
+    // a pair's answer); to be confirmed by the lesson author.
+    distractors: ["Thank you", "I disagree", "Just a moment", "Please help me"],
   },
 
   // VI. Activity 2 — the document has no answer key for this activity.
-  // Answers inferred, to be confirmed by the lesson author.
+  // Answers inferred, to be confirmed by the lesson author. Easy mode keeps
+  // the document's items 3 and 5 (items 1, 2 and 4 test words that the
+  // matching, fill-in or assessment steps already test) and adds one from
+  // the expression tables ("Patawad." was cut when Arrange the Words came
+  // back). Answer key: 1 C, 2 B, 3 B.
   choiceActivity: {
     title: "Choose the Appropriate Response",
     instructions: "Select the most appropriate response.",
     questions: [
       {
         id: 1,
-        prompt: 'Someone says, "Maraming salamat!"',
-        options: [
-          { key: "A", text: "Walang anuman." },
-          { key: "B", text: "Hindi ko alam." },
-          { key: "C", text: "Paalam" },
-          { key: "D", text: "Pasensya na." },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "You accidentally step on someone's foot.",
-        options: [
-          { key: "A", text: "Sige." },
-          { key: "B", text: "Pasensya na." },
-          { key: "C", text: "Salamat." },
-          { key: "D", text: "Talaga?" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
         prompt: "Your teacher asks if you understand the lesson, and you do.",
         options: [
           { key: "A", text: "Hindi ko alam." },
@@ -362,22 +336,34 @@ export const tagalogLesson2: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 4,
-        prompt: "You want to ask your teacher a question politely.",
+        id: 2,
+        prompt: "Your friend invites you to join an activity, and you agree.",
         options: [
-          { key: "A", text: "Maaari po ba akong magtanong?" },
-          { key: "B", text: "Hindi ko alam." },
-          { key: "C", text: "Ingat ka." },
-          { key: "D", text: "Walang problema." },
+          { key: "A", text: "Hindi ako sang-ayon." },
+          { key: "B", text: "Sige, sasama ako." },
+          { key: "C", text: "Paumanhin." },
+          { key: "D", text: "Hindi ko maintindihan." },
         ],
-        answerKey: "A",
+        answerKey: "B",
+      },
+      // Added for Easy mode, from the expression tables; to be confirmed by the lesson author.
+      {
+        id: 3,
+        prompt: 'What does "Tama ka." mean?',
+        options: [
+          { key: "A", text: "Maybe." },
+          { key: "B", text: "You're right." },
+          { key: "C", text: "Really?" },
+          { key: "D", text: "It's okay." },
+        ],
+        answerKey: "B",
       },
     ],
   },
 
   // VI. Activity 3 — sentences, hints and word bank as in the document.
-  // Answers inferred, to be confirmed by the lesson author (no answer key;
-  // "Walang anuman" for item 3 follows the word bank and its hint).
+  // Answers inferred, to be confirmed by the lesson author (no answer key).
+  // Easy mode keeps items 1 and 4.
   fillInBlanks: {
     title: "Fill in the Blanks",
     instructions:
@@ -391,40 +377,63 @@ export const tagalogLesson2: StructuredLesson = {
       },
       {
         id: "2",
-        sentence: "________ na! Hindi ko sinasadya.",
-        answer: "Pasensya",
+        sentence: "________ po ba akong magtanong?",
+        answer: "Maaari",
       },
     ],
-    distractors: ["Salamat", "Pasensya", "Walang anuman", "Maaari", "Ingat"],
+    // Added for Easy mode, from the lesson (not in the word bank and not an
+    // answer); to be confirmed by the lesson author.
+    distractors: ["Paalam", "Talaga", "Sandali"],
   },
 
-  // VII. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 B, 5 C, 6 B,
-  // 7 A, 8 C)
+  // Easy mode: Arrange the Words (the document has no arrange activity).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson2.md.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form a correct Tagalog sentence.",
+    items: [
+      // Added for Easy mode, from the expression tables and Guided Conversation 2; to be confirmed by the lesson author.
+      arrange(
+        "1",
+        "sinasadya / Hindi / ko",
+        "Hindi ko sinasadya.",
+        "I didn't mean to.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["alam", "mo"],
+      ),
+    ],
+  },
+
+  // VII. Lesson Assessment (Easy mode: questions 6 and 7 of the
+  // document's assessment; answer key: 1 B, 2 A)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: 'Which expression means "You\'re welcome"?',
+        prompt: 'What is the purpose of using "po" in Filipino conversations?',
         options: [
-          { key: "A", text: "Salamat" },
-          { key: "B", text: "Walang anuman" },
-          { key: "C", text: "Paumanhin" },
-          { key: "D", text: "Ingat ka" },
+          { key: "A", text: "To express anger." },
+          { key: "B", text: "To show respect or politeness." },
+          { key: "C", text: "To indicate the past tense." },
+          { key: "D", text: "To ask for directions." },
         ],
         answerKey: "B",
       },
       {
         id: 2,
-        prompt: 'What is the respectful way of saying "Yes" in Tagalog?',
+        prompt:
+          'Someone tells you, "Ingat ka!" What is an appropriate response?',
         options: [
-          { key: "A", text: "Hindi" },
-          { key: "B", text: "Sige" },
-          { key: "C", text: "Opo" },
-          { key: "D", text: "Siguro" },
+          { key: "A", text: "Ikaw rin!" },
+          { key: "B", text: "Hindi ko alam." },
+          { key: "C", text: "Pasensya na." },
+          { key: "D", text: "Hindi ako sang-ayon." },
         ],
-        answerKey: "C",
+        answerKey: "A",
       },
     ],
   },

@@ -5,6 +5,7 @@ import {
     LessonSpeaking,
     StructuredLesson,
 } from "../../types/structuredLesson";
+import { arrange } from "./lessonHelpers";
 
 // Tagalog Lesson 3 — copied from "Tagalog 3.pdf". The Tagalog is as
 // written in the document; only the English typo "followng" →
@@ -182,67 +183,29 @@ const situationGroups: LessonExpressionGroup[] = [
 ];
 
 // VII. Activities 2–5 share the fill-in step, each with its own heading
-// and word bank. The document has no answer key for them: answers are
-// taken from the lesson's own number tables, to be confirmed by the
-// lesson author. "Apatnapu't lima" (45) follows the 31–99 pattern but
-// isn't listed in the document. Activity 4's linked forms (limang,
-// labingwalong, dalawampung, sampung, tatlong) follow the lesson's
-// examples ("May limang upuan", "labingwalong taong gulang").
+// and word bank. Easy mode keeps one item from Activity 2 (20) and one
+// from Activity 4 (18); the other 26 items, and Activities 3 and 5, are in
+// docs/easy-mode-removed/tagalog-lesson3.md. The document has no answer key
+// for them: answers are taken from the lesson's own number tables, to be
+// confirmed by the lesson author. Activity 4's linked form (labingwalong)
+// follows the lesson's examples ("labingwalong taong gulang"). The fill-in
+// word bank is the document's. The "20 = ____" bank is cut to the answer
+// and two others (with the two distractors below, four wrong chips) and
+// leaves out the multiple-choice and assessment answers; the document's
+// full bank is in docs/easy-mode-removed/tagalog-lesson3.md.
 const WRITE_TITLE = "Write the Number in Tagalog";
 const WRITE_INSTRUCTIONS = "Write the Tagalog equivalent of each number.";
-const writeBank = [
-  "Apat",
-  "Pito",
-  "Labindalawa",
-  "Labinlima",
-  "Dalawampu",
-  "Dalawampu't lima",
-  "Tatlumpu",
-  "Apatnapu't lima",
-  "Animnapu",
-  "Isang daan",
-];
-const writeItems: LessonFillBlankItem[] = [
-  ["4", "Apat"],
-  ["7", "Pito"],
-  ["12", "Labindalawa"],
-  ["15", "Labinlima"],
-  ["20", "Dalawampu"],
-  ["25", "Dalawampu't lima"],
-  ["30", "Tatlumpu"],
-  ["45", "Apatnapu't lima"],
-  ["60", "Animnapu"],
-  ["100", "Isang daan"],
-].map(([number, answer], index) => ({
-  id: `write-${index + 1}`,
-  sentence: `${number} = ________`,
-  answer,
-  title: WRITE_TITLE,
-  instructions: WRITE_INSTRUCTIONS,
-  wordBank: writeBank,
-}));
-
-const CONVERT_TITLE = "Convert to Numbers";
-const CONVERT_INSTRUCTIONS =
-  "Convert the following Tagalog numbers into numerical form.";
-const convertBank = ["3", "11", "25", "48", "60", "99", "100", "56"];
-const convertItems: LessonFillBlankItem[] = [
-  ["Tatlo", "3"],
-  ["Labing-isa", "11"],
-  ["Dalawampu't lima", "25"],
-  ["Apatnapu't walo", "48"],
-  ["Animnapu", "60"],
-  ["Siyamnapu't siyam", "99"],
-  ["Isang daan", "100"],
-  ["Limampu't anim", "56"],
-].map(([tagalog, answer], index) => ({
-  id: `convert-${index + 1}`,
-  sentence: `${tagalog} = ________`,
-  answer,
-  title: CONVERT_TITLE,
-  instructions: CONVERT_INSTRUCTIONS,
-  wordBank: convertBank,
-}));
+const writeBank = ["Apat", "Pito", "Dalawampu"];
+const writeItems: LessonFillBlankItem[] = [["20", "Dalawampu"]].map(
+  ([number, answer], index) => ({
+    id: `write-${index + 1}`,
+    sentence: `${number} = ________`,
+    answer,
+    title: WRITE_TITLE,
+    instructions: WRITE_INSTRUCTIONS,
+    wordBank: writeBank,
+  }),
+);
 
 const FILL_TITLE = "Fill in the Blanks";
 const FILL_INSTRUCTIONS =
@@ -255,11 +218,7 @@ const fillBank = [
   "tatlong",
 ];
 const fillItems: LessonFillBlankItem[] = [
-  ["Mayroon akong ________ lapis.", "5", "limang"],
   ["Ang edad ko ay ________ taon.", "18", "labingwalong"],
-  ["Ang kuwaderno ay nagkakahalaga ng _______ piso.", "20", "dalawampung"],
-  ["May ________ mag-aaral sa silid.", "10", "sampung"],
-  ["Kailangan ko ng ________ libro.", "3", "tatlong"],
 ].map(([sentence, hint, answer], index) => ({
   id: `fill-${index + 1}`,
   sentence,
@@ -268,25 +227,6 @@ const fillItems: LessonFillBlankItem[] = [
   title: FILL_TITLE,
   instructions: FILL_INSTRUCTIONS,
   wordBank: fillBank,
-}));
-
-const MATH_TITLE = "Solve the Simple Math Problems";
-const MATH_INSTRUCTIONS =
-  "Read each problem and provide the answer in Tagalog.";
-const mathBank = ["Tatlo", "Sampu", "Pito", "Tatlumpu", "Lima"];
-const mathItems: LessonFillBlankItem[] = [
-  ["Isa + dalawa = ________", "Tatlo"],
-  ["Lima + lima = ________", "Sampu"],
-  ["Sampu - tatlo = ________", "Pito"],
-  ["Apat + anim = ________", "Sampu"],
-  ["Dalawampu + sampu = _________", "Tatlumpu"],
-].map(([sentence, answer], index) => ({
-  id: `math-${index + 1}`,
-  sentence,
-  answer,
-  title: MATH_TITLE,
-  instructions: MATH_INSTRUCTIONS,
-  wordBank: mathBank,
 }));
 
 // XII. Suggested interactive activity: Number recognition (choices as in
@@ -306,8 +246,9 @@ const recognition = (
   };
 };
 
-// VII. Activity 6: Speaking Practice. English meanings are from the number
-// tables and section V ("Magkano po ito?" adds the respectful "po").
+// VII. Activity 6: Speaking Practice. The English meaning is from the
+// number tables. Easy mode keeps the first phrase; the document's other
+// seven are in docs/easy-mode-removed/tagalog-lesson3.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions: "Listen to the audio pronunciation and repeat the following:",
@@ -319,27 +260,6 @@ const speaking: LessonSpeaking = {
       respelling: "i-sa, da-la-wa, tat-lo, a-pat, li-ma",
       meaning: "1, 2, 3, 4, 5",
     },
-    {
-      id: "2",
-      text: "Anim, pito, walo, siyam, sampu.",
-      respelling: "a-nim, pi-to, wa-lo, si-yam, sam-pu",
-      meaning: "6, 7, 8, 9, 10",
-    },
-    {
-      id: "3",
-      text: "Labing-isa, labindalawa, labintatlo.",
-      respelling: "la-bing-i-sa, la-bin-da-la-wa, la-bin-tat-lo",
-      meaning: "11, 12, 13",
-    },
-    {
-      id: "4",
-      text: "Dalawampu't isa, dalawampu't dalawa.",
-      meaning: "21, 22",
-    },
-    { id: "5", text: "Tatlumpu, apatnapu, limampu.", meaning: "30, 40, 50" },
-    { id: "6", text: "Isang daan.", meaning: "100" },
-    { id: "7", text: "Ilang taon ka na?", meaning: "How old are you?" },
-    { id: "8", text: "Magkano po ito?", meaning: "How much is this?" },
   ],
 };
 
@@ -470,31 +390,83 @@ export const tagalogLesson3: StructuredLesson = {
       { id: "2", term: "10", answer: "Sampu" },
       { id: "3", term: "3", answer: "Tatlo" },
       { id: "4", term: "8", answer: "Walo" },
+      // Added for Easy mode, from the document's Activity 1 (item 5); to be confirmed by the lesson author.
+      { id: "5", term: "2", answer: "Dalawa" },
     ],
+    // Added for Easy mode, from the lesson's number tables (none of them a
+    // pair's answer); to be confirmed by the lesson author.
+    distractors: ["Apat", "Pito", "Siyam"],
   },
 
+  // XII. Number recognition. Easy mode keeps the document's items for 12,
+  // 25 and 100 (11–19, 21–29, hundreds); the items for 5 and 70 are in
+  // docs/easy-mode-removed/tagalog-lesson3.md (match pair 1 asks the same as
+  // 5; 70 was cut when Arrange the Words came back, whose sentence has
+  // "Limampung"). Answer key: 1 A, 2 A, 3 B.
   choiceActivity: {
     title: "Number Recognition",
     instructions: "Choose the correct Tagalog word for each number.",
     questions: [
-      recognition(1, "5", ["Tatlo", "Lima", "Pito", "Walo"], "Lima"),
       recognition(
-        2,
+        1,
         "12",
         ["Labindalawa", "Labinlima", "Labing-isa", "Labintatlo"],
         "Labindalawa",
       ),
+      // Added for Easy mode, from the document's number recognition activity (item 3); to be confirmed by the lesson author.
+      recognition(
+        2,
+        "25",
+        [
+          "Dalawampu't lima",
+          "Tatlumpu't lima",
+          "Dalawampu't tatlo",
+          "Labinlima",
+        ],
+        "Dalawampu't lima",
+      ),
+      // Added for Easy mode, from the document's number recognition activity (item 5); to be confirmed by the lesson author.
+      recognition(
+        3,
+        "100",
+        ["Isang libo", "Isang daan", "Sampu", "Limampu"],
+        "Isang daan",
+      ),
     ],
   },
 
-  // VII. Activities 2–5 in one step (see above).
+  // VII. Activities 2 and 4 in one step (see above).
   fillInBlanks: {
     title: FILL_TITLE,
-    items: [...writeItems, ...convertItems, ...fillItems, ...mathItems],
+    items: [...writeItems, ...fillItems],
+    // Added for Easy mode: number words in the same lower-case linker form
+    // as the answers; neither is an answer. To be confirmed by the lesson
+    // author.
+    distractors: ["labimpitong", "labing-anim na"],
   },
 
-  // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 B, 4 D, 5 C, 6 B,
-  // 7 A, 8 C, 9 B, 10 C)
+  // Easy mode: Arrange the Words (the document has no arrange activity).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson3.md.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form a correct Tagalog sentence.",
+    items: [
+      // Added for Easy mode, from the asking-prices phrase table; to be confirmed by the lesson author.
+      arrange(
+        "1",
+        "piso / ito / Limampung",
+        "Limampung piso ito.",
+        "This costs fifty pesos.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["Dalawampung", "ako"],
+      ),
+    ],
+  },
+
+  // VIII. Lesson Assessment (Easy mode: questions 1 and 2 of the
+  // document's assessment; answer key: 1 B, 2 C)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
@@ -528,7 +500,7 @@ export const tagalogLesson3: StructuredLesson = {
 
   // IX. Gamification and Rewards. The document's rows are given to the
   // matching parts of the lesson: number-pattern exercises = the number
-  // recognition and fill-in exercises; everyday situation activities =
+  // recognition, fill-in and arrange exercises; everyday situation activities =
   // the guided conversations.
   rewards: {
     items: [

@@ -3,6 +3,7 @@ import {
   LessonVocabularyItem,
   StructuredLesson,
 } from "../../types/structuredLesson";
+import { arrange } from "./lessonHelpers";
 import { tagalogLesson1Speaking } from "./tagalog-lesson1-speaking";
 
 // Tagalog Lesson 1 — copied from docs/Lesson content.pdf. Only these
@@ -307,43 +308,86 @@ export const tagalogLesson1: StructuredLesson = {
     ],
   },
 
-  // VII. Activity 1
+  // VII. Activity 1. Easy mode: "Magandang umaga – Good morning" is
+  // replaced by "Magandang hapon – Good afternoon" from the vocabulary,
+  // because the speaking phrase is "Magandang umaga!"; "Good morning" is
+  // now a distractor. Answer key: 1 Good afternoon, 2 Thank you,
+  // 3 Goodbye, 4 Good evening, 5 How are you?
   matchActivity: {
     title: "Match the Greeting",
     instructions: "Match the Tagalog expression with its English meaning",
     pairs: [
-      { id: "1", term: "Magandang umaga", answer: "Good morning" },
+      // Added for Easy mode, from the vocabulary; to be confirmed by the lesson author.
+      { id: "1", term: "Magandang hapon", answer: "Good afternoon" },
       { id: "2", term: "Salamat", answer: "Thank you" },
       { id: "3", term: "Paalam", answer: "Goodbye" },
       { id: "4", term: "Magandang gabi", answer: "Good evening" },
       { id: "5", term: "Kamusta?", answer: "How are you?" },
     ],
     distractors: [
-      "Good afternoon",
+      "Good morning",
       "Good day",
       "You're welcome",
       "See you later",
     ],
   },
 
-  // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 B, 5 C)
+  // Added for Easy mode (the document has no multiple-choice activity):
+  // built from the lesson's vocabulary, speaking phrases and sentences,
+  // with no word that another step tests. The "Ikinagagalak kitang
+  // makilala." question was cut when Arrange the Words came back (the
+  // arrange item is that sentence). Answer key: 1 A, 2 B, 3 A.
+  choiceActivity: {
+    title: "Choose the Correct Answer",
+    instructions: "Choose the correct answer for each question.",
+    questions: [
+      // Added for Easy mode, from the vocabulary; to be confirmed by the lesson author.
+      {
+        id: 1,
+        prompt: 'What does "Oo naman" mean?',
+        options: [
+          { key: "A", text: "Of course / Certainly" },
+          { key: "B", text: "I'm sorry / Excuse me" },
+          { key: "C", text: "Good / Fine" },
+          { key: "D", text: "Name" },
+        ],
+        answerKey: "A",
+      },
+      // Added for Easy mode, from the vocabulary; to be confirmed by the lesson author.
+      {
+        id: 2,
+        prompt: 'What does "Hindi" mean?',
+        options: [
+          { key: "A", text: "Yes" },
+          { key: "B", text: "No" },
+          { key: "C", text: "I / Me" },
+          { key: "D", text: "You" },
+        ],
+        answerKey: "B",
+      },
+      // Added for Easy mode, from the self-introduction sentences; to be confirmed by the lesson author.
+      {
+        id: 3,
+        prompt: 'What does "Taga-saan ka?" mean?',
+        options: [
+          { key: "A", text: "Where are you from?" },
+          { key: "B", text: "How old are you?" },
+          { key: "C", text: "Nice to meet you." },
+          { key: "D", text: "I am Ana." },
+        ],
+        answerKey: "A",
+      },
+    ],
+  },
+
+  // VIII. Lesson Assessment (Easy mode: questions 2 and 3 of the
+  // document's assessment; answer key: 1 C, 2 A)
   assessment: {
     instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: 'Which expression means "Good morning"?',
-        options: [
-          { key: "A", text: "Magandang gabi" },
-          { key: "B", text: "Magandang umaga" },
-          { key: "C", text: "Paalam" },
-          { key: "D", text: "Salamat" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
         prompt: 'What does "Ano ang pangalan mo?" mean?',
         options: [
           { key: "A", text: "Where are you from?" },
@@ -352,6 +396,17 @@ export const tagalogLesson1: StructuredLesson = {
           { key: "D", text: "How are you?" },
         ],
         answerKey: "C",
+      },
+      {
+        id: 2,
+        prompt: "Which sentence correctly introduces your name?",
+        options: [
+          { key: "A", text: "Ako si Maria." },
+          { key: "B", text: "Kamusta si Maria?" },
+          { key: "C", text: "Paalam si Maria." },
+          { key: "D", text: "Salamat si Maria." },
+        ],
+        answerKey: "A",
       },
     ],
   },
@@ -375,33 +430,23 @@ export const tagalogLesson1: StructuredLesson = {
       "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
 
-  // VII. Activity 2 — sentences and hints as in the document.
-  // Answers inferred, to be confirmed by the lesson author (the document
-  // has no answer key for Activities 2 and 3).
+  // VII. Activity 2 — sentences and hints as in the document (Easy mode:
+  // item 4, plus one item built from the speaking phrase "Salamat sa iyong
+  // tulong."). Answers inferred, to be confirmed by the lesson author (the
+  // document has no answer key for this activity).
   fillInBlanks: {
     title: "Fill in the Blanks",
     instructions: "Complete each sentence using the appropriate Tagalog word.",
     items: [
+      // Added for Easy mode, from the speaking phrases; to be confirmed by the lesson author.
       {
         id: "1",
-        sentence: "____________! Ako si Maria.",
-        hint: "Good morning",
-        answer: "Magandang umaga",
+        sentence: "Salamat sa iyong ___________.",
+        hint: "help",
+        answer: "tulong",
       },
       {
         id: "2",
-        sentence: "Ano ang __________ mo?",
-        hint: "Name",
-        answer: "pangalan",
-      },
-      {
-        id: "3",
-        sentence: "___________ Juan.",
-        hint: "I am",
-        answer: "Ako si",
-      },
-      {
-        id: "4",
         sentence: "___________ naman. Salamat!",
         hint: "Fine",
         answer: "Mabuti",
@@ -410,27 +455,22 @@ export const tagalogLesson1: StructuredLesson = {
     distractors: ["Magandang gabi", "kaibigan", "Siya si", "Masaya"],
   },
 
-  // VII. Activity 3 — tiles as listed in the document.
-  // Answers inferred, to be confirmed by the lesson author. The finished
-  // sentence's capitals and punctuation ("Kamusta ka?") are also inferred.
+  // VII. Activity 3 (Easy mode: item 5).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson1.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      {
-        id: "1",
-        words: ["si", "Ako", "Pedro", "Saan", "Ka"],
-        answer: ["Ako", "si", "Pedro"],
-        display: "Ako si Pedro.",
-        meaning: "I am Pedro.",
-      },
-      {
-        id: "2",
-        words: ["pangalan", "Ano", "mo", "ang", "sila", "kayo"],
-        answer: ["Ano", "ang", "pangalan", "mo"],
-        display: "Ano ang pangalan mo?",
-        meaning: "What is your name?",
-      },
+      arrange(
+        "1",
+        "makilala / Ikinagagalak / kitang",
+        "Ikinagagalak kitang makilala.",
+        "Nice to meet you.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["ka", "ako"],
+      ),
     ],
   },
 

@@ -22,7 +22,6 @@ import {
 
 export const tagalogLesson9ReviewItems = [
   "Activities 2 and 4 (both multiple choice) share the practice choice step; Activity 4's questions start with its instruction so they read as responses to choose.",
-  'Speaking: "Ano ang paborito mong pagkain?" has no English in this document; "What is your favorite food?" is from Lesson 6.',
 ];
 
 // 4. Vocabulary
@@ -380,52 +379,39 @@ export const tagalogLesson9: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 F, 2 B, 3 H, 4 E, 5 D, 6 C, 7 G, 8 A)
+  // 8. Activity 1 (Easy mode: the document's items 1–5, with their meanings
+  // in a new order; answer key: 1 D, 2 A, 3 E, 4 C, 5 B). The other three
+  // meanings are the distractors.
   matchActivity: {
     title: "Match the Question Words",
     instructions: "Match each Filipino question word with its English meaning.",
     pairs: matchPairs(
-      ["Ano", "Sino", "Saan", "Kailan", "Bakit", "Paano", "Ilan", "Magkano"],
-      ["How much", "Who", "How", "Why", "When", "What", "How many", "Where"],
-      "F B H E D C G A",
+      ["Ano", "Sino", "Saan", "Kailan", "Bakit"],
+      ["Who", "Why", "When", "What", "Where"],
+      "D A E C B",
     ),
+    // Added for Easy mode, from Activity 1's left-out items; to be confirmed
+    // by the lesson author.
+    distractors: ["How much", "How", "How many"],
   },
 
-  // 8. Activities 2 and 4 (answer keys: 1 B, 2 A, 3 C, 4 A, 5 B and
-  // 1 B, 2 A, 3 B, 4 B, 5 C)
+  // 8. Activities 2 and 4 (Easy mode: Activity 2's item 5 and Activity 4's
+  // items 2 and 3; the other question words are tested by the matching and
+  // fill-in steps, and Activity 4's item 1 was cut when Arrange the Words
+  // came back. Answer key: 1 B, 2 A, 3 B)
   choiceActivity: {
     title: "Choose the Correct Question Word",
     instructions:
       "Complete each sentence using the correct question word. Then choose the most appropriate response to each question.",
     questions: [
-      choice(1, "______ ang pangalan mo?", ["Sino", "Ano", "Saan", "Bakit"], "B"),
       choice(
-        2,
-        "______ ka nakatira?",
-        ["Saan", "Kailan", "Ilan", "Magkano"],
-        "A",
-      ),
-      choice(3, "______ ang kaibigan mo?", ["Bakit", "Paano", "Sino", "Ano"], "C"),
-      choice(
-        4,
-        "______ ang kaarawan mo?",
-        ["Kailan", "Saan", "Sino", "Magkano"],
-        "A",
-      ),
-      choice(5, "______ ito?", ["Ilan", "Magkano", "Bakit", "Sino"], "B"),
-      choice(
-        6,
-        `${RESPONSE} Ano ang pangalan mo?`,
-        [
-          "Nakatira ako sa Maynila.",
-          "Ang pangalan ko ay Carlo.",
-          "Labingwalong taong gulang ako.",
-          "Masaya ako.",
-        ],
+        1,
+        "______ ito? (How much is this?)",
+        ["Ilan", "Magkano", "Bakit", "Sino"],
         "B",
       ),
       choice(
-        7,
+        2,
         `${RESPONSE} Saan ka nag-aaral?`,
         [
           "Nag-aaral ako sa paaralan.",
@@ -436,7 +422,7 @@ export const tagalogLesson9: StructuredLesson = {
         "A",
       ),
       choice(
-        8,
+        3,
         `${RESPONSE} Bakit ka nag-aaral ng Filipino?`,
         [
           "Sa Angeles City.",
@@ -446,32 +432,18 @@ export const tagalogLesson9: StructuredLesson = {
         ],
         "B",
       ),
-      choice(
-        9,
-        `${RESPONSE} Ilan ang kapatid mo?`,
-        ["Sa bahay.", "Dalawa ang kapatid ko.", "Labingwalo.", "Bukas."],
-        "B",
-      ),
-      choice(
-        10,
-        `${RESPONSE} Magkano ang bag na ito?`,
-        ["Sa tindahan.", "Kay Ana.", "Limang daang piso.", "Malaki ito."],
-        "C",
-      ),
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key)
+  // 8. Activity 3 (Easy mode: the document's items 2 and 3; answers from
+  // the document's answer key)
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
-        ["______ ang guro mo?", "Sino"],
-        ["______ ka pumunta rito?", "Paano"],
-        ["______ ang mga kapatid mo?", "Ilan"],
-        ["______ ka malungkot?", "Bakit"],
-        ["______ ang iyong kaarawan?", "Kailan"],
+        ["______ ka pumunta rito?", "Paano", "How"],
+        ["______ ang mga kapatid mo?", "Ilan", "How many"],
       ],
       {
         title: "Fill in the Blanks",
@@ -479,108 +451,43 @@ export const tagalogLesson9: StructuredLesson = {
         wordBank: ["Bakit", "Paano", "Ilan", "Sino", "Kailan"],
       },
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Ano", "Saan"],
   },
 
-  // 8. Activity 5
+  // 8. Activity 5 (Easy mode: item 4; English from the phrase tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson9.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino question.",
     items: [
-      arrange("1", "pangalan / ang / Ano / mo", "Ano ang pangalan mo?", "What is your name?"),
-      arrange("2", "nakatira / ka / Saan", "Saan ka nakatira?", "Where do you live?"),
-      arrange("3", "kaarawan / Kailan / ang / mo", "Kailan ang kaarawan mo?"),
-      arrange("4", "ang / Sino / guro / mo", "Sino ang guro mo?", "Who is your teacher?"),
-      arrange("5", "ito / Magkano", "Magkano ito?", "How much is this?"),
+      arrange(
+        "1",
+        "ang / Sino / guro / mo",
+        "Sino ang guro mo?",
+        "Who is your teacher?",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["Ano", "ko"],
+      ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 B, 4 C, 5 C, 6 A, 7 B,
-  // 8 C, 9 A, 10 C)
+  // 9. Lesson Assessment (Easy mode: the document's questions 6 and 10;
+  // answer key: 1 A, 2 C)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'Which Filipino word means "Who"?',
-        ["Ano", "Sino", "Saan", "Bakit"],
-        "B",
-      ),
-      choice(
-        2,
-        "Which question asks about a location?",
-        [
-          "Kailan ka aalis?",
-          "Bakit ka aalis?",
-          "Saan ka pupunta?",
-          "Sino ang kasama mo?",
-        ],
-        "C",
-      ),
-      choice(
-        3,
-        'What does "Magkano ito?" mean?',
-        ["What is this?", "How much is this?", "Where is this?", "Who owns this?"],
-        "B",
-      ),
-      choice(
-        4,
-        "Which question word is used to ask about a reason?",
-        ["Paano", "Sino", "Bakit", "Alin"],
-        "C",
-      ),
-      choice(
-        5,
-        'Choose the correct answer to "Ilang taon ka na?"',
-        [
-          "Nakatira ako sa Pampanga.",
-          "Si Ana ang kaibigan ko.",
-          "Labingwalong taong gulang ako.",
-          "Alas-dos na.",
-        ],
-        "C",
-      ),
-      choice(
-        6,
         "Which word is commonly used to form yes-or-no questions?",
         ["Ba", "Ng", "Sa", "Ang"],
         "A",
       ),
       choice(
-        7,
-        'What is the polite way to ask "Where do you live?"',
-        [
-          "Saan ka nakatira?",
-          "Saan po kayo nakatira?",
-          "Bakit ka nakatira?",
-          "Sino ang nakatira?",
-        ],
-        "B",
-      ),
-      choice(
-        8,
-        "Which question asks about the time of an event?",
-        [
-          "Sino ang pupunta?",
-          "Bakit ka pupunta?",
-          "Kailan ang programa?",
-          "Magkano ang programa?",
-        ],
-        "C",
-      ),
-      choice(
-        9,
-        'Choose the correct answer to "Bakit ka masaya?"',
-        [
-          "Dahil nakapasa ako sa pagsusulit.",
-          "Sa paaralan.",
-          "Si Mark.",
-          "Limang piso.",
-        ],
-        "A",
-      ),
-      choice(
-        10,
+        2,
         'What does "Kanino ang bag na ito?" mean?',
         [
           "Where is this bag?",
@@ -593,21 +500,15 @@ export const tagalogLesson9: StructuredLesson = {
     ],
   },
 
-  // 8. Activity 6: Listening and Speaking Practice.
+  // 8. Activity 6: Listening and Speaking Practice. Easy mode keeps one
+  // question; the others are in docs/easy-mode-removed/tagalog-lesson9.md.
   speaking: {
     title: "Listening and Speaking Practice",
     instructions:
       "Listen to each recorded question and choose or say an appropriate answer.",
     note: "Listen carefully to the complete question, identify the question word, understand what information is being requested, and respond using a complete Filipino sentence at a natural pace.",
     phrases: phrases([
-      ["Ano ang pangalan mo?", "What is your name?"],
       ["Saan ka nakatira?", "Where do you live?"],
-      ["Ilang taon ka na?", "How old are you?"],
-      ["Ano ang paborito mong pagkain?", "What is your favorite food?"],
-      [
-        "Bakit ka nag-aaral ng Filipino?",
-        "Why are you studying Filipino?",
-      ],
     ]),
   },
 

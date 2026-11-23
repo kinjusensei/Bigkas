@@ -20,10 +20,6 @@ import {
 
 export const tagalogLesson5ReviewItems = [
   'Possessive words table: "Kanila – Their" has the example "Bahay nila – Their house" (kept as written).',
-  'Activity 4 item 5: the tiles "mabait / magulang / ang / ko" have no "mga", but the answer key is "Mabait ang mga magulang ko.", so a "mga" tile was added.',
-  'Speaking: "Ako ang bunso sa aming pamilya." has no English in the document; "I am the youngest in our family." is inferred.',
-  'Speaking: "Nakatira kami kasama ang aming mga lolo at lola." has no English in the document; "We live with our grandparents." is inferred.',
-  'Speaking: "Mahal ko ang aking pamilya." has no English in the document; "I love my family." is inferred from "Mahal ko ang pamilya ko."',
 ];
 
 // 4. Vocabulary
@@ -376,9 +372,14 @@ export const tagalogLesson5: StructuredLesson = {
       ["Older brother", "Grandmother", "Mother", "Cousin", "Youngest child"],
       "C A B D E",
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Father", "Older sister", "Uncle"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 C, 3 B, 4 C, 5 C)
+  // 8. Activity 2 (Easy mode: the document's items 1 and 3, plus
+  // assessment question 4; items 2 and 4 test words that the fill-in and
+  // matching steps test, and item 5 ("pamilya ko") was cut when Arrange the
+  // Words came back. Answer key: 1 B, 2 B, 3 A)
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -391,166 +392,76 @@ export const tagalogLesson5: StructuredLesson = {
       ),
       choice(
         2,
-        "Which word refers to an older sister?",
-        ["Bunso", "Kuya", "Ate", "Pinsan"],
-        "C",
-      ),
-      choice(
-        3,
         "What does panganay mean?",
         ["Youngest child", "Eldest child", "Cousin", "Grandparent"],
         "B",
       ),
+      // Added for Easy mode, from the lesson assessment (question 4); to be confirmed by the lesson author.
       choice(
-        4,
-        "What is the Tagalog word for cousin?",
-        ["Pamangkin", "Kapatid", "Pinsan", "Asawa"],
-        "C",
-      ),
-      choice(
-        5,
-        "What does pamilya ko mean?",
-        ["Your family", "Their family", "My family", "Our family"],
-        "C",
+        3,
+        "What is the Tagalog word for grandfather?",
+        ["Lolo", "Lola", "Tito", "Pinsan"],
+        "A",
       ),
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (answers from the
-  // document's answer key).
+  // 8. Activity 3 (Easy mode: the document's items 1 and 2; answers from
+  // the document's answer key). Activity 5 is not used in Easy mode; its
+  // items are in docs/easy-mode-removed/tagalog-lesson5.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: [
-      ...fills(
-        "fill",
+    items: fills(
+      "fill",
+      [
+        ["Ang ina at ama ay mga ________.", "Magulang"],
         [
-          ["Ang ina at ama ay mga ________.", "Magulang"],
-          [
-            "Ang kapatid na babae na mas matanda sa iyo ay tinatawag na ________.",
-            "Ate",
-          ],
-          [
-            "Ang kapatid na lalaki na mas matanda sa iyo ay tinatawag na ________.",
-            "Kuya",
-          ],
-          [
-            "Ang anak ng iyong tiyuhin o tiyahin ay iyong ________.",
-            "Pinsan",
-          ],
-          ["Ang pinakabatang anak sa pamilya ay ang ________.", "Bunso"],
+          "Ang kapatid na babae na mas matanda sa iyo ay tinatawag na ________.",
+          "Ate",
         ],
-        {
-          title: "Fill in the Blanks",
-          instructions: "Complete each sentence with the correct Tagalog word.",
-        },
-      ),
-      ...fills(
-        "conversation",
-        [
-          ["Person A: May ________ ka ba?", "kapatid"],
-          ["Person B: Oo, may isa akong ________.", "kuya"],
-          ["Person A: Ikaw ba ang ________?", "bunso"],
-          ["Person B: Hindi, ang ate ko ang ________.", "panganay"],
-        ],
-        {
-          title: "Complete the Conversation",
-          instructions: "Fill in the missing words.",
-          wordBank: ["panganay", "kapatid", "bunso", "kuya"],
-        },
-      ),
-    ],
+      ],
+      {
+        title: "Fill in the Blanks",
+        instructions: "Complete each sentence with the correct Tagalog word.",
+      },
+    ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Lolo", "Pinsan", "Bunso"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: item 2; English from the phrase tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson5.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "ko / ito / nanay / ang", "Ito ang nanay ko.", "This is my mother."),
-      arrange("2", "pamilya / malaki / ko / ang", "Malaki ang pamilya ko.", "My family is big."),
-      arrange("3", "bunso / ako / ang", "Ako ang bunso.", "I am the youngest."),
-      arrange("4", "kapatid / ba / may / ka", "May kapatid ka ba?", "Do you have siblings?"),
       arrange(
-        "5",
-        "mabait / magulang / ang / mga / ko",
-        "Mabait ang mga magulang ko.",
-        "My parents are kind.",
+        "1",
+        "pamilya / malaki / ko / ang",
+        "Malaki ang pamilya ko.",
+        "My family is big.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["mo", "nila"],
       ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 B, 4 A, 5 B, 6 B, 7 B,
-  // 8 B, 9 C, 10 A)
+  // 9. Lesson Assessment (Easy mode: the document's questions 2 and 10;
+  // answer key: 1 C, 2 A)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Tagalog word for mother?",
-        ["Tatay", "Nanay", "Kuya", "Lolo"],
-        "B",
-      ),
-      choice(
-        2,
         "What does kapatid mean?",
         ["Parent", "Cousin", "Sibling", "Grandparent"],
         "C",
       ),
       choice(
-        3,
-        "What does bunso mean?",
-        ["Eldest child", "Youngest child", "Only child", "Middle child"],
-        "B",
-      ),
-      choice(
-        4,
-        "What is the Tagalog word for grandfather?",
-        ["Lolo", "Lola", "Tito", "Pinsan"],
-        "A",
-      ),
-      choice(
-        5,
-        "What does pamilya ko mean?",
-        ["Your family", "My family", "Their family", "Our family"],
-        "B",
-      ),
-      choice(
-        6,
-        "Which word refers to a cousin?",
-        ["Pamangkin", "Pinsan", "Asawa", "Magulang"],
-        "B",
-      ),
-      choice(
-        7,
-        "What does panganay mean?",
-        ["Youngest", "Eldest", "Cousin", "Sibling"],
-        "B",
-      ),
-      choice(
-        8,
-        'How do you say "This is my older brother" in Tagalog?',
-        [
-          "Ito ang ate ko.",
-          "Ito ang kuya ko.",
-          "Ito ang tatay ko.",
-          "Ito ang bunso ko.",
-        ],
-        "B",
-      ),
-      choice(
-        9,
-        "What does Ilan kayong magkakapatid? mean?",
-        [
-          "How old are you?",
-          "Where is your family?",
-          "How many siblings are there in your family?",
-          "Who is your father?",
-        ],
-        "C",
-      ),
-      choice(
-        10,
+        2,
         "What does Mabait ang mga magulang ko mean?",
         [
           "My parents are kind.",
@@ -563,40 +474,14 @@ export const tagalogLesson5: StructuredLesson = {
     ],
   },
 
-  // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
-  // meanings are from the vocabulary and phrase tables; three are
-  // inferred (see the review items).
+  // 8. Activity 6: Listening and Pronunciation (Parts A–D). Easy mode keeps
+  // one phrase; its English meaning is from the phrase tables. The other
+  // phrases are in docs/easy-mode-removed/tagalog-lesson5.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Nanay", "Mother / Mom"],
-      ["Tatay", "Father / Dad"],
-      ["Kapatid", "Sibling / Brother / Sister"],
-      ["Ate", "Older sister"],
-      ["Kuya", "Older brother"],
-      ["Bunso", "Youngest child / Sibling"],
-      ["Anak", "Child / Son / Daughter"],
-      ["Lolo", "Grandfather"],
-      ["Lola", "Grandmother"],
-      ["Pinsan", "Cousin"],
-      ["Pamangkin", "Niece / Nephew"],
-      ["Tiyo", "Uncle"],
-      ["Tiya", "Aunt"],
-      ["Biyenan", "Parent-in-law"],
       ["Ito ang nanay ko.", "This is my mother."],
-      ["Ito ang tatay ko.", "This is my father."],
-      ["Ilan kayong magkakapatid?", "How many siblings are there in your family?"],
-      ["Ako ang bunso sa aming pamilya.", "I am the youngest in our family."],
-      ["Mabait ang mga magulang ko.", "My parents are kind."],
-      ["Malaki ang pamilya ko.", "My family is big."],
-      ["May dalawa akong kapatid.", "I have two siblings."],
-      [
-        "Nakatira kami kasama ang aming mga lolo at lola.",
-        "We live with our grandparents.",
-      ],
-      ["Masaya kaming magkakasama.", "We are happy together."],
-      ["Mahal ko ang aking pamilya.", "I love my family."],
     ]),
   },
 

@@ -21,9 +21,7 @@ import {
 // the Filipino was changed.
 
 export const tagalogLesson8ReviewItems = [
-  'Activity 4 item 3: the tile "ang" is not in the answer key\'s sentence ("Maraming puno sa kagubatan."), so it was left out.',
   'Activity 3: the word bank is lowercase (puno, isda, lumilipad, bulaklak, baka), so the answers use the word bank\'s spelling; the answer key capitalizes them.',
-  'Speaking: "Lumalangoy" has no English in the vocabulary tables; "Swims / Is swimming" is inferred from "Lumalangoy ang isda sa tubig. – The fish swims in the water."',
 ];
 
 // 4. Vocabulary
@@ -360,9 +358,13 @@ export const tagalogLesson8: StructuredLesson = {
       ["Butterfly", "Carabao", "Goat", "Dog", "Turtle"],
       "D E C A B",
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Bird", "Fish"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 A, 3 C, 4 B, 5 C)
+  // 8. Activity 2 (Easy mode: the document's items 1, 2 and 3; item 4's
+  // answer "Isda" is Lesson 6's fill-in answer, and item 5 ("Maliit") was
+  // cut when Arrange the Words came back. Answer key: 1 B, 2 A, 3 C)
   choiceActivity: {
     title: "Choose the Correct Answer",
     questions: [
@@ -384,40 +386,22 @@ export const tagalogLesson8: StructuredLesson = {
         ["Dahon", "Sanga", "Bulaklak", "Ugat"],
         "C",
       ),
-      choice(
-        4,
-        "Which animal is commonly associated with swimming in water?",
-        ["Kabayo", "Isda", "Manok", "Unggoy"],
-        "B",
-      ),
-      choice(
-        5,
-        'What does "Maliit" mean?',
-        ["Big", "Fast", "Small", "Tall"],
-        "C",
-      ),
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key)
+  // 8. Activity 3 (Easy mode: the document's items 1 and 3; answers from
+  // the document's answer key)
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
         ["______ ang ibon sa langit.", "lumilipad", "The bird flies in the sky."],
-        ["Kumakain ng damo ang ______.", "baka", "The cow eats grass."],
         [
           "Maraming ______ sa kagubatan.",
           "puno",
           "There are many trees in the forest.",
         ],
-        [
-          "Lumalangoy ang ______ sa tubig.",
-          "isda",
-          "The fish swims in the water.",
-        ],
-        ["Maganda ang mga ______.", "bulaklak", "The flowers are beautiful."],
       ],
       {
         title: "Fill in the Blanks",
@@ -426,132 +410,62 @@ export const tagalogLesson8: StructuredLesson = {
         wordBank: ["puno", "isda", "lumilipad", "bulaklak", "baka"],
       },
     ),
+    // Added for Easy mode, from the vocabulary and the Lesson Proper; to be
+    // confirmed by the lesson author.
+    distractors: ["lumalangoy", "damo", "langit"],
   },
 
-  // 8. Activity 4 (see the review items for the left-out tile)
+  // 8. Activity 4 (Easy mode: item 1; English from the vocabulary tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson8.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Filipino sentence.",
     items: [
-      arrange("1", "ang / Malaki / elepante", "Malaki ang elepante.", "The elephant is big."),
       arrange(
-        "2",
-        "sa / Lumalangoy / isda / tubig / ang",
-        "Lumalangoy ang isda sa tubig.",
-        "The fish swims in the water.",
+        "1",
+        "ang / Malaki / elepante",
+        "Malaki ang elepante.",
+        "The elephant is big.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["Maliit", "kabayo"],
       ),
-      arrange(
-        "3",
-        "puno / Maraming / kagubatan / sa",
-        "Maraming puno sa kagubatan.",
-        "There are many trees in the forest.",
-      ),
-      arrange(
-        "4",
-        "ang / Mabilis / kabayo / tumakbo",
-        "Mabilis tumakbo ang kabayo.",
-        "The horse runs fast.",
-      ),
-      arrange("5", "pakpak / ang / May / ibon", "May pakpak ang ibon.", "The bird has wings."),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 A, 2 B, 3 C, 4 C, 5 B, 6 C, 7 A,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the document's questions 2 and 4;
+  // answer key: 1 B, 2 C)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'What is the Filipino word for "turtle"?',
-        ["Pagong", "Palaka", "Ahas", "Pato"],
-        "A",
-      ),
-      choice(
-        2,
         'What does "Kalikasan" mean?',
         ["Animal", "Nature", "Forest", "Weather"],
         "B",
       ),
       choice(
-        3,
-        'Which sentence means "The bird flies in the sky"?',
-        [
-          "Lumalangoy ang ibon sa tubig.",
-          "Kumakain ang ibon ng damo.",
-          "Lumilipad ang ibon sa langit.",
-          "Natutulog ang ibon sa lupa.",
-        ],
-        "C",
-      ),
-      choice(
-        4,
+        2,
         'What is the Filipino word for "branch"?',
         ["Ugat", "Dahon", "Sanga", "Bato"],
         "C",
       ),
-      choice(
-        5,
-        'What does "Mapanganib" mean?',
-        ["Gentle", "Dangerous", "Beautiful", "Small"],
-        "B",
-      ),
-      choice(
-        6,
-        'Which animal is called "kalabaw" in Filipino?',
-        ["Horse", "Cow", "Carabao", "Goat"],
-        "C",
-      ),
-      choice(
-        7,
-        'Complete the sentence: "May ______ ang ibon."',
-        ["pakpak", "kaliskis", "sungay", "ugat"],
-        "A",
-      ),
-      choice(
-        8,
-        'What does "Nakatira" mean?',
-        ["Eats", "Sleeps", "Lives", "Runs"],
-        "C",
-      ),
-      choice(
-        9,
-        'Which sentence means "There are many flowers"?',
-        [
-          "Maraming puno.",
-          "Maraming bulaklak.",
-          "Maraming hayop.",
-          "Maraming bato.",
-        ],
-        "B",
-      ),
-      choice(
-        10,
-        'Complete the sentence: "Kumakain ng damo ang ______."',
-        ["isda", "baka", "ibon", "ahas"],
-        "B",
-      ),
     ],
   },
 
-  // 8. Activity 5: Listening and Pronunciation. English meanings are from
-  // the vocabulary tables and the Lesson Proper; one is inferred (see the
-  // review items).
+  // 8. Activity 5: Listening and Pronunciation. Easy mode keeps one word
+  // ("Bituin"; "Kalabaw" is a matching pair); its English meaning is from
+  // the vocabulary tables. The other words are
+  // in docs/easy-mode-removed/tagalog-lesson8.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded Filipino words and repeat them aloud.",
     note: "Pronounce each syllable clearly, avoid omitted or added syllables, and repeat the complete word at a natural speaking pace.",
     phrases: phrases([
-      ["Kagubatan", "Forest"],
-      ["Paru-paro", "Butterfly"],
-      ["Kalabaw", "Carabao / Water buffalo"],
-      ["Bulaklak", "Flower"],
       ["Bituin", "Star"],
-      ["Mapanganib", "Dangerous"],
-      ["Lumalangoy", "Swims / Is swimming"],
-      ["Nakatira", "Lives / Resides"],
     ]),
   },
 

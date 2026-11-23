@@ -19,9 +19,6 @@ import {
 // table). Nothing in the Tagalog was changed.
 
 export const tagalogLesson6ReviewItems = [
-  'Speaking: "Gusto ko ng adobo at kanin." has no English in the document; "I want adobo and rice." is inferred.',
-  'Speaking: "Umiinom ako ng malamig na tubig." has no English in the document; "I am drinking cold water." is inferred.',
-  'Speaking: "Masarap ang nilutong pagkain." has no English in the document; "The cooked food is delicious." is inferred.',
 ];
 
 // 4. Vocabulary
@@ -438,9 +435,13 @@ export const tagalogLesson6: StructuredLesson = {
       ["Water", "Cooked rice", "Bread", "Chicken", "Banana"],
       "B A D C E",
     ),
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Fish", "Egg", "Milk"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 C, 3 C, 4 C, 5 B)
+  // 8. Activity 2 (Easy mode: the document's items 1, 2 and 3; item 5
+  // ("Gusto ko ng adobo") was cut when Arrange the Words came back. Answer
+  // key: 1 B, 2 C, 3 C)
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -463,37 +464,18 @@ export const tagalogLesson6: StructuredLesson = {
         ["Bitter", "Sour", "Delicious", "Salty"],
         "C",
       ),
-      choice(
-        4,
-        "Which of the following means water?",
-        ["Gatas", "Kape", "Tubig", "Tsaa"],
-        "C",
-      ),
-      choice(
-        5,
-        "What does Gusto ko ng adobo mean?",
-        ["I dislike adobo.", "I want adobo.", "I cooked adobo.", "I bought adobo."],
-        "B",
-      ),
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (answers from the
-  // document's answer key).
+  // 8. Activities 3 and 5 share the fill-in step (Easy mode: one item from
+  // each; answers from the document's answer key).
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: [
       ...fills(
         "fill",
         [
-          ["Ang Tagalog word for rice is ________.", "Kanin"],
-          ["Ang pagkain sa umaga ay tinatawag na ________.", "Almusal"],
           ["Ang Tagalog word for fish is ________.", "Isda"],
-          [
-            "Kapag nauuhaw ka, kailangan mong uminom ng ________.",
-            "Tubig",
-          ],
-          ["Ang Tagalog word for delicious is ________.", "Masarap"],
         ],
         {
           title: "Fill in the Blanks",
@@ -503,11 +485,7 @@ export const tagalogLesson6: StructuredLesson = {
       ...fills(
         "taste",
         [
-          ["A candy that tastes sweet. ________", "Matamis"],
           ["A lemon that tastes sour. ________", "Maasim"],
-          ["A dish with too much salt. ________", "Maalat"],
-          ["A spicy chili dish. ________", "Maanghang"],
-          ["A bitter vegetable. ________", "Mapait"],
         ],
         {
           title: "Identify the Taste",
@@ -517,98 +495,43 @@ export const tagalogLesson6: StructuredLesson = {
         },
       ),
     ],
+    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by the lesson author.
+    distractors: ["Gatas", "Itlog", "Maalat"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: item 5; English from the phrase tables).
+  // The card shows the English ("Make this sentence in Tagalog: …"). The
+  // distractor tiles make no other sentence with the same meaning. The
+  // other items are in docs/easy-mode-removed/tagalog-lesson6.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Tagalog sentence.",
     items: [
-      arrange("1", "ko / adobo / gusto / ng", "Gusto ko ng adobo.", "I want adobo."),
-      arrange("2", "masarap / ang / pagkain", "Masarap ang pagkain.", "The food is delicious."),
-      arrange("3", "ako / na / gutom", "Gutom na ako.", "I'm hungry."),
       arrange(
-        "4",
-        "tubig / basong / isang / ng / pahingi",
-        "Pahingi ng isang basong tubig.",
-        "Please give me a glass of water.",
+        "1",
+        "paborito / sinigang / ko / ang",
+        "Paborito ko ang sinigang.",
+        "My favorite is sinigang.",
+        // Added for Easy mode, from the lesson's words; to be confirmed by the lesson author.
+        ["mo", "adobo"],
       ),
-      arrange("5", "paborito / sinigang / ko / ang", "Paborito ko ang sinigang.", "My favorite is sinigang."),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 A, 3 C, 4 B, 5 D, 6 A, 7 C,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the document's questions 7 and 10;
+  // answer key: 1 C, 2 B)
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Tagalog word for cooked rice?",
-        ["Bigas", "Kanin", "Tinapay", "Gulay"],
-        "B",
-      ),
-      choice(
-        2,
-        "What does almusal mean?",
-        ["Breakfast", "Lunch", "Dinner", "Snack"],
-        "A",
-      ),
-      choice(
-        3,
-        "What is the Tagalog word for fruit?",
-        ["Gulay", "Karne", "Prutas", "Isda"],
-        "C",
-      ),
-      choice(
-        4,
-        "What does uhaw mean?",
-        ["Hungry", "Thirsty", "Full", "Tired"],
-        "B",
-      ),
-      choice(
-        5,
-        "Which word means spicy?",
-        ["Matamis", "Maasim", "Maalat", "Maanghang"],
-        "D",
-      ),
-      choice(
-        6,
-        'How do you say "I want water" in Tagalog?',
-        [
-          "Gusto ko ng tubig.",
-          "Ayoko ng tubig.",
-          "Umiinom ako ng gatas.",
-          "Masarap ang tubig.",
-        ],
-        "A",
-      ),
-      choice(
-        7,
         "What does Busog na ako mean?",
         ["I am hungry.", "I am thirsty.", "I am already full.", "I am cooking."],
         "C",
       ),
       choice(
-        8,
-        "Which of the following means dinner?",
-        ["Almusal", "Tanghalian", "Hapunan", "Meryenda"],
-        "C",
-      ),
-      choice(
-        9,
-        "What does Paborito ko ang mangga mean?",
-        [
-          "I don't like mangoes.",
-          "Mango is my favorite.",
-          "I am eating mangoes.",
-          "I am buying mangoes.",
-        ],
-        "B",
-      ),
-      choice(
-        10,
+        2,
         "What does Ano ang gusto mong inumin? mean?",
         [
           "What do you want to eat?",
@@ -621,37 +544,14 @@ export const tagalogLesson6: StructuredLesson = {
     ],
   },
 
-  // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
-  // meanings are from the vocabulary and phrase tables; three are
-  // inferred (see the review items).
+  // 8. Activity 6: Listening and Pronunciation (Parts A–D). Easy mode keeps
+  // one phrase; its English meaning is from the phrase tables. The other
+  // phrases are in docs/easy-mode-removed/tagalog-lesson6.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Kanin", "Cooked rice"],
-      ["Tinapay", "Bread"],
-      ["Itlog", "Egg"],
-      ["Manok", "Chicken"],
-      ["Isda", "Fish"],
-      ["Gulay", "Vegetables"],
-      ["Prutas", "Fruits"],
-      ["Tubig", "Water"],
-      ["Gatas", "Milk"],
-      ["Kape", "Coffee"],
-      ["Tsaa", "Tea"],
-      ["Katas", "Juice"],
-      ["Buko juice", "Coconut water"],
-      ["Salabat", "Ginger tea"],
       ["Ano ang gusto mong kainin?", "What do you want to eat?"],
-      ["Ano ang gusto mong inumin?", "What do you want to drink?"],
-      ["Gutom na ako.", "I'm hungry."],
-      ["Busog na ako.", "I'm already full."],
-      ["Masarap ang pagkain.", "The food is delicious."],
-      ["Gusto ko ng adobo at kanin.", "I want adobo and rice."],
-      ["Paborito ko ang sinigang.", "My favorite is sinigang."],
-      ["Umiinom ako ng malamig na tubig.", "I am drinking cold water."],
-      ["Masarap ang nilutong pagkain.", "The cooked food is delicious."],
-      ["Kumakain kami ng hapunan.", "We are eating dinner."],
     ]),
   },
 
