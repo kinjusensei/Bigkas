@@ -1,8 +1,8 @@
 import { Ionicons } from "@expo/vector-icons";
-import { useMemo } from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 import { LessonMatchActivity } from "../../types/structuredLesson";
+import { buildChips } from "../../utils/distractors";
 import { LESSON_COLORS, lessonStyles, MIN_TOUCH } from "./lessonStyles";
 
 export type MatchState = {
@@ -11,7 +11,17 @@ export type MatchState = {
   selectedId: string | null;
   // Set by "Check answers"; cleared when any row changes.
   checked: boolean;
+  // Answer chips (pair answers + distractors), shuffled once per attempt.
+  chips: string[];
 };
+
+export const matchChipsFor = (activity?: LessonMatchActivity) =>
+  activity
+    ? buildChips(
+        activity.pairs.map((pair) => pair.answer),
+        activity.distractors,
+      )
+    : [];
 
 export const initialMatchState = (
   activity?: LessonMatchActivity,
@@ -19,7 +29,13 @@ export const initialMatchState = (
   matches: {},
   selectedId: activity?.pairs[0]?.id ?? null,
   checked: false,
+  chips: matchChipsFor(activity),
 });
+
+export const matchedCount = (
+  activity: LessonMatchActivity,
+  state: MatchState,
+) => activity.pairs.filter((pair) => state.matches[pair.id]).length;
 
 export const isMatchComplete = (
   activity: LessonMatchActivity,
@@ -41,24 +57,23 @@ type Props = {
 };
 
 // Step 6 — tap a Tagalog row, then an answer chip. Used chips are
-// disabled; tapping a matched row clears it so it can be redone.
+// disabled; tapping a matched row clears it so it can be redone. Chips mix
+// the real answers with the lesson's distractors in a random order; extra
+// chips left over at the end are expected.
 export default function MatchSection({
   activity,
   state,
   onChange,
   retry = true,
 }: Props) {
-  // Answers listed alphabetically so the order doesn't give away pairs.
-  const answers = useMemo(
-    () => activity.pairs.map((pair) => pair.answer).sort(),
-    [activity],
-  );
+  // Older saved states may lack chips; build them so the list is never empty.
+  const answers = state.chips?.length ? state.chips : matchChipsFor(activity);
   const used = new Set(Object.values(state.matches));
   const allCorrect = state.checked && isMatchCorrect(activity, state);
   // Checked with mistakes and no retry in this level: read-only.
   const lockedWrong = !retry && state.checked && !allCorrect;
   const done = allCorrect || lockedWrong;
-  const matchedCount = Object.keys(state.matches).length;
+  const filledCount = matchedCount(activity, state);
 
   const nextUnmatched = (matches: Record<string, string>, after?: string) => {
     const startIndex = after
@@ -76,7 +91,13 @@ export default function MatchSection({
     if (state.matches[pairId]) {
       const matches = { ...state.matches };
       delete matches[pairId];
-      onChange({ matches, selectedId: pairId, checked: false });
+      onChange({
+        matches,
+        selectedId: pairId,
+        checked: false,
+        // First change after a wrong check starts a new attempt: reshuffle.
+        chips: state.checked ? matchChipsFor(activity) : answers,
+      });
       return;
     }
     onChange({ ...state, selectedId: pairId });
@@ -91,6 +112,7 @@ export default function MatchSection({
       matches,
       selectedId: nextUnmatched(matches, targetId),
       checked: false,
+      chips: answers,
     });
   };
 
@@ -204,7 +226,7 @@ export default function MatchSection({
         </View>
       ) : (
         <Text style={lessonStyles.notice}>
-          {matchedCount} of {activity.pairs.length} matched
+          {filledCount} of {activity.pairs.length} matched
         </Text>
       )}
     </>

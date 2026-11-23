@@ -3,6 +3,7 @@ import { useMemo } from "react";
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 import { LessonFillBlanks } from "../../types/structuredLesson";
+import { buildChips } from "../../utils/distractors";
 import { LESSON_COLORS, lessonStyles, MIN_TOUCH } from "./lessonStyles";
 
 export type ExerciseStatus = "idle" | "correct" | "wrong";
@@ -11,13 +12,37 @@ export type FillBlanksState = {
   index: number;
   selected: string | null;
   status: ExerciseStatus;
+  // This item's word bank (answers + distractors), shuffled once per
+  // attempt: on a new item and on "Try again".
+  chips: string[];
 };
 
-export const initialFillBlanksState: FillBlanksState = {
-  index: 0,
+// One item's chips: its own word bank, else the activity's, else every
+// item's answer; plus the activity's and the item's distractors.
+export const fillChipsFor = (
+  activity: LessonFillBlanks | undefined,
+  index: number,
+) => {
+  const item = activity?.items[index];
+  if (!activity || !item) return [];
+  return buildChips(
+    item.wordBank ??
+      activity.wordBank ??
+      activity.items.map((entry) => entry.answer),
+    [...(activity.distractors ?? []), ...(item.distractors ?? [])],
+  );
+};
+
+// State for showing item `index` (default the first) with fresh chips.
+export const initialFillBlanksState = (
+  activity?: LessonFillBlanks,
+  index = 0,
+): FillBlanksState => ({
+  index,
   selected: null,
   status: "idle",
-};
+  chips: fillChipsFor(activity, index),
+});
 
 const normalize = (value: string) => value.trim().toLowerCase();
 
@@ -51,19 +76,13 @@ export default function FillBlanksSection({
   retry = true,
 }: Props) {
   const item = activity.items[state.index];
-  // Word bank sorted so the order doesn't match the sentences (numbers in
-  // numeric order). An item's own bank replaces the activity's.
-  const wordBank = useMemo(
-    () =>
-      [
-        ...new Set(
-          item?.wordBank ??
-            activity.wordBank ??
-            activity.items.map((entry) => entry.answer),
-        ),
-      ].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })),
-    [activity, item],
+  // Shuffled chips from the state, so the order stays put while answering.
+  // Fallback (state without chips) is built once per item.
+  const fallbackChips = useMemo(
+    () => fillChipsFor(activity, state.index),
+    [activity, state.index],
   );
+  const wordBank = state.chips?.length ? state.chips : fallbackChips;
 
   if (!item) return null;
 

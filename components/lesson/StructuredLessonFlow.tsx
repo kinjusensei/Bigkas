@@ -21,7 +21,7 @@ import {
 import ArrangeWordsSection, {
   ArrangeState,
   initialArrangeState,
-  isArrangeComplete,
+  canCheckArrange,
   isArrangeCorrect,
 } from "./ArrangeWordsSection";
 import AssessmentSection, {
@@ -45,6 +45,7 @@ import MatchSection, {
   initialMatchState,
   isMatchComplete,
   isMatchCorrect,
+  matchedCount,
   MatchState,
 } from "./MatchSection";
 import OverviewSection, { LessonMood } from "./OverviewSection";
@@ -271,11 +272,11 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
   const [matchState, setMatchState] = useState<MatchState>(() =>
     initialMatchState(lesson.matchActivity),
   );
-  const [fillState, setFillState] = useState<FillBlanksState>(
-    initialFillBlanksState,
+  const [fillState, setFillState] = useState<FillBlanksState>(() =>
+    initialFillBlanksState(lesson.fillInBlanks),
   );
   const [arrangeState, setArrangeState] =
-    useState<ArrangeState>(initialArrangeState);
+    useState<ArrangeState>(() => initialArrangeState(lesson.arrangeWords));
   const [fillDone, setFillDone] = useState(false);
   const [arrangeDone, setArrangeDone] = useState(false);
   // Intermediate/Hard: a wrong sentence can't be retried, so the sentence
@@ -378,8 +379,8 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
     setChoiceState(initialAssessmentState);
     setChoiceDone(false);
     setMatchState(initialMatchState(lesson.matchActivity));
-    setFillState(initialFillBlanksState);
-    setArrangeState(initialArrangeState);
+    setFillState(initialFillBlanksState(lesson.fillInBlanks));
+    setArrangeState(initialArrangeState(lesson.arrangeWords));
     setFillDone(false);
     setArrangeDone(false);
     setSentenceMistake(false);
@@ -897,7 +898,8 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
                 },
               }
             : {
-              label: "Check answers",
+              // Only the pairs need filling; spare distractor chips are fine.
+              label: `Check answers · ${matchedCount(matchActivity, matchState)} of ${matchActivity.pairs.length}`,
               disabled: !isMatchComplete(matchActivity, matchState),
               onPress: () => {
                 setMatchState({ ...matchState, checked: true });
@@ -924,21 +926,24 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
             : {
                 label: "Next sentence →",
                 onPress: () =>
-                  setFillState({
-                    index: fillState.index + 1,
-                    selected: null,
-                    status: "idle",
-                  }),
+                  setFillState(
+                    initialFillBlanksState(fillInBlanks, fillState.index + 1),
+                  ),
               };
         } else if (fillState.status === "wrong") {
           primary = {
             label: "Try again",
+            // A new attempt: clear the blank and reshuffle the chips.
             onPress: () =>
-              setFillState({ ...fillState, selected: null, status: "idle" }),
+              setFillState(
+                initialFillBlanksState(fillInBlanks, fillState.index),
+              ),
           };
         } else {
           primary = {
-            label: "Check",
+            // One blank per sentence: counts blanks, not chips, so spare
+            // distractor chips never hold it back.
+            label: `Check answer · ${fillState.index + 1} of ${fillInBlanks.items.length}`,
             disabled: !fillState.selected,
             onPress: () => {
               const right = isFillBlankCorrect(fillInBlanks, fillState);
@@ -967,22 +972,24 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
             : {
                 label: "Next sentence →",
                 onPress: () =>
-                  setArrangeState({
-                    index: arrangeState.index + 1,
-                    placed: [],
-                    status: "idle",
-                  }),
+                  setArrangeState(
+                    initialArrangeState(arrangeWords, arrangeState.index + 1),
+                  ),
               };
         } else if (arrangeState.status === "wrong") {
           primary = {
             label: "Try again",
             onPress: () =>
-              setArrangeState({ ...arrangeState, placed: [], status: "idle" }),
+              // A new attempt: clear the answer and reshuffle the tiles.
+              setArrangeState(
+                initialArrangeState(arrangeWords, arrangeState.index),
+              ),
           };
         } else {
           primary = {
             label: "Check",
-            disabled: !isArrangeComplete(arrangeWords, arrangeState),
+            // Spare tiles (distractors) never block checking.
+            disabled: !canCheckArrange(arrangeWords, arrangeState),
             onPress: () => {
               const right = isArrangeCorrect(arrangeWords, arrangeState);
               if (!right && !retryRules.inLessonRetry) setSentenceMistake(true);
@@ -1272,6 +1279,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
           state={arrangeState}
           onChange={setArrangeState}
           retry={retryRules.inLessonRetry}
+          language={lesson.dialectLabel}
         />
       ) : null}
 

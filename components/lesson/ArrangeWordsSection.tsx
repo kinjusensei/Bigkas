@@ -1,21 +1,51 @@
 import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
+import { useMemo } from "react";
+
 import { LessonArrangeWords } from "../../types/structuredLesson";
+import { buildTiles } from "../../utils/distractors";
+import {
+  capitalizeFirst,
+  displayTile,
+  namesInDisplay,
+} from "../../utils/tileCase";
 import { ExerciseFeedback, ExerciseStatus } from "./FillBlanksSection";
 import { LESSON_COLORS, lessonStyles, MIN_TOUCH } from "./lessonStyles";
 
 export type ArrangeState = {
   index: number;
-  // Indexes into the current item's `words`, in tapped order.
+  // Indexes into `tiles`, in tapped order.
   placed: number[];
   status: ExerciseStatus;
+  // This item's tiles (its words + distractors), shuffled once per attempt:
+  // on a new item, on "Try again" and when the lesson restarts.
+  tiles: string[];
 };
 
-export const initialArrangeState: ArrangeState = {
-  index: 0,
+// One item's tiles: its `words` (extras in them stay as distractors), the
+// activity's distractors and the item's own.
+export const arrangeTilesFor = (
+  activity: LessonArrangeWords | undefined,
+  index: number,
+) => {
+  const item = activity?.items[index];
+  if (!activity || !item) return [];
+  return buildTiles(item.words, item.answer, [
+    ...(activity.distractors ?? []),
+    ...(item.distractors ?? []),
+  ]);
+};
+
+// State for showing item `index` (default the first) with fresh tiles.
+export const initialArrangeState = (
+  activity?: LessonArrangeWords,
+  index = 0,
+): ArrangeState => ({
+  index,
   placed: [],
   status: "idle",
-};
+  tiles: arrangeTilesFor(activity, index),
+});
 
 // Tiles ending in "-" (e.g. "Taga-") attach to the next word.
 export const joinTiles = (tiles: string[]) =>
@@ -25,24 +55,29 @@ export const joinTiles = (tiles: string[]) =>
     "",
   );
 
-export const isArrangeComplete = (
+// Older saved states may lack tiles; fall back to the item's words.
+const tilesOf = (activity: LessonArrangeWords, state: ArrangeState) =>
+  state.tiles?.length ? state.tiles : activity.items[state.index]?.words ?? [];
+
+// Check is allowed once any tile is placed: unused tiles (distractors) are
+// expected and never block it.
+export const canCheckArrange = (
   activity: LessonArrangeWords,
   state: ArrangeState,
-) => {
-  const item = activity.items[state.index];
-  return !!item && state.placed.length === item.words.length;
-};
+) => !!activity.items[state.index] && state.placed.length > 0;
 
+// Right only when the placed tiles spell the answer, in order (case
+// ignored). A distractor anywhere makes it wrong.
 export const isArrangeCorrect = (
   activity: LessonArrangeWords,
   state: ArrangeState,
 ) => {
   const item = activity.items[state.index];
   if (!item || state.placed.length !== item.answer.length) return false;
+  const tiles = tilesOf(activity, state);
   return state.placed.every(
-    (wordIndex, position) =>
-      item.words[wordIndex]?.toLowerCase() ===
-      item.answer[position]?.toLowerCase(),
+    (tileIndex, position) =>
+      tiles[tileIndex]?.toLowerCase() === item.answer[position]?.toLowerCase(),
   );
 };
 
@@ -52,6 +87,8 @@ type Props = {
   onChange: (state: ArrangeState) => void;
   // Easy only: a wrong order can be fixed and checked again.
   retry?: boolean;
+  // The lesson's language ("Tagalog", "Waray", "Kapampangan").
+  language: string;
 };
 
 // Activity 3 — tap tiles in order to build the sentence; tap a placed
@@ -61,23 +98,45 @@ export default function ArrangeWordsSection({
   state,
   onChange,
   retry = true,
+  language,
 }: Props) {
   const item = activity.items[state.index];
+  // Fallback for a state without tiles, built once per item.
+  const fallbackTiles = useMemo(
+    () => arrangeTilesFor(activity, state.index),
+    [activity, state.index],
+  );
   if (!item) return null;
 
+  const tiles = state.tiles?.length ? state.tiles : fallbackTiles;
   const locked =
     state.status === "correct" || (!retry && state.status === "wrong");
-  const placedWords = state.placed.map((wordIndex) => item.words[wordIndex]);
+  // Tiles are shown lower-case (names, days, months, places and whole
+  // sentences keep their capitals) so a capital never hints at the first
+  // word or a distractor. Grading still uses the tiles as written.
+  const names = namesInDisplay(item.display);
+  const shown = (tile: string) => displayTile(tile, names);
+  const placedWords = state.placed.map((tileIndex) => shown(tiles[tileIndex]));
+  const meaning = item.meaning?.trim();
+  // Situation items (Intermediate mode) ask "What would you say?" and keep
+  // the English for after the check, next to the correct sentence.
+  const situation = item.situation?.trim();
 
-  const place = (wordIndex: number) => {
-    if (locked || state.placed.includes(wordIndex)) return;
-    onChange({ ...state, placed: [...state.placed, wordIndex], status: "idle" });
+  const place = (tileIndex: number) => {
+    if (locked || state.placed.includes(tileIndex)) return;
+    onChange({
+      ...state,
+      tiles,
+      placed: [...state.placed, tileIndex],
+      status: "idle",
+    });
   };
 
   const remove = (position: number) => {
     if (locked) return;
     onChange({
       ...state,
+      tiles,
       placed: state.placed.filter((_, index) => index !== position),
       status: "idle",
     });
@@ -96,6 +155,28 @@ export default function ArrangeWordsSection({
         SENTENCE {state.index + 1} OF {activity.items.length}
       </Text>
 
+      {situation ? (
+        <View
+          style={lessonStyles.card}
+          accessible
+          accessibilityLabel={`What would you say? ${situation}`}
+        >
+          <Text style={styles.questionLabel}>What would you say?</Text>
+          <Text style={styles.questionText}>{situation}</Text>
+        </View>
+      ) : meaning ? (
+        <View
+          style={lessonStyles.card}
+          accessible
+          accessibilityLabel={`Make this sentence in ${language}: ${meaning}`}
+        >
+          <Text style={styles.questionLabel}>
+            Make this sentence in {language}:
+          </Text>
+          <Text style={styles.questionText}>“{meaning}”</Text>
+        </View>
+      ) : null}
+
       <View
         style={[
           lessonStyles.card,
@@ -106,7 +187,12 @@ export default function ArrangeWordsSection({
         ]}
       >
         {locked ? (
-          <Text style={styles.finished}>{item.display}</Text>
+          <>
+            <Text style={styles.finished}>{item.display}</Text>
+            {situation && meaning ? (
+              <Text style={styles.meaningAfter}>“{meaning}”</Text>
+            ) : null}
+          </>
         ) : placedWords.length > 0 ? (
           <View style={styles.tileRow}>
             {placedWords.map((word, position) => (
@@ -127,26 +213,28 @@ export default function ArrangeWordsSection({
           <Text style={styles.placeholder}>Tap the words below in order</Text>
         )}
         {!locked && placedWords.length > 0 ? (
-          <Text style={styles.preview}>{joinTiles(placedWords)}</Text>
+          <Text style={styles.preview}>
+            {capitalizeFirst(joinTiles(placedWords))}
+          </Text>
         ) : null}
       </View>
 
       <View>
         <Text style={lessonStyles.label}>WORDS</Text>
         <View style={styles.tileRow}>
-          {item.words.map((word, wordIndex) => {
-            const used = state.placed.includes(wordIndex);
+          {tiles.map((word, tileIndex) => {
+            const used = state.placed.includes(tileIndex);
             return (
               <TouchableOpacity
-                key={`${word}-${wordIndex}`}
+                key={`${word}-${tileIndex}`}
                 style={[styles.tile, (used || locked) && styles.tileUsed]}
                 disabled={used || locked}
-                onPress={() => place(wordIndex)}
+                onPress={() => place(tileIndex)}
                 accessibilityRole="button"
                 accessibilityState={{ disabled: used || locked }}
-                accessibilityLabel={word}
+                accessibilityLabel={shown(word)}
               >
-                <Text style={styles.tileText}>{word}</Text>
+                <Text style={styles.tileText}>{shown(word)}</Text>
               </TouchableOpacity>
             );
           })}
@@ -166,6 +254,19 @@ export default function ArrangeWordsSection({
 }
 
 const styles = StyleSheet.create({
+  // On the white card: #6B6A85 is about 5.2:1 and #3F2FA0 about 9.9:1.
+  questionLabel: {
+    color: "#6B6A85",
+    fontSize: 13,
+    fontWeight: "600",
+  },
+  questionText: {
+    marginTop: 6,
+    color: "#3F2FA0",
+    fontSize: 20,
+    fontWeight: "800",
+    lineHeight: 28,
+  },
   answerArea: { minHeight: 96, justifyContent: "center" },
   cardCorrect: {
     borderColor: LESSON_COLORS.green,
@@ -179,6 +280,14 @@ const styles = StyleSheet.create({
     color: LESSON_COLORS.darkPurple,
     fontSize: 22,
     fontWeight: "800",
+    textAlign: "center",
+  },
+  // On the green or red card: #4A4960 stays above 7:1.
+  meaningAfter: {
+    marginTop: 6,
+    color: "#4A4960",
+    fontSize: 15,
+    fontWeight: "600",
     textAlign: "center",
   },
   placeholder: {

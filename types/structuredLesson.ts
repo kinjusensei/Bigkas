@@ -99,6 +99,9 @@ export interface LessonMatchActivity {
   title: string;
   instructions?: string;
   pairs: LessonMatchPair[];
+  // Extra wrong answers shown among the chips. They never match a term;
+  // utils/distractors.test.ts checks they don't repeat a pair answer.
+  distractors?: string[];
 }
 
 export interface LessonAssessmentOption {
@@ -147,6 +150,8 @@ export interface LessonFillBlankItem {
   title?: string;
   instructions?: string;
   wordBank?: string[];
+  // Extra wrong chips for this item only, added to the activity's.
+  distractors?: string[];
 }
 
 export interface LessonFillBlanks {
@@ -154,6 +159,9 @@ export interface LessonFillBlanks {
   instructions?: string;
   // Chips offered for every item; defaults to all items' answers.
   wordBank?: string[];
+  // Extra wrong chips added to every item's word bank. They never answer
+  // a blank; utils/distractors.test.ts checks they don't repeat an answer.
+  distractors?: string[];
   items: LessonFillBlankItem[];
 }
 
@@ -165,11 +173,24 @@ export interface LessonArrangeItem {
   words: string[];
   answer: string[];
   display: string;
+  // English of `display`, shown as the question ("Make this sentence in
+  // Tagalog: …"). No card when missing.
+  meaning?: string;
+  // Intermediate mode: a situation shown as the question ("What would you
+  // say?") instead of the English; `meaning` then shows only after the
+  // check, with the correct sentence.
+  situation?: string;
+  // Extra wrong tiles for this item only, added to the activity's. Extra
+  // entries already in `words` keep working as distractors too.
+  distractors?: string[];
 }
 
 export interface LessonArrangeWords {
   title: string;
   instructions?: string;
+  // Extra wrong tiles added to every item. utils/distractors.test.ts checks
+  // they never repeat a word of the item's answer.
+  distractors?: string[];
   items: LessonArrangeItem[];
 }
 
