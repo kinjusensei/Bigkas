@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 23 — imported from "Lesson Plan.pdf", pages 432–455.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson23.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the Useful Phrases (A. Expressing
+    // Complete Agreement); to be confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Tama ang iyong punto.",
+      meaning: "Your point is correct.",
+    },
+    // Added for Advanced mode, from the Useful Phrases (B. Expressing Partial
+    // Agreement); to be confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Sang-ayon ako sa ideya, ngunit may ilang bagay na dapat isaalang-alang.",
+      meaning: "I agree with the idea, but there are some things to consider.",
+    },
+    // Added for Advanced mode, from Conversation 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "3",
+      text: "Maaari tayong magtakda ng malinaw na gawain at iskedyul para sa bawat isa.",
+      meaning: "We can set clear tasks and schedules for everyone.",
+    },
+    // Added for Advanced mode, from Conversation 3; to be confirmed by the
+    // lesson author.
+    {
+      id: "4",
+      text: "Maaari nating pagsamahin ang dalawang paraan.",
+      meaning: "We can combine both methods.",
+    },
+  ],
+};
 
 export const tagalogLesson23: StructuredLesson = {
   lessonId: "tagalog_23",
@@ -745,81 +788,274 @@ export const tagalogLesson23: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the expression tables (C and D); to be
+  // confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Makatuwiran ang iyong paliwanag.",
+        answer: "Your explanation is reasonable.",
+      },
+      {
+        id: "2",
+        term: "Nakikita ko ang iyong dahilan.",
+        answer: "I see your reason.",
+      },
+      {
+        id: "3",
+        term: "May nais akong idagdag.",
+        answer: "I would like to add something.",
+      },
+      {
+        id: "4",
+        term: "Maaari ring tingnan ito sa ibang paraan.",
+        answer: "This can also be viewed another way.",
+      },
+      {
+        id: "5",
+        term: "Isinasaalang-alang ko ang iyong opinyon.",
+        answer: "I am considering your opinion.",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: [
+      "I have another point.",
+      "You make a good point.",
+      "I understand your perspective.",
+    ],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Advanced mode: moved here from the lesson assessment (question 11).
+      {
+        id: 1,
+        prompt: "Which sentence is an example of respectful disagreement?",
+        options: [
+          {
+            key: "A",
+            text: "Hindi mo alam ang iyong sinasabi.",
+          },
+          {
+            key: "B",
+            text: "Nauunawaan ko ang iyong punto, ngunit may iba akong pananaw.",
+          },
+          {
+            key: "C",
+            text: "Hindi kita pakikinggan.",
+          },
+          {
+            key: "D",
+            text: "Mali ang lahat ng ideya mo.",
+          },
+        ],
+        answerKey: "B",
+      },
+      // Added for Advanced mode, from the extra "Choose the Most Appropriate
+      // Response" (item 1, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 2,
+        prompt: "Your classmate presents an idea that you completely support. What should you say?",
+        options: [
+          {
+            key: "A",
+            text: "Wala akong pakialam.",
+          },
+          {
+            key: "B",
+            text: "Lubos akong sumasang-ayon sa iyong mungkahi.",
+          },
+          {
+            key: "C",
+            text: "Mali ang iyong ideya.",
+          },
+          {
+            key: "D",
+            text: "Hindi kita pakikinggan.",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Most Appropriate Response",
+      },
+      // Added for Advanced mode, from the extra "Choose the Most Appropriate
+      // Response" (item 3, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 3,
+        prompt: "Someone asks why you disagree with their suggestion.",
+        options: [
+          {
+            key: "A",
+            text: "Dahil ayoko lang.",
+          },
+          {
+            key: "B",
+            text: "Hindi mo maiintindihan.",
+          },
+          {
+            key: "C",
+            text: "Hindi ako sumasang-ayon dahil may ibang salik na dapat isaalang-alang.",
+          },
+          {
+            key: "D",
+            text: "Tumigil ka na.",
+          },
+        ],
+        answerKey: "C",
+        title: "Choose the Most Appropriate Response",
+      },
+      // Added for Advanced mode, from the extra "Choose the Most Appropriate
+      // Response" (item 4, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "You do not have enough information to make a decision.",
+        options: [
+          {
+            key: "A",
+            text: "Tiyak na mali iyan.",
+          },
+          {
+            key: "B",
+            text: "Hindi pa ako makapagpapasya dahil kailangan ko pa ng impormasyon.",
+          },
+          {
+            key: "C",
+            text: "Lubos akong sumasang-ayon.",
+          },
+          {
+            key: "D",
+            text: "Wala akong pakialam.",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Most Appropriate Response",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author.
+      {
+        id: "1",
+        situation: "Carlo agrees that technology makes learning easier. Mia adds another advantage.",
+        sentence: "Tama. ________, may mga aplikasyon na nagbibigay ng interaktibong pagsasanay.",
+        hint: "In addition",
+        answer: "Bukod dito",
+        wordBank: ["Bukod dito", "Gayunpaman", "Halimbawa", "Kaya"],
+        meaning: "That's right. In addition, there are applications that provide interactive exercises.",
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author.
+      {
+        id: "2",
+        situation: "Your group is deciding how to share the project work. Say the project will go well on one condition: everyone does a part.",
+        sentence: "Tama. Mas magiging maayos ang proyekto ________ lahat ay may ambag.",
+        hint: "if",
+        answer: "kung",
+        wordBank: ["kung", "kaya", "ngunit", "subalit"],
+        meaning: "That's right. The project will be more organized if everyone contributes.",
+      },
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author.
+      {
+        id: "3",
+        situation: "Ella wants to present in person, but you prefer a recorded video. Give your reason.",
+        sentence: "Mas gusto ko naman ang recorded video ________ maaari natin itong i-edit bago ipasa.",
+        hint: "because",
+        answer: "dahil",
+        wordBank: ["dahil", "kaya", "ngunit", "upang"],
+        meaning: "I prefer a recorded video because we can edit it before submitting it.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases (A. Expressing
+      // Complete Agreement); to be confirmed by the lesson author.
+      {
+        id: "1",
+        words: ["tayo", "iniisip", "dito", "Pareho", "ng", "tungkol"],
+        answer: ["Pareho", "tayo", "ng", "iniisip", "tungkol", "dito"],
+        display: "Pareho tayo ng iniisip tungkol dito.",
+        meaning: "We think alike about this.",
+        situation: "Your classmate shares an idea that is exactly what you had in mind. Say you both think the same.",
+        distractors: ["magkaiba", "kami"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (A. Expressing
+      // Complete Agreement); to be confirmed by the lesson author.
+      {
+        id: "2",
+        words: ["ko", "iyong", "Sinusuportahan", "ang", "mungkahi"],
+        answer: ["Sinusuportahan", "ko", "ang", "iyong", "mungkahi"],
+        display: "Sinusuportahan ko ang iyong mungkahi.",
+        meaning: "I support your suggestion.",
+        situation: "A groupmate proposes meeting every Friday, and you back the idea. Tell them.",
+        distractors: ["kanilang", "hindi"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (D. Asking About
+      // Someone's Viewpoint); to be confirmed by the lesson author.
+      {
+        id: "3",
+        words: ["ang", "pananaw", "dito", "Ano", "iyong", "tungkol"],
+        answer: ["Ano", "ang", "iyong", "pananaw", "tungkol", "dito"],
+        display: "Ano ang iyong pananaw tungkol dito?",
+        meaning: "What is your perspective about this?",
+        situation: "A quiet groupmate hasn't spoken during the discussion. Ask for their view on the topic.",
+        distractors: ["sino", "kailan"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (C. Expressing
+      // Disagreement Politely); to be confirmed by the lesson author.
+      {
+        id: "4",
+        words: [
+          "ako",
+          "na",
+          "sa",
+          "iyan",
+          "Hindi",
+          "lubos",
+          "kumbinsido",
+          "ideyang",
+        ],
+        answer: [
+          "Hindi",
+          "ako",
+          "lubos",
+          "na",
+          "kumbinsido",
+          "sa",
+          "ideyang",
+          "iyan",
+        ],
+        display: "Hindi ako lubos na kumbinsido sa ideyang iyan.",
+        meaning: "I am not entirely convinced by that idea.",
+        situation: "A classmate argues that homework should be removed, but you still have doubts. Say so politely.",
+        distractors: ["sumasang-ayon", "ito"],
+      },
+    ],
+  },
   assessment: {
     instructions: "Choose the correct answer.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What does sang-ayon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Disagree",
-          },
-          {
-            key: "B",
-            text: "Agree",
-          },
-          {
-            key: "C",
-            text: "Explain",
-          },
-          {
-            key: "D",
-            text: "Question",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which expression communicates complete agreement?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako kumbinsido.",
-          },
-          {
-            key: "B",
-            text: "Lubos akong sumasang-ayon.",
-          },
-          {
-            key: "C",
-            text: "May iba akong pananaw.",
-          },
-          {
-            key: "D",
-            text: "Kailangan ko pang mag-isip.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "What does may punto ka mean?",
-        options: [
-          {
-            key: "A",
-            text: "You are wrong.",
-          },
-          {
-            key: "B",
-            text: "You have a point.",
-          },
-          {
-            key: "C",
-            text: "I do not understand.",
-          },
-          {
-            key: "D",
-            text: "I disagree completely.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
         prompt: "Which expression communicates partial agreement?",
         options: [
           {
@@ -842,53 +1078,7 @@ export const tagalogLesson23: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 5,
-        prompt: "Which is the most respectful way to disagree?",
-        options: [
-          {
-            key: "A",
-            text: "Mali ka at wala kang alam.",
-          },
-          {
-            key: "B",
-            text: "Iginagalang ko ang iyong opinyon, ngunit iba ang aking pananaw.",
-          },
-          {
-            key: "C",
-            text: "Huwag kang magsalita.",
-          },
-          {
-            key: "D",
-            text: "Walang saysay ang sinabi mo.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "What does katibayan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Evidence",
-          },
-          {
-            key: "B",
-            text: "Feeling",
-          },
-          {
-            key: "C",
-            text: "Agreement",
-          },
-          {
-            key: "D",
-            text: "Suggestion",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
+        id: 2,
         prompt: "Which expression is used to ask for someone's reason?",
         options: [
           {
@@ -911,53 +1101,7 @@ export const tagalogLesson23: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 8,
-        prompt: "What does kompromiso mean?",
-        options: [
-          {
-            key: "A",
-            text: "Argument",
-          },
-          {
-            key: "B",
-            text: "Compromise",
-          },
-          {
-            key: "C",
-            text: "Disagreement",
-          },
-          {
-            key: "D",
-            text: "Evidence",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "Which response shows neutrality?",
-        options: [
-          {
-            key: "A",
-            text: "Lubos akong sumasang-ayon.",
-          },
-          {
-            key: "B",
-            text: "Hindi ako sang-ayon.",
-          },
-          {
-            key: "C",
-            text: "Kailangan ko munang pag-isipan ito.",
-          },
-          {
-            key: "D",
-            text: "Tama ang lahat ng sinabi mo.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
+        id: 3,
         prompt: "Which expression introduces an alternative viewpoint?",
         options: [
           {
@@ -980,99 +1124,7 @@ export const tagalogLesson23: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 11,
-        prompt: "Which sentence is an example of respectful disagreement?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi mo alam ang iyong sinasabi.",
-          },
-          {
-            key: "B",
-            text: "Nauunawaan ko ang iyong punto, ngunit may iba akong pananaw.",
-          },
-          {
-            key: "C",
-            text: "Hindi kita pakikinggan.",
-          },
-          {
-            key: "D",
-            text: "Mali ang lahat ng ideya mo.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 12,
-        prompt: "What should you do when presenting a disagreement?",
-        options: [
-          {
-            key: "A",
-            text: "Attack the person.",
-          },
-          {
-            key: "B",
-            text: "Ignore the other person's explanation.",
-          },
-          {
-            key: "C",
-            text: "Explain your viewpoint and provide reasons.",
-          },
-          {
-            key: "D",
-            text: "Raise your voice to win the argument.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 13,
-        prompt: "Which expression means “I am not entirely convinced”?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako lubos na kumbinsido.",
-          },
-          {
-            key: "B",
-            text: "Lubos akong sumasang-ayon.",
-          },
-          {
-            key: "C",
-            text: "Tama ka.",
-          },
-          {
-            key: "D",
-            text: "Iyan din ang iniisip ko.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 14,
-        prompt: "What is the purpose of acknowledging another person's viewpoint?",
-        options: [
-          {
-            key: "A",
-            text: "To end the discussion immediately.",
-          },
-          {
-            key: "B",
-            text: "To show that you understand their perspective.",
-          },
-          {
-            key: "C",
-            text: "To prove that they are wrong.",
-          },
-          {
-            key: "D",
-            text: "To avoid explaining your ideas.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 15,
+        id: 4,
         prompt: "What is a good way to resolve a disagreement?",
         options: [
           {
@@ -1096,6 +1148,8 @@ export const tagalogLesson23: StructuredLesson = {
       },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Vocabulary Matching",
@@ -1206,10 +1260,29 @@ export const tagalogLesson23: StructuredLesson = {
         label: "Complete the vocabulary section",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Complete the lesson proper + Finish Activities 1–3 + Finish Activities 4–7",
-        xp: 50,
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
       },
       {
         section: "assessment",

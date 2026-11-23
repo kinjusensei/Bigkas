@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 24 — imported from "Lesson Plan.pdf", pages 456–479.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson24.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Ang aklat na hiniram ko sa silid-aklatan ay lubhang kapaki-pakinabang.",
+      meaning: "The book I borrowed from the library is very useful.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Sa kabila ng mga suliranin, ipinagpatuloy nila ang kanilang pananaliksik.",
+      meaning: "Despite the problems, they continued their research.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Nag-aral siya nang mabuti upang makapasa sa pagsusulit.",
+      meaning: "He studied hard in order to pass the examination.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "4",
+      text: "Kung magtutulungan tayo, mas mabilis nating matatapos ang proyekto.",
+      meaning: "If we work together, we can finish the project faster.",
+    },
+  ],
+};
 
 export const tagalogLesson24: StructuredLesson = {
   lessonId: "tagalog_24",
@@ -775,35 +818,286 @@ export const tagalogLesson24: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the table "Vocabulary and Important
+  // Expressions"; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Sa kabila ng",
+        answer: "Despite",
+      },
+      {
+        id: "2",
+        term: "Kung kaya",
+        answer: "Therefore / As a result",
+      },
+      {
+        id: "3",
+        term: "Samantalang",
+        answer: "Whereas / While",
+      },
+      {
+        id: "4",
+        term: "Kahit na",
+        answer: "Even though",
+      },
+      {
+        id: "5",
+        term: "Maging... o...",
+        answer: "Whether... or",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: ["Unless", "Meanwhile", "In other words", "Not only... but also"],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Added for Advanced mode, from the extra "Choose the Appropriate
+      // Connector" (item 1, answer inferred); to be confirmed by the lesson
+      // author. The English in brackets is added for Advanced mode.
+      {
+        id: 1,
+        prompt: "______ mahirap ang gawain, ipinagpatuloy nila ito. (The task was hard, but they kept going.)",
+        options: [
+          {
+            key: "A",
+            text: "Bagaman",
+          },
+          {
+            key: "B",
+            text: "Dahil dito",
+          },
+          {
+            key: "C",
+            text: "Bukod dito",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Appropriate Connector",
+        instructions: "Choose the most appropriate expression to complete each sentence.",
+      },
+      // Added for Advanced mode, from the extra "Choose the Appropriate
+      // Connector" (item 3, answer inferred); to be confirmed by the lesson
+      // author. The English in brackets is added for Advanced mode.
+      {
+        id: 2,
+        prompt: "______ magsasanay ka araw-araw, mas mapauunlad mo ang iyong kakayahan. (A condition: practicing every day will improve your skills.)",
+        options: [
+          {
+            key: "A",
+            text: "Kung",
+          },
+          {
+            key: "B",
+            text: "Subalit",
+          },
+          {
+            key: "C",
+            text: "Gayunpaman",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Appropriate Connector",
+        instructions: "Choose the most appropriate expression to complete each sentence.",
+      },
+      // Added for Advanced mode, from the extra "Choose the Appropriate
+      // Connector" (item 4, answer inferred); to be confirmed by the lesson
+      // author. The English in brackets is added for Advanced mode.
+      {
+        id: 3,
+        prompt: "Nagtipid siya ______ makabili ng bagong kagamitan. (He/She saved money for one purpose: to buy new equipment.)",
+        options: [
+          {
+            key: "A",
+            text: "upang",
+          },
+          {
+            key: "B",
+            text: "ngunit",
+          },
+          {
+            key: "C",
+            text: "samantala",
+          },
+        ],
+        answerKey: "A",
+        title: "Choose the Appropriate Connector",
+        instructions: "Choose the most appropriate expression to complete each sentence.",
+      },
+      // Added for Advanced mode, from the extra "Choose the Appropriate
+      // Connector" (item 5, answer inferred); to be confirmed by the lesson
+      // author. The English in brackets is added for Advanced mode.
+      {
+        id: 4,
+        prompt: "Maraming mag-aaral ang dumalo sa programa; ______, naging matagumpay ang gawain. (Many students came, and that is what made the event a success.)",
+        options: [
+          {
+            key: "A",
+            text: "sa halip na",
+          },
+          {
+            key: "B",
+            text: "bunga nito",
+          },
+          {
+            key: "C",
+            text: "maliban kung",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Appropriate Connector",
+        instructions: "Choose the most appropriate expression to complete each sentence.",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        situation: "You and Mika have divided the project tasks. Explain what the two of you will do once each part is done.",
+        sentence: "Oo. ________ natapos natin ang bawat bahagi, pagsasamahin natin ang mga ito at rerepasuhin ang buong proyekto.",
+        hint: "When",
+        answer: "Kapag",
+        wordBank: ["Kapag", "Maliban kung", "Samantala", "Dahil dito"],
+        meaning: "Yes. When we finish each part, we will put them together and review the whole project.",
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        situation: "Your adviser asks why your app has trouble recognizing faces. Explain the cause and its effect.",
+        sentence: "Maaaring hindi sapat ang liwanag sa silid ________ nahihirapan ang sistema na makuha ang malinaw na larawan.",
+        hint: "so",
+        answer: "kaya",
+        wordBank: ["kaya", "maliban kung", "gayunpaman", "samantala"],
+        meaning: "The light in the room may not be enough, so the system has a hard time getting a clear image.",
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "3",
+        situation: "Your classmate is great at speaking. Add that she is also great at writing.",
+        sentence: "Hindi lamang siya mahusay magsalita ________ mahusay din siyang magsulat.",
+        hint: "but also",
+        answer: "kundi",
+        wordBank: ["kundi", "maliban kung", "dahil", "gayunpaman"],
+        meaning: "She is not only good at speaking but also good at writing.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "1",
+        words: [
+          "natuloy",
+          "programa",
+          "sa",
+          "panahon",
+          "Hindi",
+          "ang",
+          "dahil",
+          "masamang",
+        ],
+        answer: [
+          "Hindi",
+          "natuloy",
+          "ang",
+          "programa",
+          "dahil",
+          "sa",
+          "masamang",
+          "panahon",
+        ],
+        display: "Hindi natuloy ang programa dahil sa masamang panahon.",
+        meaning: "The program did not push through because of the bad weather.",
+        situation: "A storm hit on the day of the school event, so it was called off. Explain why.",
+        distractors: ["kaya", "natapos"],
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        words: ["ang", "dahilan", "Ano", "posibleng", "nito"],
+        answer: ["Ano", "ang", "posibleng", "dahilan", "nito"],
+        display: "Ano ang posibleng dahilan nito?",
+        meaning: "What could be the reason for this?",
+        situation: "Your student says the app can't recognize faces well. As their adviser, ask what might be causing it.",
+        distractors: ["sino", "kailan"],
+      },
+      // Added for Advanced mode, from the extra "Identify the Clause
+      // Relationship"; to be confirmed by the lesson author. The English is
+      // added for Advanced mode (the lesson line has none).
+      {
+        id: "3",
+        words: [
+          "niyang",
+          "ngunit",
+          "siyang",
+          "na",
+          "Gusto",
+          "sumali,",
+          "wala",
+          "sapat",
+          "oras",
+        ],
+        answer: [
+          "Gusto",
+          "niyang",
+          "sumali,",
+          "ngunit",
+          "wala",
+          "siyang",
+          "sapat",
+          "na",
+          "oras",
+        ],
+        display: "Gusto niyang sumali, ngunit wala siyang sapat na oras.",
+        meaning: "He/She wants to join, but he/she does not have enough time.",
+        situation: "Your friend wants to join the club but is too busy. Explain this to the club leader.",
+        distractors: ["kaya", "dahil"],
+      },
+      // Added for Advanced mode, from the extra "Combine the Sentences"; to
+      // be confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "4",
+        words: ["niyang", "ng", "wika", "Nais", "matuto", "bagong"],
+        answer: ["Nais", "niyang", "matuto", "ng", "bagong", "wika"],
+        display: "Nais niyang matuto ng bagong wika.",
+        meaning: "He/She wants to learn a new language.",
+        situation: "Your cousin has just started language lessons. Tell your teacher what your cousin wants.",
+        distractors: ["lumang", "kami"],
+      },
+    ],
+  },
   assessment: {
     instructions: "Choose the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What is an independent clause?",
-        options: [
-          {
-            key: "A",
-            text: "A group of words that cannot express a complete thought",
-          },
-          {
-            key: "B",
-            text: "A clause that expresses a complete thought",
-          },
-          {
-            key: "C",
-            text: "A word used to connect two sentences",
-          },
-          {
-            key: "D",
-            text: "A phrase without a predicate",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
         prompt: "Which sentence is a compound sentence?",
         options: [
           {
@@ -826,122 +1120,7 @@ export const tagalogLesson24: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 3,
-        prompt: "Which expression commonly introduces a condition?",
-        options: [
-          {
-            key: "A",
-            text: "Kung",
-          },
-          {
-            key: "B",
-            text: "Bukod dito",
-          },
-          {
-            key: "C",
-            text: "Gayunpaman",
-          },
-          {
-            key: "D",
-            text: "Samantala",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "What is the function of bagaman?",
-        options: [
-          {
-            key: "A",
-            text: "To express addition",
-          },
-          {
-            key: "B",
-            text: "To express concession",
-          },
-          {
-            key: "C",
-            text: "To express purpose",
-          },
-          {
-            key: "D",
-            text: "To express sequence",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Which sentence expresses cause and effect?",
-        options: [
-          {
-            key: "A",
-            text: "Nagbasa siya habang naghihintay.",
-          },
-          {
-            key: "B",
-            text: "Gusto niyang sumali, ngunit wala siyang oras.",
-          },
-          {
-            key: "C",
-            text: "Nag-aral siya kaya pumasa siya.",
-          },
-          {
-            key: "D",
-            text: "Maaari kang pumili ng aklat o magasin.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "Which expression means “in order to”?",
-        options: [
-          {
-            key: "A",
-            text: "Upang",
-          },
-          {
-            key: "B",
-            text: "Subalit",
-          },
-          {
-            key: "C",
-            text: "Samantalang",
-          },
-          {
-            key: "D",
-            text: "Maliban kung",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "What does a relative clause do?",
-        options: [
-          {
-            key: "A",
-            text: "Repeats the main idea",
-          },
-          {
-            key: "B",
-            text: "Provides additional information about a noun or referent",
-          },
-          {
-            key: "C",
-            text: "Removes the subject from a sentence",
-          },
-          {
-            key: "D",
-            text: "Expresses only a question",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
+        id: 2,
         prompt: "Which sentence uses parallel construction correctly?",
         options: [
           {
@@ -964,76 +1143,7 @@ export const tagalogLesson24: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 9,
-        prompt: "Which expression is commonly used to introduce an exception?",
-        options: [
-          {
-            key: "A",
-            text: "Maliban kung",
-          },
-          {
-            key: "B",
-            text: "Bukod dito",
-          },
-          {
-            key: "C",
-            text: "Dahil dito",
-          },
-          {
-            key: "D",
-            text: "Sa madaling salita",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Which sentence expresses concession?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aral siya at nagsanay siya.",
-          },
-          {
-            key: "B",
-            text: "Bagaman umuulan, nagpatuloy ang palaro.",
-          },
-          {
-            key: "C",
-            text: "Nag-aral siya dahil may pagsusulit.",
-          },
-          {
-            key: "D",
-            text: "Nagbasa siya habang naghihintay.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 11,
-        prompt: "Which sentence uses dahil sa appropriately?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi siya pumasok dahil sa may sakit siya.",
-          },
-          {
-            key: "B",
-            text: "Hindi siya pumasok dahil sa kaniyang karamdaman.",
-          },
-          {
-            key: "C",
-            text: "Hindi siya pumasok dahil sa siya ay pagod.",
-          },
-          {
-            key: "D",
-            text: "Hindi siya pumasok dahil sa kailangan niyang magpahinga.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 12,
+        id: 3,
         prompt: "Which sentence uses a relative clause?",
         options: [
           {
@@ -1056,53 +1166,7 @@ export const tagalogLesson24: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 13,
-        prompt: "Which expression introduces an additional point?",
-        options: [
-          {
-            key: "A",
-            text: "Bukod dito",
-          },
-          {
-            key: "B",
-            text: "Maliban kung",
-          },
-          {
-            key: "C",
-            text: "Sa halip na",
-          },
-          {
-            key: "D",
-            text: "Bagaman",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 14,
-        prompt: "What is the primary purpose of using appropriate connectors in complex sentences?",
-        options: [
-          {
-            key: "A",
-            text: "To make every sentence longer",
-          },
-          {
-            key: "B",
-            text: "To remove supporting information",
-          },
-          {
-            key: "C",
-            text: "To show the relationship between ideas",
-          },
-          {
-            key: "D",
-            text: "To avoid using punctuation",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 15,
+        id: 4,
         prompt: "Which sentence is the clearest and most appropriately constructed?",
         options: [
           {
@@ -1126,6 +1190,8 @@ export const tagalogLesson24: StructuredLesson = {
       },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Clause Relationship",
@@ -1223,15 +1289,35 @@ export const tagalogLesson24: StructuredLesson = {
         label: "Vocabulary and expression review",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Clause identification + Sentence combination activities + Connector and relative clause exercises + Paragraph construction",
-        xp: 55,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
       {
         section: "assessment",
         label: "Lesson assessment",
-        xp: 15,
+        xp: 20,
       },
     ],
     total: 80,

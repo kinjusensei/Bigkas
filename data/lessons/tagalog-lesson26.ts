@@ -1,9 +1,56 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 26 — imported from "Lesson Plan.pdf", pages 509–533.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson26.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from Conversation 1; to be confirmed by the
+    // lesson author. The English is added for Advanced mode (the lesson line
+    // has none).
+    {
+      id: "1",
+      text: "Ako rin ay nagtitipid para sa mga susunod na pangangailangan.",
+      meaning: "I am also saving up for future needs.",
+    },
+    // Added for Advanced mode, from Conversation 2; to be confirmed by the
+    // lesson author. The English is added for Advanced mode (the lesson line
+    // has none).
+    {
+      id: "2",
+      text: "Kailangan ko lang talagang pagbutihin ang pag-aaral ko.",
+      meaning: "I just really need to improve my studying.",
+    },
+    // Added for Advanced mode, from Conversation 3; to be confirmed by the
+    // lesson author. The English is added for Advanced mode (the lesson line
+    // has none).
+    {
+      id: "3",
+      text: "Kailangan niyang maging responsable dahil umaasa sa kaniya ang buong pangkat.",
+      meaning: "He needs to be responsible because the whole group depends on him.",
+    },
+    // Added for Advanced mode, from Conversation 2; to be confirmed by the
+    // lesson author. The English is added for Advanced mode (the lesson line
+    // has none).
+    {
+      id: "4",
+      text: "Patuloy ka lang sa pagsasanay.",
+      meaning: "Just keep on practicing.",
+    },
+  ],
+};
 
 export const tagalogLesson26: StructuredLesson = {
   lessonId: "tagalog_26",
@@ -701,82 +748,85 @@ export const tagalogLesson26: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the extra "Match the Proverb with Its
+  // Lesson"; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Proverb with Its Lesson",
+    instructions: "Match each proverb with its corresponding lesson.",
+    pairs: [
+      {
+        id: "1",
+        term: "Kung may tiyaga, may nilaga.",
+        answer: "Perseverance brings results.",
+      },
+      {
+        id: "2",
+        term: "Habang may buhay, may pag-asa.",
+        answer: "Do not lose hope.",
+      },
+      {
+        id: "3",
+        term: "Pag may isinuksok, may madudukot.",
+        answer: "Save for future needs.",
+      },
+      {
+        id: "4",
+        term: "Ang hindi marunong lumingon sa pinanggalingan...",
+        answer: "Remember your origins.",
+      },
+      {
+        id: "5",
+        term: "Nasa Diyos ang awa, nasa tao ang gawa.",
+        answer: "Take action and responsibility.",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: [
+      "Being early can be better than simply being hardworking.",
+      "A good example is more effective than words.",
+      "Leave it to fate.",
+    ],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
     questions: [
+      // Added for Advanced mode, from the extra "Interpret the Situation"
+      // (item 2; options from table B, answer inferred); to be confirmed by
+      // the lesson author.
       {
         id: 1,
-        prompt: "What is a sawikain?",
+        prompt: "A person spends almost all their money on unnecessary purchases. Which idiom describes them?",
         options: [
           {
             key: "A",
-            text: "A scientific term",
+            text: "Nagbibilang ng poste",
           },
           {
             key: "B",
-            text: "An idiomatic expression",
+            text: "Butas ang bulsa",
           },
           {
             key: "C",
-            text: "A mathematical formula",
+            text: "Walang kibo",
           },
           {
             key: "D",
-            text: "A formal greeting",
+            text: "Namamangka sa dalawang ilog",
           },
         ],
         answerKey: "B",
       },
+      // Added for Advanced mode, from the extra "Interpret the Situation"
+      // (item 4; options from table B, answer inferred); to be confirmed by
+      // the lesson author.
       {
         id: 2,
-        prompt: "What does butas ang bulsa commonly mean?",
-        options: [
-          {
-            key: "A",
-            text: "Having little or no money",
-          },
-          {
-            key: "B",
-            text: "Having a damaged bag",
-          },
-          {
-            key: "C",
-            text: "Being generous",
-          },
-          {
-            key: "D",
-            text: "Being careless",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What is the figurative meaning of balat-sibuyas?",
-        options: [
-          {
-            key: "A",
-            text: "Easily offended",
-          },
-          {
-            key: "B",
-            text: "Very hardworking",
-          },
-          {
-            key: "C",
-            text: "Extremely wealthy",
-          },
-          {
-            key: "D",
-            text: "Physically weak",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which expression describes someone who is generous?",
+        prompt: "Someone ignores repeated reminders from a teacher. Which idiom describes them?",
         options: [
           {
             key: "A",
@@ -784,122 +834,7 @@ export const tagalogLesson26: StructuredLesson = {
           },
           {
             key: "B",
-            text: "Bukas-palad",
-          },
-          {
-            key: "C",
-            text: "Butas ang bulsa",
-          },
-          {
-            key: "D",
             text: "Makapal ang mukha",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does taingang-kawali mean?",
-        options: [
-          {
-            key: "A",
-            text: "Listening carefully",
-          },
-          {
-            key: "B",
-            text: "Pretending not to hear",
-          },
-          {
-            key: "C",
-            text: "Speaking confidently",
-          },
-          {
-            key: "D",
-            text: "Asking for help",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "What is a salawikain?",
-        options: [
-          {
-            key: "A",
-            text: "A traditional saying that communicates wisdom or a lesson",
-          },
-          {
-            key: "B",
-            text: "A word used only in formal writing",
-          },
-          {
-            key: "C",
-            text: "A phrase without meaning",
-          },
-          {
-            key: "D",
-            text: "A type of greeting",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "What lesson is communicated by “Kung may tiyaga, may nilaga”?",
-        options: [
-          {
-            key: "A",
-            text: "Money is more important than effort.",
-          },
-          {
-            key: "B",
-            text: "Perseverance can lead to positive results.",
-          },
-          {
-            key: "C",
-            text: "People should avoid challenges.",
-          },
-          {
-            key: "D",
-            text: "Success happens without preparation.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What does “Pag may isinuksok, may madudukot” emphasize?",
-        options: [
-          {
-            key: "A",
-            text: "Saving and preparing for future needs",
-          },
-          {
-            key: "B",
-            text: "Spending all available money",
-          },
-          {
-            key: "C",
-            text: "Avoiding responsibilities",
-          },
-          {
-            key: "D",
-            text: "Borrowing from other people",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "Which expression means that a prediction or statement came true?",
-        options: [
-          {
-            key: "A",
-            text: "Nagtaingang-kawali",
-          },
-          {
-            key: "B",
-            text: "Nagdilang-anghel",
           },
           {
             key: "C",
@@ -907,128 +842,40 @@ export const tagalogLesson26: StructuredLesson = {
           },
           {
             key: "D",
-            text: "Nagkibit-balikat",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What is the meaning of “Habang may buhay, may pag-asa”?",
-        options: [
-          {
-            key: "A",
-            text: "People should never make mistakes.",
-          },
-          {
-            key: "B",
-            text: "There is hope as long as life continues.",
-          },
-          {
-            key: "C",
-            text: "Everyone must agree with others.",
-          },
-          {
-            key: "D",
-            text: "Success is always immediate.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 11,
-        prompt: "Which expression describes someone who pretends not to hear?",
-        options: [
-          {
-            key: "A",
-            text: "Bukas-palad",
-          },
-          {
-            key: "B",
-            text: "Taingang-kawali",
-          },
-          {
-            key: "C",
-            text: "Balat-sibuyas",
-          },
-          {
-            key: "D",
-            text: "Isang kahig, isang tuka",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 12,
-        prompt: "Why should idioms not always be translated literally?",
-        options: [
-          {
-            key: "A",
-            text: "They have no meaning.",
-          },
-          {
-            key: "B",
-            text: "Their intended meanings may differ from the literal meanings of their words.",
-          },
-          {
-            key: "C",
-            text: "They are only used in literature.",
-          },
-          {
-            key: "D",
-            text: "They cannot be used in conversations.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 13,
-        prompt: "Which expression is commonly used to describe someone who is forced to take desperate measures?",
-        options: [
-          {
-            key: "A",
-            text: "Kapit sa patalim",
-          },
-          {
-            key: "B",
-            text: "Bukas-palad",
-          },
-          {
-            key: "C",
-            text: "Butas ang bulsa",
-          },
-          {
-            key: "D",
-            text: "Nasa alanganin",
+            text: "Nagbukas ng isipan",
           },
         ],
         answerKey: "A",
       },
+      // Added for Advanced mode, from the extra "Interpret the Situation"
+      // (item 5; options from table B, answer inferred); to be confirmed by
+      // the lesson author.
       {
-        id: 14,
-        prompt: "What should a learner consider before using an idiomatic expression?",
+        id: 3,
+        prompt: "A person generously shares their resources with people in need. Which idiom describes them?",
         options: [
           {
             key: "A",
-            text: "Only the number of words",
+            text: "Maitim ang budhi",
           },
           {
             key: "B",
-            text: "The context, audience, and intended meaning",
+            text: "Bukas-palad",
           },
           {
             key: "C",
-            text: "Whether the expression is difficult to pronounce",
+            text: "Nagpanting ang tainga",
           },
           {
             key: "D",
-            text: "Whether the expression has an English equivalent",
+            text: "Itaga sa bato",
           },
         ],
         answerKey: "B",
       },
+      // Advanced mode: moved here from the lesson assessment (question 15).
       {
-        id: 15,
+        id: 4,
         prompt: "Which statement best describes the difference between an idiom and a proverb?",
         options: [
           {
@@ -1052,6 +899,206 @@ export const tagalogLesson26: StructuredLesson = {
       },
     ],
   },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "1",
+        situation: "Your neighbors warn you to watch your things around a certain person who often takes what isn't theirs.",
+        sentence: "________ ng taong iyon.",
+        answer: "Mahaba ang kamay",
+        wordBank: [
+          "Mahaba ang kamay",
+          "Makapal ang mukha",
+          "Nagpanting ang tainga",
+          "Nagbibilang ng poste",
+        ],
+        meaning: "That person has a tendency to steal.",
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "2",
+        situation: "Your classmate's family earns just enough each day to buy that day's food.",
+        sentence: "________ ang kanilang pamumuhay.",
+        answer: "Isang kahig, isang tuka",
+        wordBank: [
+          "Isang kahig, isang tuka",
+          "Makapal ang mukha",
+          "Namamangka sa dalawang ilog",
+          "Nagbukas ng dibdib",
+        ],
+        meaning: "They live from day to day with barely enough to get by.",
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "3",
+        situation: "Your friend failed a practice test and wants to stop studying. Encourage them not to give up.",
+        sentence: "________ kang basta-basta susuko.",
+        answer: "Huwag",
+        wordBank: ["Huwag", "Hindi", "Wala"],
+        meaning: "Do not give up easily.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "1",
+        words: ["mo", "bato", "sinabi", "Itaga", "sa", "ang", "mo"],
+        answer: ["Itaga", "mo", "sa", "bato", "ang", "sinabi", "mo"],
+        display: "Itaga mo sa bato ang sinabi mo.",
+        meaning: "Treat what you said as a firm promise.",
+        situation: "Your friend promises to help you move on Saturday. Tell them to hold firmly to that promise.",
+        distractors: ["ko", "isipan"],
+      },
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        words: ["mabuting", "habang", "pagkakataon", "Mas", "mag-ipon", "may"],
+        answer: ["Mas", "mabuting", "mag-ipon", "habang", "may", "pagkakataon"],
+        display: "Mas mabuting mag-ipon habang may pagkakataon.",
+        meaning: "It is better to save while there is a chance.",
+        situation: "Your friend got some birthday money and asks what to do with it. Advise saving it now.",
+        distractors: ["gumastos", "wala"],
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        words: ["naman", "nagsisimula", "pag-aaral", "Lahat", "ay", "sa"],
+        answer: ["Lahat", "naman", "ay", "nagsisimula", "sa", "pag-aaral"],
+        display: "Lahat naman ay nagsisimula sa pag-aaral.",
+        meaning: "Everyone starts out by learning.",
+        situation: "Your friend feels behind in a new class. Remind them that everyone begins as a learner.",
+        distractors: ["nagtatapos", "wala"],
+      },
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "4",
+        words: ["ay", "ninyo", "nang", "Sana", "makausap", "siya", "maayos"],
+        answer: ["Sana", "ay", "makausap", "ninyo", "siya", "nang", "maayos"],
+        display: "Sana ay makausap ninyo siya nang maayos.",
+        meaning: "I hope you can talk to him properly.",
+        situation: "Your groupmates plan to talk to a member who keeps ignoring his task. Say you hope it goes well.",
+        distractors: ["namin", "nila"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Choose the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
+    passPercent: 70,
+    questions: [
+      {
+        id: 1,
+        prompt: "What is the figurative meaning of balat-sibuyas?",
+        options: [
+          {
+            key: "A",
+            text: "Easily offended",
+          },
+          {
+            key: "B",
+            text: "Very hardworking",
+          },
+          {
+            key: "C",
+            text: "Extremely wealthy",
+          },
+          {
+            key: "D",
+            text: "Physically weak",
+          },
+        ],
+        answerKey: "A",
+      },
+      {
+        id: 2,
+        prompt: "Which expression means that a prediction or statement came true?",
+        options: [
+          {
+            key: "A",
+            text: "Nagtaingang-kawali",
+          },
+          {
+            key: "B",
+            text: "Nagdilang-anghel",
+          },
+          {
+            key: "C",
+            text: "Nagbukas ng dibdib",
+          },
+          {
+            key: "D",
+            text: "Nagkibit-balikat",
+          },
+        ],
+        answerKey: "B",
+      },
+      {
+        id: 3,
+        prompt: "Why should idioms not always be translated literally?",
+        options: [
+          {
+            key: "A",
+            text: "They have no meaning.",
+          },
+          {
+            key: "B",
+            text: "Their intended meanings may differ from the literal meanings of their words.",
+          },
+          {
+            key: "C",
+            text: "They are only used in literature.",
+          },
+          {
+            key: "D",
+            text: "They cannot be used in conversations.",
+          },
+        ],
+        answerKey: "B",
+      },
+      {
+        id: 4,
+        prompt: "What should a learner consider before using an idiomatic expression?",
+        options: [
+          {
+            key: "A",
+            text: "Only the number of words",
+          },
+          {
+            key: "B",
+            text: "The context, audience, and intended meaning",
+          },
+          {
+            key: "C",
+            text: "Whether the expression is difficult to pronounce",
+          },
+          {
+            key: "D",
+            text: "Whether the expression has an English equivalent",
+          },
+        ],
+        answerKey: "B",
+      },
+    ],
+  },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Meaning of the Idiom",
@@ -1172,15 +1219,35 @@ export const tagalogLesson26: StructuredLesson = {
         label: "Vocabulary and expression review",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Idiom identification + Proverb matching + Context interpretation + Sentence construction + Dialogue construction",
-        xp: 60,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
       {
         section: "assessment",
         label: "Lesson assessment",
-        xp: 10,
+        xp: 20,
       },
     ],
     total: 80,

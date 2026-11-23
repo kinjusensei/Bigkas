@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 22 — imported from "Lesson Plan.pdf", pages 407–431.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson22.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from Conversation 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "1",
+      text: "Medyo kinakabahan ako, ngunit naniniwala akong magandang pagkakataon ito para matuto.",
+      meaning: "I am a little nervous, but I believe this is a good opportunity to learn.",
+    },
+    // Added for Advanced mode, from Conversation 1; to be confirmed by the
+    // lesson author.
+    {
+      id: "2",
+      text: "Umaasa akong magkaroon ng bagong karanasan at matuto mula sa ibang kalahok.",
+      meaning: "I hope to gain new experiences and learn from the other participants.",
+    },
+    // Added for Advanced mode, from the Useful Phrases (B. Explaining How
+    // Something Works); to be confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Gumagana ito sa pamamagitan ng pagkonekta sa internet.",
+      meaning: "It works by connecting to the internet.",
+    },
+    // Added for Advanced mode, from the Useful Phrases (C. Giving Examples);
+    // to be confirmed by the lesson author.
+    {
+      id: "4",
+      text: "Halimbawa, maaaring gumamit ng mga larawan sa pagtuturo.",
+      meaning: "For example, pictures can be used in teaching.",
+    },
+  ],
+};
 
 export const tagalogLesson22: StructuredLesson = {
   lessonId: "tagalog_22",
@@ -715,127 +758,287 @@ export const tagalogLesson22: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the expression tables (B, D and E); to be
+  // confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Bunga nito",
+        answer: "As a result",
+      },
+      {
+        id: "2",
+        term: "Samakatuwid",
+        answer: "Therefore",
+      },
+      {
+        id: "3",
+        term: "Sa madaling salita",
+        answer: "In other words",
+      },
+      {
+        id: "4",
+        term: "Bilang paglilinaw",
+        answer: "By way of clarification",
+      },
+      {
+        id: "5",
+        term: "Dagdag pa rito",
+        answer: "In addition",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: ["For example", "Meanwhile", "Likewise", "Because of this"],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Advanced mode: moved here from the lesson assessment (question 10).
+      {
+        id: 1,
+        prompt: "Which sentence uses dahil sa appropriately?",
+        options: [
+          {
+            key: "A",
+            text: "Hindi kami natuloy dahil sa malakas na ulan.",
+          },
+          {
+            key: "B",
+            text: "Hindi kami natuloy dahil sa umulan.",
+          },
+          {
+            key: "C",
+            text: "Hindi kami dahil sa natuloy.",
+          },
+          {
+            key: "D",
+            text: "Dahil sa kami ay umulan.",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 13).
+      {
+        id: 2,
+        prompt: "Which statement is an appropriate clarification?",
+        options: [
+          {
+            key: "A",
+            text: "Ang ibig kong sabihin ay kailangan nating suriin ang impormasyon.",
+          },
+          {
+            key: "B",
+            text: "Hindi ko na sasabihin.",
+          },
+          {
+            key: "C",
+            text: "Mali ang lahat ng sinabi mo.",
+          },
+          {
+            key: "D",
+            text: "Wala akong pakialam.",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Advanced mode, from the Useful Phrases (A. Explaining Why
+      // Something Happened and D. Explaining Results); to be confirmed by the
+      // lesson author.
+      {
+        id: 3,
+        prompt: "The school program started late because the microphone and speakers stopped working. Which sentence explains what happened?",
+        options: [
+          {
+            key: "A",
+            text: "Naantala ang programa dahil sa problema sa kagamitan.",
+          },
+          {
+            key: "B",
+            text: "Naging matagumpay ang proyekto dahil sa pagtutulungan.",
+          },
+          {
+            key: "C",
+            text: "Hindi siya nakadalo sapagkat may mahalaga siyang gawain.",
+          },
+          {
+            key: "D",
+            text: "Humantong ito sa mas mahabang talakayan.",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Advanced mode, from the Useful Phrases (B. Explaining How
+      // Something Works and D. Explaining Results); to be confirmed by the
+      // lesson author.
+      {
+        id: 4,
+        prompt: "You're teaching a friend how to use a new app and want to give the first step. Which sentence fits?",
+        options: [
+          {
+            key: "A",
+            text: "Una, kailangang buksan ang aplikasyon.",
+          },
+          {
+            key: "B",
+            text: "Sa ganitong paraan, mas madaling matatapos ang proseso.",
+          },
+          {
+            key: "C",
+            text: "Bunga nito, naging mas maayos ang gawain.",
+          },
+          {
+            key: "D",
+            text: "Pagkatapos nito, piliin ang nais na opsyon.",
+          },
+        ],
+        answerKey: "A",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author.
+      {
+        id: "1",
+        situation: "Ana asks why local languages are important to study. Give your reason.",
+        sentence: "Mahalaga ang mga ito ________ bahagi ang mga ito ng ating kultura.",
+        hint: "because",
+        answer: "sapagkat",
+        wordBank: ["sapagkat", "upang", "gayundin", "samantala"],
+        meaning: "They are important because they are part of our culture.",
+      },
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author.
+      {
+        id: "2",
+        situation: "Ben explained that local languages may slowly disappear if no one uses them. Ana draws the conclusion.",
+        sentence: "________ mahalagang patuloy natin itong gamitin at ituro sa susunod na henerasyon.",
+        hint: "That is why",
+        answer: "Kaya",
+        wordBank: ["Kaya", "Dahil", "Upang", "Gayundin"],
+        meaning: "That is why it is important to continue using and teaching it to the next generation.",
+      },
+      // Added for Advanced mode, from the Useful Phrases (D. Explaining
+      // Results); to be confirmed by the lesson author.
+      {
+        id: "3",
+        situation: "Your town opened a free reading center, and since then many residents have used it. Explain the result.",
+        sentence: "________, mas maraming tao ang nakinabang.",
+        hint: "Because of this",
+        answer: "Dahil dito",
+        wordBank: ["Dahil dito", "Una", "Gayundin", "Samantala"],
+        meaning: "Because of this, more people benefited.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author.
+      {
+        id: "1",
+        words: [
+          "ako",
+          "gusto",
+          "subukan",
+          "aking",
+          "Sumali",
+          "dahil",
+          "kong",
+          "ang",
+          "kakayahan",
+        ],
+        answer: [
+          "Sumali",
+          "ako",
+          "dahil",
+          "gusto",
+          "kong",
+          "subukan",
+          "ang",
+          "aking",
+          "kakayahan",
+        ],
+        display: "Sumali ako dahil gusto kong subukan ang aking kakayahan.",
+        meaning: "I joined because I wanted to test my abilities.",
+        situation: "Mara asks why you decided to join the competition. Give your reason.",
+        distractors: ["kaya", "iyong"],
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author.
+      {
+        id: "2",
+        words: ["hindi", "ang", "Bakit", "gumagana", "kompyuter"],
+        answer: ["Bakit", "hindi", "gumagana", "ang", "kompyuter"],
+        display: "Bakit hindi gumagana ang kompyuter?",
+        meaning: "Why isn't the computer working?",
+        situation: "You switch on the classroom computer, but nothing happens. Ask the technician the reason.",
+        distractors: ["paano", "kailan"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (A. Explaining Why
+      // Something Happened); to be confirmed by the lesson author.
+      {
+        id: "3",
+        words: [
+          "ang",
+          "kung",
+          "kami",
+          "na",
+          "Ito",
+          "dahilan",
+          "bakit",
+          "nagpasya",
+          "maghintay",
+        ],
+        answer: [
+          "Ito",
+          "ang",
+          "dahilan",
+          "kung",
+          "bakit",
+          "kami",
+          "nagpasya",
+          "na",
+          "maghintay",
+        ],
+        display: "Ito ang dahilan kung bakit kami nagpasya na maghintay.",
+        meaning: "This is the reason why we decided to wait.",
+        situation: "Your group didn't leave when the heavy rain started. Explain that this is why you all chose to stay.",
+        distractors: ["kailan", "umalis"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (C. Giving
+      // Examples); to be confirmed by the lesson author.
+      {
+        id: "4",
+        words: ["ito", "mga", "panggrupo", "Makikita", "sa", "gawaing"],
+        answer: ["Makikita", "ito", "sa", "mga", "gawaing", "panggrupo"],
+        display: "Makikita ito sa mga gawaing panggrupo.",
+        meaning: "This can be seen in group activities.",
+        situation: "You said students learn teamwork at school. Point out where this can be seen.",
+        distractors: ["halimbawa", "ng"],
+      },
+    ],
+  },
   assessment: {
     instructions: "Choose the correct answer.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What does dahilan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Result",
-          },
-          {
-            key: "B",
-            text: "Reason",
-          },
-          {
-            key: "C",
-            text: "Example",
-          },
-          {
-            key: "D",
-            text: "Conclusion",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which expression means “because”?",
-        options: [
-          {
-            key: "A",
-            text: "Samakatuwid",
-          },
-          {
-            key: "B",
-            text: "Dahil",
-          },
-          {
-            key: "C",
-            text: "Bunga nito",
-          },
-          {
-            key: "D",
-            text: "Sa huli",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "What does bunga nito mean?",
-        options: [
-          {
-            key: "A",
-            text: "For example",
-          },
-          {
-            key: "B",
-            text: "As a result",
-          },
-          {
-            key: "C",
-            text: "In other words",
-          },
-          {
-            key: "D",
-            text: "First",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "Which expression is generally more formal for introducing a reason?",
-        options: [
-          {
-            key: "A",
-            text: "Sapagkat",
-          },
-          {
-            key: "B",
-            text: "Naku",
-          },
-          {
-            key: "C",
-            text: "Siyempre",
-          },
-          {
-            key: "D",
-            text: "Ayos lang",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "Which expression is used to clarify an explanation?",
-        options: [
-          {
-            key: "A",
-            text: "Sa madaling salita",
-          },
-          {
-            key: "B",
-            text: "Dahil",
-          },
-          {
-            key: "C",
-            text: "Kaya",
-          },
-          {
-            key: "D",
-            text: "Halimbawa",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
         prompt: "Which sentence correctly explains a reason?",
         options: [
           {
@@ -858,53 +1061,7 @@ export const tagalogLesson22: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 7,
-        prompt: "What is the purpose of samakatuwid?",
-        options: [
-          {
-            key: "A",
-            text: "To introduce a greeting",
-          },
-          {
-            key: "B",
-            text: "To introduce a conclusion",
-          },
-          {
-            key: "C",
-            text: "To ask a question",
-          },
-          {
-            key: "D",
-            text: "To describe an object",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Which expression introduces an example?",
-        options: [
-          {
-            key: "A",
-            text: "Halimbawa",
-          },
-          {
-            key: "B",
-            text: "Dahil",
-          },
-          {
-            key: "C",
-            text: "Samakatuwid",
-          },
-          {
-            key: "D",
-            text: "Kaya",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
+        id: 2,
         prompt: "What does sanhi commonly mean?",
         options: [
           {
@@ -927,99 +1084,7 @@ export const tagalogLesson22: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 10,
-        prompt: "Which sentence uses dahil sa appropriately?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi kami natuloy dahil sa malakas na ulan.",
-          },
-          {
-            key: "B",
-            text: "Hindi kami natuloy dahil sa umulan.",
-          },
-          {
-            key: "C",
-            text: "Hindi kami dahil sa natuloy.",
-          },
-          {
-            key: "D",
-            text: "Dahil sa kami ay umulan.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 11,
-        prompt: "Which expression is used to explain a process in sequence?",
-        options: [
-          {
-            key: "A",
-            text: "Una",
-          },
-          {
-            key: "B",
-            text: "Marahil",
-          },
-          {
-            key: "C",
-            text: "Malungkot",
-          },
-          {
-            key: "D",
-            text: "Sang-ayon",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 12,
-        prompt: "Which sentence introduces a result?",
-        options: [
-          {
-            key: "A",
-            text: "Bunga nito, naging mas maayos ang proseso.",
-          },
-          {
-            key: "B",
-            text: "Halimbawa, may mga estudyante.",
-          },
-          {
-            key: "C",
-            text: "Dahil pagod ako.",
-          },
-          {
-            key: "D",
-            text: "Sa palagay ko, maganda ito.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 13,
-        prompt: "Which statement is an appropriate clarification?",
-        options: [
-          {
-            key: "A",
-            text: "Ang ibig kong sabihin ay kailangan nating suriin ang impormasyon.",
-          },
-          {
-            key: "B",
-            text: "Hindi ko na sasabihin.",
-          },
-          {
-            key: "C",
-            text: "Mali ang lahat ng sinabi mo.",
-          },
-          {
-            key: "D",
-            text: "Wala akong pakialam.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 14,
+        id: 3,
         prompt: "Which is the best order for explaining a process?",
         options: [
           {
@@ -1042,7 +1107,7 @@ export const tagalogLesson22: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 15,
+        id: 4,
         prompt: "What makes an explanation effective?",
         options: [
           {
@@ -1066,6 +1131,8 @@ export const tagalogLesson22: StructuredLesson = {
       },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Vocabulary Matching",
@@ -1178,10 +1245,29 @@ export const tagalogLesson22: StructuredLesson = {
         label: "Complete the vocabulary section",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Complete the lesson proper + Finish Activities 1–3 + Finish Activities 4–7",
-        xp: 50,
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
       },
       {
         section: "assessment",

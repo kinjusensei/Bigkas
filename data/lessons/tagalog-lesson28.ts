@@ -1,9 +1,56 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 28 — imported from "Lesson Plan.pdf", pages 557–583.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson28.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from Dialogue 1; to be confirmed by the lesson
+    // author. The English is added for Advanced mode (the lesson line has
+    // none).
+    {
+      id: "1",
+      text: "Noong Biyernes, sumali ako sa isang paligsahan sa aming paaralan.",
+      meaning: "On Friday, I joined a contest at our school.",
+    },
+    // Added for Advanced mode, from Dialogue 2; to be confirmed by the lesson
+    // author. The English is added for Advanced mode (the lesson line has
+    // none).
+    {
+      id: "2",
+      text: "Hindi ko namalayang tumigil na pala ang ulan.",
+      meaning: "I did not notice that the rain had already stopped.",
+    },
+    // Added for Advanced mode, from Dialogue 3; to be confirmed by the lesson
+    // author. The English is added for Advanced mode (the lesson line has
+    // none).
+    {
+      id: "3",
+      text: "Ang kuwento ay tungkol sa isang lalaking kilala sa pagiging tamad.",
+      meaning: "The story is about a man known for being lazy.",
+    },
+    // Added for Advanced mode, from Dialogue 2; to be confirmed by the lesson
+    // author. The English is added for Advanced mode (the lesson line has
+    // none).
+    {
+      id: "4",
+      text: "Alam mo ba ang nangyari kahapon?",
+      meaning: "Do you know what happened yesterday?",
+    },
+  ],
+};
 
 export const tagalogLesson28: StructuredLesson = {
   lessonId: "tagalog_28",
@@ -748,180 +795,272 @@ export const tagalogLesson28: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the table "B. Expressions for Sequencing
+  // Events"; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Noong una",
+        answer: "At first",
+      },
+      {
+        id: "2",
+        term: "Pagkaraan",
+        answer: "After some time",
+      },
+      {
+        id: "3",
+        term: "Kasunod nito",
+        answer: "Following this",
+      },
+      {
+        id: "4",
+        term: "Nang maglaon",
+        answer: "Later on",
+      },
+      {
+        id: "5",
+        term: "Sa pagtatapos",
+        answer: "At the conclusion",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: ["Meanwhile", "While", "All of a sudden", "The following day"],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Added for Advanced mode, from Dialogues 1–3 (all options are lines
+      // from the lesson); to be confirmed by the lesson author.
+      {
+        id: 1,
+        prompt: "Your friend asks how the contest you joined last Friday went. You were nervous at first but ended up happy because you met many new people. Which sentence fits?",
+        options: [
+          {
+            key: "A",
+            text: "Kinabahan ako noong una, pero naging masaya rin ako dahil nakilala ko ang maraming bagong tao.",
+          },
+          {
+            key: "B",
+            text: "Siyempre. Simulan mo na.",
+          },
+          {
+            key: "C",
+            text: "Sumilong muna ako sa isang tindahan.",
+          },
+          {
+            key: "D",
+            text: "Sino ang maaaring magbahagi ng isang kuwentong-bayan na alam niya?",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Advanced mode, from Dialogues 1–3 (all options are lines
+      // from the lesson); to be confirmed by the lesson author.
+      {
+        id: 2,
+        prompt: "You've just retold the story of Juan Tamad, and your teacher asks what lesson it teaches. Which sentence fits?",
+        options: [
+          {
+            key: "A",
+            text: "Ipinapakita nito na mahalagang maging masipag at responsable sa ating mga tungkulin.",
+          },
+          {
+            key: "B",
+            text: "Ano iyon?",
+          },
+          {
+            key: "C",
+            text: "Talaga? Ano ang nangyari?",
+          },
+          {
+            key: "D",
+            text: "Nanalo ka ba?",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 11).
+      {
+        id: 3,
+        prompt: "Which sentence provides the most descriptive setting?",
+        options: [
+          {
+            key: "A",
+            text: "May bahay doon.",
+          },
+          {
+            key: "B",
+            text: "Nakakita ako ng lugar.",
+          },
+          {
+            key: "C",
+            text: "May isang lumang bahay sa tabi ng tahimik at makitid na daan.",
+          },
+          {
+            key: "D",
+            text: "Pumunta ako roon.",
+          },
+        ],
+        answerKey: "C",
+        title: "Part C: Application",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 13).
+      {
+        id: 4,
+        prompt: "Which sentence correctly uses a sequencing expression?",
+        options: [
+          {
+            key: "A",
+            text: "Sa huli, una kaming nagising.",
+          },
+          {
+            key: "B",
+            text: "Una, naghanda kami bago umalis.",
+          },
+          {
+            key: "C",
+            text: "Pagkatapos, bago pa nangyari ang lahat.",
+          },
+          {
+            key: "D",
+            text: "Samantala, kaya naman, una.",
+          },
+        ],
+        answerKey: "B",
+        title: "Part C: Application",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Dialogue 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        situation: "Lara asks if you won the contest. You didn't, but you learned a lot.",
+        sentence: "Hindi man ako ________, marami naman akong natutuhan mula sa karanasang iyon.",
+        hint: "won",
+        answer: "nanalo",
+        wordBank: ["nanalo", "nananalo", "mananalo"],
+        meaning: "Even though I did not win, I learned a lot from that experience.",
+      },
+      // Added for Advanced mode, from Dialogue 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        situation: "You're telling Jessa about yesterday: on your way home, heavy rain started without any warning.",
+        sentence: "Pauwi na ako nang ________ umulan nang malakas.",
+        hint: "suddenly",
+        answer: "biglang",
+        wordBank: ["biglang", "dahan-dahang", "unti-unting"],
+        meaning: "I was on my way home when it suddenly rained hard.",
+      },
+      // Added for Advanced mode, from Dialogue 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        situation: "As you waited in a store for the rain to stop, you met an old man. Tell your friend.",
+        sentence: "________ naghihintay, nakilala ko ang isang matandang lalaki na naghihintay rin ng paghina ng ulan.",
+        hint: "While",
+        answer: "Habang",
+        wordBank: ["Habang", "Pagkatapos", "Kinabukasan", "Samantala"],
+        meaning: "While waiting, I met an old man who was also waiting for the rain to ease.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from Dialogue 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        words: ["naman", "naging", "mo", "Kumusta", "ang", "karanasan"],
+        answer: ["Kumusta", "naman", "ang", "naging", "karanasan", "mo"],
+        display: "Kumusta naman ang naging karanasan mo?",
+        meaning: "How was your experience?",
+        situation: "Your friend has just come back from a school contest. Ask how it went for them.",
+        distractors: ["saan", "ko"],
+      },
+      // Added for Advanced mode, from Dialogue 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        words: [
+          "kami",
+          "sa",
+          "sa",
+          "bayan",
+          "Nagkuwentuhan",
+          "tungkol",
+          "buhay",
+          "aming",
+        ],
+        answer: [
+          "Nagkuwentuhan",
+          "kami",
+          "tungkol",
+          "sa",
+          "buhay",
+          "sa",
+          "aming",
+          "bayan",
+        ],
+        display: "Nagkuwentuhan kami tungkol sa buhay sa aming bayan.",
+        meaning: "We talked about life in our town.",
+        situation: "Your friend asks what you and the old man talked about while waiting out the rain. Answer.",
+        distractors: ["sila", "kanilang"],
+      },
+      // Added for Advanced mode, from Dialogue 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        words: ["ang", "na", "natin", "kuwento", "Ano", "aral", "makukuha", "sa"],
+        answer: ["Ano", "ang", "aral", "na", "makukuha", "natin", "sa", "kuwento"],
+        display: "Ano ang aral na makukuha natin sa kuwento?",
+        meaning: "What lesson can we get from the story?",
+        situation: "You're a teacher. A student has just finished telling a folk tale. Ask the class what it teaches.",
+        distractors: ["sino", "tauhan"],
+      },
+      // Added for Advanced mode, from Dialogue 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "4",
+        words: ["naging", "ang", "mo", "Mukhang", "kawili-wili", "karanasan"],
+        answer: ["Mukhang", "naging", "kawili-wili", "ang", "karanasan", "mo"],
+        display: "Mukhang naging kawili-wili ang karanasan mo!",
+        meaning: "Your experience sounds interesting!",
+        situation: "Your friend has just told you a fun story about meeting a stranger during a storm. React to it.",
+        distractors: ["nakakatakot", "ko"],
+      },
+    ],
+  },
   assessment: {
     instructions: "Choose the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What is the Filipino word for \"character\" in a story?",
-        options: [
-          {
-            key: "A",
-            text: "Tagpuan",
-          },
-          {
-            key: "B",
-            text: "Tauhan",
-          },
-          {
-            key: "C",
-            text: "Wakas",
-          },
-          {
-            key: "D",
-            text: "Salaysay",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Concepts",
-      },
-      {
-        id: 2,
-        prompt: "What does \"suliranin\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Resolution",
-          },
-          {
-            key: "B",
-            text: "Setting",
-          },
-          {
-            key: "C",
-            text: "Problem",
-          },
-          {
-            key: "D",
-            text: "Beginning",
-          },
-        ],
-        answerKey: "C",
-        title: "Part A: Vocabulary and Concepts",
-      },
-      {
-        id: 3,
-        prompt: "Which element identifies where and when a story happens?",
-        options: [
-          {
-            key: "A",
-            text: "Tagpuan",
-          },
-          {
-            key: "B",
-            text: "Tauhan",
-          },
-          {
-            key: "C",
-            text: "Wakas",
-          },
-          {
-            key: "D",
-            text: "Kasukdulan",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A: Vocabulary and Concepts",
-      },
-      {
-        id: 4,
-        prompt: "What does \"salaysay\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Conversation",
-          },
-          {
-            key: "B",
-            text: "Narrative or account",
-          },
-          {
-            key: "C",
-            text: "Question",
-          },
-          {
-            key: "D",
-            text: "Description",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Concepts",
-      },
-      {
-        id: 5,
-        prompt: "Which expression means \"all of a sudden\"?",
-        options: [
-          {
-            key: "A",
-            text: "Sa huli",
-          },
-          {
-            key: "B",
-            text: "Bigla na lamang",
-          },
-          {
-            key: "C",
-            text: "Pagkatapos",
-          },
-          {
-            key: "D",
-            text: "Noong una",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Concepts",
-      },
-      {
-        id: 6,
-        prompt: "Which expression is commonly used to introduce the first event in a sequence?",
-        options: [
-          {
-            key: "A",
-            text: "Sa huli",
-          },
-          {
-            key: "B",
-            text: "Una",
-          },
-          {
-            key: "C",
-            text: "Gayunpaman",
-          },
-          {
-            key: "D",
-            text: "Dahil dito",
-          },
-        ],
-        answerKey: "B",
-        title: "Part B: Story Organization and Grammar",
-      },
-      {
-        id: 7,
-        prompt: "Which verb expresses a completed action?",
-        options: [
-          {
-            key: "A",
-            text: "Kakain",
-          },
-          {
-            key: "B",
-            text: "Kumakain",
-          },
-          {
-            key: "C",
-            text: "Kumain",
-          },
-          {
-            key: "D",
-            text: "Kakakain",
-          },
-        ],
-        answerKey: "C",
-        title: "Part B: Story Organization and Grammar",
-      },
-      {
-        id: 8,
         prompt: "Which sentence describes an ongoing action?",
         options: [
           {
@@ -945,31 +1084,7 @@ export const tagalogLesson28: StructuredLesson = {
         title: "Part B: Story Organization and Grammar",
       },
       {
-        id: 9,
-        prompt: "Which expression is appropriate for concluding a narrative?",
-        options: [
-          {
-            key: "A",
-            text: "Sa huli",
-          },
-          {
-            key: "B",
-            text: "Samantala",
-          },
-          {
-            key: "C",
-            text: "Habang",
-          },
-          {
-            key: "D",
-            text: "Noong una",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B: Story Organization and Grammar",
-      },
-      {
-        id: 10,
+        id: 2,
         prompt: "Why are sequencing expressions important in storytelling?",
         options: [
           {
@@ -993,31 +1108,7 @@ export const tagalogLesson28: StructuredLesson = {
         title: "Part B: Story Organization and Grammar",
       },
       {
-        id: 11,
-        prompt: "Which sentence provides the most descriptive setting?",
-        options: [
-          {
-            key: "A",
-            text: "May bahay doon.",
-          },
-          {
-            key: "B",
-            text: "Nakakita ako ng lugar.",
-          },
-          {
-            key: "C",
-            text: "May isang lumang bahay sa tabi ng tahimik at makitid na daan.",
-          },
-          {
-            key: "D",
-            text: "Pumunta ako roon.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C: Application",
-      },
-      {
-        id: 12,
+        id: 3,
         prompt: "Which sentence shows an appropriate use of dialogue?",
         options: [
           {
@@ -1041,31 +1132,7 @@ export const tagalogLesson28: StructuredLesson = {
         title: "Part C: Application",
       },
       {
-        id: 13,
-        prompt: "Which sentence correctly uses a sequencing expression?",
-        options: [
-          {
-            key: "A",
-            text: "Sa huli, una kaming nagising.",
-          },
-          {
-            key: "B",
-            text: "Una, naghanda kami bago umalis.",
-          },
-          {
-            key: "C",
-            text: "Pagkatapos, bago pa nangyari ang lahat.",
-          },
-          {
-            key: "D",
-            text: "Samantala, kaya naman, una.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C: Application",
-      },
-      {
-        id: 14,
+        id: 4,
         prompt: "Which of the following is the best way to develop a personal narrative?",
         options: [
           {
@@ -1088,32 +1155,10 @@ export const tagalogLesson28: StructuredLesson = {
         answerKey: "C",
         title: "Part C: Application",
       },
-      {
-        id: 15,
-        prompt: "What is the main purpose of storytelling and narration?",
-        options: [
-          {
-            key: "A",
-            text: "To share and organize events or experiences through spoken or written language.",
-          },
-          {
-            key: "B",
-            text: "To memorize vocabulary without using it.",
-          },
-          {
-            key: "C",
-            text: "To translate every sentence word for word.",
-          },
-          {
-            key: "D",
-            text: "To avoid describing people and places.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C: Application",
-      },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Vocabulary Matching",
@@ -1213,15 +1258,35 @@ export const tagalogLesson28: StructuredLesson = {
         label: "Vocabulary Review",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Lesson Proper + Guided Conversations + Practice Activities",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
       {
         section: "assessment",
         label: "Lesson Assessment",
-        xp: 30,
+        xp: 20,
       },
     ],
     total: 80,

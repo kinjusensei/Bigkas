@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 25 — imported from "Lesson Plan.pdf", pages 480–508.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson25.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Nag-aaral siya ngayon sa silid-aklatan.",
+      meaning: "He/She is studying in the library now.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Maghahanda kami ng mga kagamitan mamaya.",
+      meaning: "We will prepare the materials later.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Binibili niya ang mga kailangan para sa proyekto.",
+      meaning: "He/She is buying the things needed for the project.",
+    },
+    // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+    // confirmed by the lesson author.
+    {
+      id: "4",
+      text: "Ibibili niya ng pagkain ang kaniyang pamilya.",
+      meaning: "He/She will buy food for the family.",
+    },
+  ],
+};
 
 export const tagalogLesson25: StructuredLesson = {
   lessonId: "tagalog_25",
@@ -955,127 +998,245 @@ export const tagalogLesson25: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the table "C. Time Expressions"; to be
+  // confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Sa kasalukuyan",
+        answer: "At present",
+      },
+      {
+        id: "2",
+        term: "Noong nakaraan",
+        answer: "Previously",
+      },
+      {
+        id: "3",
+        term: "Sa hinaharap",
+        answer: "In the future",
+      },
+      {
+        id: "4",
+        term: "Mamayang gabi",
+        answer: "Later tonight",
+      },
+      {
+        id: "5",
+        term: "Kanina",
+        answer: "Earlier",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: ["Yesterday", "Tomorrow", "Next week", "Every morning"],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
     questions: [
+      // Advanced mode: moved here from the lesson assessment (question 7).
       {
         id: 1,
-        prompt: "What is a verb called in Filipino?",
+        prompt: "Which sentence uses an appropriate verb form for a future activity?",
         options: [
           {
             key: "A",
-            text: "Pangngalan",
+            text: "Bukas ay bumili ako ng pagkain.",
           },
           {
             key: "B",
-            text: "Pang-uri",
+            text: "Bukas ay bibili ako ng pagkain.",
           },
           {
             key: "C",
-            text: "Pandiwa",
+            text: "Kahapon ay bibili ako ng pagkain.",
           },
           {
             key: "D",
-            text: "Pang-abay",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 2,
-        prompt: "What does naganap indicate?",
-        options: [
-          {
-            key: "A",
-            text: "An action that is completed",
-          },
-          {
-            key: "B",
-            text: "An action that is currently happening",
-          },
-          {
-            key: "C",
-            text: "An action that has not yet happened",
-          },
-          {
-            key: "D",
-            text: "A description of a person",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "Which verb expresses an ongoing action?",
-        options: [
-          {
-            key: "A",
-            text: "Kumain",
-          },
-          {
-            key: "B",
-            text: "Kumakain",
-          },
-          {
-            key: "C",
-            text: "Kakain",
-          },
-          {
-            key: "D",
-            text: "Kainin",
+            text: "Ngayon ay bumili ako bukas.",
           },
         ],
         answerKey: "B",
       },
+      // Advanced mode: moved here from the lesson assessment (question 8).
       {
-        id: 4,
-        prompt: "Which verb expresses a contemplated action?",
+        id: 2,
+        prompt: "Which sentence uses an appropriate ongoing verb form?",
         options: [
           {
             key: "A",
-            text: "Nag-aral",
+            text: "Nagbabasa siya ngayon.",
           },
           {
             key: "B",
-            text: "Nag-aaral",
+            text: "Nagbasa siya bukas.",
           },
           {
             key: "C",
-            text: "Mag-aaral",
+            text: "Magbabasa siya kahapon.",
           },
           {
             key: "D",
-            text: "Nagbasa",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What is the root word of sumulat?",
-        options: [
-          {
-            key: "A",
-            text: "Sulat",
-          },
-          {
-            key: "B",
-            text: "Sumulat",
-          },
-          {
-            key: "C",
-            text: "Sulatan",
-          },
-          {
-            key: "D",
-            text: "Sumusulat",
+            text: "Babasa siya kahapon.",
           },
         ],
         answerKey: "A",
       },
+      // Added for Advanced mode, from the extra "Choose the Correct Verb
+      // Form" (item 1, answer inferred); to be confirmed by the lesson
+      // author.
       {
-        id: 6,
+        id: 3,
+        prompt: "Kahapon, ______ ako ng almusal bago pumasok.",
+        options: [
+          {
+            key: "A",
+            text: "kumakain",
+          },
+          {
+            key: "B",
+            text: "kumain",
+          },
+          {
+            key: "C",
+            text: "kakain",
+          },
+        ],
+        answerKey: "B",
+        title: "Choose the Correct Verb Form",
+        instructions: "Select the appropriate verb form to complete each sentence.",
+      },
+      // Added for Advanced mode, from the extra "Choose the Correct Verb
+      // Form" (item 3, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "Bukas, ______ kami sa aming tagapayo.",
+        options: [
+          {
+            key: "A",
+            text: "nakipagkita",
+          },
+          {
+            key: "B",
+            text: "nakikipagkita",
+          },
+          {
+            key: "C",
+            text: "makikipagkita",
+          },
+        ],
+        answerKey: "C",
+        title: "Choose the Correct Verb Form",
+        instructions: "Select the appropriate verb form to complete each sentence.",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "1",
+        situation: "It's the morning of the school program, and the teachers are busy getting things ready right now.",
+        sentence: "________ ang mga guro para sa programa.",
+        hint: "are preparing",
+        answer: "Naghahanda",
+        wordBank: ["Naghahanda", "Naghanda", "Maghahanda"],
+        meaning: "The teachers are preparing for the program.",
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "2",
+        situation: "Your group's project is due next week, so you've planned a study session for tomorrow.",
+        sentence: "________ kami bukas para sa aming proyekto.",
+        hint: "will study",
+        answer: "Mag-aaral",
+        wordBank: ["Mag-aaral", "Nag-aral", "Nag-aaral"],
+        meaning: "We will study tomorrow for our project.",
+      },
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        situation: "Lara asks whether you also read books while studying yesterday. Tell her what you did.",
+        sentence: "Oo. ________ ako ng ilang kabanata at nagsulat ng mga tala.",
+        hint: "read, past",
+        answer: "Nagbasa",
+        wordBank: ["Nagbasa", "Nagbabasa", "Magbabasa"],
+        meaning: "Yes. I read a few chapters and wrote some notes.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "1",
+        words: ["ako", "para", "pagsusulit", "Nag-aral", "kagabi", "sa"],
+        answer: ["Nag-aral", "ako", "kagabi", "para", "sa", "pagsusulit"],
+        display: "Nag-aral ako kagabi para sa pagsusulit.",
+        meaning: "I studied last night for the examination.",
+        situation: "A classmate asks how you got ready for today's exam. Say what you did last night.",
+        distractors: ["bukas", "mag-aaral"],
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "2",
+        words: ["ni", "ang", "aklat", "Binili", "Ana", "bagong"],
+        answer: ["Binili", "ni", "Ana", "ang", "bagong", "aklat"],
+        display: "Binili ni Ana ang bagong aklat.",
+        meaning: "Ana bought the new book.",
+        situation: "Your friend asks where the new book on the table came from. Ana bought it.",
+        distractors: ["bibilhin", "si"],
+      },
+      // Added for Advanced mode, from the Useful Phrases and Sentences; to be
+      // confirmed by the lesson author.
+      {
+        id: "3",
+        words: ["na", "ang", "gawain", "Natapos", "namin", "aming"],
+        answer: ["Natapos", "na", "namin", "ang", "aming", "gawain"],
+        display: "Natapos na namin ang aming gawain.",
+        meaning: "We have already finished our task.",
+        situation: "Your teacher asks your group if the task is done. Say your group has finished it.",
+        distractors: ["tatapusin", "kanilang"],
+      },
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "4",
+        words: ["ang", "mo", "susunod", "linggo", "Ano", "gagawin", "sa", "na"],
+        answer: ["Ano", "ang", "gagawin", "mo", "sa", "susunod", "na", "linggo"],
+        display: "Ano ang gagawin mo sa susunod na linggo?",
+        meaning: "What will you do next week?",
+        situation: "You want to know your friend's plans for next week. Ask them.",
+        distractors: ["ginawa", "kahapon"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Choose the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
+    passPercent: 70,
+    questions: [
+      {
+        id: 1,
         prompt: "Which sentence describes a completed action?",
         options: [
           {
@@ -1098,53 +1259,7 @@ export const tagalogLesson25: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 7,
-        prompt: "Which sentence uses an appropriate verb form for a future activity?",
-        options: [
-          {
-            key: "A",
-            text: "Bukas ay bumili ako ng pagkain.",
-          },
-          {
-            key: "B",
-            text: "Bukas ay bibili ako ng pagkain.",
-          },
-          {
-            key: "C",
-            text: "Kahapon ay bibili ako ng pagkain.",
-          },
-          {
-            key: "D",
-            text: "Ngayon ay bumili ako bukas.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Which sentence uses an appropriate ongoing verb form?",
-        options: [
-          {
-            key: "A",
-            text: "Nagbabasa siya ngayon.",
-          },
-          {
-            key: "B",
-            text: "Nagbasa siya bukas.",
-          },
-          {
-            key: "C",
-            text: "Magbabasa siya kahapon.",
-          },
-          {
-            key: "D",
-            text: "Babasa siya kahapon.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
+        id: 2,
         prompt: "Which sentence is actor-focused?",
         options: [
           {
@@ -1167,53 +1282,7 @@ export const tagalogLesson25: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 10,
-        prompt: "Which sentence is object-focused?",
-        options: [
-          {
-            key: "A",
-            text: "Bumili ng sapatos si Liza.",
-          },
-          {
-            key: "B",
-            text: "Tumakbo ang bata.",
-          },
-          {
-            key: "C",
-            text: "Nagluto ng pagkain ang tatay.",
-          },
-          {
-            key: "D",
-            text: "Binili ni Liza ang sapatos.",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 11,
-        prompt: "Which time expression means “next week”?",
-        options: [
-          {
-            key: "A",
-            text: "Kahapon",
-          },
-          {
-            key: "B",
-            text: "Sa susunod na linggo",
-          },
-          {
-            key: "C",
-            text: "Kanina",
-          },
-          {
-            key: "D",
-            text: "Noong nakaraan",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 12,
+        id: 3,
         prompt: "Which verb form completes the sentence correctly?\nTuwing umaga, ______ ako ng tubig.",
         options: [
           {
@@ -1236,30 +1305,7 @@ export const tagalogLesson25: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 13,
-        prompt: "Which statement about Filipino verbs is most accurate?",
-        options: [
-          {
-            key: "A",
-            text: "All verbs use exactly the same affix pattern.",
-          },
-          {
-            key: "B",
-            text: "Filipino verbs can express aspect through different forms.",
-          },
-          {
-            key: "C",
-            text: "Verb forms never change according to their grammatical focus.",
-          },
-          {
-            key: "D",
-            text: "Time expressions are unnecessary in Filipino sentences.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 14,
+        id: 4,
         prompt: "Which sentence correctly uses a completed object-focused verb?",
         options: [
           {
@@ -1281,31 +1327,10 @@ export const tagalogLesson25: StructuredLesson = {
         ],
         answerKey: "A",
       },
-      {
-        id: 15,
-        prompt: "Why is understanding verb aspects important?",
-        options: [
-          {
-            key: "A",
-            text: "It helps learners identify only the subject.",
-          },
-          {
-            key: "B",
-            text: "It makes every sentence longer.",
-          },
-          {
-            key: "C",
-            text: "It helps communicate whether an action is completed, ongoing, or contemplated.",
-          },
-          {
-            key: "D",
-            text: "It removes the need for time expressions.",
-          },
-        ],
-        answerKey: "C",
-      },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Verb Aspect",
@@ -1414,15 +1439,35 @@ export const tagalogLesson25: StructuredLesson = {
   ],
   rewards: {
     items: [
+      // Adjusted for Advanced mode
       {
         section: "vocabulary",
         label: "Vocabulary and grammar review + Root word and affix identification",
-        xp: 20,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Verb aspect identification + Verb form transformation + Sentence correction and construction",
-        xp: 40,
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
       },
       {
         section: "assessment",

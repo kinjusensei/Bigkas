@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 21 — imported from "Lesson Plan.pdf", pages 388–406.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson21.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the Useful Phrases (A. Expressing
+    // Personal Opinions); to be confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Sa palagay ko, magandang ideya ito.",
+      meaning: "In my opinion, this is a good idea.",
+    },
+    // Added for Advanced mode, from the Useful Phrases (A. Expressing
+    // Personal Opinions); to be confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Kung ako ang tatanungin, pipiliin ko ang unang opsyon.",
+      meaning: "If you ask me, I would choose the first option.",
+    },
+    // Added for Advanced mode, from the Useful Phrases (D. Responding to
+    // Different Perspectives); to be confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Nauunawaan ko ang iyong punto.",
+      meaning: "I understand your point.",
+    },
+    // Added for Advanced mode, from Conversation 2; to be confirmed by the
+    // lesson author.
+    {
+      id: "4",
+      text: "Masaya at magaan ang pakiramdam ko.",
+      meaning: "I feel happy and relieved.",
+    },
+  ],
+};
 
 export const tagalogLesson21: StructuredLesson = {
   lessonId: "tagalog_21",
@@ -729,58 +772,270 @@ export const tagalogLesson21: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Choose the correct answer.",
-    passPercent: 70,
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the extra "Vocabulary Matching" and the
+  // expression tables; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Sa palagay ko",
+        answer: "In my opinion",
+      },
+      {
+        id: "2",
+        term: "Nag-aalala ako",
+        answer: "I am worried",
+      },
+      {
+        id: "3",
+        term: "Para sa akin",
+        answer: "For me / In my view",
+      },
+      {
+        id: "4",
+        term: "Hindi ako sang-ayon",
+        answer: "I disagree",
+      },
+      {
+        id: "5",
+        term: "Gayunpaman",
+        answer: "Nevertheless",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: [
+      "I completely agree",
+      "You have a point",
+      "On the other hand",
+      "I respect your opinion",
+    ],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
     questions: [
+      // Advanced mode: moved here from the lesson assessment (question 6).
       {
         id: 1,
-        prompt: "What does Sa palagay ko mean?",
+        prompt: "Which response demonstrates respectful disagreement?",
         options: [
           {
             key: "A",
-            text: "I am worried.",
+            text: "Wala kang alam.",
           },
           {
             key: "B",
-            text: "In my opinion.",
+            text: "Mali ang lahat ng sinabi mo.",
           },
           {
             key: "C",
-            text: "I disagree.",
+            text: "Iginagalang ko ang iyong opinyon, ngunit iba ang aking pananaw.",
           },
           {
             key: "D",
-            text: "I am happy.",
+            text: "Hindi kita pakikinggan.",
           },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // Advanced mode: moved here from the lesson assessment (question 14).
       {
         id: 2,
-        prompt: "Which expression means “I completely agree”?",
+        prompt: "Which expression is appropriate when asking someone to explain further?",
         options: [
           {
             key: "A",
-            text: "Hindi ako sang-ayon.",
+            text: "Maaari mo bang ipaliwanag pa?",
           },
           {
             key: "B",
-            text: "Lubos akong sumasang-ayon.",
+            text: "Tumigil ka na.",
           },
           {
             key: "C",
-            text: "May iba akong pananaw.",
+            text: "Mali ka.",
+          },
+          {
+            key: "D",
+            text: "Ayoko sa ideya mo.",
+          },
+        ],
+        answerKey: "A",
+      },
+      // Added for Advanced mode, from the extra "Choose the Most Respectful
+      // Response" (item 2, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 3,
+        prompt: "Someone asks why you support a school activity. What should you say?",
+        options: [
+          {
+            key: "A",
+            text: "Dahil lang.",
+          },
+          {
+            key: "B",
+            text: "Wala akong pakialam.",
+          },
+          {
+            key: "C",
+            text: "Sang-ayon ako dahil nakatutulong ito sa pagtutulungan ng mga estudyante.",
           },
           {
             key: "D",
             text: "Hindi ko alam.",
           },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // Added for Advanced mode, from the Useful Phrases (B. Expressing
+      // Feelings and D. Responding to Different Perspectives); to be
+      // confirmed by the lesson author.
       {
-        id: 3,
+        id: 4,
+        prompt: "You've just heard good news about your test result. Which sentence fits?",
+        options: [
+          {
+            key: "A",
+            text: "Masaya ako sa naging resulta.",
+          },
+          {
+            key: "B",
+            text: "Nalulungkot ako sa nangyari.",
+          },
+          {
+            key: "C",
+            text: "Medyo kinakabahan ako tungkol sa pagsusulit.",
+          },
+          {
+            key: "D",
+            text: "Bakit ganoon ang iyong palagay?",
+          },
+        ],
+        answerKey: "A",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Conversation 1; to be confirmed by the
+      // lesson author.
+      {
+        id: "1",
+        situation: "Leo says every group member should take part equally. You agree and say what makes group work meaningful.",
+        sentence: "May punto ka. Mas nagiging makabuluhan ang gawain ________ lahat ay may ambag.",
+        hint: "when",
+        answer: "kapag",
+        wordBank: ["kapag", "kaya", "ngunit", "bagama't"],
+        meaning: "You have a point. The activity becomes more meaningful when everyone contributes.",
+      },
+      // Added for Advanced mode, from Conversation 2; to be confirmed by the
+      // lesson author.
+      {
+        id: "2",
+        situation: "Carla says finishing your project must have been tiring. Agree, and say it was worth it.",
+        sentence: "Oo, ________ sulit naman ang lahat ng pagsisikap ko.",
+        hint: "but",
+        answer: "pero",
+        wordBank: ["pero", "dahil", "kaya", "upang"],
+        meaning: "Yes, but all my efforts were worth it.",
+      },
+      // Added for Advanced mode, from the Useful Phrases (C. Explaining
+      // Reasons); to be confirmed by the lesson author.
+      {
+        id: "3",
+        situation: "Your class wants to adopt a plan right away, but you think it still has some problems. Disagree and give your reason.",
+        sentence: "Hindi ako sang-ayon ________ may ilang suliranin pa.",
+        hint: "because",
+        answer: "sapagkat",
+        wordBank: ["sapagkat", "samakatuwid", "halimbawa", "bagama't"],
+        meaning: "I disagree because there are still some problems.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from the Useful Phrases (B. Expressing
+      // Feelings); to be confirmed by the lesson author.
+      {
+        id: "1",
+        words: ["ako", "inyong", "Nagpapasalamat", "sa", "tulong"],
+        answer: ["Nagpapasalamat", "ako", "sa", "inyong", "tulong"],
+        display: "Nagpapasalamat ako sa inyong tulong.",
+        meaning: "I am grateful for your help.",
+        situation: "Your teachers stayed after class to help you prepare for a contest. Thank them.",
+        distractors: ["iyong", "kanilang"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (B. Expressing
+      // Feelings); to be confirmed by the lesson author.
+      {
+        id: "2",
+        words: ["akong", "ng", "bagay", "Nasasabik", "matuto", "bagong"],
+        answer: ["Nasasabik", "akong", "matuto", "ng", "bagong", "bagay"],
+        display: "Nasasabik akong matuto ng bagong bagay.",
+        meaning: "I am excited to learn something new.",
+        situation: "Tomorrow you start a new class, and you can't wait. Tell your friend how you feel.",
+        distractors: ["kinakabahan", "lumang"],
+      },
+      // Added for Advanced mode, from the Useful Phrases (C. Explaining
+      // Reasons); to be confirmed by the lesson author.
+      {
+        id: "3",
+        words: [
+          "ito",
+          "nakaaapekto",
+          "sa",
+          "kinabukasan",
+          "Mahalaga",
+          "dahil",
+          "ito",
+          "ating",
+        ],
+        answer: [
+          "Mahalaga",
+          "ito",
+          "dahil",
+          "nakaaapekto",
+          "ito",
+          "sa",
+          "ating",
+          "kinabukasan",
+        ],
+        display: "Mahalaga ito dahil nakaaapekto ito sa ating kinabukasan.",
+        meaning: "This is important because it affects our future.",
+        situation: "Your class is discussing caring for the environment. Say why the topic matters to everyone.",
+        distractors: ["kaya", "pero"],
+      },
+      // Added for Advanced mode, from Conversation 3; to be confirmed by the
+      // lesson author.
+      {
+        id: "4",
+        words: ["maraming", "ang", "makinabang", "Mas", "estudyante", "maaaring"],
+        answer: ["Mas", "maraming", "estudyante", "ang", "maaaring", "makinabang"],
+        display: "Mas maraming estudyante ang maaaring makinabang.",
+        meaning: "More students could benefit.",
+        situation: "Your class agrees to mix online and in-person lessons. Say why the plan is good for students.",
+        distractors: ["kaunting", "ako"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Choose the correct answer.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
+    passPercent: 70,
+    questions: [
+      {
+        id: 1,
         prompt: "Which sentence expresses a feeling?",
         options: [
           {
@@ -803,30 +1058,7 @@ export const tagalogLesson21: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 4,
-        prompt: "What does gayunpaman mean?",
-        options: [
-          {
-            key: "A",
-            text: "For example",
-          },
-          {
-            key: "B",
-            text: "Therefore",
-          },
-          {
-            key: "C",
-            text: "Nevertheless",
-          },
-          {
-            key: "D",
-            text: "Because",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
+        id: 2,
         prompt: "Which expression introduces a personal belief?",
         options: [
           {
@@ -849,76 +1081,7 @@ export const tagalogLesson21: StructuredLesson = {
         answerKey: "A",
       },
       {
-        id: 6,
-        prompt: "Which response demonstrates respectful disagreement?",
-        options: [
-          {
-            key: "A",
-            text: "Wala kang alam.",
-          },
-          {
-            key: "B",
-            text: "Mali ang lahat ng sinabi mo.",
-          },
-          {
-            key: "C",
-            text: "Iginagalang ko ang iyong opinyon, ngunit iba ang aking pananaw.",
-          },
-          {
-            key: "D",
-            text: "Hindi kita pakikinggan.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "Which sentence gives a reason for an opinion?",
-        options: [
-          {
-            key: "A",
-            text: "Masaya ako ngayon.",
-          },
-          {
-            key: "B",
-            text: "Sang-ayon ako dahil makatutulong ito sa lahat.",
-          },
-          {
-            key: "C",
-            text: "Maganda ang araw.",
-          },
-          {
-            key: "D",
-            text: "Tahimik ang silid.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What does nag-aalala mean?",
-        options: [
-          {
-            key: "A",
-            text: "Excited",
-          },
-          {
-            key: "B",
-            text: "Worried",
-          },
-          {
-            key: "C",
-            text: "Happy",
-          },
-          {
-            key: "D",
-            text: "Surprised",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
+        id: 3,
         prompt: "Which statement is a fact?",
         options: [
           {
@@ -941,53 +1104,7 @@ export const tagalogLesson21: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 10,
-        prompt: "Which expression means “I understand your point”?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi kita maintindihan.",
-          },
-          {
-            key: "B",
-            text: "Nauunawaan ko ang iyong punto.",
-          },
-          {
-            key: "C",
-            text: "Hindi ako sang-ayon.",
-          },
-          {
-            key: "D",
-            text: "Ano ang ginagawa mo?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 11,
-        prompt: "What is the purpose of using dahil in an opinion statement?",
-        options: [
-          {
-            key: "A",
-            text: "To introduce a reason",
-          },
-          {
-            key: "B",
-            text: "To describe a person",
-          },
-          {
-            key: "C",
-            text: "To ask a question",
-          },
-          {
-            key: "D",
-            text: "To express a greeting",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 12,
+        id: 4,
         prompt: "Which sentence combines an opinion and a reason?",
         options: [
           {
@@ -1009,77 +1126,10 @@ export const tagalogLesson21: StructuredLesson = {
         ],
         answerKey: "B",
       },
-      {
-        id: 13,
-        prompt: "What does sa kabilang banda mean?",
-        options: [
-          {
-            key: "A",
-            text: "In the morning",
-          },
-          {
-            key: "B",
-            text: "On the other hand",
-          },
-          {
-            key: "C",
-            text: "In my opinion",
-          },
-          {
-            key: "D",
-            text: "As a result",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 14,
-        prompt: "Which expression is appropriate when asking someone to explain further?",
-        options: [
-          {
-            key: "A",
-            text: "Maaari mo bang ipaliwanag pa?",
-          },
-          {
-            key: "B",
-            text: "Tumigil ka na.",
-          },
-          {
-            key: "C",
-            text: "Mali ka.",
-          },
-          {
-            key: "D",
-            text: "Ayoko sa ideya mo.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 15,
-        prompt: "Which is the best structure for presenting a well-supported opinion?",
-        options: [
-          {
-            key: "A",
-            text: "Opinion, reason, example, and conclusion.",
-          },
-          {
-            key: "B",
-            text: "Random words without explanation.",
-          },
-          {
-            key: "C",
-            text: "A feeling without context.",
-          },
-          {
-            key: "D",
-            text: "A statement that criticizes other people.",
-          },
-        ],
-        answerKey: "A",
-      },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Vocabulary Matching",
@@ -1187,10 +1237,29 @@ export const tagalogLesson21: StructuredLesson = {
         label: "Complete the vocabulary section",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Complete the lesson proper + Finish Activities 1–3 + Finish Activities 4–7",
-        xp: 50,
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
       },
       {
         section: "assessment",

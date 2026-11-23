@@ -1,9 +1,53 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 27 — imported from "Lesson Plan.pdf", pages 534–556.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson27.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the table "D. Expressions for Updates and
+    // Responsibilities"; to be confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Nais ko pong humingi ng karagdagang oras.",
+      meaning: "I would like to request additional time.",
+    },
+    // Added for Advanced mode, from the table "C. Polite and Professional
+    // Expressions"; to be confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Salamat po sa inyong paglilinaw.",
+      meaning: "Thank you for your clarification.",
+    },
+    // Added for Advanced mode, from the table "D. Expressions for Updates and
+    // Responsibilities"; to be confirmed by the lesson author.
+    {
+      id: "3",
+      text: "May ilang bahagi pa pong kailangang baguhin.",
+      meaning: "There are still some parts that need to be revised.",
+    },
+    // Added for Advanced mode, from Dialogue 3; to be confirmed by the lesson
+    // author. The English is added for Advanced mode (the lesson line has
+    // none).
+    {
+      id: "4",
+      text: "Ipaalam mo sa akin kung may kailangan kang tulong.",
+      meaning: "Let me know if you need help.",
+    },
+  ],
+};
 
 export const tagalogLesson27: StructuredLesson = {
   lessonId: "tagalog_27",
@@ -613,132 +657,52 @@ export const tagalogLesson27: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    instructions: "Select the correct answer for each question.",
-    passPercent: 70,
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the table "C. Polite and Professional
+  // Expressions"; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Paumanhin po sa abala.",
+        answer: "I apologize for the inconvenience.",
+      },
+      {
+        id: "2",
+        term: "Kaugnay nito...",
+        answer: "In connection with this...",
+      },
+      {
+        id: "3",
+        term: "Ayon sa aming napag-usapan...",
+        answer: "According to what we discussed...",
+      },
+      {
+        id: "4",
+        term: "Nauunawaan ko po.",
+        answer: "I understand.",
+      },
+      {
+        id: "5",
+        term: "Nais ko pong ipaalam na...",
+        answer: "I would like to inform you that...",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: ["Could you repeat that?", "I agree.", "In my opinion..."],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
     questions: [
+      // Advanced mode: moved here from the lesson assessment (question 6).
       {
         id: 1,
-        prompt: "What is the Filipino word for \"meeting\"?",
-        options: [
-          {
-            key: "A",
-            text: "Ulat",
-          },
-          {
-            key: "B",
-            text: "Pulong",
-          },
-          {
-            key: "C",
-            text: "Gawain",
-          },
-          {
-            key: "D",
-            text: "Takdang-aralin",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 2,
-        prompt: "What does \"takdang-oras\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Schedule or deadline",
-          },
-          {
-            key: "B",
-            text: "Employee",
-          },
-          {
-            key: "C",
-            text: "Classroom",
-          },
-          {
-            key: "D",
-            text: "Discussion",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 3,
-        prompt: "Which expression means \"I would like to clarify something\"?",
-        options: [
-          {
-            key: "A",
-            text: "Sang-ayon ako.",
-          },
-          {
-            key: "B",
-            text: "Nais ko pong linawin ang isang bagay.",
-          },
-          {
-            key: "C",
-            text: "Maraming salamat po.",
-          },
-          {
-            key: "D",
-            text: "Magandang umaga.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 4,
-        prompt: "What is the meaning of \"panukala\"?",
-        options: [
-          {
-            key: "A",
-            text: "Assignment",
-          },
-          {
-            key: "B",
-            text: "Suggestion or proposal",
-          },
-          {
-            key: "C",
-            text: "Report",
-          },
-          {
-            key: "D",
-            text: "Responsibility",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 5,
-        prompt: "Which word refers to a colleague or co-worker?",
-        options: [
-          {
-            key: "A",
-            text: "Guro",
-          },
-          {
-            key: "B",
-            text: "Mag-aaral",
-          },
-          {
-            key: "C",
-            text: "Kasamahan",
-          },
-          {
-            key: "D",
-            text: "Tagapamahala",
-          },
-        ],
-        answerKey: "C",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 6,
         prompt: "You want to ask your instructor to repeat an explanation. What should you say?",
         options: [
           {
@@ -761,8 +725,182 @@ export const tagalogLesson27: StructuredLesson = {
         answerKey: "C",
         title: "Part B: Appropriate Communication",
       },
+      // Advanced mode: moved here from the lesson assessment (question 11).
       {
-        id: 7,
+        id: 2,
+        prompt: "Your supervisor asks about your progress. You have completed half of your assigned task.\nWhich response is most appropriate?",
+        options: [
+          {
+            key: "A",
+            text: "\"Hindi pa tapos. Mamaya na.\"",
+          },
+          {
+            key: "B",
+            text: "\"Kalahati na po ng gawain ang natapos ko. Ipinagpapatuloy ko na po ang natitirang bahagi.\"",
+          },
+          {
+            key: "C",
+            text: "\"Bahala na po.\"",
+          },
+          {
+            key: "D",
+            text: "\"Hindi ko alam.\"",
+          },
+        ],
+        answerKey: "B",
+        title: "Part C: Application",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 12).
+      {
+        id: 3,
+        prompt: "During a meeting, you disagree with a suggestion. Which response is most appropriate?",
+        options: [
+          {
+            key: "A",
+            text: "\"Mali ang sinabi mo.\"",
+          },
+          {
+            key: "B",
+            text: "\"Walang saysay ang mungkahi mo.\"",
+          },
+          {
+            key: "C",
+            text: "\"Nauunawaan ko ang inyong punto, ngunit may iba akong pananaw.\"",
+          },
+          {
+            key: "D",
+            text: "\"Ayoko niyan.\"",
+          },
+        ],
+        answerKey: "C",
+        title: "Part C: Application",
+      },
+      // Added for Advanced mode, from the extra "Identify the Appropriate
+      // Expression" (item 5, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "You need to ask about a submission deadline.",
+        options: [
+          {
+            key: "A",
+            text: "Kailan ang deadline?",
+          },
+          {
+            key: "B",
+            text: "Kailan po ang takdang-oras ng pagsusumite?",
+          },
+          {
+            key: "C",
+            text: "Bakit kailangan iyan?",
+          },
+        ],
+        answerKey: "B",
+        title: "Identify the Appropriate Expression",
+        instructions: "Choose the most appropriate expression for each situation.",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Dialogue 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        situation: "Ana wants the whole group, Mark included, to meet tomorrow afternoon. She asks Mark.",
+        sentence: "Sang-ayon ako. Maaari ba ________ magpulong bukas ng hapon?",
+        hint: "we, including you",
+        answer: "tayong",
+        wordBank: ["tayong", "kaming", "silang", "kayong"],
+        meaning: "I agree. Can we meet tomorrow afternoon?",
+      },
+      // Added for Advanced mode, from the table "D. Expressions for Updates
+      // and Responsibilities"; to be confirmed by the lesson author.
+      {
+        id: "2",
+        situation: "Your supervisor asks what you're doing right now. You're in the middle of the task you were given.",
+        sentence: "Kasalukuyan ko pong ________ ang gawain.",
+        hint: "am doing",
+        answer: "ginagawa",
+        wordBank: ["ginagawa", "ginawa", "gagawin"],
+        meaning: "I am currently working on the task.",
+      },
+      // Added for Advanced mode, from Dialogue 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        situation: "Your supervisor asks when the report will be ready. If nothing goes wrong, you can hand it in tomorrow morning.",
+        sentence: "Kung walang magiging problema, ________ ko po ito bukas ng umaga.",
+        hint: "will be able to submit",
+        answer: "maipapasa",
+        wordBank: ["maipapasa", "naipasa", "naipapasa"],
+        meaning: "If there are no problems, I can submit it tomorrow morning.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from Dialogue 1; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        words: ["bahagi", "hindi", "naunawaan", "Aling", "ang", "mo"],
+        answer: ["Aling", "bahagi", "ang", "hindi", "mo", "naunawaan"],
+        display: "Aling bahagi ang hindi mo naunawaan?",
+        meaning: "Which part did you not understand?",
+        situation: "You're a teacher. A student says they're confused about the assignment instructions. Ask which part.",
+        distractors: ["sino", "kailan"],
+      },
+      // Added for Advanced mode, from Dialogue 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        words: ["na", "ang", "datos", "Kumpleto", "ba", "mga"],
+        answer: ["Kumpleto", "na", "ba", "ang", "mga", "datos"],
+        display: "Kumpleto na ba ang mga datos?",
+        meaning: "Is the data complete?",
+        situation: "You're a supervisor reviewing an employee's report. Ask whether all the data is in.",
+        distractors: ["kulang", "saan"],
+      },
+      // Added for Advanced mode, from the table "D. Expressions for Updates
+      // and Responsibilities"; to be confirmed by the lesson author.
+      {
+        id: "3",
+        words: ["na", "namin", "problema", "Natukoy", "po", "ang"],
+        answer: ["Natukoy", "na", "po", "namin", "ang", "problema"],
+        display: "Natukoy na po namin ang problema.",
+        meaning: "We have already identified the problem.",
+        situation: "Your team has found what is causing a system error. Tell your manager.",
+        distractors: ["nila", "ninyo"],
+      },
+      // Added for Advanced mode, from the table "D. Expressions for Updates
+      // and Responsibilities"; to be confirmed by the lesson author.
+      {
+        id: "4",
+        words: ["mungkahi", "akong", "May", "po", "solusyon"],
+        answer: ["May", "mungkahi", "po", "akong", "solusyon"],
+        display: "May mungkahi po akong solusyon.",
+        meaning: "I have a suggested solution.",
+        situation: "In a meeting about the system error, you have an idea for fixing it. Tell the manager.",
+        distractors: ["problema", "kang"],
+      },
+    ],
+  },
+  assessment: {
+    instructions: "Select the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
+    passPercent: 70,
+    questions: [
+      {
+        id: 1,
         prompt: "Which expression is appropriate when giving a professional progress update?",
         options: [
           {
@@ -786,7 +924,7 @@ export const tagalogLesson27: StructuredLesson = {
         title: "Part B: Appropriate Communication",
       },
       {
-        id: 8,
+        id: 2,
         prompt: "Which expression respectfully introduces a suggestion?",
         options: [
           {
@@ -810,103 +948,7 @@ export const tagalogLesson27: StructuredLesson = {
         title: "Part B: Appropriate Communication",
       },
       {
-        id: 9,
-        prompt: "What should you do if you do not understand an instruction?",
-        options: [
-          {
-            key: "A",
-            text: "Ignore the instruction.",
-          },
-          {
-            key: "B",
-            text: "Pretend that you understand.",
-          },
-          {
-            key: "C",
-            text: "Ask for clarification politely.",
-          },
-          {
-            key: "D",
-            text: "Blame the person explaining it.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part B: Appropriate Communication",
-      },
-      {
-        id: 10,
-        prompt: "Which expression is commonly used to show agreement?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako kumbinsido.",
-          },
-          {
-            key: "B",
-            text: "Sang-ayon ako sa mungkahing iyan.",
-          },
-          {
-            key: "C",
-            text: "Hindi ko nauunawaan.",
-          },
-          {
-            key: "D",
-            text: "Paumanhin po.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part B: Appropriate Communication",
-      },
-      {
-        id: 11,
-        prompt: "Your supervisor asks about your progress. You have completed half of your assigned task.\nWhich response is most appropriate?",
-        options: [
-          {
-            key: "A",
-            text: "\"Hindi pa tapos. Mamaya na.\"",
-          },
-          {
-            key: "B",
-            text: "\"Kalahati na po ng gawain ang natapos ko. Ipinagpapatuloy ko na po ang natitirang bahagi.\"",
-          },
-          {
-            key: "C",
-            text: "\"Bahala na po.\"",
-          },
-          {
-            key: "D",
-            text: "\"Hindi ko alam.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C: Application",
-      },
-      {
-        id: 12,
-        prompt: "During a meeting, you disagree with a suggestion. Which response is most appropriate?",
-        options: [
-          {
-            key: "A",
-            text: "\"Mali ang sinabi mo.\"",
-          },
-          {
-            key: "B",
-            text: "\"Walang saysay ang mungkahi mo.\"",
-          },
-          {
-            key: "C",
-            text: "\"Nauunawaan ko ang inyong punto, ngunit may iba akong pananaw.\"",
-          },
-          {
-            key: "D",
-            text: "\"Ayoko niyan.\"",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C: Application",
-      },
-      {
-        id: 13,
+        id: 3,
         prompt: "You need additional time to finish an assignment. What should you do?",
         options: [
           {
@@ -930,7 +972,7 @@ export const tagalogLesson27: StructuredLesson = {
         title: "Part C: Application",
       },
       {
-        id: 14,
+        id: 4,
         prompt: "Which statement is most appropriate when ending a formal conversation?",
         options: [
           {
@@ -953,32 +995,10 @@ export const tagalogLesson27: StructuredLesson = {
         answerKey: "C",
         title: "Part C: Application",
       },
-      {
-        id: 15,
-        prompt: "Why is it important to adjust your language in academic and professional environments?",
-        options: [
-          {
-            key: "A",
-            text: "To use complicated words in every conversation.",
-          },
-          {
-            key: "B",
-            text: "To avoid communicating with other people.",
-          },
-          {
-            key: "C",
-            text: "To communicate respectfully and appropriately depending on the situation.",
-          },
-          {
-            key: "D",
-            text: "To make every conversation sound exactly the same.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C: Application",
-      },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Identify the Appropriate Expression",
@@ -1068,15 +1088,35 @@ export const tagalogLesson27: StructuredLesson = {
         label: "Vocabulary Review",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Lesson Proper + Guided Conversations + Practice Activities",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
       {
         section: "assessment",
         label: "Lesson Assessment",
-        xp: 30,
+        xp: 20,
       },
     ],
     total: 80,

@@ -1,9 +1,53 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 29 — imported from "Lesson Plan.pdf", pages 584–605.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson29.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from the table "C. Explaining Problems"; to be
+    // confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Hindi ko po inaasahan ang nangyari.",
+      meaning: "I did not expect what happened.",
+    },
+    // Added for Advanced mode, from the table "C. Explaining Problems"; to be
+    // confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Maaari po ba nating pag-usapan ito?",
+      meaning: "Can we discuss this?",
+    },
+    // Added for Advanced mode, from Situation 4; to be confirmed by the
+    // lesson author. The English is added for Advanced mode (the lesson line
+    // has none).
+    {
+      id: "3",
+      text: "Kulay itim po ito at may maliit na pulang disenyo sa harap.",
+      meaning: "It is black and has a small red design on the front.",
+    },
+    // Added for Advanced mode, from the table "E. Ending a Conversation"; to
+    // be confirmed by the lesson author.
+    {
+      id: "4",
+      text: "Sana ay magkita tayong muli.",
+      meaning: "I hope we meet again.",
+    },
+  ],
+};
 
 export const tagalogLesson29: StructuredLesson = {
   lessonId: "tagalog_29",
@@ -585,132 +629,314 @@ export const tagalogLesson29: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Added for Advanced mode, from the table "D. Responding to Unexpected
+  // Situations"; to be confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      {
+        id: "1",
+        term: "Ayos ka lang ba?",
+        answer: "Are you okay?",
+      },
+      {
+        id: "2",
+        term: "Huwag kang mag-alala.",
+        answer: "Do not worry.",
+      },
+      {
+        id: "3",
+        term: "Tatawag ako ng tulong.",
+        answer: "I will call for help.",
+      },
+      {
+        id: "4",
+        term: "Sandali, aalamin ko muna.",
+        answer: "Wait, I will check first.",
+      },
+      {
+        id: "5",
+        term: "Kailangan nating kumilos agad.",
+        answer: "We need to act immediately.",
+      },
+    ],
+    // Added for Advanced mode, from the lesson's own tables; to be confirmed
+    // by the lesson author. Wrong answers for the matching step.
+    distractors: [
+      "I am not sure.",
+      "What happened?",
+      "Let us see what we can do.",
+      "I need help.",
+    ],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Advanced mode: moved here from the lesson assessment (question 8).
+      {
+        id: 1,
+        prompt: "Your colleague tells you about a problem at work. Which response is most appropriate?",
+        options: [
+          {
+            key: "A",
+            text: "\"Hindi ko problema iyan.\"",
+          },
+          {
+            key: "B",
+            text: "\"Nauunawaan ko. Tingnan natin kung paano natin ito malulutas.\"",
+          },
+          {
+            key: "C",
+            text: "\"Bahala ka na.\"",
+          },
+          {
+            key: "D",
+            text: "\"Huwag mo akong kausapin.\"",
+          },
+        ],
+        answerKey: "B",
+        title: "Part B: Situational Communication",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 11).
+      {
+        id: 2,
+        prompt: "A person asks you for help, but you are currently busy. Which response is most appropriate?",
+        options: [
+          {
+            key: "A",
+            text: "\"Ayoko.\"",
+          },
+          {
+            key: "B",
+            text: "\"Huwag mo akong istorbohin.\"",
+          },
+          {
+            key: "C",
+            text: "\"Pasensya na, may ginagawa ako ngayon. Maaari ba kitang tulungan mamaya?\"",
+          },
+          {
+            key: "D",
+            text: "\"Bahala ka.\"",
+          },
+        ],
+        answerKey: "C",
+        title: "Part C: Application",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 12).
+      {
+        id: 3,
+        prompt: "You realize that you misunderstood someone's instructions. What should you say?",
+        options: [
+          {
+            key: "A",
+            text: "\"Mali ka.\"",
+          },
+          {
+            key: "B",
+            text: "\"Pasensya na, mali pala ang pagkaunawa ko.\"",
+          },
+          {
+            key: "C",
+            text: "\"Hindi ko pakikinggan iyan.\"",
+          },
+          {
+            key: "D",
+            text: "\"Wala akong pakialam.\"",
+          },
+        ],
+        answerKey: "B",
+        title: "Part C: Application",
+      },
+      // Added for Advanced mode, from the extra "Identify the Appropriate
+      // Response" (item 5, answer inferred); to be confirmed by the lesson
+      // author.
+      {
+        id: 4,
+        prompt: "You need to politely end a conversation.",
+        options: [
+          {
+            key: "A",
+            text: "\"Umalis ka na.\"",
+          },
+          {
+            key: "B",
+            text: "\"Sige, bahala ka.\"",
+          },
+          {
+            key: "C",
+            text: "\"Maraming salamat po. Ingat po kayo!\"",
+          },
+        ],
+        answerKey: "C",
+        title: "Identify the Appropriate Response",
+        instructions: "Choose the best response for each situation.",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Situation 5; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        situation: "Your supervisor asks whether your team tried to fix the data program. You did, but it still doesn't work.",
+        sentence: "Sinubukan na po naming ayusin, ________ hindi pa rin ito gumagana.",
+        hint: "but",
+        answer: "ngunit",
+        wordBank: ["ngunit", "kaya", "dahil", "upang"],
+        meaning: "We already tried to fix it, but it still is not working.",
+      },
+      // Added for Advanced mode, from Situation 4; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        situation: "A guard asks when you last saw your lost wallet. It was this morning, just as you were leaving the library.",
+        sentence: "Kaninang umaga po, ________ ako umalis sa silid-aklatan.",
+        hint: "before",
+        answer: "bago",
+        wordBank: ["bago", "pagkatapos", "habang", "kapag"],
+        meaning: "This morning, before I left the library.",
+      },
+      // Added for Advanced mode, from Situation 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        situation: "You're a server, and a customer asks what you recommend. Suggest the restaurant's favorite dish.",
+        sentence: "Subukan ________ po ang aming sinigang na baboy.",
+        hint: "you, polite",
+        answer: "ninyo",
+        wordBank: ["ninyo", "namin", "nila", "natin"],
+        meaning: "Please try our pork sinigang.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from Situation 2; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "1",
+        words: [
+          "sinigang",
+          "baboy",
+          "isang",
+          "tubig",
+          "Isang",
+          "na",
+          "at",
+          "basong",
+        ],
+        answer: [
+          "Isang",
+          "sinigang",
+          "na",
+          "baboy",
+          "at",
+          "isang",
+          "basong",
+          "tubig",
+        ],
+        display: "Isang sinigang na baboy at isang basong tubig.",
+        meaning: "One pork sinigang and one glass of water.",
+        situation: "The server at a restaurant is ready to take your order. Order one pork sinigang and a glass of water.",
+        distractors: ["dalawang", "manok"],
+      },
+      // Added for Advanced mode, from Situation 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "2",
+        words: [
+          "Biyernes",
+          "ang",
+          "namin",
+          "mga",
+          "Hanggang",
+          "lamang",
+          "pagtanggap",
+          "ng",
+          "dokumento",
+        ],
+        answer: [
+          "Hanggang",
+          "Biyernes",
+          "lamang",
+          "ang",
+          "pagtanggap",
+          "namin",
+          "ng",
+          "mga",
+          "dokumento",
+        ],
+        display: "Hanggang Biyernes lamang ang pagtanggap namin ng mga dokumento.",
+        meaning: "We accept documents only until Friday.",
+        situation: "You work at the school office. A student asks until when you accept enrollment papers. The answer is Friday.",
+        distractors: ["Lunes", "ninyo"],
+      },
+      // Added for Advanced mode, from Situation 3; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "3",
+        words: ["takdang-oras", "ba", "pagsusumite", "May", "po", "ang"],
+        answer: ["May", "takdang-oras", "po", "ba", "ang", "pagsusumite"],
+        display: "May takdang-oras po ba ang pagsusumite?",
+        meaning: "Is there a deadline for submission?",
+        situation: "You're asking the school office about enrollment papers. Ask whether there is a deadline for handing them in.",
+        distractors: ["wala", "kailan"],
+      },
+      // Added for Advanced mode, from Situation 5; to be confirmed by the
+      // lesson author. The English is added for Advanced mode (the lesson
+      // line has none).
+      {
+        id: "4",
+        words: [
+          "na",
+          "po",
+          "ng",
+          "tugon",
+          "Naghihintay",
+          "lamang",
+          "kami",
+          "kanilang",
+        ],
+        answer: [
+          "Naghihintay",
+          "na",
+          "lamang",
+          "po",
+          "kami",
+          "ng",
+          "kanilang",
+          "tugon",
+        ],
+        display: "Naghihintay na lamang po kami ng kanilang tugon.",
+        meaning: "We are just waiting for their response.",
+        situation: "Your supervisor asks if you've told technical support about the problem. You have; now you're waiting for their reply.",
+        distractors: ["sila", "nagsimula"],
+      },
+    ],
+  },
   assessment: {
     instructions: "Select the correct answer for each question.",
+    // Advanced mode: 70% of 4 questions = 3 correct.
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What does \"Maaari ba akong magtanong?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "May I ask a question?",
-          },
-          {
-            key: "B",
-            text: "May I leave?",
-          },
-          {
-            key: "C",
-            text: "Can I eat?",
-          },
-          {
-            key: "D",
-            text: "Can I sleep?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 2,
-        prompt: "Which expression means \"I do not understand\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nauunawaan ko.",
-          },
-          {
-            key: "B",
-            text: "Hindi ko nauunawaan.",
-          },
-          {
-            key: "C",
-            text: "Maraming salamat.",
-          },
-          {
-            key: "D",
-            text: "Walang anuman.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 3,
-        prompt: "What does \"Nais ko pong ipaliwanag ang sitwasyon\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I want to leave the situation.",
-          },
-          {
-            key: "B",
-            text: "I would like to explain the situation.",
-          },
-          {
-            key: "C",
-            text: "I do not know the situation.",
-          },
-          {
-            key: "D",
-            text: "I want to change the situation.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 4,
-        prompt: "Which expression is appropriate when thanking someone?",
-        options: [
-          {
-            key: "A",
-            text: "Ano ang nangyari?",
-          },
-          {
-            key: "B",
-            text: "Sandali lamang.",
-          },
-          {
-            key: "C",
-            text: "Maraming salamat sa inyong tulong.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko sigurado.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 5,
-        prompt: "What is the meaning of \"Nagkaroon ng hindi pagkakaunawaan\"?",
-        options: [
-          {
-            key: "A",
-            text: "An agreement was reached.",
-          },
-          {
-            key: "B",
-            text: "A misunderstanding occurred.",
-          },
-          {
-            key: "C",
-            text: "Someone arrived.",
-          },
-          {
-            key: "D",
-            text: "A meeting started.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A: Vocabulary and Expressions",
-      },
-      {
-        id: 6,
         prompt: "You need to ask a stranger for directions. Which is the most appropriate opening?",
         options: [
           {
@@ -734,7 +960,7 @@ export const tagalogLesson29: StructuredLesson = {
         title: "Part B: Situational Communication",
       },
       {
-        id: 7,
+        id: 2,
         prompt: "Someone gives you instructions that you do not understand. What should you do?",
         options: [
           {
@@ -758,31 +984,7 @@ export const tagalogLesson29: StructuredLesson = {
         title: "Part B: Situational Communication",
       },
       {
-        id: 8,
-        prompt: "Your colleague tells you about a problem at work. Which response is most appropriate?",
-        options: [
-          {
-            key: "A",
-            text: "\"Hindi ko problema iyan.\"",
-          },
-          {
-            key: "B",
-            text: "\"Nauunawaan ko. Tingnan natin kung paano natin ito malulutas.\"",
-          },
-          {
-            key: "C",
-            text: "\"Bahala ka na.\"",
-          },
-          {
-            key: "D",
-            text: "\"Huwag mo akong kausapin.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "Part B: Situational Communication",
-      },
-      {
-        id: 9,
+        id: 3,
         prompt: "You want to explain that you lost your bag. Which statement is correct?",
         options: [
           {
@@ -806,127 +1008,7 @@ export const tagalogLesson29: StructuredLesson = {
         title: "Part B: Situational Communication",
       },
       {
-        id: 10,
-        prompt: "What is the purpose of asking follow-up questions?",
-        options: [
-          {
-            key: "A",
-            text: "To interrupt the conversation.",
-          },
-          {
-            key: "B",
-            text: "To make the conversation longer without reason.",
-          },
-          {
-            key: "C",
-            text: "To understand information more clearly and maintain communication.",
-          },
-          {
-            key: "D",
-            text: "To avoid answering questions.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part B: Situational Communication",
-      },
-      {
-        id: 11,
-        prompt: "A person asks you for help, but you are currently busy. Which response is most appropriate?",
-        options: [
-          {
-            key: "A",
-            text: "\"Ayoko.\"",
-          },
-          {
-            key: "B",
-            text: "\"Huwag mo akong istorbohin.\"",
-          },
-          {
-            key: "C",
-            text: "\"Pasensya na, may ginagawa ako ngayon. Maaari ba kitang tulungan mamaya?\"",
-          },
-          {
-            key: "D",
-            text: "\"Bahala ka.\"",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C: Application",
-      },
-      {
-        id: 12,
-        prompt: "You realize that you misunderstood someone's instructions. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "\"Mali ka.\"",
-          },
-          {
-            key: "B",
-            text: "\"Pasensya na, mali pala ang pagkaunawa ko.\"",
-          },
-          {
-            key: "C",
-            text: "\"Hindi ko pakikinggan iyan.\"",
-          },
-          {
-            key: "D",
-            text: "\"Wala akong pakialam.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C: Application",
-      },
-      {
-        id: 13,
-        prompt: "Which is an important characteristic of a good situational dialogue?",
-        options: [
-          {
-            key: "A",
-            text: "It uses unrelated sentences.",
-          },
-          {
-            key: "B",
-            text: "It ignores the situation.",
-          },
-          {
-            key: "C",
-            text: "It contains appropriate expressions and responses based on the context.",
-          },
-          {
-            key: "D",
-            text: "It repeats the same words.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C: Application",
-      },
-      {
-        id: 14,
-        prompt: "Why is role-playing useful in language learning?",
-        options: [
-          {
-            key: "A",
-            text: "It allows learners to practice realistic communication situations.",
-          },
-          {
-            key: "B",
-            text: "It eliminates the need to learn vocabulary.",
-          },
-          {
-            key: "C",
-            text: "It prevents learners from speaking.",
-          },
-          {
-            key: "D",
-            text: "It focuses only on memorization.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C: Application",
-      },
-      {
-        id: 15,
+        id: 4,
         prompt: "What should learners do when they do not know a particular Filipino word during a\nconversation?",
         options: [
           {
@@ -951,6 +1033,8 @@ export const tagalogLesson29: StructuredLesson = {
       },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Match the Situation with the Appropriate Expression",
@@ -1048,15 +1132,35 @@ export const tagalogLesson29: StructuredLesson = {
         label: "Vocabulary Review",
         xp: 10,
       },
+      // Adjusted for Advanced mode
       {
         section: "conversation",
         label: "Lesson Proper + Guided Situational Dialogues + Practice Activities",
-        xp: 40,
+        xp: 10,
       },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 15,
+      },
+      // Adjusted for Advanced mode
       {
         section: "assessment",
         label: "Lesson Assessment",
-        xp: 30,
+        xp: 20,
       },
     ],
     total: 80,

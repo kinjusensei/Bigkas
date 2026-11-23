@@ -1,9 +1,52 @@
-import { StructuredLesson } from "../../types/structuredLesson";
+import {
+  LessonSpeaking,
+  StructuredLesson,
+} from "../../types/structuredLesson";
 
 // Tagalog Lesson 30 — imported from "Lesson Plan.pdf", pages 606–631.
 // The Tagalog and English text is copied as written, including likely
 // typos, which are listed in docs/import-issues.md. Activities without an
 // answer key or a screen are in extraActivities.
+//
+// Advanced mode: 20 items (1 matching activity with 5 pairs, 4 multiple
+// choice, 3 fill in the blanks, 4 Arrange the Words, 4 speaking sentences,
+// 4 assessment questions). Items left out are in
+// docs/advanced-mode-removed/tagalog-lesson30.md.
+
+const speaking: LessonSpeaking = {
+  title: "Speaking Practice",
+  instructions: "Listen to the model pronunciation, then repeat the following sentences.",
+  phrases: [
+    // Added for Advanced mode, from Lesson 21 (review), Conversation 2; to be
+    // confirmed by the lesson author.
+    {
+      id: "1",
+      text: "Nagpapasalamat din ako sa mga taong tumulong sa akin.",
+      meaning: "I am also grateful to the people who helped me.",
+    },
+    // Added for Advanced mode, from Lesson 22 (review), Useful Phrases (C.
+    // Giving Examples); to be confirmed by the lesson author.
+    {
+      id: "2",
+      text: "Gaya ng pagbabasa, nakatutulong din ang pagsusulat sa pagkatuto.",
+      meaning: "Like reading, writing also helps in learning.",
+    },
+    // Added for Advanced mode, from Lesson 24 (review), Useful Phrases and
+    // Sentences; to be confirmed by the lesson author.
+    {
+      id: "3",
+      text: "Samantalang naghahanda ang mga guro, inaayos naman ng mga mag-aaral ang silid.",
+      meaning: "While the teachers are preparing, the students are arranging the room.",
+    },
+    // Added for Advanced mode, from Lesson 26 (review), table "C. Common
+    // Filipino Proverbs"; to be confirmed by the lesson author.
+    {
+      id: "4",
+      text: "Kapag may itinanim, may aanihin.",
+      meaning: "Whatever is planted will eventually be harvested.",
+    },
+  ],
+};
 
 export const tagalogLesson30: StructuredLesson = {
   lessonId: "tagalog_30",
@@ -219,886 +262,267 @@ export const tagalogLesson30: StructuredLesson = {
       ],
     },
   ],
+  // Advanced mode: 1 matching activity (5 pairs), 4 multiple choice, 3 fill
+  // in the blanks, 4 Arrange the Words, 4 speaking sentences, 4 assessment
+  // questions.
+  // Advanced mode review: each pair is from the lesson named above it; to be
+  // confirmed by the lesson author.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Tagalog expression with its English meaning.",
+    pairs: [
+      // Added for Advanced mode, from Lesson 21 (review); to be confirmed by
+      // the lesson author.
+      {
+        id: "1",
+        term: "Sa pagkakaintindi ko",
+        answer: "As I understand it",
+      },
+      // Added for Advanced mode, from Lesson 23 (review); to be confirmed by
+      // the lesson author.
+      {
+        id: "2",
+        term: "Hindi lamang iyan ang dapat isaalang-alang.",
+        answer: "That is not the only thing that should be considered.",
+      },
+      // Added for Advanced mode, from Lesson 26 (review); to be confirmed by
+      // the lesson author.
+      {
+        id: "3",
+        term: "Sige lang",
+        answer: "Go ahead / Keep going",
+      },
+      // Added for Advanced mode, from Lesson 28 (review); to be confirmed by
+      // the lesson author.
+      {
+        id: "4",
+        term: "Hindi nagtagal",
+        answer: "Before long",
+      },
+      // Added for Advanced mode, from Lesson 29 (review); to be confirmed by
+      // the lesson author.
+      {
+        id: "5",
+        term: "Ipagpaumanhin mo.",
+        answer: "Excuse me / Please forgive me.",
+      },
+    ],
+    // Added for Advanced mode, from the meanings in Lessons 21–29; to be
+    // confirmed by the lesson author. Wrong answers for the matching step.
+    distractors: [
+      "In other words",
+      "Until next time!",
+      "I have another point.",
+      "Just a moment.",
+    ],
+  },
+  choiceActivity: {
+    title: "Choose the Best Answer",
+    instructions: "Read each situation or question, then choose the best answer.",
+    questions: [
+      // Advanced mode: moved here from the lesson assessment (question 44).
+      {
+        id: 1,
+        prompt: "A stranger asks you where the nearest hospital is. You know the location. What should you say?",
+        options: [
+          {
+            key: "A",
+            text: "\"Hindi ko problema iyan.\"",
+          },
+          {
+            key: "B",
+            text: "\"Dumiretso po kayo at makikita ninyo ang ospital sa kanan.\"",
+          },
+          {
+            key: "C",
+            text: "\"Huwag kang magtanong.\"",
+          },
+          {
+            key: "D",
+            text: "\"Wala akong alam.\"",
+          },
+        ],
+        answerKey: "B",
+        instructions: "Choose the most appropriate response for each situation.",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 45).
+      {
+        id: 2,
+        prompt: "Your teacher gives an instruction that you do not understand. What should you say?",
+        options: [
+          {
+            key: "A",
+            text: "\"Hindi ko gagawin iyan.\"",
+          },
+          {
+            key: "B",
+            text: "\"Maaari po ba ninyong ipaliwanag muli ang panuto?\"",
+          },
+          {
+            key: "C",
+            text: "\"Bahala na po.\"",
+          },
+          {
+            key: "D",
+            text: "\"Ayoko na.\"",
+          },
+        ],
+        answerKey: "B",
+        instructions: "Choose the most appropriate response for each situation.",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 46).
+      {
+        id: 3,
+        prompt: "Your colleague suggests a solution during a meeting. You agree with the idea. What should you\nsay?",
+        options: [
+          {
+            key: "A",
+            text: "\"Walang saysay iyan.\"",
+          },
+          {
+            key: "B",
+            text: "\"Sang-ayon ako sa inyong mungkahi.\"",
+          },
+          {
+            key: "C",
+            text: "\"Hindi ko kailangan iyan.\"",
+          },
+          {
+            key: "D",
+            text: "\"Huwag na nating pag-usapan.\"",
+          },
+        ],
+        answerKey: "B",
+        instructions: "Choose the most appropriate response for each situation.",
+      },
+      // Advanced mode: moved here from the lesson assessment (question 48).
+      {
+        id: 4,
+        prompt: "You are ordering food at a restaurant. Which expression is most appropriate?",
+        options: [
+          {
+            key: "A",
+            text: "\"Bigyan mo ako ng pagkain.\"",
+          },
+          {
+            key: "B",
+            text: "\"Maaari po akong umorder ng isang plato ng adobo?\"",
+          },
+          {
+            key: "C",
+            text: "\"Kumain ka na.\"",
+          },
+          {
+            key: "D",
+            text: "\"Wala akong gusto.\"",
+          },
+        ],
+        answerKey: "B",
+        instructions: "Choose the most appropriate response for each situation.",
+      },
+    ],
+  },
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // Added for Advanced mode, from Lesson 27 (review), Dialogue 2; to be
+      // confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "1",
+        situation: "Your group's presentation topics are out of order. Suggest a meeting so everyone can talk about the order.",
+        sentence: "Sa palagay ko, kailangan nating magpulong ________ mapag-usapan ang pagkakasunod-sunod ng mga paksa.",
+        hint: "so that",
+        answer: "upang",
+        wordBank: ["upang", "kaya", "ngunit", "kapag"],
+        meaning: "In my opinion, we need to hold a meeting so that we can discuss the order of the topics.",
+      },
+      // Added for Advanced mode, from Lesson 29 (review), Situation 5; to be
+      // confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "2",
+        situation: "Your supervisor asks when the problem with the data program started. It started yesterday afternoon.",
+        sentence: "________ po ito kahapon ng hapon.",
+        hint: "started",
+        answer: "Nagsimula",
+        wordBank: ["Nagsimula", "Nagsisimula", "Magsisimula"],
+        meaning: "It started yesterday afternoon.",
+      },
+      // Added for Advanced mode, from Lesson 22 (review), Conversation 2; to
+      // be confirmed by the lesson author.
+      {
+        id: "3",
+        situation: "Your friend asks why the computer isn't working. You think the power connection is to blame.",
+        sentence: "Posibleng ________ problema sa koneksiyon ng kuryente.",
+        hint: "because of",
+        answer: "dahil sa",
+        wordBank: ["dahil sa", "kaya", "bagaman", "samantala"],
+        meaning: "It may be because of a problem with the electrical connection.",
+      },
+    ],
+  },
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // Added for Advanced mode, from Lesson 27 (review), Dialogue 2; to be
+      // confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "1",
+        words: ["natin", "iba", "mga", "Ipaalam", "sa", "nating", "kasapi"],
+        answer: ["Ipaalam", "natin", "sa", "iba", "nating", "mga", "kasapi"],
+        display: "Ipaalam natin sa iba nating mga kasapi.",
+        meaning: "Let's inform our other members.",
+        situation: "You and Ana have set a group meeting for tomorrow afternoon. Suggest that the two of you tell the rest of the group.",
+        distractors: ["namin", "ninyo"],
+      },
+      // Added for Advanced mode, from Lesson 28 (review), Dialogue 2; to be
+      // confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "2",
+        words: ["muna", "sa", "tindahan", "Sumilong", "ako", "isang"],
+        answer: ["Sumilong", "muna", "ako", "sa", "isang", "tindahan"],
+        display: "Sumilong muna ako sa isang tindahan.",
+        meaning: "I took shelter in a store first.",
+        situation: "Jessa asks what you did when heavy rain caught you on the way home.",
+        distractors: ["umalis", "bahay"],
+      },
+      // Added for Advanced mode, from Lesson 25 (review), Conversation 2; to
+      // be confirmed by the lesson author. The English is added for Advanced
+      // mode (the lesson line has none).
+      {
+        id: "3",
+        words: ["ko", "lamang", "ilang", "Inaayos", "na", "ang", "detalye"],
+        answer: ["Inaayos", "ko", "na", "lamang", "ang", "ilang", "detalye"],
+        display: "Inaayos ko na lamang ang ilang detalye.",
+        meaning: "I am just fixing a few details.",
+        situation: "A groupmate asks if your part of the presentation is done. It's almost finished; only small things are left.",
+        distractors: ["ninyo", "lahat"],
+      },
+      // Added for Advanced mode, from Lesson 23 (review), Useful Phrases (D.
+      // Asking About Someone's Viewpoint); to be confirmed by the lesson
+      // author.
+      {
+        id: "4",
+        words: ["iba", "pa", "dahilan", "May", "ka", "bang"],
+        answer: ["May", "iba", "ka", "pa", "bang", "dahilan"],
+        display: "May iba ka pa bang dahilan?",
+        meaning: "Do you have another reason?",
+        situation: "Your classmate gave one reason for their opinion. Ask whether they have any other reason.",
+        distractors: ["sino", "kami"],
+      },
+    ],
+  },
   assessment: {
-    passPercent: 80,
+    // Advanced mode: 75% of 4 questions = 3 correct.
+    passPercent: 75,
     questions: [
       {
         id: 1,
-        prompt: "What does \"karanasan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Responsibility",
-          },
-          {
-            key: "B",
-            text: "Experience",
-          },
-          {
-            key: "C",
-            text: "Environment",
-          },
-          {
-            key: "D",
-            text: "Conversation",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 2,
-        prompt: "What is the Filipino word for \"colleague\"?",
-        options: [
-          {
-            key: "A",
-            text: "Kasamahan",
-          },
-          {
-            key: "B",
-            text: "Guro",
-          },
-          {
-            key: "C",
-            text: "Mag-aaral",
-          },
-          {
-            key: "D",
-            text: "Kapamilya",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 3,
-        prompt: "Which expression means \"I would like to clarify something\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nais ko pong linawin ang isang bagay.",
-          },
-          {
-            key: "B",
-            text: "Maraming salamat po.",
-          },
-          {
-            key: "C",
-            text: "Hindi ko sigurado.",
-          },
-          {
-            key: "D",
-            text: "Magandang araw po.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 4,
-        prompt: "What does \"suliranin\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Solution",
-          },
-          {
-            key: "B",
-            text: "Problem",
-          },
-          {
-            key: "C",
-            text: "Beginning",
-          },
-          {
-            key: "D",
-            text: "Achievement",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 5,
-        prompt: "Which expression means \"in the end\"?",
-        options: [
-          {
-            key: "A",
-            text: "Samantala",
-          },
-          {
-            key: "B",
-            text: "Pagkatapos",
-          },
-          {
-            key: "C",
-            text: "Sa huli",
-          },
-          {
-            key: "D",
-            text: "Noong una",
-          },
-        ],
-        answerKey: "C",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 6,
-        prompt: "What is the Filipino word for \"suggestion or proposal\"?",
-        options: [
-          {
-            key: "A",
-            text: "Panukala",
-          },
-          {
-            key: "B",
-            text: "Pangyayari",
-          },
-          {
-            key: "C",
-            text: "Salaysay",
-          },
-          {
-            key: "D",
-            text: "Tungkulin",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 7,
-        prompt: "Which word refers to a person who manages or supervises employees?",
-        options: [
-          {
-            key: "A",
-            text: "Kawani",
-          },
-          {
-            key: "B",
-            text: "Tagapamahala",
-          },
-          {
-            key: "C",
-            text: "Mag-aaral",
-          },
-          {
-            key: "D",
-            text: "Mamimili",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 8,
-        prompt: "What does \"pagkakaunawaan\" generally refer to?",
-        options: [
-          {
-            key: "A",
-            text: "Understanding or mutual understanding",
-          },
-          {
-            key: "B",
-            text: "Competition",
-          },
-          {
-            key: "C",
-            text: "Disagreement only",
-          },
-          {
-            key: "D",
-            text: "Responsibility",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 9,
-        prompt: "Which expression is appropriate when requesting additional information?",
-        options: [
-          {
-            key: "A",
-            text: "Wala akong pakialam.",
-          },
-          {
-            key: "B",
-            text: "Maaari po ba akong magtanong?",
-          },
-          {
-            key: "C",
-            text: "Umalis na tayo.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko gusto iyan.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 10,
-        prompt: "What does \"kasukdulan\" refer to in a story?",
-        options: [
-          {
-            key: "A",
-            text: "Setting",
-          },
-          {
-            key: "B",
-            text: "Character",
-          },
-          {
-            key: "C",
-            text: "Climax",
-          },
-          {
-            key: "D",
-            text: "Ending",
-          },
-        ],
-        answerKey: "C",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 11,
-        prompt: "What is the Filipino word for \"deadline\"?",
-        options: [
-          {
-            key: "A",
-            text: "Takdang-oras",
-          },
-          {
-            key: "B",
-            text: "Tahanan",
-          },
-          {
-            key: "C",
-            text: "Talakayan",
-          },
-          {
-            key: "D",
-            text: "Pananaliksik",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 12,
-        prompt: "Which expression means \"I agree with your suggestion\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hindi ako kumbinsido.",
-          },
-          {
-            key: "B",
-            text: "Sang-ayon ako sa inyong mungkahi.",
-          },
-          {
-            key: "C",
-            text: "Hindi ko nauunawaan.",
-          },
-          {
-            key: "D",
-            text: "May problema ako.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 13,
-        prompt: "What does \"kapana-panabik\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Boring",
-          },
-          {
-            key: "B",
-            text: "Exciting",
-          },
-          {
-            key: "C",
-            text: "Confusing",
-          },
-          {
-            key: "D",
-            text: "Difficult",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 14,
-        prompt: "Which expression means \"meanwhile\"?",
-        options: [
-          {
-            key: "A",
-            text: "Samantala",
-          },
-          {
-            key: "B",
-            text: "Sa huli",
-          },
-          {
-            key: "C",
-            text: "Una",
-          },
-          {
-            key: "D",
-            text: "Kinabukasan",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 15,
-        prompt: "What does \"magsumite\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "To request",
-          },
-          {
-            key: "B",
-            text: "To submit",
-          },
-          {
-            key: "C",
-            text: "To explain",
-          },
-          {
-            key: "D",
-            text: "To organize",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 16,
-        prompt: "Which Filipino word means \"responsibility\"?",
-        options: [
-          {
-            key: "A",
-            text: "Tungkulin",
-          },
-          {
-            key: "B",
-            text: "Alaala",
-          },
-          {
-            key: "C",
-            text: "Tagpuan",
-          },
-          {
-            key: "D",
-            text: "Pangyayari",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 17,
-        prompt: "Which expression means \"I do not understand\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nauunawaan ko.",
-          },
-          {
-            key: "B",
-            text: "Hindi ko nauunawaan.",
-          },
-          {
-            key: "C",
-            text: "Sang-ayon ako.",
-          },
-          {
-            key: "D",
-            text: "Walang anuman.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 18,
-        prompt: "What is the Filipino word for \"narrative\"?",
-        options: [
-          {
-            key: "A",
-            text: "Salaysay",
-          },
-          {
-            key: "B",
-            text: "Suliranin",
-          },
-          {
-            key: "C",
-            text: "Kasunduan",
-          },
-          {
-            key: "D",
-            text: "Panukala",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 19,
-        prompt: "Which expression is appropriate when asking someone to repeat something politely?",
-        options: [
-          {
-            key: "A",
-            text: "Ulitin mo nga.",
-          },
-          {
-            key: "B",
-            text: "Maaari po bang ulitin ninyo?",
-          },
-          {
-            key: "C",
-            text: "Bilisan mo.",
-          },
-          {
-            key: "D",
-            text: "Ano ba iyon?",
-          },
-        ],
-        answerKey: "B",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 20,
-        prompt: "What does \"pag-unlad\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Progress",
-          },
-          {
-            key: "B",
-            text: "Failure",
-          },
-          {
-            key: "C",
-            text: "Problem",
-          },
-          {
-            key: "D",
-            text: "Beginning",
-          },
-        ],
-        answerKey: "A",
-        title: "PART A: Vocabulary and Expressions",
-        instructions: "Choose the correct English meaning or Filipino expression.",
-      },
-      {
-        id: 21,
-        prompt: "Which sentence correctly introduces a person?",
-        options: [
-          {
-            key: "A",
-            text: "Ako pangalan ay Maria.",
-          },
-          {
-            key: "B",
-            text: "Ang pangalan ko ay Maria.",
-          },
-          {
-            key: "C",
-            text: "Pangalan ako Maria ay.",
-          },
-          {
-            key: "D",
-            text: "Maria pangalan ko ang.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 22,
-        prompt: "Which sentence uses the correct pronoun for an inclusive group?",
-        options: [
-          {
-            key: "A",
-            text: "Kami ay pupunta sa palengke, kasama ka.",
-          },
-          {
-            key: "B",
-            text: "Tayo ay pupunta sa palengke.",
-          },
-          {
-            key: "C",
-            text: "Siya ay pupunta sa palengke.",
-          },
-          {
-            key: "D",
-            text: "Sila ay pupunta sa palengke, ngunit hindi kami kasama.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 23,
-        prompt: "Which sentence expresses a completed action?",
-        options: [
-          {
-            key: "A",
-            text: "Kumakain ako ngayon.",
-          },
-          {
-            key: "B",
-            text: "Kakain ako mamaya.",
-          },
-          {
-            key: "C",
-            text: "Kumain ako kahapon.",
-          },
-          {
-            key: "D",
-            text: "Kakakain ko lamang bukas.",
-          },
-        ],
-        answerKey: "C",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 24,
-        prompt: "Which sentence expresses an ongoing action?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aaral siya ngayon.",
-          },
-          {
-            key: "B",
-            text: "Nag-aral siya kahapon.",
-          },
-          {
-            key: "C",
-            text: "Mag-aaral siya bukas.",
-          },
-          {
-            key: "D",
-            text: "Umalis siya noong Lunes.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 25,
-        prompt: "Which sentence uses a connecting word to express a reason?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aral ako dahil may pagsusulit kami bukas.",
-          },
-          {
-            key: "B",
-            text: "Nag-aral ako ngunit may pagsusulit kami bukas.",
-          },
-          {
-            key: "C",
-            text: "Nag-aral ako o may pagsusulit kami bukas.",
-          },
-          {
-            key: "D",
-            text: "Nag-aral ako samantala may pagsusulit kami bukas.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 26,
-        prompt: "Which sentence correctly uses \"mas\" for comparison?",
-        options: [
-          {
-            key: "A",
-            text: "Mas mataas ang puno kaysa sa halaman.",
-          },
-          {
-            key: "B",
-            text: "Mataas mas ang puno halaman kaysa.",
-          },
-          {
-            key: "C",
-            text: "Mas kaysa mataas puno ang halaman.",
-          },
-          {
-            key: "D",
-            text: "Ang puno kaysa mas mataas na.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 27,
-        prompt: "Which sentence correctly expresses a polite request?",
-        options: [
-          {
-            key: "A",
-            text: "Bigyan mo ako niyan ngayon.",
-          },
-          {
-            key: "B",
-            text: "Maaari po ba akong humingi ng tulong?",
-          },
-          {
-            key: "C",
-            text: "Gawin mo iyan agad.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko kailangan ng tulong mo.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 28,
-        prompt: "Which sentence uses an appropriate question word?",
-        options: [
-          {
-            key: "A",
-            text: "Sino ang pangalan ng lugar?",
-          },
-          {
-            key: "B",
-            text: "Saan ka nakatira?",
-          },
-          {
-            key: "C",
-            text: "Bakit ang kulay nito?",
-          },
-          {
-            key: "D",
-            text: "Ilan ang iyong pangalan?",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 29,
-        prompt: "Which sentence correctly expresses a future action?",
-        options: [
-          {
-            key: "A",
-            text: "Nagpunta ako bukas.",
-          },
-          {
-            key: "B",
-            text: "Pumupunta ako kahapon.",
-          },
-          {
-            key: "C",
-            text: "Pupunta ako bukas.",
-          },
-          {
-            key: "D",
-            text: "Pumunta ako ngayon bukas.",
-          },
-        ],
-        answerKey: "C",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 30,
-        prompt: "Which sentence is most appropriate for a formal conversation?",
-        options: [
-          {
-            key: "A",
-            text: "\"Hoy, ano ang kailangan mo?\"",
-          },
-          {
-            key: "B",
-            text: "\"Maaari po ba akong magtanong tungkol sa inyong serbisyo?\"",
-          },
-          {
-            key: "C",
-            text: "\"Bilisan mo nga.\"",
-          },
-          {
-            key: "D",
-            text: "\"Hindi ko alam, bahala ka.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 31,
-        prompt: "Which sentence correctly uses \"ng\" in a common possessive construction?",
-        options: [
-          {
-            key: "A",
-            text: "Binasa ko ang aklat ng aking kapatid.",
-          },
-          {
-            key: "B",
-            text: "Binasa ko sa aklat aking kapatid.",
-          },
-          {
-            key: "C",
-            text: "Binasa ko ang aklat si aking kapatid.",
-          },
-          {
-            key: "D",
-            text: "Binasa ko ang aklat kay aking kapatid.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 32,
-        prompt: "Which expression is commonly used to introduce a contrasting idea?",
-        options: [
-          {
-            key: "A",
-            text: "Dahil dito",
-          },
-          {
-            key: "B",
-            text: "Gayunpaman",
-          },
-          {
-            key: "C",
-            text: "Samakatuwid",
-          },
-          {
-            key: "D",
-            text: "Una",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 33,
-        prompt: "Which sentence correctly uses a descriptive linker?",
-        options: [
-          {
-            key: "A",
-            text: "Maganda bahay ang.",
-          },
-          {
-            key: "B",
-            text: "Magandang bahay ang nakita ko.",
-          },
-          {
-            key: "C",
-            text: "Maganda na bahay ang nakita ko.",
-          },
-          {
-            key: "D",
-            text: "Bahay maganda nakita ko ang.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 34,
-        prompt: "Which sentence appropriately expresses a suggestion?",
-        options: [
-          {
-            key: "A",
-            text: "Maaari nating isaalang-alang ang ibang paraan.",
-          },
-          {
-            key: "B",
-            text: "Mali ang lahat ng ginagawa ninyo.",
-          },
-          {
-            key: "C",
-            text: "Wala akong pakialam sa plano.",
-          },
-          {
-            key: "D",
-            text: "Hindi ko gagawin iyan.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 35,
-        prompt: "Which sentence is the best example of a complex sentence?",
-        options: [
-          {
-            key: "A",
-            text: "Kumain ako at natulog.",
-          },
-          {
-            key: "B",
-            text: "Nag-aral siya dahil may pagsusulit siya kinabukasan.",
-          },
-          {
-            key: "C",
-            text: "Maganda ang panahon.",
-          },
-          {
-            key: "D",
-            text: "Dumating ang guro.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART B: Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that is grammatically appropriate.",
-      },
-      {
-        id: 36,
         prompt: "Ano ang pangunahing layunin ng gawaing pangkomunidad?",
         options: [
           {
@@ -1124,59 +548,7 @@ export const tagalogLesson30: StructuredLesson = {
         passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
       },
       {
-        id: 37,
-        prompt: "Saan nagtipon ang mga mag-aaral bago magsimula ang gawain?",
-        options: [
-          {
-            key: "A",
-            text: "Sa palengke.",
-          },
-          {
-            key: "B",
-            text: "Sa harap ng paaralan.",
-          },
-          {
-            key: "C",
-            text: "Sa munisipyo.",
-          },
-          {
-            key: "D",
-            text: "Sa parke.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART C: Reading Comprehension",
-        instructions: "Read the passage carefully and answer the questions.",
-        passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
-      },
-      {
-        id: 38,
-        prompt: "Ano ang ilan sa mga gawaing isinagawa ng mga mag-aaral?",
-        options: [
-          {
-            key: "A",
-            text: "Naglaro at namasyal.",
-          },
-          {
-            key: "B",
-            text: "Naglinis ng mga kalsada at nagtanim ng mga halaman.",
-          },
-          {
-            key: "C",
-            text: "Nagbenta ng pagkain.",
-          },
-          {
-            key: "D",
-            text: "Nagdaos ng pagpupulong sa ibang bayan.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART C: Reading Comprehension",
-        instructions: "Read the passage carefully and answer the questions.",
-        passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
-      },
-      {
-        id: 39,
+        id: 2,
         prompt: "Bakit naging mahirap ang gawain sa simula?",
         options: [
           {
@@ -1202,7 +574,7 @@ export const tagalogLesson30: StructuredLesson = {
         passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
       },
       {
-        id: 40,
+        id: 3,
         prompt: "Ano ang naging resulta ng kanilang pagtutulungan?",
         options: [
           {
@@ -1228,33 +600,7 @@ export const tagalogLesson30: StructuredLesson = {
         passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
       },
       {
-        id: 41,
-        prompt: "Ano ang ipinahihiwatig ng salitang \"gayunpaman\" sa ikatlong talata?",
-        options: [
-          {
-            key: "A",
-            text: "Pagdaragdag ng halimbawa.",
-          },
-          {
-            key: "B",
-            text: "Pagpapakita ng pagsalungat o pagkontra sa naunang ideya.",
-          },
-          {
-            key: "C",
-            text: "Pagpapakita ng pagkakasunod-sunod.",
-          },
-          {
-            key: "D",
-            text: "Pagbibigay ng dahilan.",
-          },
-        ],
-        answerKey: "B",
-        title: "PART C: Reading Comprehension",
-        instructions: "Read the passage carefully and answer the questions.",
-        passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
-      },
-      {
-        id: 42,
+        id: 4,
         prompt: "Ano ang napagtanto ng mga mag-aaral sa pagtatapos ng gawain?",
         options: [
           {
@@ -1279,159 +625,10 @@ export const tagalogLesson30: StructuredLesson = {
         instructions: "Read the passage carefully and answer the questions.",
         passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
       },
-      {
-        id: 43,
-        prompt: "Anong uri ng teksto ang binasa?",
-        options: [
-          {
-            key: "A",
-            text: "Salaysay o naratibo.",
-          },
-          {
-            key: "B",
-            text: "Listahan ng mga produkto.",
-          },
-          {
-            key: "C",
-            text: "Panuto sa pagluluto.",
-          },
-          {
-            key: "D",
-            text: "Patalastas.",
-          },
-        ],
-        answerKey: "A",
-        title: "PART C: Reading Comprehension",
-        instructions: "Read the passage carefully and answer the questions.",
-        passage: "Passage: Isang Makabuluhang Karanasan\n\"Noong nakaraang buwan, nagkaroon ng pagkakataon ang mga mag-aaral sa aming paaralan na magsagawa ng isang gawaing pangkomunidad. Layunin ng gawaing ito na makatulong sa pagpapanatili ng kalinisan sa aming lugar.\nMaaga kaming nagtipon sa harap ng paaralan upang pag-usapan ang mga responsibilidad ng bawat pangkat. Ang ilan ay naatasang maglinis ng mga kalsada, samantalang ang iba naman ay nagtanim ng mga puno at halaman.\nSa simula, naging mahirap ang gawain dahil mainit ang panahon at maraming basura ang kailangang pulutin. Gayunpaman, nagtulungan ang lahat upang matapos ang kanilang mga tungkulin.\nNang matapos ang gawain, kapansin-pansin ang pagbabago sa aming kapaligiran. Mas naging malinis at maayos ang lugar. Nagpasalamat ang mga residente sa aming ginawa.\nSa huli, napagtanto namin na hindi kailangang gumawa ng malalaking bagay upang makatulong sa pamayanan. Kahit ang simpleng pagtutulungan ay maaaring magkaroon ng positibong epekto sa ating kapaligiran.\"",
-      },
-      {
-        id: 51,
-        prompt: "A stranger asks you where the nearest hospital is. You know the location. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "\"Hindi ko problema iyan.\"",
-          },
-          {
-            key: "B",
-            text: "\"Dumiretso po kayo at makikita ninyo ang ospital sa kanan.\"",
-          },
-          {
-            key: "C",
-            text: "\"Huwag kang magtanong.\"",
-          },
-          {
-            key: "D",
-            text: "\"Wala akong alam.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART E: Practical Communication",
-        instructions: "Choose the most appropriate response for each situation.",
-      },
-      {
-        id: 52,
-        prompt: "Your teacher gives an instruction that you do not understand. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "\"Hindi ko gagawin iyan.\"",
-          },
-          {
-            key: "B",
-            text: "\"Maaari po ba ninyong ipaliwanag muli ang panuto?\"",
-          },
-          {
-            key: "C",
-            text: "\"Bahala na po.\"",
-          },
-          {
-            key: "D",
-            text: "\"Ayoko na.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART E: Practical Communication",
-        instructions: "Choose the most appropriate response for each situation.",
-      },
-      {
-        id: 53,
-        prompt: "Your colleague suggests a solution during a meeting. You agree with the idea. What should you\nsay?",
-        options: [
-          {
-            key: "A",
-            text: "\"Walang saysay iyan.\"",
-          },
-          {
-            key: "B",
-            text: "\"Sang-ayon ako sa inyong mungkahi.\"",
-          },
-          {
-            key: "C",
-            text: "\"Hindi ko kailangan iyan.\"",
-          },
-          {
-            key: "D",
-            text: "\"Huwag na nating pag-usapan.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART E: Practical Communication",
-        instructions: "Choose the most appropriate response for each situation.",
-      },
-      {
-        id: 54,
-        prompt: "You accidentally misunderstand someone's statement. What is the most appropriate response?",
-        options: [
-          {
-            key: "A",
-            text: "\"Mali ka.\"",
-          },
-          {
-            key: "B",
-            text: "\"Pasensya na, mali pala ang pagkaunawa ko.\"",
-          },
-          {
-            key: "C",
-            text: "\"Hindi ko pakikinggan iyan.\"",
-          },
-          {
-            key: "D",
-            text: "\"Bahala ka.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART E: Practical Communication",
-        instructions: "Choose the most appropriate response for each situation.",
-      },
-      {
-        id: 55,
-        prompt: "You are ordering food at a restaurant. Which expression is most appropriate?",
-        options: [
-          {
-            key: "A",
-            text: "\"Bigyan mo ako ng pagkain.\"",
-          },
-          {
-            key: "B",
-            text: "\"Maaari po akong umorder ng isang plato ng adobo?\"",
-          },
-          {
-            key: "C",
-            text: "\"Kumain ka na.\"",
-          },
-          {
-            key: "D",
-            text: "\"Wala akong gusto.\"",
-          },
-        ],
-        answerKey: "B",
-        title: "PART E: Practical Communication",
-        instructions: "Choose the most appropriate response for each situation.",
-      },
     ],
   },
+  // Advanced mode: speaking practice (4 sentences).
+  speaking,
   extraActivities: [
     {
       title: "Lesson Assessment – PART D: Listening Comprehension",
@@ -1478,16 +675,42 @@ export const tagalogLesson30: StructuredLesson = {
   ],
   rewards: {
     items: [
+      // Adjusted for Advanced mode
       {
         section: "vocabulary",
-        label: "Vocabulary Review + Grammar Review + Reading Comprehension + Listening Comprehension + Practical Communication + Writing and Narration",
-        xp: 100,
+        label: "Vocabulary and grammar review",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "match",
+        label: "Complete matching activity",
+        xp: 10,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "sentences",
+        label: "Complete sentence exercises",
+        xp: 25,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "speaking",
+        label: "Complete speaking practice",
+        xp: 20,
+      },
+      // Adjusted for Advanced mode
+      {
+        section: "assessment",
+        label: "Pass the Comprehensive Language Assessment",
+        xp: 35,
       },
     ],
     total: 100,
     badge: {
       name: "Filipino Language Master Badge",
     },
-    completionRequirement: "Complete all 30 lessons. Complete the Comprehensive Language Assessment. Obtain at least 80% in the final assessment. Submit all required written and practical communication activities.",
+    // Adjusted for Advanced mode (was 80%).
+    completionRequirement: "Complete all 30 lessons. Complete the Comprehensive Language Assessment. Obtain at least 75% in the final assessment. Submit all required written and practical communication activities.",
   },
 };
