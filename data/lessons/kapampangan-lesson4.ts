@@ -56,11 +56,16 @@ const expressionGroups: LessonExpressionGroup[] = [
       "Linggu can mean week, and Dominggu means Sunday.",
     ],
     items: words([
-      ["Lunes", "Monday", "LU-nes"],
-      ["Martes", "Tuesday", "MAR-tes"],
-      ["Miyerkules", "Wednesday", "mi-YER-ku-les"],
-      ["Huebes", "Thursday", "hu-E-bes"],
-      ["Biernes", "Friday", "bi-ER-nes"],
+      // Spelling aligned to speaker (Nov 24); was "Lunes"
+      ["Lunis", "Monday", "LU-nes"],
+      // Spelling aligned to speaker (Nov 24); was "Martes"
+      ["Martis", "Tuesday", "MAR-tes"],
+      // Spelling aligned to speaker (Nov 24); was "Miyerkules"
+      ["Myerkulis", "Wednesday", "mi-YER-ku-les"],
+      // Spelling aligned to speaker (Nov 24); was "Huebes"
+      ["Webis", "Thursday", "hu-E-bes"],
+      // Spelling aligned to speaker (Nov 24); was "Biernes"
+      ["Byernis", "Friday", "bi-ER-nes"],
       ["Sabadu", "Saturday", "sa-BA-du"],
       ["Dominggu", "Sunday", "do-MING-gu"],
     ]),
@@ -68,7 +73,8 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "B. Months of the Year",
     intro: [
-      "Bulan means month. Ding bulan ning banua means months of the year. Banua means year.",
+      // Spelling aligned to speaker (Nov 24); was "banua", "Banua"
+      "Bulan means month. Ding bulan ning banwa means months of the year. Banwa means year.",
     ],
     items: words([
       ["Eneru", "January", "e-NE-ru"],
@@ -76,12 +82,16 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Marsu", "March", "MAR-su"],
       ["Abril", "April", "a-BRIL"],
       ["Mayu", "May", "MA-yu"],
-      ["Huniu", "June", "HU-niu"],
+      // Spelling aligned to speaker (Nov 24); was "Huniu"
+      ["Hunyu", "June", "HU-niu"],
       ["Huliu", "July", "HU-liu"],
       ["Agostu", "August", "a-GOS-tu"],
-      ["Septiembri", "September", "sep-TIEM-bri"],
-      ["Uktubri", "October", "uk-TU-bri"],
-      ["Nobiembri", "November", "no-BIEM-bri"],
+      // Spelling aligned to speaker (Nov 24); was "Septiembri"
+      ["Setyembri", "September", "sep-TIEM-bri"],
+      // Spelling aligned to speaker (Nov 24); was "Uktubri"
+      ["Oktubri", "October", "uk-TU-bri"],
+      // Spelling aligned to speaker (Nov 24); was "Nobiembri"
+      ["Nobyembri", "November", "no-BIEM-bri"],
       ["Disiembri", "December", "di-SIEM-bri"],
     ]),
   },
@@ -133,9 +143,11 @@ const situationGroups: LessonExpressionGroup[] = [
     title: "A. Asking About the Day",
     items: words([
       ["Nanung aldo ya ngeni?", "What day is it today?"],
-      ["Lunes ya ngeni.", "Today is Monday."],
+      // Spelling aligned to speaker (Nov 24); was "Lunes"
+      ["Lunis ya ngeni.", "Today is Monday."],
       ["Nanung aldo ya bukas?", "What day is tomorrow?"],
-      ["Martes ya bukas.", "Tomorrow is Tuesday."],
+      // Spelling aligned to speaker (Nov 24); was "Martes"
+      ["Martis ya bukas.", "Tomorrow is Tuesday."],
       ["Nanung aldo tamu magkikita?", "What day will we meet?"],
       ["Keng Sabadu tamu magkikita.", "We will meet on Saturday."],
     ]),
@@ -144,11 +156,13 @@ const situationGroups: LessonExpressionGroup[] = [
     title: "B. Asking About the Date",
     items: words([
       ["Nanung petsa ya ngeni?", "What is the date today?"],
-      ["Ika-metung ning Nobiembri ya ngeni.", "Today is the first of November."],
+      // Spelling aligned to speaker (Nov 24); was "Nobiembri"
+      ["Ika-metung ning Nobyembri ya ngeni.", "Today is the first of November."],
       ["Kapilan ya ing kaarawan mu?", "When is your birthday?"],
       ["Keng Mayu ya ing kaarawan ku.", "My birthday is in May."],
       ["Nanung bulan na ngeni?", "What month is it now?"],
-      ["Nobiembri na ngeni.", "It is November now."],
+      // Spelling aligned to speaker (Nov 24); was "Nobiembri"
+      ["Nobyembri na ngeni.", "It is November now."],
     ]),
   },
   {
@@ -170,10 +184,12 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "D. Talking About Schedules",
     items: words([
-      ["Atin kung klase keng Lunes.", "I have class on Monday."],
+      // Spelling aligned to speaker (Nov 24); was "Lunes"
+      ["Atin kung klase keng Lunis.", "I have class on Monday."],
       ["Alang pasok ku keng Dominggu.", "I have no classes or work on Sunday."],
       [
-        "Atin kamung pagsusulit keng Biernes.",
+        // Spelling aligned to speaker (Nov 24); was "Biernes"
+        "Atin kamung pagsusulit keng Byernis.",
         "We have an examination on Friday.",
       ],
       ["Magkikita tamu bukas.", "We will meet tomorrow."],
@@ -194,9 +210,12 @@ export const kapampanganLesson4: StructuredLesson = {
 
   // II. Lesson Introduction
   intro: [
-    "Ing oras ya ing mapilan a bageng pamagkomunikasyun king aldo-aldo. Gagamitan da ding tau ding aldo, bulan, petsa, at oras istung gagawa ya ning plano, makiyabe king iskedyul, mag-aral, o mikita.",
-    "Keng Kapampangan, magamit ding mag-aral ding sumusunud a pamagsalita: Nanung aldo ya ngeni? – What day is it today? Nanung petsa ya ngeni? – What is the date today? Nanung oras na? – What time is it? Bukas na la. – Let's do it tomorrow instead. Keng Lunes tamu magkikita. – Let's meet on Monday.",
-    "Keng leksyun a ini, magpraktis ding mag-aral a makilala at gamitan ding pamagsalita a ini king simple a pamagsalitaan.",
+    // Spelling aligned to speaker (Nov 24); was "mag-aral"
+    "Ing oras ya ing mapilan a bageng pamagkomunikasyun king aldo-aldo. Gagamitan da ding tau ding aldo, bulan, petsa, at oras istung gagawa ya ning plano, makiyabe king iskedyul, magaral, o mikita.",
+    // Spelling aligned to speaker (Nov 24); was "Lunes", "mag-aral"
+    "Keng Kapampangan, magamit ding magaral ding sumusunud a pamagsalita: Nanung aldo ya ngeni? – What day is it today? Nanung petsa ya ngeni? – What is the date today? Nanung oras na? – What time is it? Bukas na la. – Let's do it tomorrow instead. Keng Lunis tamu magkikita. – Let's meet on Monday.",
+    // Spelling aligned to speaker (Nov 24); was "mag-aral"
+    "Keng leksyun a ini, magpraktis ding magaral a makilala at gamitan ding pamagsalita a ini king simple a pamagsalitaan.",
   ],
 
   // I. Learning Objectives
@@ -222,13 +241,18 @@ export const kapampanganLesson4: StructuredLesson = {
         "To talk about a future day, learners can use bukas (tomorrow). To mention the day when an activity will happen, use keng before the day.",
       ],
       examples: sentences([
-        ["Lunes ya ngeni.", "Today is Monday."],
-        ["Miyerkules ya ngeni.", "Today is Wednesday."],
+        // Spelling aligned to speaker (Nov 24); was "Lunes"
+        ["Lunis ya ngeni.", "Today is Monday."],
+        // Spelling aligned to speaker (Nov 24); was "Miyerkules"
+        ["Myerkulis ya ngeni.", "Today is Wednesday."],
         ["Sabadu ya ngeni.", "Today is Saturday."],
-        ["Martes ya bukas.", "Tomorrow is Tuesday."],
+        // Spelling aligned to speaker (Nov 24); was "Martes"
+        ["Martis ya bukas.", "Tomorrow is Tuesday."],
         ["Dominggu ya bukas.", "Tomorrow is Sunday."],
-        ["Keng Lunes ku papasok.", "I will go to school or work on Monday."],
-        ["Keng Biernes ya ing pagsusulit mi.", "Our examination is on Friday."],
+        // Spelling aligned to speaker (Nov 24); was "Lunes"
+        ["Keng Lunis ku papasok.", "I will go to school or work on Monday."],
+        // Spelling aligned to speaker (Nov 24); was "Biernes"
+        ["Keng Byernis ya ing pagsusulit mi.", "Our examination is on Friday."],
         ["Keng Dominggu kami bibisita.", "We will visit on Sunday."],
       ]),
     },
@@ -240,7 +264,8 @@ export const kapampanganLesson4: StructuredLesson = {
       ],
       examples: sentences([
         ["Eneru na ngeni.", "It is January now."],
-        ["Huniu na ngeni.", "It is June now."],
+        // Spelling aligned to speaker (Nov 24); was "Huniu"
+        ["Hunyu na ngeni.", "It is June now."],
         ["Disiembri na ngeni.", "It is December now."],
         ["Keng Mayu ya ing kaarawan ku.", "My birthday is in May."],
         ["Keng Agostu magumpisa ya ing klase.", "Classes will start in August."],
@@ -250,13 +275,15 @@ export const kapampanganLesson4: StructuredLesson = {
     {
       title: "C. Talking About Dates",
       body: [
-        "In everyday Kapampangan, dates can be expressed using the month and a number: Eneru 5 – January 5, Marsu 12 – March 12, Huniu 25 – June 25, Disiembri 31 – December 31.",
+        // Spelling aligned to speaker (Nov 24); was "Huniu"
+        "In everyday Kapampangan, dates can be expressed using the month and a number: Eneru 5 – January 5, Marsu 12 – March 12, Hunyu 25 – June 25, Disiembri 31 – December 31.",
         "The expression ika- can also be used for ordinal dates.",
       ],
       examples: sentences([
         ["Ika-metung ning Eneru", "January 1"],
         ["Ika-lima ning Marsu", "March 5"],
-        ["Ika-adwampulu ning Huniu", "June 20"],
+        // Spelling aligned to speaker (Nov 24); was "Huniu"
+        ["Ika-adwampulu ning Hunyu", "June 20"],
       ]),
       remember:
         "Everyday speakers commonly use both the month-and-number format and ordinal expressions.",
@@ -332,16 +359,19 @@ export const kapampanganLesson4: StructuredLesson = {
       situation: "Conversation 1: Asking About the Day",
       lines: dialogue([
         ["Person A", "Nanung aldo ya ngeni?", "What day is it today?"],
-        ["Person B", "Miyerkules ya ngeni.", "Today is Wednesday."],
+        // Spelling aligned to speaker (Nov 24); was "Miyerkules"
+        ["Person B", "Myerkulis ya ngeni.", "Today is Wednesday."],
         ["Person A", "Nanung aldo ya bukas?", "What day is tomorrow?"],
-        ["Person B", "Huebes ya bukas.", "Tomorrow is Thursday."],
+        // Spelling aligned to speaker (Nov 24); was "Huebes"
+        ["Person B", "Webis ya bukas.", "Tomorrow is Thursday."],
       ]),
     },
     {
       situation: "Conversation 2: Asking About a Birthday",
       lines: dialogue([
         ["Person A", "Kapilan ya ing kaarawan mu?", "When is your birthday?"],
-        ["Person B", "Keng Uktubri 15.", "On October 15."],
+        // Spelling aligned to speaker (Nov 24); was "Uktubri"
+        ["Person B", "Keng Oktubri 15.", "On October 15."],
         [
           "Person A",
           "Pilan pang aldo bayu ing kaarawan mu?",

@@ -121,7 +121,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Lagam / Langgam", "Ant", "lang-gam"],
       ["Unggoy", "Monkey", "ung-goy"],
       ["Leon", "Lion", "le-yon"],
-      ["Elepante", "Elephant", "e-le-pan-te"],
+      // Spelling aligned to speaker (Nov 24); was "Elepante"
+      ["Elepanti", "Elephant", "e-le-pan-te"],
     ]),
   },
   {
@@ -218,7 +219,8 @@ const situationGroups: LessonExpressionGroup[] = [
       ["Nanung ayup ini?", "What animal is this?"],
       ["Nanu ing tawag keni?", "What is this called?"],
       ["Atin kang alagang ayup?", "Do you have a pet?"],
-      ["Nanu ing paburitu mung ayup?", "What is your favorite animal?"],
+      // Spelling aligned to speaker (Nov 24); was "paburitu"
+      ["Nanu ing paboritu mung ayup?", "What is your favorite animal?"],
       ["Pilan a ayup ing makikit mu?", "How many animals can you see?"],
       ["Nokarin matira ding ibon?", "Where do birds live?"],
       ["Nanu ing kakanan ning aso?", "What does a dog eat?"],
@@ -227,7 +229,8 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "B. Describing Animals",
     items: words([
-      ["Maragul ya ing elepante.", "The elephant is big."],
+      // Spelling aligned to speaker (Nov 24); was "elepante"
+      ["Maragul ya ing elepanti.", "The elephant is big."],
       ["Maliit ya ing lagam.", "The ant is small."],
       ["Mabilis ya tumakbu ing kabayu.", "The horse runs fast."],
       ["Lumipad ya ing ibon king langit.", "The bird flies in the sky."],

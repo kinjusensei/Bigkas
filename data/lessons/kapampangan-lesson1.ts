@@ -54,11 +54,13 @@ const greetings: LessonGreeting[] = [
     audioUrl: require("../../assets/audio/kapampangan/Mayap a bengi.m4a"),
   },
   {
-    term: "Kumusta?",
+    // Spelling aligned to speaker (Nov 24); was "Kumusta"
+    term: "Comusta?",
     meaning: "How are you?",
     usage: "Used to ask someone how they are doing.",
     example: [
-      { speaker: "A", text: "Kumusta ka?" },
+      // Spelling aligned to speaker (Nov 24); was "Kumusta"
+      { speaker: "A", text: "Comusta ka?" },
       { speaker: "B", text: "Mayap naman. Ika?" },
       { speaker: "A", text: "Mayap din, salamat!" },
     ],
@@ -89,10 +91,12 @@ const fromGreeting = (term: string) => {
 // self-introduction, as in the Tagalog lesson.
 const vocabulary: LessonVocabularyItem[] = [
   {
-    term: "Kumusta?",
+    // Spelling aligned to speaker (Nov 24); was "Kumusta"
+    term: "Comusta?",
     meaning: "How are you?",
     pronunciation: "ku-mus-ta",
-    ...fromGreeting("Kumusta?"),
+    // Spelling aligned to speaker (Nov 24); was "Kumusta"
+    ...fromGreeting("Comusta?"),
     audioUrl: require("../../assets/audio/kapampangan/kumusta.m4a"),
   },
   {
@@ -153,13 +157,15 @@ const vocabulary: LessonVocabularyItem[] = [
   {
     term: "Aku",
     meaning: "I / Me",
-    example: [{ speaker: "", text: "Aku i Ana.", translation: "I am Ana.", audioUrl: require("../../assets/audio/kapampangan/Aku I ana.m4a") }],
+    // Spelling aligned to speaker (Nov 24); was "Aku i"
+    example: [{ speaker: "", text: "Yaku i Ana.", translation: "I am Ana.", audioUrl: require("../../assets/audio/kapampangan/Aku I ana.m4a") }],
     audioUrl: require("../../assets/audio/kapampangan/Aku.m4a"),
   },
   {
     term: "Ika",
     meaning: "You",
-    example: fromGreeting("Kumusta?").example,
+    // Spelling aligned to speaker (Nov 24); was "Kumusta"
+    example: fromGreeting("Comusta?").example,
     audioUrl: require("../../assets/audio/kapampangan/Ika.m4a"),
   },
   {
@@ -185,7 +191,8 @@ const vocabulary: LessonVocabularyItem[] = [
     term: "Mayap",
     meaning: "Good / Fine",
     pronunciation: "ma-yap",
-    example: fromGreeting("Kumusta?").example,
+    // Spelling aligned to speaker (Nov 24); was "Kumusta"
+    example: fromGreeting("Comusta?").example,
     audioUrl: require("../../assets/audio/kapampangan/Mayap.m4a"),
   },
   {
@@ -244,7 +251,8 @@ export const kapampanganLesson1: StructuredLesson = {
   ],
   exampleSituation: {
     description:
-      "Isipan mu a mikilala ka king bayung kaklase. Gustu mu yang batiin, magpakilala, at itanung ing lagyu na.",
+      // Spelling aligned to speaker (Nov 24); was "kaklase"
+      "Isipan mu a mikilala ka king bayung kaklasi. Gustu mu yang batiin, magpakilala, at itanung ing lagyu na.",
     lead: "Pwede kang magumpisa ing:",
     line: "Mayap a aldo! ing lagyu ku Ana. Nanu ya ing lagyu mu?",
     translation: "Good day! I am Ana. What is your name?",
@@ -274,8 +282,10 @@ export const kapampanganLesson1: StructuredLesson = {
   patterns: [
     {
       label: "Pattern 1: Introducing Your Name",
-      pattern: "Aku i + Name.",
-      examples: ["Aku i Maria.", "Aku i Juan.", "Aku i Carlos."],
+      // Spelling aligned to speaker (Nov 24); was "Aku i"
+      pattern: "Yaku i + Name.",
+      // Spelling aligned to speaker (Nov 24); was "Aku i"
+      examples: ["Yaku i Maria.", "Yaku i Juan.", "Yaku i Carlos."],
     },
     {
       label: "Pattern 2: Asking Someone's Name",
@@ -292,14 +302,17 @@ export const kapampanganLesson1: StructuredLesson = {
     },
   ],
   sentences: [
-    { text: "Aku i Ana.", meaning: "I am Ana.", audioUrl: require("../../assets/audio/kapampangan/Aku I ana.m4a") },
+    // Spelling aligned to speaker (Nov 24); was "Aku i"
+    { text: "Yaku i Ana.", meaning: "I am Ana.", audioUrl: require("../../assets/audio/kapampangan/Aku I ana.m4a") },
     { text: "Ing lagyu ku i Ana.", meaning: "My name is Ana.", audioUrl: require("../../assets/audio/kapampangan/Ing lagyu ku I ana.m4a") },
     { text: "Nanu ya ing lagyu mu?", meaning: "What is your name?", audioUrl: require("../../assets/audio/kapampangan/Nanu ya ing lagyu mu.m4a") },
     { text: "Taga nokarin ka?", meaning: "Where are you from?", audioUrl: require("../../assets/audio/kapampangan/Taga nokarin ka.m4a") },
     { text: "Taga Angeles City ku.", meaning: "I am from Angeles City.", audioUrl: require("../../assets/audio/kapampangan/Taga Angeles city ku.m4a") },
     { text: "Masaya ku akilala daka.", meaning: "Nice to meet you.", audioUrl: require("../../assets/audio/kapampangan/Masaya ku akilala daka.m4a") },
-    { text: "Pilan na kang banua?", meaning: "How old are you?", audioUrl: require("../../assets/audio/kapampangan/Pilian nalang banua.m4a") },
-    { text: "Labinsiyam a banua na ku.", meaning: "I am 19 years old.", audioUrl: require("../../assets/audio/kapampangan/Labinsiyam a banua naku.m4a") },
+    // Spelling aligned to speaker (Nov 24); was "banua"
+    { text: "Pilan na kang banwa?", meaning: "How old are you?", audioUrl: require("../../assets/audio/kapampangan/Pilian nalang banua.m4a") },
+    // Spelling aligned to speaker (Nov 24); was "banua"
+    { text: "Labinsiyam a banwa na ku.", meaning: "I am 19 years old.", audioUrl: require("../../assets/audio/kapampangan/Labinsiyam a banua naku.m4a") },
   ],
 
   // Guided Conversation
@@ -310,13 +323,16 @@ export const kapampanganLesson1: StructuredLesson = {
     lines: [
       { speaker: "Ana", text: "Mayap a abak!", audioUrl: require("../../assets/audio/kapampangan/Mayap a abak.m4a") },
       { speaker: "Mark", text: "Mayap a abak din!" },
-      { speaker: "Ana", text: "Aku i Ana. Nanu ya ing lagyu mu?" },
-      { speaker: "Mark", text: "Aku i Mark. Masaya ku akilala daka." },
+      // Spelling aligned to speaker (Nov 24); was "Aku i"
+      { speaker: "Ana", text: "Yaku i Ana. Nanu ya ing lagyu mu?" },
+      // Spelling aligned to speaker (Nov 24); was "Aku i"
+      { speaker: "Mark", text: "Yaku i Mark. Masaya ku akilala daka." },
       {
         speaker: "Ana",
         text: "Masaya ku din a makilala daka! Taga nokarin ka?",
       },
-      { speaker: "Mark", text: "Taga Pampanga ku. Kumusta ka naman?" },
+      // Spelling aligned to speaker (Nov 24); was "Kumusta"
+      { speaker: "Mark", text: "Taga Pampanga ku. Comusta ka naman?" },
       { speaker: "Ana", text: "Mayap naman, salamat. Ika?" },
       { speaker: "Mark", text: "Mayap din!" },
       { speaker: "Ana", text: "Sige, mikit tana mu pota. paalam!" },
@@ -503,9 +519,11 @@ export const kapampanganLesson1: StructuredLesson = {
         "Complete the following self-introduction using your own information.",
       items: [
         "Mayap a aldo!",
-        "Aku i _______.",
+        // Spelling aligned to speaker (Nov 24); was "Aku i"
+        "Yaku i _______.",
         "Taga _______ ku.",
-        "_________ a banua na ku.",
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        "_________ a banwa na ku.",
         "Masaya ku a makilala kayu!",
       ],
       note: "Record your introduction using the application's speaking activity.",

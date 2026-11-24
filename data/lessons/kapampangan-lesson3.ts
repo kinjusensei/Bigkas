@@ -176,19 +176,26 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Asking About Age",
     items: [
-      { term: "Pilan na kang banua?", meaning: "How old are you?" },
-      { term: "Pilan na yang banua ya?", meaning: "How old is he/she?" },
+      // Spelling aligned to speaker (Nov 24); was "banua"
+      { term: "Pilan na kang banwa?", meaning: "How old are you?" },
+      // Spelling aligned to speaker (Nov 24); was "banua"
+      { term: "Pilan na yang banwa ya?", meaning: "How old is he/she?" },
       {
-        term: "Labing walung banua ku na.",
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        term: "Labing walung banwa ku na.",
         meaning: "I am eighteen years old.",
       },
-      { term: "Adwampulung banua ku na.", meaning: "I am twenty years old." },
+      // Spelling aligned to speaker (Nov 24); was "banua", "Adwampulung"
+      { term: "Adwang pulung banwa ku na.", meaning: "I am twenty years old." },
     ],
     examples: [
       [
-        { speaker: "A", text: "Pilan na kang banua?" },
-        { speaker: "B", text: "Labing walung banua ku na. Ika?" },
-        { speaker: "A", text: "Adwampulung banua ku na." },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "A", text: "Pilan na kang banwa?" },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "B", text: "Labing walung banwa ku na. Ika?" },
+        // Spelling aligned to speaker (Nov 24); was "banua", "Adwampulung"
+        { speaker: "A", text: "Adwang pulung banwa ku na." },
       ],
     ],
   },
@@ -197,7 +204,8 @@ const situationGroups: LessonExpressionGroup[] = [
     items: [
       { term: "Pilan ini?", meaning: "How many are these?" },
       {
-        term: "Pilan la ding libro ing atin ka?",
+        // Spelling aligned to speaker (Nov 24); was "libro"
+        term: "Pilan la ding libru ing atin ka?",
         meaning: "How many books do you have?",
       },
       { term: "Atin kung atlung lapis.", meaning: "I have three pencils." },
@@ -210,7 +218,8 @@ const situationGroups: LessonExpressionGroup[] = [
       [
         { speaker: "A", text: "Pilan la ding lapis ing atin ka?" },
         { speaker: "B", text: "Atin kung apat a lapis." },
-        { speaker: "A", text: "Mapalyari ku ba kung manghiram ning metung?" },
+        // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+        { speaker: "A", text: "Malyari ku ba kung manghiram ning metung?" },
         { speaker: "B", text: "Wa naman!" },
       ],
     ],
@@ -230,8 +239,10 @@ const situationGroups: LessonExpressionGroup[] = [
     examples: [
       [
         { speaker: "A", text: "Magkanu pu ing kwaderno?" },
-        { speaker: "B", text: "Adwampulung pisu pu." },
-        { speaker: "A", text: "Oyni pu ing adwampulung pisu." },
+        // Spelling aligned to speaker (Nov 24); was "Adwampulung"
+        { speaker: "B", text: "Adwang pulung pisu pu." },
+        // Spelling aligned to speaker (Nov 24); was "adwampulung"
+        { speaker: "A", text: "Oyni pu ing adwang pulung pisu." },
         { speaker: "B", text: "Salamat pu!" },
       ],
     ],
@@ -298,7 +309,8 @@ export const kapampanganLesson3: StructuredLesson = {
 
   // II. Lesson Introduction
   intro: [
-    "Ing numeru ya ing mapilan a bage king aldo-aldo a pamagkomunikasyun. Gamit tamu ya nung mamagbilang tamu ning bage, mamagbili, mamagsabi ning banua, mamagtingin ning oras, at mamagbigay ning dami.",
+    // Spelling aligned to speaker (Nov 24); was "banua"
+    "Ing numeru ya ing mapilan a bage king aldo-aldo a pamagkomunikasyun. Gamit tamu ya nung mamagbilang tamu ning bage, mamagbili, mamagsabi ning banwa, mamagtingin ning oras, at mamagbigay ning dami.",
     "Keng Kapampangan, ding numeru ay mapagpapahayag gamit ding sariling salita at ding salitang hinalaw king Espanyul a gamit king aldo-aldo a pamagsalita.",
     "For example: Metung – One, Adwa – Two, Atlu – Three, Apulu – Ten, Adwang pulu – Twenty.",
     "Pwede mung masalubung ding salitang dos, tres, at kuwatro king casual a pamagsalita, ngan pa man ing leksyun a ini ay mamagtutuun king gamit a Kapampangan a anyu.",
@@ -376,10 +388,14 @@ export const kapampanganLesson3: StructuredLesson = {
     {
       situation: "Situation 1: Asking About Age",
       lines: [
-        { speaker: "Maria", text: "Pilan na kang banua?" },
-        { speaker: "Ana", text: "Labing pitung banua ku." },
-        { speaker: "Maria", text: "Aku naman ay labing walung banua." },
-        { speaker: "Ana", text: "Magkalapit lang pala ing banua tamu!" },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "Maria", text: "Pilan na kang banwa?" },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "Ana", text: "Labing pitung banwa ku." },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "Maria", text: "Aku naman ay labing walung banwa." },
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        { speaker: "Ana", text: "Magkalapit lang pala ing banwa tamu!" },
       ],
     },
     {
@@ -396,10 +412,13 @@ export const kapampanganLesson3: StructuredLesson = {
     {
       situation: "Situation 3: Counting Objects",
       lines: [
-        { speaker: "Mark", text: "Pilan a libro ing dala mu?" },
-        { speaker: "Pedro", text: "Atin kung limang libro." },
+        // Spelling aligned to speaker (Nov 24); was "libro"
+        { speaker: "Mark", text: "Pilan a libru ing dala mu?" },
+        // Spelling aligned to speaker (Nov 24); was "libro"
+        { speaker: "Pedro", text: "Atin kung limang libru." },
         { speaker: "Mark", text: "Pilan ing kailangan tamu para king grupu?" },
-        { speaker: "Pedro", text: "Kailangan tamu ning apulung libro." },
+        // Spelling aligned to speaker (Nov 24); was "libro"
+        { speaker: "Pedro", text: "Kailangan tamu ning apulung libru." },
         { speaker: "Mark", text: "Sige, manghiram pa tamu ning lima." },
       ],
     },

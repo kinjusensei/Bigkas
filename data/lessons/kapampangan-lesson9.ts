@@ -149,12 +149,14 @@ const situationGroups: LessonExpressionGroup[] = [
     title: "A. Asking About People",
     items: words([
       ["Nanu ing lagyu mu?", "What is your name?"],
-      ["Pilan na ka banua?", "How old are you?"],
+      // Spelling aligned to speaker (Nov 24); was "banua"
+      ["Pilan na ka banwa?", "How old are you?"],
       ["Nukarin ka matira?", "Where do you live?"],
       ["Nukarin ka mibye?", "Where are you from?"],
       ["Sinu ing abe mu?", "Who is your friend?"],
       ["Nanu ing trabahu mu?", "What is your job?"],
-      ["Nukarin ka mag-aral?", "Where do you study?"],
+      // Spelling aligned to speaker (Nov 24); was "mag-aral"
+      ["Nukarin ka magaral?", "Where do you study?"],
     ]),
   },
   {
@@ -186,7 +188,8 @@ const situationGroups: LessonExpressionGroup[] = [
       ["Kananu mu ginawa ini?", "How did you do this?"],
       ["Kananu mu pupunta king eskwelahan?", "How do you get to school?"],
       [
-        "Obat mag-aral ka ning Kapampangan?",
+        // Spelling aligned to speaker (Nov 24); was "mag-aral"
+        "Obat magaral ka ning Kapampangan?",
         "Why are you studying Kapampangan?",
       ],
     ]),
@@ -265,7 +268,8 @@ export const kapampanganLesson9: StructuredLesson = {
       ],
       examples: sentences([
         ["Nanu ing lagyu mu?", "What is your name?"],
-        ["Sinu ing maestra mu?", "Who is your teacher?"],
+        // Spelling aligned to speaker (Nov 24); was "maestra"
+        ["Sinu ing mestra mu?", "Who is your teacher?"],
         ["Nukarin ya ing eskwelahan?", "Where is the school?"],
         ["Nukarin ka matira?", "Where do you live?"],
         ["Obat ka umiyak?", "Why are you crying?"],
@@ -289,10 +293,12 @@ export const kapampanganLesson9: StructuredLesson = {
         rows: [
           { left: "Nanu ing lagyu mu?", right: "Ing lagyu ku ya Ana." },
           { left: "Nukarin ka matira?", right: "Matira ku king Angeles City." },
-          { left: "Pilan na ka banua?", right: "Labingwalu a banua ku." },
+          // Spelling aligned to speaker (Nov 24); was "banua"
+          { left: "Pilan na ka banwa?", right: "Labingwalu a banwa ku." },
           { left: "Sinu ing abe mu?", right: "Si Maria ing abe ku." },
           { left: "Kapilan ing kaarawan mu?", right: "Keng ika-10 ning Mayu." },
-          { left: "Obat mag-aral ka?", right: "Mag-aral ku bang matuto." },
+          // Spelling aligned to speaker (Nov 24); was "mag-aral", "Mag-aral"
+          { left: "Obat magaral ka?", right: "Magaral ku bang matuto." },
           { left: "Magkanu ini?", right: "Metung a dinalan a pesu ini." },
         ],
       },
@@ -348,18 +354,21 @@ export const kapampanganLesson9: StructuredLesson = {
       lines: dialogue([
         [
           "Anna",
-          "Kumusta ka! Nanu ing lagyu mu?",
+          // Spelling aligned to speaker (Nov 24); was "Kumusta"
+          "Comusta ka! Nanu ing lagyu mu?",
           "Hello! What is your name?",
         ],
         ["Mark", "Aku ya si Mark. Ika?", "I am Mark. What about you?"],
         [
           "Anna",
-          "Aku ya si Anna. Pilan na ka banua?",
+          // Spelling aligned to speaker (Nov 24); was "banua"
+          "Aku ya si Anna. Pilan na ka banwa?",
           "I am Anna. How old are you?",
         ],
         [
           "Mark",
-          "Labingwalu a banua ku. Ika?",
+          // Spelling aligned to speaker (Nov 24); was "banua"
+          "Labingwalu a banwa ku. Ika?",
           "I am eighteen years old. What about you?",
         ],
         [
@@ -411,7 +420,8 @@ export const kapampanganLesson9: StructuredLesson = {
           "Masaya ku uling kaarawan ku ngeni.",
           "I am happy because it is my birthday today.",
         ],
-        ["Leo", "Tutu? Pilan na ka banua?", "Really? How old are you now?"],
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        ["Leo", "Tutu? Pilan na ka banwa?", "Really? How old are you now?"],
         ["Mia", "Labingsiyam na ku.", "I am nineteen."],
         ["Leo", "Atin kang plano mamaya?", "Do you have plans later?"],
         [
@@ -609,7 +619,8 @@ export const kapampanganLesson9: StructuredLesson = {
       instructions:
         "The application displays a random question. Learners must select or record an appropriate response.",
       items: [
-        "Nanu ing paburitu mung ayup?",
+        // Spelling aligned to speaker (Nov 24); was "paburitu"
+        "Nanu ing paboritu mung ayup?",
         "Nukarin mu buring munta?",
         "Sinu ing pekamatalik mung abe?",
         "Nanung pamangan ing buri mu?",

@@ -103,8 +103,10 @@ const expressionGroups: LessonExpressionGroup[] = [
     items: words([
       ["Tau", "Person", "ta-u"],
       ["Abe / Kaibigan", "Friend", "a-be"],
-      ["Kaklase", "Classmate", "kak-la-se"],
-      ["Maestru / Maestra", "Teacher", "ma-es-tru"],
+      // Spelling aligned to speaker (Nov 24); was "Kaklase"
+      ["Kaklasi", "Classmate", "kak-la-se"],
+      // Spelling aligned to speaker (Nov 24); was "Maestra"
+      ["Maestru / Mestra", "Teacher", "ma-es-tru"],
       ["Estudyante", "Student", "es-tu-dyan-te"],
       ["Kamag-anak", "Relative", "ka-mag-a-nak"],
       ["Pamilya", "Family", "pa-mil-ya"],
@@ -113,7 +115,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Tatang", "Father", "ta-tang"],
       ["Kapatad", "Sibling", "ka-pa-tad"],
       ["Ate", "Older sister", "a-te"],
-      ["Kuya", "Older brother", "ku-ya"],
+      // Spelling aligned to speaker (Nov 24); was "Kuya"
+      ["Koya", "Older brother", "ku-ya"],
       ["Bunsu", "Youngest sibling / Child", "bun-su"],
       ["Pinsan", "Cousin", "pin-san"],
       ["Apung lalaki", "Grandfather", "a-pung la-la-ki"],
@@ -127,7 +130,8 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "B. Personal Information",
     items: words([
       ["Lagyu", "Name", "lag-yu"],
-      ["Edad / Banua", "Age", "e-dad"],
+      // Spelling aligned to speaker (Nov 24); was "Banua"
+      ["Edad / Banwa", "Age", "e-dad"],
       ["Tiranan", "Residence / Address", "ti-ra-nan"],
       ["Hanapbuhay", "Occupation / Livelihood", "ha-nap-bu-hay"],
       ["Trabahu", "Work / Job", "tra-ba-hu"],
@@ -136,7 +140,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Lungsod", "City", "lung-sod"],
       ["Lalawigan / Probinsya", "Province", "la-la-wi-gan"],
       ["Hilig", "Interest / Hobby", "hi-lig"],
-      ["Paburitu", "Favorite", "pa-bu-ri-tu"],
+      // Spelling aligned to speaker (Nov 24); was "Paburitu"
+      ["Paboritu", "Favorite", "pa-bu-ri-tu"],
       ["Abe / Kaibigan", "Friend", "a-be"],
     ]),
   },
@@ -186,20 +191,24 @@ const situationGroups: LessonExpressionGroup[] = [
       ["Ya ing kapatad ku.", "He/She is my sibling."],
       ["Ipakilala ku ing pamilya ku.", "I am introducing my family."],
       ["Makilala mu si Maria.", "Meet Maria."],
-      ["Ya ing kaklase ku.", "He/She is my classmate."],
+      // Spelling aligned to speaker (Nov 24); was "kaklase"
+      ["Ya ing kaklasi ku.", "He/She is my classmate."],
     ]),
   },
   {
     title: "B. Sharing Information About Someone",
     items: words([
       ["Ing lagyu na ya Carlo.", "His/Her name is Carlo."],
-      ["Labingwalu a banua ya.", "He/She is eighteen years old."],
+      // Spelling aligned to speaker (Nov 24); was "banua"
+      ["Labingwalu a banwa ya.", "He/She is eighteen years old."],
       ["Matira ya king Pampanga.", "He/She lives in Pampanga."],
       ["Estudyante ya.", "He/She is a student."],
-      ["Mag-aral ya king kolehiyo.", "He/She studies in college."],
+      // Spelling aligned to speaker (Nov 24); was "Mag-aral"
+      ["Magaral ya king kolehiyo.", "He/She studies in college."],
       ["Mikakaluguran yang magbasa.", "He/She likes reading."],
       [
-        "Ing paburitu nang kulay ya ing asul.",
+        // Spelling aligned to speaker (Nov 24); was "paburitu", "kulay"
+        "Ing paboritu nang kule ya ing asul.",
         "His/Her favorite color is blue.",
       ],
     ]),
@@ -209,7 +218,8 @@ const situationGroups: LessonExpressionGroup[] = [
     items: words([
       ["Mayap ya.", "He/She is kind."],
       ["Masaya yang tau.", "He/She is a cheerful person."],
-      ["Masipag yang mag-aral.", "He/She studies hard."],
+      // Spelling aligned to speaker (Nov 24); was "mag-aral"
+      ["Masipag yang magaral.", "He/She studies hard."],
       [
         "Mikakaluguran yang tumulung king aliwa.",
         "He/She likes helping others.",
@@ -223,7 +233,8 @@ const situationGroups: LessonExpressionGroup[] = [
     items: words([
       ["Masaya ku a makilala ka.", "Nice to meet you."],
       ["Masaya ku mu a makilala ka.", "Nice to meet you too."],
-      ["Kumusta ka?", "How are you?"],
+      // Spelling aligned to speaker (Nov 24); was "Kumusta"
+      ["Comusta ka?", "How are you?"],
       ["Nanu ing lagyu mu?", "What is your name?"],
       ["Nukarin ka mibye?", "Where are you from?"],
       ["Sana magiging abe tamu.", "I hope we can become friends."],
@@ -245,7 +256,8 @@ export const kapampanganLesson10: StructuredLesson = {
   intro: [
     "Ing pamagpakilala king aliwa metung yang kabilang a bage king aldo-aldo a pamagsalita. Istung makilala ke ing abe, magpasyal king eskwelahan, bisitan ing kamag-anak, o salihan ing bayung grupu, ing pamagpakilala makatulung bang gumawa ning relasyun.",
     "Keng Kapampangan, magamit da ding pamagsalita nang Oyni si..., Ya ing..., at Ipakilala ku keka si... istung magpakilala o magsalita tungkul king aliwang tau.",
-    "Ing leksyun a ini makapokus king pamagpakilala ning pamilya, abe, kaklase, at kakilala, kayabe ning simple a impormasyun tungkul keya.",
+    // Spelling aligned to speaker (Nov 24); was "kaklase"
+    "Ing leksyun a ini makapokus king pamagpakilala ning pamilya, abe, kaklasi, at kakilala, kayabe ning simple a impormasyun tungkul keya.",
     "Real-life applications: introducing a friend to another person, introducing family members to visitors, introducing classmates and teachers, describing someone using basic information, and talking about relationships and occupations.",
   ],
 
@@ -288,7 +300,8 @@ export const kapampanganLesson10: StructuredLesson = {
       ],
       examples: sentences([
         ["Estudyante ya.", "He/She is a student."],
-        ["Ya ing maestra ku.", "He/She is my teacher."],
+        // Spelling aligned to speaker (Nov 24); was "maestra"
+        ["Ya ing mestra ku.", "He/She is my teacher."],
         ["Mayap ya.", "He/She is kind."],
         ["Matira ya king Angeles City.", "He/She lives in Angeles City."],
         [
@@ -303,7 +316,8 @@ export const kapampanganLesson10: StructuredLesson = {
       examples: sentences([
         ["Ing lagyu na ya Mark.", "His/Her name is Mark."],
         ["Abe na si Ana.", "Ana is his/her friend."],
-        ["Paburitu na ing adobo.", "Adobo is his/her favorite."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Paboritu na ing adobo.", "Adobo is his/her favorite."],
         ["Ima na si Maria.", "Maria is his/her mother."],
       ]),
     },
@@ -313,7 +327,8 @@ export const kapampanganLesson10: StructuredLesson = {
         ["Oyni ing ima ku.", "This is my mother."],
         ["Oyni ing tatang ku.", "This is my father."],
         ["Ya ing ate ku.", "She is my older sister."],
-        ["Ya ing kuya ku.", "He is my older brother."],
+        // Spelling aligned to speaker (Nov 24); was "kuya"
+        ["Ya ing koya ku.", "He is my older brother."],
         ["Oyni ing bunsu mung kapatad.", "This is our youngest sibling."],
       ]),
     },
@@ -380,23 +395,27 @@ export const kapampanganLesson10: StructuredLesson = {
         ],
         [
           "Carlo",
-          "Kumusta, Mark! Masaya ku a makilala ka.",
+          // Spelling aligned to speaker (Nov 24); was "Kumusta"
+          "Comusta, Mark! Masaya ku a makilala ka.",
           "Hello, Mark! Nice to meet you.",
         ],
         [
           "Mark",
-          "Kumusta mu, Carlo. Masaya ku mu a makilala ka.",
+          // Spelling aligned to speaker (Nov 24); was "Kumusta"
+          "Comusta mu, Carlo. Masaya ku mu a makilala ka.",
           "Hello too, Carlo. Nice to meet you too.",
         ],
         ["Anna", "Magkaklase kami ni Carlo.", "Carlo and I are classmates."],
         [
           "Mark",
-          "Ah, ganyan ba? Nukarin kayu mag-aral?",
+          // Spelling aligned to speaker (Nov 24); was "mag-aral"
+          "Ah, ganyan ba? Nukarin kayu magaral?",
           "Oh, is that so? What school do you attend?",
         ],
         [
           "Carlo",
-          "Mag-aral kami king metung a kolehiyo.",
+          // Spelling aligned to speaker (Nov 24); was "Mag-aral"
+          "Magaral kami king metung a kolehiyo.",
           "We study at the same college.",
         ],
       ]),
@@ -416,13 +435,16 @@ export const kapampanganLesson10: StructuredLesson = {
         ],
         [
           "Mia",
-          "Ya ing kuya ku. Ing lagyu na ya Daniel.",
+          // Spelling aligned to speaker (Nov 24); was "kuya"
+          "Ya ing koya ku. Ing lagyu na ya Daniel.",
           "He is my older brother. His name is Daniel.",
         ],
-        ["Lara", "Pilan na ya banua?", "How old is he?"],
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        ["Lara", "Pilan na ya banwa?", "How old is he?"],
         [
           "Mia",
-          "Duang pulu't adwang banua na ya.",
+          // Spelling aligned to speaker (Nov 24); was "banua"
+          "Duang pulu't adwang banwa na ya.",
           "He is twenty-two years old.",
         ],
         ["Lara", "Nanu ing gagawan na?", "What does he do?"],
@@ -443,7 +465,8 @@ export const kapampanganLesson10: StructuredLesson = {
       lines: dialogue([
         [
           "Teacher",
-          "Mayap a abak, klase. Atin tamung bayung kaklase ngeni.",
+          // Spelling aligned to speaker (Nov 24); was "kaklase"
+          "Mayap a abak, klase. Atin tamung bayung kaklasi ngeni.",
           "Good morning, class. We have a new classmate today.",
         ],
         ["Students", "Mayap a abak, pu!", "Good morning!"],
@@ -455,10 +478,12 @@ export const kapampanganLesson10: StructuredLesson = {
         ["New Student", "Aku pu si Joshua.", "I am Joshua."],
         [
           "Teacher",
-          "Pilan na ka banua, Joshua?",
+          // Spelling aligned to speaker (Nov 24); was "banua"
+          "Pilan na ka banwa, Joshua?",
           "How old are you, Joshua?",
         ],
-        ["Joshua", "Labingwalu a banua ku, pu.", "I am eighteen years old."],
+        // Spelling aligned to speaker (Nov 24); was "banua"
+        ["Joshua", "Labingwalu a banwa ku, pu.", "I am eighteen years old."],
         ["Teacher", "Nukarin ka mibye?", "Where are you from?"],
         ["Joshua", "Mibye ku pu king Tarlac.", "I am from Tarlac."],
         [
@@ -653,7 +678,8 @@ export const kapampanganLesson10: StructuredLesson = {
         "Occupation: College Student",
         "Personality: Friendly and hardworking",
       ],
-      note: "Sample answer: Oyni si Maria. Abe ku ya. Labingsiyam a banua na ya. Matira ya king Angeles City. Estudyante ya king kolehiyo. Palakaibigan at masipag ya. (This is Maria. She is my friend. She is nineteen years old. She lives in Angeles City. She is a college student. She is friendly and hardworking.)",
+      // Spelling aligned to speaker (Nov 24); was "banua"
+      note: "Sample answer: Oyni si Maria. Abe ku ya. Labingsiyam a banwa na ya. Matira ya king Angeles City. Estudyante ya king kolehiyo. Palakaibigan at masipag ya. (This is Maria. She is my friend. She is nineteen years old. She lives in Angeles City. She is a college student. She is friendly and hardworking.)",
     },
   ],
 

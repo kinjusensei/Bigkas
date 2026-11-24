@@ -92,7 +92,8 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "A. Common Colors",
     intro: [
-      "Asul and bughaw are both used for blue. Berde and luntian are both used for green.",
+      // Spelling aligned to speaker (Nov 24); was "Berde"
+      "Asul and bughaw are both used for blue. Berdi and luntian are both used for green.",
       "Some color names have different everyday and formal or literary uses.",
     ],
     items: words([
@@ -100,7 +101,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Asul", "Blue", "A-sul"],
       ["Bughaw", "Blue", "BUG-haw"],
       ["Dilaw", "Yellow", "di-LAW"],
-      ["Berde", "Green", "BER-de"],
+      // Spelling aligned to speaker (Nov 24); was "Berde"
+      ["Berdi", "Green", "BER-de"],
       ["Luntian", "Green", "lun-TI-an"],
       ["Maitim", "Black", "ma-I-tim"],
       ["Puti", "White", "PU-ti"],
@@ -116,7 +118,8 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "B. Shades and Color Descriptions",
     intro: [
-      "Examples: Mapusyaw a asul – Light blue, Madilim a berde – Dark green, Matingkad a pula – Bright red, Matingkad a rosas – Bright pink.",
+      // Spelling aligned to speaker (Nov 24); was "berde"
+      "Examples: Mapusyaw a asul – Light blue, Madilim a berdi – Dark green, Matingkad a pula – Bright red, Matingkad a rosas – Bright pink.",
     ],
     items: words([
       ["Mapusyaw", "Light / Pale"],
@@ -133,9 +136,11 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "C. Basic Shapes",
     items: words([
       ["Bilog", "Circle / Round", "BI-log"],
-      ["Kuwadrado", "Square", "ku-wa-DRA-do"],
+      // Spelling aligned to speaker (Nov 24); was "Kuwadrado"
+      ["Kwadradu", "Square", "ku-wa-DRA-do"],
       ["Parihaba", "Rectangle", "pa-ri-HA-ba"],
-      ["Tatsulok", "Triangle", "tat-SU-lok"],
+      // Spelling aligned to speaker (Nov 24); was "Tatsulok"
+      ["Tatsuluk", "Triangle", "tat-SU-lok"],
       ["Oval", "Oval", "O-val"],
       ["Diyamante", "Diamond", "di-ya-MAN-te"],
       ["Bituin", "Star", "bi-TU-in"],
@@ -148,8 +153,10 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "D. Descriptive Vocabulary",
     items: words([
-      ["Kulay", "Color"],
-      ["Hugis", "Shape"],
+      // Spelling aligned to speaker (Nov 24); was "Kulay"
+      ["Kule", "Color"],
+      // Spelling aligned to speaker (Nov 24); was "Hugis"
+      ["Ugis", "Shape"],
       ["Sukat", "Size / Measurement"],
       ["Maragul", "Big"],
       ["Maliit", "Small"],
@@ -190,23 +197,33 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Asking About Colors",
     items: words([
-      ["Nanung kulay ini?", "What color is this?"],
-      ["Pula ing kulay na.", "Its color is red."],
-      ["Nanung kulay ing paburitu mu?", "What is your favorite color?"],
-      ["Paburitu ku ing asul.", "My favorite color is blue."],
-      ["Buri ku ing kulay berde.", "I like the color green."],
+      // Spelling aligned to speaker (Nov 24); was "kulay"
+      ["Nanung kule ini?", "What color is this?"],
+      // Spelling aligned to speaker (Nov 24); was "kulay"
+      ["Pula ing kule na.", "Its color is red."],
+      // Spelling aligned to speaker (Nov 24); was "paburitu", "kulay"
+      ["Nanung kule ing paboritu mu?", "What is your favorite color?"],
+      // Spelling aligned to speaker (Nov 24); was "Paburitu"
+      ["Paboritu ku ing asul.", "My favorite color is blue."],
+      // Spelling aligned to speaker (Nov 24); was "berde", "kulay"
+      ["Buri ku ing kule berdi.", "I like the color green."],
       ["Atin kang pulang lapis?", "Do you have a red pencil?"],
     ]),
   },
   {
     title: "B. Asking About Shapes",
     items: words([
-      ["Nanung hugis ini?", "What shape is this?"],
-      ["Bilog ing hugis na.", "Its shape is round."],
-      ["Nanu ing hugis ning bula?", "What is the shape of a ball?"],
-      ["Kuwadrado ing hugis ning kahun.", "The box is square-shaped."],
+      // Spelling aligned to speaker (Nov 24); was "hugis"
+      ["Nanung ugis ini?", "What shape is this?"],
+      // Spelling aligned to speaker (Nov 24); was "hugis"
+      ["Bilog ing ugis na.", "Its shape is round."],
+      // Spelling aligned to speaker (Nov 24); was "hugis"
+      ["Nanu ing ugis ning bula?", "What is the shape of a ball?"],
+      // Spelling aligned to speaker (Nov 24); was "Kuwadrado", "hugis"
+      ["Kwadradu ing ugis ning kahun.", "The box is square-shaped."],
       [
-        "Pilan a gilid ing atin ing tatsulok?",
+        // Spelling aligned to speaker (Nov 24); was "tatsulok"
+        "Pilan a gilid ing atin ing tatsuluk?",
         "How many sides does a triangle have?",
       ],
     ]),
@@ -235,9 +252,12 @@ export const kapampanganLesson7: StructuredLesson = {
 
   // 3. Lesson Introduction
   intro: [
-    "Ing kulay at hugis bayu la ning aldo-aldo a kapaligiran tamu. Makit tamu la king damit, gamit king eskwela, bale, pamangan, laruan, at aliwang bagay.",
-    "Keng Kapampangan, ding kulay ila ding kulay, at ding hugis ila ding hugis.",
-    "For example: Pula – Red, Asul – Blue, Dilaw – Yellow, Bilog – Circle, Kuwadrado – Square, Tatsulok – Triangle.",
+    // Spelling aligned to speaker (Nov 24); was "hugis", "kulay"
+    "Ing kule at ugis bayu la ning aldo-aldo a kapaligiran tamu. Makit tamu la king damit, gamit king eskwela, bale, pamangan, laruan, at aliwang bagay.",
+    // Spelling aligned to speaker (Nov 24); was "hugis", "kulay"
+    "Keng Kapampangan, ding kule ila ding kule, at ding ugis ila ding ugis.",
+    // Spelling aligned to speaker (Nov 24); was "Tatsulok", "Kuwadrado"
+    "For example: Pula – Red, Asul – Blue, Dilaw – Yellow, Bilog – Circle, Kwadradu – Square, Tatsuluk – Triangle.",
     "Ing pamag-aral ning salitang ini makatulung king pamaglawe ning bagay at pamagsalita tungkul king nakikit tamu.",
   ],
 
@@ -260,13 +280,17 @@ export const kapampanganLesson7: StructuredLesson = {
     {
       title: "A. Identifying Colors",
       body: [
-        "To ask about an object's color, use: Nanung kulay ini? To answer, use: [Color] ing kulay na.",
+        // Spelling aligned to speaker (Nov 24); was "kulay"
+        "To ask about an object's color, use: Nanung kule ini? To answer, use: [Color] ing kule na.",
         "Learners can also place the color before the object when describing it: Pulang bula – Red ball, Asul a bag – Blue bag, Dilaw a lapis – Yellow pencil, Maitim a sapatus – Black shoes.",
       ],
       examples: sentences([
-        ["Pula ing kulay na.", "Its color is red."],
-        ["Dilaw ing kulay na.", "Its color is yellow."],
-        ["Berde ing kulay na.", "Its color is green."],
+        // Spelling aligned to speaker (Nov 24); was "kulay"
+        ["Pula ing kule na.", "Its color is red."],
+        // Spelling aligned to speaker (Nov 24); was "kulay"
+        ["Dilaw ing kule na.", "Its color is yellow."],
+        // Spelling aligned to speaker (Nov 24); was "Berde", "kulay"
+        ["Berdi ing kule na.", "Its color is green."],
       ]),
       remember:
         "When a color word comes before a noun, its form may change depending on the ending of the word: Pula + bula = Pulang bula, Asul + bag = Asul a bag, Dilaw + lapis = Dilaw a lapis. The linker a is used between descriptive words and nouns. Words ending in a vowel use -ng instead. (This is the same linker pattern as in Tagalog, with a replacing na.)",
@@ -274,7 +298,8 @@ export const kapampanganLesson7: StructuredLesson = {
     {
       title: "B. Identifying Shapes",
       body: [
-        "To ask about the shape of an object, use: Nanung hugis ini? To answer, use: [Shape] ing hugis na.",
+        // Spelling aligned to speaker (Nov 24); was "hugis"
+        "To ask about the shape of an object, use: Nanung ugis ini? To answer, use: [Shape] ing ugis na.",
         "Learners should also recognize the basic properties of common shapes.",
       ],
       table: {
@@ -282,28 +307,35 @@ export const kapampanganLesson7: StructuredLesson = {
         rightHeading: "Number of sides · Description",
         rows: [
           { left: "Bilog", right: "0 straight sides · Round, with no corners" },
-          { left: "Tatsulok", right: "3 · Three sides and three corners" },
-          { left: "Kuwadrado", right: "4 · Four equal sides" },
+          // Spelling aligned to speaker (Nov 24); was "Tatsulok"
+          { left: "Tatsuluk", right: "3 · Three sides and three corners" },
+          // Spelling aligned to speaker (Nov 24); was "Kuwadrado"
+          { left: "Kwadradu", right: "4 · Four equal sides" },
           { left: "Parihaba", right: "4 · Four sides, with opposite sides equal" },
           { left: "Pentagono", right: "5 · Five sides" },
           { left: "Hexagono", right: "6 · Six sides" },
         ],
       },
       examples: sentences([
-        ["Bilog ing hugis na.", "Its shape is round."],
-        ["Kuwadrado ing hugis na.", "Its shape is square."],
-        ["Tatsulok ing hugis na.", "Its shape is triangular."],
+        // Spelling aligned to speaker (Nov 24); was "hugis"
+        ["Bilog ing ugis na.", "Its shape is round."],
+        // Spelling aligned to speaker (Nov 24); was "Kuwadrado", "hugis"
+        ["Kwadradu ing ugis na.", "Its shape is square."],
+        // Spelling aligned to speaker (Nov 24); was "Tatsulok", "hugis"
+        ["Tatsuluk ing ugis na.", "Its shape is triangular."],
       ]),
     },
     {
       title: "C. Describing Objects Using Colors and Shapes",
       examples: sentences([
         [
-          "Pula ya ing bula at bilog ing hugis na.",
+          // Spelling aligned to speaker (Nov 24); was "hugis"
+          "Pula ya ing bula at bilog ing ugis na.",
           "The ball is red and round.",
         ],
         [
-          "Parihaba ya ing papel at puti ing kulay na.",
+          // Spelling aligned to speaker (Nov 24); was "kulay"
+          "Parihaba ya ing papel at puti ing kule na.",
           "The paper is rectangular and white.",
         ],
         [
@@ -337,10 +369,12 @@ export const kapampanganLesson7: StructuredLesson = {
       lines: dialogue([
         [
           "Person A",
-          "Nanung kulay ing paburitu mu?",
+          // Spelling aligned to speaker (Nov 24); was "paburitu", "kulay"
+          "Nanung kule ing paboritu mu?",
           "What is your favorite color?",
         ],
-        ["Person B", "Paburitu ku ing asul.", "My favorite color is blue."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Person B", "Paboritu ku ing asul.", "My favorite color is blue."],
         ["Person A", "Nanung dahilan buri mu ing asul?", "Why do you like blue?"],
         [
           "Person B",
@@ -353,8 +387,10 @@ export const kapampanganLesson7: StructuredLesson = {
     {
       situation: "Conversation 2: Identifying Shapes",
       lines: dialogue([
-        ["Person A", "Nanung hugis ini?", "What shape is this?"],
-        ["Person B", "Tatsulok ing hugis na.", "It is triangular."],
+        // Spelling aligned to speaker (Nov 24); was "hugis"
+        ["Person A", "Nanung ugis ini?", "What shape is this?"],
+        // Spelling aligned to speaker (Nov 24); was "Tatsulok", "hugis"
+        ["Person B", "Tatsuluk ing ugis na.", "It is triangular."],
         [
           "Person A",
           "Pilan a gilid ing atin ya?",
@@ -375,12 +411,15 @@ export const kapampanganLesson7: StructuredLesson = {
         ],
         [
           "Person A",
-          "Nanung hugis ning bula?",
+          // Spelling aligned to speaker (Nov 24); was "hugis"
+          "Nanung ugis ning bula?",
           "What is the shape of the ball?",
         ],
-        ["Person B", "Bilog ing hugis na.", "It is round."],
+        // Spelling aligned to speaker (Nov 24); was "hugis"
+        ["Person B", "Bilog ing ugis na.", "It is round."],
         ["Person A", "Nung ing kahun?", "How about the box?"],
-        ["Person B", "Kuwadrado ing hugis na.", "It is square-shaped."],
+        // Spelling aligned to speaker (Nov 24); was "Kuwadrado", "hugis"
+        ["Person B", "Kwadradu ing ugis na.", "It is square-shaped."],
       ]),
     },
   ],

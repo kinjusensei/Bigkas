@@ -99,7 +99,8 @@ const expressionGroups: LessonExpressionGroup[] = [
     intro: [
       "Ima and tatang are commonly used in everyday conversations. Inang and ama are also used for mother and father, often in more formal contexts.",
       "Kapatad is a general word for a sibling. It does not tell whether the sibling is male or female.",
-      "Ate refers to an older sister, while kuya refers to an older brother. These terms are also commonly used as respectful forms of address for older people.",
+      // Spelling aligned to speaker (Nov 24); was "kuya"
+      "Ate refers to an older sister, while koya refers to an older brother. These terms are also commonly used as respectful forms of address for older people.",
     ],
     items: words([
       ["Pamilya", "Family", "pa-MIL-ya"],
@@ -114,7 +115,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Anak a babai", "Daughter", "A-nak a ba-BA-i"],
       ["Kapatad", "Sibling / Brother / Sister", "ka-PA-tad"],
       ["Ate", "Older sister", "A-te"],
-      ["Kuya", "Older brother", "KU-ya"],
+      // Spelling aligned to speaker (Nov 24); was "Kuya"
+      ["Koya", "Older brother", "KU-ya"],
       ["Bunsu", "Youngest child / Sibling", "BUN-su"],
       ["Asawa", "Spouse", "a-SA-wa"],
       ["Asawang lalaki", "Husband", "a-SA-wang la-LA-ki"],
@@ -147,7 +149,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Mag-asawa", "Married couple / Spouses"],
       ["Magulang at anak", "Parent and child"],
       ["Magkakapatad", "Brothers and sisters / Siblings"],
-      ["Panganay", "Eldest child"],
+      // Spelling aligned to speaker (Nov 24); was "Panganay"
+      ["Pangane", "Eldest child"],
       ["Gitnang anak", "Middle child"],
       ["Bunsu", "Youngest child"],
       ["Nag-iisang anak", "Only child"],
@@ -165,7 +168,8 @@ const situationGroups: LessonExpressionGroup[] = [
       ["Oyni ing ima ku.", "This is my mother."],
       ["Oyni ing tatang ku.", "This is my father."],
       ["Oyni ing ate ku.", "This is my older sister."],
-      ["Oyni ing kuya ku.", "This is my older brother."],
+      // Spelling aligned to speaker (Nov 24); was "kuya"
+      ["Oyni ing koya ku.", "This is my older brother."],
       ["Oyni ing bunsu mi.", "This is our youngest child or sibling."],
       ["Ila ing pamilya ku.", "They are my family."],
       ["Oyni ding kapatad ku.", "These are my siblings."],
@@ -180,11 +184,14 @@ const situationGroups: LessonExpressionGroup[] = [
       ],
       ["Atin kang kapatad?", "Do you have any siblings?"],
       ["Pilan la ding kapatad mu?", "How many siblings do you have?"],
-      ["Atin kang kuya?", "Do you have an older brother?"],
+      // Spelling aligned to speaker (Nov 24); was "kuya"
+      ["Atin kang koya?", "Do you have an older brother?"],
       ["Atin kang ate?", "Do you have an older sister?"],
       ["Sinu ya ing bunsu keng kayu?", "Who is the youngest among you?"],
-      ["Sinu ya ing panganay?", "Who is the eldest?"],
-      ["Kumusta ya ing pamilya mu?", "How is your family?"],
+      // Spelling aligned to speaker (Nov 24); was "panganay"
+      ["Sinu ya ing pangane?", "Who is the eldest?"],
+      // Spelling aligned to speaker (Nov 24); was "Kumusta"
+      ["Comusta ya ing pamilya mu?", "How is your family?"],
     ]),
   },
   {
@@ -194,7 +201,8 @@ const situationGroups: LessonExpressionGroup[] = [
       ["Maliit la mu ing pamilya mi.", "Our family is small."],
       ["Apat kami magkakapatad.", "There are four siblings in our family."],
       ["Nag-iisang anak ku.", "I am an only child."],
-      ["Aku ing panganay.", "I am the eldest."],
+      // Spelling aligned to speaker (Nov 24); was "panganay"
+      ["Aku ing pangane.", "I am the eldest."],
       ["Aku ing bunsu.", "I am the youngest."],
       ["Matira kami king Angeles City.", "We live in Angeles City."],
       ["Mabait ding magulang ku.", "My parents are kind."],
@@ -216,8 +224,10 @@ export const kapampanganLesson5: StructuredLesson = {
   intro: [
     "Maragul ya ing papel ning pamilya king kultura at aldo-aldo a pamagsalita. Madalas pamagsalitaan ning tau ding magulang, kapatad, apu, kamag-anak, at aliwang kayabe king pamilya istung magpakilala ya o magkuwenta ning karanasan.",
     "Keng Kapampangan, atin aliwang lagyu para king miyembru ning pamilya, depende king relasyun at minsan king edad.",
-    "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Kuya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother.",
-    "Keng leksyun a ini, magpraktis ding mag-aral a gamitan ding salitang ini at gumawa ning simple a pamagsalita tungkul king pamilya da.",
+    // Spelling aligned to speaker (Nov 24); was "Kuya"
+    "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Koya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother.",
+    // Spelling aligned to speaker (Nov 24); was "mag-aral"
+    "Keng leksyun a ini, magpraktis ding magaral a gamitan ding salitang ini at gumawa ning simple a pamagsalita tungkul king pamilya da.",
   ],
 
   // 2. Learning Objectives
@@ -261,7 +271,8 @@ export const kapampanganLesson5: StructuredLesson = {
       },
       examples: sentences([
         ["Ibig ku ing pamilya ku.", "I love my family."],
-        ["Kumusta ya ing pamilya mu?", "How is your family?"],
+        // Spelling aligned to speaker (Nov 24); was "Kumusta"
+        ["Comusta ya ing pamilya mu?", "How is your family?"],
         ["Maragul ya ing pamilya da.", "Their family is big."],
       ]),
       remember:
@@ -271,14 +282,16 @@ export const kapampanganLesson5: StructuredLesson = {
       title: "A. Identifying Family Members",
       body: [
         "Learners should understand the basic family relationships before using them in sentences.",
-        "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Kuya, and Bunsu.",
+        // Spelling aligned to speaker (Nov 24); was "Kuya"
+        "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Koya, and Bunsu.",
         "A family may have different structures and sizes. Not every family has the same number of parents, children, or relatives.",
       ],
       examples: sentences([
         ["Si Ana ing ima ku.", "Ana is my mother."],
         ["Si Pedro ing tatang ku.", "Pedro is my father."],
         ["Si Maria ing ate ku.", "Maria is my older sister."],
-        ["Si Juan ing kuya ku.", "Juan is my older brother."],
+        // Spelling aligned to speaker (Nov 24); was "kuya"
+        ["Si Juan ing koya ku.", "Juan is my older brother."],
         ["Si Ben ing bunsu mi.", "Ben is the youngest in our family."],
       ]),
     },
@@ -291,7 +304,8 @@ export const kapampanganLesson5: StructuredLesson = {
         leftHeading: "Kapampangan",
         rightHeading: "English",
         rows: [
-          { left: "Panganay", right: "Eldest" },
+          // Spelling aligned to speaker (Nov 24); was "Panganay"
+          { left: "Pangane", right: "Eldest" },
           { left: "Pangadwa", right: "Second" },
           { left: "Pangatlu", right: "Third" },
           { left: "Pang-apat", right: "Fourth" },
@@ -300,7 +314,8 @@ export const kapampanganLesson5: StructuredLesson = {
       },
       examples: sentences([
         [
-          "Aku ing panganay keng magkakapatad mi.",
+          // Spelling aligned to speaker (Nov 24); was "panganay"
+          "Aku ing pangane keng magkakapatad mi.",
           "I am the eldest among our siblings.",
         ],
         [
@@ -321,7 +336,8 @@ export const kapampanganLesson5: StructuredLesson = {
       ],
       examples: sentences([
         ["Mabait ya ing ima ku.", "My mother is kind."],
-        ["Atiu ya king bale ing kuya mu.", "Your older brother is at home."],
+        // Spelling aligned to speaker (Nov 24); was "kuya"
+        ["Atiu ya king bale ing koya mu.", "Your older brother is at home."],
         ["Estudyante ya ing kapatad na.", "His/Her sibling is a student."],
         ["Masaya ya ing pamilya mi.", "Our family is happy."],
       ]),
@@ -337,7 +353,8 @@ export const kapampanganLesson5: StructuredLesson = {
           "Do you have siblings? Yes, I have two siblings.",
         ],
         [
-          "Atin kang kuya? – Alang kuya ku, pero atin kung ate.",
+          // Spelling aligned to speaker (Nov 24); was "kuya"
+          "Atin kang koya? – Alang koya ku, pero atin kung ate.",
           "Do you have an older brother? I don't have an older brother, but I have an older sister.",
         ],
         [
@@ -353,7 +370,8 @@ export const kapampanganLesson5: StructuredLesson = {
       ],
       examples: sentences([
         [
-          "Ing lagyu ku i Ana. Maragul ya ing pamilya ku. Atin kung ima, tatang, metung a kuya, at metung a ate. Aku ing bunsu keng magkakapatad mi. Mabait at masaya ya ing pamilya ku.",
+          // Spelling aligned to speaker (Nov 24); was "kuya"
+          "Ing lagyu ku i Ana. Maragul ya ing pamilya ku. Atin kung ima, tatang, metung a koya, at metung a ate. Aku ing bunsu keng magkakapatad mi. Mabait at masaya ya ing pamilya ku.",
           "My name is Ana. I have a big family. I have a mother, father, one older brother, and one older sister. I am the youngest among our siblings. My family is kind and cheerful.",
         ],
       ]),
@@ -374,10 +392,12 @@ export const kapampanganLesson5: StructuredLesson = {
           "Wa, atin kung adwang kapatad.",
           "Yes, I have two siblings.",
         ],
-        ["Person A", "Atin kang kuya?", "Do you have an older brother?"],
+        // Spelling aligned to speaker (Nov 24); was "kuya"
+        ["Person A", "Atin kang koya?", "Do you have an older brother?"],
         [
           "Person B",
-          "Wa, atin kung metung a kuya at metung a ate.",
+          // Spelling aligned to speaker (Nov 24); was "kuya"
+          "Wa, atin kung metung a koya at metung a ate.",
           "Yes, I have one older brother and one older sister.",
         ],
         ["Person A", "Ika ba ing bunsu?", "Are you the youngest?"],

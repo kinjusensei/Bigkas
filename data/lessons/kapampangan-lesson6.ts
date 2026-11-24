@@ -144,7 +144,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Manuk", "Chicken", "MA-nuk"],
       ["Baka", "Beef / Cow", "BA-ka"],
       ["Sdâ", "Fish", "sda"],
-      ["Gulay", "Vegetables", "GU-lay"],
+      // Spelling aligned to speaker (Nov 24); was "Gulay"
+      ["Gule", "Vegetables", "GU-lay"],
       ["Bunga", "Fruits", "BU-nga"],
       ["Keso", "Cheese", "KE-so"],
       ["Gatas", "Milk", "GA-tas"],
@@ -243,8 +244,10 @@ const situationGroups: LessonExpressionGroup[] = [
     items: words([
       ["Nanu ing buri mung kanan?", "What do you want to eat?"],
       ["Buri ku ing adobo.", "I want adobo."],
-      ["Nanu ing paburitu mung pamangan?", "What is your favorite food?"],
-      ["Paburitu ku ing sinigang.", "Sinigang is my favorite."],
+      // Spelling aligned to speaker (Nov 24); was "paburitu"
+      ["Nanu ing paboritu mung pamangan?", "What is your favorite food?"],
+      // Spelling aligned to speaker (Nov 24); was "Paburitu"
+      ["Paboritu ku ing sinigang.", "Sinigang is my favorite."],
       ["Masalui ing pamangan.", "The food is delicious."],
       ["Ali ku buri ing maanghang a pamangan.", "I don't like spicy food."],
       ["Mikakaluguran ku king bunga.", "I like eating fruits."],
@@ -300,8 +303,10 @@ export const kapampanganLesson6: StructuredLesson = {
 
   // 3. Lesson Introduction
   intro: [
-    "Maragul a bagay ing pamangan king kultura ning Pilipinas, lalu na king Pampanga. Ing nasi, gulay, karne, i-sdâ, bunga, at aliwang tradisyunal a pamangan ila ing makaiktan keng pamangan.",
-    "Gagamit uli ding tau ning mapuntayan a pamamagsalita istung magtalakad tungkul king pamangan, kaibat ning bage, o pagsalita king paburitu da.",
+    // Spelling aligned to speaker (Nov 24); was "gulay"
+    "Maragul a bagay ing pamangan king kultura ning Pilipinas, lalu na king Pampanga. Ing nasi, gule, karne, i-sdâ, bunga, at aliwang tradisyunal a pamangan ila ing makaiktan keng pamangan.",
+    // Spelling aligned to speaker (Nov 24); was "paburitu"
+    "Gagamit uli ding tau ning mapuntayan a pamamagsalita istung magtalakad tungkul king pamangan, kaibat ning bage, o pagsalita king paboritu da.",
     "For example: Nanu ing buri mung kanan? – What do you want to eat? Buri ku ing adobo. – I want adobo. Mabayat na ku. – I'm hungry. Mabusug na ku. – I'm already full. Masalui ing pamangan. – The food is delicious.",
     "Keng leksyun a ini, magaral kayu ning bukabulari tungkul king pamangan at inumin at magpraktis kayung gamitan ya keng aldo-aldo a pamagsalita.",
   ],
@@ -325,7 +330,8 @@ export const kapampanganLesson6: StructuredLesson = {
     {
       title: "A. Understanding Common Filipino Meals",
       body: [
-        "Ing pamangan ning Pilipinu lagi yang atin nasi at metung a ulam. Pwedeng atin yang gulay, sabaw, o aliwang kayabe.",
+        // Spelling aligned to speaker (Nov 24); was "gulay"
+        "Ing pamangan ning Pilipinu lagi yang atin nasi at metung a ulam. Pwedeng atin yang gule, sabaw, o aliwang kayabe.",
         "Ing tatlung pekamadalas a pamangan ila: Almusal – Breakfast, Pananghali – Lunch, Hapunan – Dinner.",
       ],
       examples: sentences([
@@ -335,7 +341,8 @@ export const kapampanganLesson6: StructuredLesson = {
         ],
         ["Nasi at adobo ing pananghali mi.", "We have rice and adobo for lunch."],
         [
-          "Sdâ at gulay ing hapunan mi.",
+          // Spelling aligned to speaker (Nov 24); was "gulay"
+          "Sdâ at gule ing hapunan mi.",
           "We have fish and vegetables for dinner.",
         ],
       ]),
@@ -348,7 +355,8 @@ export const kapampanganLesson6: StructuredLesson = {
         "Gamitan ing mumunang salita para sabian nung nanu ing buri o ali mung kanan.",
         'Buri ku ing + food or drink: this means "I want" or "I like" something, depending on the context.',
         'Ali ku buri ing + food or drink: this means "I don\'t like" or "I don\'t want" something.',
-        'Paburitu ku ing + food: this means "My favorite is..."',
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        'Paboritu ku ing + food: this means "My favorite is..."',
       ],
       examples: sentences([
         ["Buri ku ing mangga.", "I want mangoes."],
@@ -356,10 +364,14 @@ export const kapampanganLesson6: StructuredLesson = {
         ["Buri ku ing adobo.", "I want adobo."],
         ["Ali ku buri ing kape.", "I don't like coffee."],
         ["Ali ku buri ing maanghang a pamangan.", "I don't like spicy food."],
-        ["Ali ku buri ing mapait a gulay.", "I don't like bitter vegetables."],
-        ["Paburitu ku ing sinigang.", "My favorite is sinigang."],
-        ["Paburitu ku ing mangga.", "My favorite is mango."],
-        ["Paburitu ku ing adobo.", "My favorite is adobo."],
+        // Spelling aligned to speaker (Nov 24); was "gulay"
+        ["Ali ku buri ing mapait a gule.", "I don't like bitter vegetables."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Paboritu ku ing sinigang.", "My favorite is sinigang."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Paboritu ku ing mangga.", "My favorite is mango."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Paboritu ku ing adobo.", "My favorite is adobo."],
       ]),
     },
     {
@@ -424,10 +436,12 @@ export const kapampanganLesson6: StructuredLesson = {
       lines: dialogue([
         [
           "Person A",
-          "Nanu ing paburitu mung pamangan?",
+          // Spelling aligned to speaker (Nov 24); was "paburitu"
+          "Nanu ing paboritu mung pamangan?",
           "What is your favorite food?",
         ],
-        ["Person B", "Paburitu ku ing adobo.", "My favorite is adobo."],
+        // Spelling aligned to speaker (Nov 24); was "Paburitu"
+        ["Person B", "Paboritu ku ing adobo.", "My favorite is adobo."],
         [
           "Person A",
           "Nanung dahilan buri mu ing adobo?",
@@ -457,7 +471,8 @@ export const kapampanganLesson6: StructuredLesson = {
         ],
         [
           "Person A",
-          "Atin tamung adobo at gulay.",
+          // Spelling aligned to speaker (Nov 24); was "gulay"
+          "Atin tamung adobo at gule.",
           "We have adobo and vegetables.",
         ],
         ["Person B", "Masalui naman!", "That sounds delicious!"],

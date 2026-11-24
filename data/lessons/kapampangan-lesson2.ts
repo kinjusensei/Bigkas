@@ -69,7 +69,8 @@ const expressionGroups: LessonExpressionGroup[] = [
     ],
     examples: [
       [
-        { speaker: "A", text: "Oyni ing libro mu." },
+        // Spelling aligned to speaker (Nov 24); was "libro"
+        { speaker: "A", text: "Oyni ing libru mu." },
         { speaker: "B", text: "Dakal a salamat!" },
       ],
       [
@@ -108,7 +109,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       { term: "Mayasa ku.", meaning: "I agree." },
       { term: "E ku mayasa.", meaning: "I disagree." },
       { term: "Siguru.", meaning: "Maybe." },
-      { term: "Mapalyari.", meaning: "Possibly / It is possible." },
+      // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+      { term: "Malyari.", meaning: "Possibly / It is possible." },
     ],
     examples: [
       [
@@ -128,23 +130,29 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "D. Expressions for Asking Permission and Requesting Help",
     items: [
-      { term: "Mapalyari ba?", meaning: "May I? / Is it possible?" },
+      // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+      { term: "Malyari ba?", meaning: "May I? / Is it possible?" },
       { term: "Pwede ba?", meaning: "Can I? / Is it allowed?" },
       { term: "Pakiusap.", meaning: "Please. / A request." },
       { term: "Saupan mu ku.", meaning: "Please help me." },
-      { term: "Mapalyari mu ba kung saupan?", meaning: "Can you help me?" },
+      // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+      { term: "Malyari mu ba kung saupan?", meaning: "Can you help me?" },
       {
-        term: "Mapalyari pu ba kung magtanung?",
+        // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+        term: "Malyari pu ba kung magtanung?",
         meaning: "May I ask a question?",
       },
     ],
     examples: [
       [
-        { speaker: "A", text: "Mapalyari pu ba kung lumwal?" },
-        { speaker: "B", text: "Wa, mapalyari." },
+        // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+        { speaker: "A", text: "Malyari pu ba kung lumwal?" },
+        // Spelling aligned to speaker (Nov 24); was "mapalyari"
+        { speaker: "B", text: "Wa, malyari." },
       ],
       [
-        { speaker: "A", text: "Mapalyari mu ba kung saupan?" },
+        // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+        { speaker: "A", text: "Malyari mu ba kung saupan?" },
         { speaker: "B", text: "Wa naman!" },
       ],
     ],
@@ -199,7 +207,8 @@ export const kapampanganLesson2: StructuredLesson = {
   ],
   exampleSituation: {
     description:
-      "Pinahiram ka ning lapis ning kaklase mu. Gustu mung magpasalamat.",
+      // Spelling aligned to speaker (Nov 24); was "kaklase"
+      "Pinahiram ka ning lapis ning kaklasi mu. Gustu mung magpasalamat.",
     lead: "Pwede mung sabian:",
     line: "Dakal a salamat!",
   },
@@ -240,7 +249,8 @@ export const kapampanganLesson2: StructuredLesson = {
           { left: "Salamat.", right: "Salamat pu." },
           { left: "Wa.", right: "Wa pu." },
           { left: "Pasensya na.", right: "Pasensya na pu." },
-          { left: "Kumusta ka?", right: "Kumusta pu kayu?" },
+          // Spelling aligned to speaker (Nov 24); was "Kumusta"
+          { left: "Comusta ka?", right: "Comusta pu kayu?" },
           { left: "Sige.", right: "Wa pu, sige pu." },
         ],
       },
@@ -254,9 +264,12 @@ export const kapampanganLesson2: StructuredLesson = {
         'Kayu – plural "you," or a respectful form when addressing one person.',
       ],
       examples: [
-        { text: "Kumusta ka?", meaning: "How are you?" },
-        { text: "Kumusta kayu?", meaning: "How are you all?" },
-        { text: "Kumusta pu kayu?", meaning: "How are you? (Respectful)" },
+        // Spelling aligned to speaker (Nov 24); was "Kumusta"
+        { text: "Comusta ka?", meaning: "How are you?" },
+        // Spelling aligned to speaker (Nov 24); was "Kumusta"
+        { text: "Comusta kayu?", meaning: "How are you all?" },
+        // Spelling aligned to speaker (Nov 24); was "Kumusta"
+        { text: "Comusta pu kayu?", meaning: "How are you? (Respectful)" },
       ],
     },
     {
@@ -270,7 +283,8 @@ export const kapampanganLesson2: StructuredLesson = {
         rows: [
           { left: "Salamat!", right: "Alang nanuman!" },
           { left: "Pasensya na!", right: "Ayos la!" },
-          { left: "Mapalyari ba?", right: "Wa, sige!" },
+          // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+          { left: "Malyari ba?", right: "Wa, sige!" },
           { left: "E ku balu.", right: "Sige, saupan daka." },
         ],
       },
@@ -284,7 +298,8 @@ export const kapampanganLesson2: StructuredLesson = {
       lines: [
         {
           speaker: "Maria",
-          text: "Mapalyari mu ba kung pahiramin ning lapis?",
+          // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+          text: "Malyari mu ba kung pahiramin ning lapis?",
         },
         { speaker: "Ana", text: "Wa naman. Oyni." },
         { speaker: "Maria", text: "Dakal a salamat!" },
@@ -308,7 +323,8 @@ export const kapampanganLesson2: StructuredLesson = {
       lines: [
         {
           speaker: "Estudyante",
-          text: "Ma'am, mapalyari pu ba kung magtanung?",
+          // Spelling aligned to speaker (Nov 24); was "mapalyari"
+          text: "Ma'am, malyari pu ba kung magtanung?",
         },
         { speaker: "Guro", text: "Wa naman. Nanu ya iyan?" },
         { speaker: "Estudyante", text: "E ku intindian ing aralin tamu." },
@@ -535,7 +551,8 @@ export const kapampanganLesson2: StructuredLesson = {
       title: "Complete the Conversation",
       instructions: "Fill in the missing expressions.",
       items: [
-        "Ana: Mapalyari mu ba kung saupan?",
+        // Spelling aligned to speaker (Nov 24); was "Mapalyari"
+        "Ana: Malyari mu ba kung saupan?",
         "Mark: Wa naman! Nanu ya ing kailangan mu?",
         "Ana: E ku intindian ing tanung a ini.",
         "Mark: Sige, saupan daka.",
