@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -476,75 +475,36 @@ export const kapampanganLesson10: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 C, 2 F, 3 D, 4 G, 5 A, 6 H, 7 E, 8 B)
+  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
   matchActivity: {
     title: "Match the Vocabulary",
     instructions: "Match each Kapampangan word with its English meaning.",
-    pairs: matchPairs(
-      ["Abe", "Kaklase", "Magulang", "Pinsan", "Kapitbale", "Ya", "Ila", "Masipag"],
-      [
-        "Neighbor",
-        "Hardworking",
-        "Friend",
-        "Parent",
-        "They",
-        "Classmate",
-        "Cousin",
-        "He / She",
-      ],
-      "C F D G A H E B",
-    ),
+    pairs: [
+      { id: "1", term: "Abe", answer: "Friend" },
+      { id: "2", term: "Kaklase", answer: "Classmate" },
+      { id: "3", term: "Kapitbale", answer: "Neighbor" },
+      { id: "4", term: "Ila", answer: "They" },
+      { id: "5", term: "Masipag", answer: "Hardworking" },
+    ],
+    // Added for Easy mode, from the lesson's vocabulary (Magulang, Pinsan);
+    // to be confirmed by a Kapampangan speaker. Wrong answers for the
+    // matching step.
+    distractors: ["Parent", "Cousin"],
   },
 
-  // 8. Activities 2 and 5 (answer keys: 1 A, 2 C, 3 B, 4 C, 5 B and
-  // 1 A, 2 A, 3 A, 4 B)
+  // 8. Activities 2 and 5 (Easy mode: 3 questions: the lesson's items 6, 7
+  // and 8; answer key: 1 A, 2 A, 3 A). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Easy mode: the instructions keep only the part for the questions kept
+  // here.
   choiceActivity: {
     title: "Choose the Correct Expression",
-    instructions:
-      "Choose the correct expression. For each situation, choose the most appropriate expression.",
+    instructions: "For each situation, choose the most appropriate expression.",
     questions: [
       choice(
         1,
-        'Which expression means "This is my friend"?',
-        [
-          "Oyni ing abe ku.",
-          "Nukarin ya ing abe ku?",
-          "Obat ing abe ku?",
-          "Kapilan ing abe ku?",
-        ],
-        "A",
-      ),
-      choice(
-        2,
-        'Which pronoun means "He" or "She"?',
-        ["Ila", "Kami", "Ya", "Tamu"],
-        "C",
-      ),
-      choice(
-        3,
-        'What does "Na" mean in the appropriate possessive context?',
-        ["My", "His / Her", "Their", "Our"],
-        "B",
-      ),
-      choice(
-        4,
-        "Which word describes someone who is hardworking?",
-        ["Tahimik", "Mahiyain", "Masipag", "Mabagal"],
-        "C",
-      ),
-      choice(
-        5,
-        'Which expression means "They are my friends"?',
-        [
-          "Ya ing abe ku.",
-          "Ila ding abe ku.",
-          "Oyni ing abe ku.",
-          "Kami ing abe na.",
-        ],
-        "B",
-      ),
-      choice(
-        6,
         "You want to introduce your friend Ana to Mark.",
         [
           "Oyni si Ana, abe ku.",
@@ -555,7 +515,7 @@ export const kapampanganLesson10: StructuredLesson = {
         "A",
       ),
       choice(
-        7,
+        2,
         "You want to introduce your older brother.",
         [
           "Oyni ing kuya ku.",
@@ -566,7 +526,7 @@ export const kapampanganLesson10: StructuredLesson = {
         "A",
       ),
       choice(
-        8,
+        3,
         "You want to describe your friend as kind.",
         [
           "Mayap ya ing abe ku.",
@@ -576,128 +536,66 @@ export const kapampanganLesson10: StructuredLesson = {
         ],
         "A",
       ),
-      choice(
-        9,
-        "You are introducing two classmates.",
-        [
-          "Ya ing kaklase ku.",
-          "Ila ding kaklase ku.",
-          "Oyni ing kaklase ku.",
-          "Ya ing kaklase na.",
-        ],
-        "B",
-      ),
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key)
+  // 8. Activity 3 (Easy mode: the lesson's items 2 and 5). Answers from the
+  // lesson's answer key. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
-        ["Si Ana ay __ ku.", "Abe"],
         ["__ ing kapatad ku.", "Ya"],
-        ["__ ding kaklase ku.", "Ila"],
-        ["__ yang mag-aral aldo-aldo.", "Masipag"],
         ["Ing lagyu __ ya Mark.", "Na"],
       ],
       {
         title: "Fill in the Blanks",
         instructions: "Choose the correct word from the word bank.",
-        wordBank: ["Ya", "Ila", "Abe", "Masipag", "Na"],
       },
     ),
+    // Added for Easy mode, from the multiple choice options and the lesson's
+    // sentences; to be confirmed by a Kapampangan speaker. None is an answer
+    // in this lesson.
+    distractors: ["Tamu", "Si"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: the lesson's item 3). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "si / Oyni / Ana", "Oyni si Ana.", "This is Ana."),
-      arrange("2", "ku / Ya / abe / ing", "Ya ing abe ku.", "He/She is my friend."),
-      arrange("3", "Mayap / Carlo / si", "Mayap si Carlo.", "Carlo is kind."),
-      arrange("4", "ing / Ila / pamilya / ku", "Ila ing pamilya ku."),
       arrange(
-        "5",
-        "lagyu / na / Ing / Maria / ya",
-        "Ing lagyu na ya Maria.",
+        "1",
+        "Mayap / Carlo / si",
+        "Mayap si Carlo.",
+        "Carlo is kind.",
+        // Added for Easy mode, from the lesson's sentences; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        ["ing", "Ana"],
       ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 C, 5 A, 6 B, 7 B,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the lesson's questions 6 and 9; answer
+  // key: 1 B, 2 B). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'What does "Abe" mean?',
-        ["Teacher", "Friend", "Neighbor", "Relative"],
-        "B",
-      ),
-      choice(
-        2,
-        'Which Kapampangan pronoun means "They"?',
-        ["Ya", "Kami", "Ila", "Na"],
-        "C",
-      ),
-      choice(
-        3,
-        "What is the correct expression for introducing someone named Ana?",
-        ["Oyni si Ana.", "Nukarin ya si Ana?", "Obat si Ana?", "Kapilan si Ana?"],
-        "A",
-      ),
-      choice(
-        4,
-        'What does "Masipag" mean?',
-        ["Lazy", "Quiet", "Hardworking", "Shy"],
-        "C",
-      ),
-      choice(
-        5,
-        'Which sentence means "He/She is my sibling"?',
-        [
-          "Ya ing kapatad ku.",
-          "Ya ing maestra ku.",
-          "Ya ing kapitbale ku.",
-          "Ya ing abe ku.",
-        ],
-        "A",
-      ),
-      choice(
-        6,
         "Which pronoun excludes the person being spoken to?",
         ["Tamu", "Kami", "Ila", "Ya"],
         "B",
       ),
       choice(
-        7,
-        'What does "Ing lagyu na ya Carlo" mean?',
-        [
-          "My name is Carlo.",
-          "His/Her name is Carlo.",
-          "Their names are Carlo.",
-          "Carlo is my friend.",
-        ],
-        "B",
-      ),
-      choice(
-        8,
-        'Which expression is used to say "Nice to meet you"?',
-        [
-          "Paalam.",
-          "Antabayan yu.",
-          "Masaya ku a makilala ka.",
-          "Ali ku asabi.",
-        ],
-        "C",
-      ),
-      choice(
-        9,
+        2,
         "Which sentence correctly describes a friendly person?",
         [
           "Masaya ya ing bale.",
@@ -707,38 +605,20 @@ export const kapampanganLesson10: StructuredLesson = {
         ],
         "B",
       ),
-      choice(
-        10,
-        'Which sentence means "They are my classmates"?',
-        [
-          "Ya ing kaklase ku.",
-          "Ila ding kaklase ku.",
-          "Oyni ing maestru ku.",
-          "Kami ding maestru da.",
-        ],
-        "B",
-      ),
     ],
   },
 
   // 8. Activity 6: Listening and Pronunciation. English meanings are from
   // the vocabulary and phrase tables; one is inferred (see
   // kapampanganLesson10Notes).
+  // Easy mode keeps one phrase (the lesson's phrase 6); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson10.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and sentences, then repeat them aloud.",
     note: "Focus on clear pronunciation of each syllable, proper pacing, correct use of ya and ila, and natural pronunciation of complete sentences.",
-    phrases: phrases([
-      ["Kamag-anak", "Relative"],
-      ["Kapitbale", "Neighbor"],
-      ["Palakaibigan", "Friendly"],
-      ["Mapagkakatiwalaan", "Trustworthy"],
-      ["Ipakilala", "To introduce"],
-      ["Oyni ing abe ku.", "This is my friend."],
-      ["Ya ing kapatad ku.", "He/She is my sibling."],
-      ["Masaya ku a makilala ka.", "Nice to meet you."],
-    ]),
+    phrases: phrases([["Oyni ing abe ku.", "This is my friend."]]),
   },
 
   // 8. Activity 7 (profile card with the learner's own sentences; no
@@ -763,6 +643,10 @@ export const kapampanganLesson10: StructuredLesson = {
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 10:
   // practice activities = the multiple choice, fill-in and arrange
   // exercises; the matching activity has no XP row in the document.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson10.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Complete Vocabulary Learning", xp: 10 },
@@ -771,7 +655,10 @@ export const kapampanganLesson10: StructuredLesson = {
         label: "Complete Guided Conversations",
         xp: 10,
       },
-      { section: "sentences", label: "Complete Practice Activities", xp: 15 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      // Adjusted for Easy mode
+      { section: "sentences", label: "Complete Practice Activities", xp: 10 },
       {
         section: "speaking",
         label: "Complete Listening and Speaking Practice",

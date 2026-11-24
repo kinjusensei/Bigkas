@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -424,19 +423,29 @@ export const kapampanganLesson8: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 D, 2 E, 3 C, 4 A, 5 B)
+  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   matchActivity: {
     title: "Match the Animal",
     instructions:
       "Match each Kapampangan word with its correct English meaning.",
-    pairs: matchPairs(
-      ["Aso", "Pagung", "Kambing", "Paru-paru", "Damulag"],
-      ["Butterfly", "Carabao", "Goat", "Dog", "Turtle"],
-      "D E C A B",
-    ),
+    pairs: [
+      { id: "1", term: "Aso", answer: "Dog" },
+      { id: "2", term: "Pagung", answer: "Turtle" },
+      { id: "3", term: "Kambing", answer: "Goat" },
+      { id: "4", term: "Paru-paru", answer: "Butterfly" },
+      { id: "5", term: "Damulag", answer: "Carabao" },
+    ],
+    // Added for Easy mode, from the lesson's animals (Kabayu, Baka); to be
+    // confirmed by a Kapampangan speaker. Wrong answers for the matching
+    // step.
+    distractors: ["Horse", "Cow"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 A, 3 C, 4 B, 5 C)
+  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 2 and 5;
+  // answer key: 1 B, 2 A, 3 C). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   choiceActivity: {
     title: "Choose the Correct Answer",
     instructions: "Choose the correct answer.",
@@ -455,18 +464,6 @@ export const kapampanganLesson8: StructuredLesson = {
       ),
       choice(
         3,
-        'What is the Kapampangan word for "flower"?',
-        ["Dahun", "Sanga", "Bulaklak", "Gamat"],
-        "C",
-      ),
-      choice(
-        4,
-        "Which animal is commonly associated with swimming in water?",
-        ["Kabayu", "Sdâ", "Manuk", "Unggoy"],
-        "B",
-      ),
-      choice(
-        5,
         'What does "Maliit" mean?',
         ["Big", "Fast", "Small", "Tall"],
         "C",
@@ -474,165 +471,88 @@ export const kapampanganLesson8: StructuredLesson = {
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key, in the word
-  // bank's spelling)
+  // 8. Activity 3 (Easy mode: the lesson's items 1 and 3). Answers from the
+  // lesson's answer key. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
-        ["__ ya ing ibon king langit.", "lumipad", "The bird flies in the sky."],
-        ["Mangan ya ning damu ing __.", "baka", "The cow eats grass."],
+        [
+          "__ ya ing ibon king langit.",
+          "lumipad",
+          "The bird flies in the sky.",
+        ],
         [
           "Dakal a __ king kagubatan.",
           "punu",
           "There are many trees in the forest.",
         ],
-        [
-          "Lumangoy ya ing __ king danum.",
-          "sdâ",
-          "The fish swims in the water.",
-        ],
-        ["Maganda la ding __.", "bulaklak", "The flowers are beautiful."],
       ],
       {
         title: "Fill in the Blanks",
         instructions:
           "Choose the correct Kapampangan word to complete each sentence.",
-        wordBank: ["punu", "sdâ", "lumipad", "bulaklak", "baka"],
       },
     ),
+    // Added for Easy mode, from the activity's own word bank; to be confirmed
+    // by a Kapampangan speaker. None is an answer in this lesson.
+    distractors: ["sdâ", "bulaklak", "baka"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: the lesson's item 4). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
       arrange(
         "1",
-        "ing / Maragul / elepante / ya",
-        "Maragul ya ing elepante.",
-        "The elephant is big.",
-      ),
-      arrange(
-        "2",
-        "king / Lumangoy / sdâ / danum / ya / ing",
-        "Lumangoy ya ing sdâ king danum.",
-        "The fish swims in the water.",
-      ),
-      arrange(
-        "3",
-        "punu / Dakal / kagubatan / king / a",
-        "Dakal a punu king kagubatan.",
-        "There are many trees in the forest.",
-      ),
-      arrange(
-        "4",
         "ing / Mabilis / kabayu / tumakbu / ya",
         "Mabilis ya tumakbu ing kabayu.",
         "The horse runs fast.",
-      ),
-      arrange(
-        "5",
-        "pakpak / yang / Atin / ibon / ing",
-        "Atin yang pakpak ing ibon.",
-        "The bird has wings.",
+        // Added for Easy mode, from the lesson's sentences and the fill-in
+        // word bank; to be confirmed by a Kapampangan speaker. Wrong tiles;
+        // they make no other sentence with this meaning.
+        ["baka", "king"],
       ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 A, 2 B, 3 C, 4 C, 5 B, 6 C, 7 A,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the lesson's questions 2 and 4; answer
+  // key: 1 B, 2 C). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'What is the Kapampangan word for "turtle"?',
-        ["Pagung", "Palaka", "Ahas", "Patu"],
-        "A",
-      ),
-      choice(
-        2,
         'What does "Kalikasan" mean?',
         ["Animal", "Nature", "Forest", "Weather"],
         "B",
       ),
       choice(
-        3,
-        'Which sentence means "The bird flies in the sky"?',
-        [
-          "Lumangoy ya ing ibon king danum.",
-          "Mangan ya ing ibon ning damu.",
-          "Lumipad ya ing ibon king langit.",
-          "Matulug ya ing ibon king lupa.",
-        ],
-        "C",
-      ),
-      choice(
-        4,
+        2,
         'What is the Kapampangan word for "branch"?',
         ["Gamat", "Dahun", "Sanga", "Batu"],
         "C",
-      ),
-      choice(
-        5,
-        'What does "Mapanganib" mean?',
-        ["Gentle", "Dangerous", "Beautiful", "Small"],
-        "B",
-      ),
-      choice(
-        6,
-        'Which animal is called "damulag" in Kapampangan?',
-        ["Horse", "Cow", "Carabao", "Goat"],
-        "C",
-      ),
-      choice(
-        7,
-        'Complete the sentence: "Atin yang __ ing ibon."',
-        ["pakpak", "kaliskis", "sungay", "gamat"],
-        "A",
-      ),
-      choice(
-        8,
-        'What does "Matira" mean?',
-        ["Eats", "Sleeps", "Lives", "Runs"],
-        "C",
-      ),
-      choice(
-        9,
-        'Which sentence means "There are many flowers"?',
-        ["Dakal a punu.", "Dakal a bulaklak.", "Dakal a ayup.", "Dakal a batu."],
-        "B",
-      ),
-      choice(
-        10,
-        'Complete the sentence: "Mangan ya ning damu ing __."',
-        ["sdâ", "baka", "ibon", "ahas"],
-        "B",
       ),
     ],
   },
 
   // 8. Activity 5: Listening and Pronunciation. English meanings are from
   // the vocabulary tables and the Lesson Proper.
+  // Easy mode keeps one phrase (the lesson's phrase 5); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson8.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded Kapampangan words and repeat them aloud.",
     note: "Pronounce each syllable clearly, avoid omitted or added syllables, and repeat the complete word at a natural speaking pace.",
-    phrases: phrases([
-      ["Kagubatan", "Forest"],
-      ["Paru-paru", "Butterfly"],
-      ["Damulag", "Carabao / Water buffalo"],
-      ["Bulaklak", "Flower"],
-      ["Bituin", "Star"],
-      ["Mapanganib", "Dangerous"],
-      ["Lumangoy", "To swim"],
-      ["Matira", "Lives / Resides"],
-    ]),
+    phrases: phrases([["Bituin", "Star"]]),
   },
 
   // 8. Activity 6 (needs a picture; no screen yet).
@@ -653,6 +573,10 @@ export const kapampanganLesson8: StructuredLesson = {
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 8:
   // practice activities = the multiple choice, fill-in and arrange
   // exercises; the matching activity has no XP row in the document.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson8.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Complete Vocabulary Learning", xp: 10 },
@@ -661,12 +585,11 @@ export const kapampanganLesson8: StructuredLesson = {
         label: "Complete Guided Conversations",
         xp: 10,
       },
-      { section: "sentences", label: "Complete Practice Activities", xp: 15 },
-      {
-        section: "speaking",
-        label: "Complete Pronunciation Practice",
-        xp: 10,
-      },
+      // Adjusted for Easy mode
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      // Adjusted for Easy mode
+      { section: "sentences", label: "Complete Practice Activities", xp: 10 },
+      { section: "speaking", label: "Complete Pronunciation Practice", xp: 10 },
       { section: "assessment", label: "Pass Lesson Assessment", xp: 15 },
     ],
     total: 60,

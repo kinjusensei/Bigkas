@@ -250,110 +250,6 @@ const situationGroups: LessonExpressionGroup[] = [
   },
 ];
 
-// VII. Activities 2–5 share the fill-in step, each with its own heading
-// and word bank. The document has no answer key for them: answers are
-// taken from the lesson's own number tables, to be confirmed by the
-// lesson author. "Apat a pulu't lima" (45) follows the 31–99 pattern but
-// isn't listed in the document; 100 uses "Dinalan" (table D and
-// assessment question 6).
-const WRITE_TITLE = "Write the Number in Kapampangan";
-const WRITE_INSTRUCTIONS = "Write the Kapampangan equivalent of each number.";
-const writeBank = [
-  "Apat",
-  "Pitu",
-  "Labing adwa",
-  "Labing lima",
-  "Adwang pulu",
-  "Adwampulu't lima",
-  "Atlung pulu",
-  "Apat a pulu't lima",
-  "Anam a pulu",
-  "Dinalan",
-];
-const writeItems: LessonFillBlankItem[] = [
-  ["4", "Apat"],
-  ["7", "Pitu"],
-  ["12", "Labing adwa"],
-  ["15", "Labing lima"],
-  ["20", "Adwang pulu"],
-  ["25", "Adwampulu't lima"],
-  ["30", "Atlung pulu"],
-  ["45", "Apat a pulu't lima"],
-  ["60", "Anam a pulu"],
-  ["100", "Dinalan"],
-].map(([number, answer], index) => ({
-  id: `write-${index + 1}`,
-  sentence: `${number} = ________`,
-  answer,
-  title: WRITE_TITLE,
-  instructions: WRITE_INSTRUCTIONS,
-  wordBank: writeBank,
-}));
-
-const CONVERT_TITLE = "Convert Numbers";
-const CONVERT_INSTRUCTIONS =
-  "Convert the following Kapampangan numbers into numerical form.";
-const convertBank = ["3", "11", "25", "48", "60", "99", "100", "56"];
-const convertItems: LessonFillBlankItem[] = [
-  ["Atlu", "3"],
-  ["Labing metung", "11"],
-  ["Adwampulu't lima", "25"],
-  ["Apat a pulu't walu", "48"],
-  ["Anam a pulu", "60"],
-  ["Siyam a pulu't siyam", "99"],
-  ["Dinalan", "100"],
-  ["Limang pulu't anam", "56"],
-].map(([kapampangan, answer], index) => ({
-  id: `convert-${index + 1}`,
-  sentence: `${kapampangan} = ________`,
-  answer,
-  title: CONVERT_TITLE,
-  instructions: CONVERT_INSTRUCTIONS,
-  wordBank: convertBank,
-}));
-
-// Activity 4: the blanks in items 1 and 5 are followed by "a", so they
-// take the plain number word; items 3 and 4 use the linked forms the
-// lesson itself uses ("adwampulung pisu", "apulung libro"). Inferred.
-const FILL_TITLE = "Fill in the Blanks";
-const FILL_INSTRUCTIONS =
-  "Complete each sentence using the correct Kapampangan number.";
-const fillBank = ["lima", "labing walu", "adwampulung", "apulung", "atlu"];
-const fillItems: LessonFillBlankItem[] = [
-  ["Atin kung ________ a lapis.", "5", "lima"],
-  ["Ing banua ku ya ________.", "18", "labing walu"],
-  ["Ing kwaderno ya mangabayaran ning _______ pisu.", "20", "adwampulung"],
-  ["Atin ________ mag-aaral king kuartu.", "10", "apulung"],
-  ["Kailangan ku ning ________ a libro.", "3", "atlu"],
-].map(([sentence, hint, answer], index) => ({
-  id: `fill-${index + 1}`,
-  sentence,
-  hint,
-  answer,
-  title: FILL_TITLE,
-  instructions: FILL_INSTRUCTIONS,
-  wordBank: fillBank,
-}));
-
-const MATH_TITLE = "Solve the Simple Math Problems";
-const MATH_INSTRUCTIONS =
-  "Read each problem and provide the answer in Kapampangan.";
-const mathBank = ["Atlu", "Apulu", "Pitu", "Atlung pulu"];
-const mathItems: LessonFillBlankItem[] = [
-  ["Metung + adwa = ________", "Atlu"],
-  ["Lima + lima = ________", "Apulu"],
-  ["Apulu - atlu = ________", "Pitu"],
-  ["Apat + anam = ________", "Apulu"],
-  ["Adwang pulu + apulu = _________", "Atlung pulu"],
-].map(([sentence, answer], index) => ({
-  id: `math-${index + 1}`,
-  sentence,
-  answer,
-  title: MATH_TITLE,
-  instructions: MATH_INSTRUCTIONS,
-  wordBank: mathBank,
-}));
-
 // XII. Suggested interactive activity: Number recognition (choices as in
 // the document; correct answers from the number tables).
 const recognition = (
@@ -374,6 +270,8 @@ const recognition = (
 // VII. Activity 6: Speaking Practice. Meanings and respellings are from
 // the number tables and section V ("Magkanu pu ini?" is as written in the
 // activity; the table has "Magkanu ya ini?").
+// Easy mode keeps one phrase (the lesson's phrase 1); the others are in
+// docs/easy-mode-removed/kapampangan-lesson3.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions: "Listen to the audio pronunciation and repeat the following:",
@@ -385,31 +283,6 @@ const speaking: LessonSpeaking = {
       respelling: "me-tung, ad-wa, at-lu, a-pat, li-ma",
       meaning: "1, 2, 3, 4, 5",
     },
-    {
-      id: "2",
-      text: "Anam, pitu, walu, siyam, apulu.",
-      respelling: "a-nam, pi-tu, wa-lu, si-yam, a-pu-lu",
-      meaning: "6, 7, 8, 9, 10",
-    },
-    {
-      id: "3",
-      text: "Labing metung, labing adwa, labing atlu.",
-      respelling: "la-bing-me-tung, la-bing-ad-wa, la-bing-at-lu",
-      meaning: "11, 12, 13",
-    },
-    {
-      id: "4",
-      text: "Adwampulu't metung, adwampulu't adwa.",
-      meaning: "21, 22",
-    },
-    {
-      id: "5",
-      text: "Atlung pulu, apat a pulu, limang pulu.",
-      meaning: "30, 40, 50",
-    },
-    { id: "6", text: "Metung a dinalan.", meaning: "100" },
-    { id: "7", text: "Pilan na kang banua?", meaning: "How old are you?" },
-    { id: "8", text: "Magkanu pu ini?", meaning: "How much is this?" },
   ],
 };
 
@@ -531,8 +404,9 @@ export const kapampanganLesson3: StructuredLesson = {
     },
   ],
 
-  // VII. Activity 1 (answers from the document's lettering:
-  // 1 C, 2 A, 3 D, 4 B, 5 E)
+  // VII. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson3.md.
   matchActivity: {
     title: "Match the Numbers",
     instructions: "Match each number with its correct Kapampangan translation.",
@@ -543,38 +417,42 @@ export const kapampanganLesson3: StructuredLesson = {
       { id: "4", term: "8", answer: "Walu" },
       { id: "5", term: "2", answer: "Adwa" },
     ],
+    // Added for Easy mode, from the speaking practice ("Anam, pitu, walu,
+    // siyam, apulu."); to be confirmed by a Kapampangan speaker. Wrong
+    // answers for the matching step.
+    distractors: ["Anam", "Siyam"],
   },
 
+  // Multiple choice (Easy mode: 3 questions: the lesson's items 2, 4 and 5;
+  // answer key: 1 A, 2 C, 3 B). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson3.md.
   choiceActivity: {
     title: "Number Recognition",
     instructions: "Choose the correct Kapampangan word for each number.",
     questions: [
-      recognition(1, "5", ["Atlu", "Lima", "Pitu", "Walu"], "Lima"),
+      // The lesson's multiple choice item 2. The answer is from the lesson's
+      // number tables (the document has no answer key); to be confirmed by a
+      // Kapampangan speaker.
       recognition(
-        2,
+        1,
         "12",
         ["Labing adwa", "Labing lima", "Labing metung", "Labing atlu"],
         "Labing adwa",
       ),
+      // The lesson's multiple choice item 4. The answer is from the lesson's
+      // number tables (the document has no answer key); to be confirmed by a
+      // Kapampangan speaker.
       recognition(
-        3,
-        "25",
-        [
-          "Adwampulu't lima",
-          "Atlung pulu't lima",
-          "Adwampulu't atlu",
-          "Labing lima",
-        ],
-        "Adwampulu't lima",
-      ),
-      recognition(
-        4,
+        2,
         "70",
         ["Anam a pulu", "Walung pulu", "Pitung pulu", "Siyam a pulu"],
         "Pitung pulu",
       ),
+      // The lesson's multiple choice item 5. The answer is from the lesson's
+      // number tables (the document has no answer key); to be confirmed by a
+      // Kapampangan speaker.
       recognition(
-        5,
+        3,
         "100",
         ["Metung a libu", "Dinalan", "Apulu", "Limang pulu"],
         "Dinalan",
@@ -582,64 +460,72 @@ export const kapampanganLesson3: StructuredLesson = {
     ],
   },
 
-  // VII. Activities 2–5 in one step (see above).
+  // VII. Activities 2–5 in one step (Easy mode: the lesson's items 20 and
+  // 21). The answer is inferred in the lesson (no answer key); to be
+  // confirmed by a Kapampangan speaker. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson3.md.
   fillInBlanks: {
-    title: FILL_TITLE,
-    items: [...writeItems, ...convertItems, ...fillItems, ...mathItems],
+    title: "Fill in the Blanks",
+    items: [
+      {
+        id: "1",
+        sentence: "Ing banua ku ya ________.",
+        hint: "18",
+        answer: "labing walu",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan number.",
+      },
+      {
+        id: "2",
+        sentence: "Ing kwaderno ya mangabayaran ning _______ pisu.",
+        hint: "20",
+        answer: "adwampulung",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan number.",
+      },
+    ],
+    // Added for Easy mode, from the speaking practice ("Anam, pitu, walu,
+    // siyam, apulu."); to be confirmed by a Kapampangan speaker. None is an
+    // answer in this lesson.
+    distractors: ["anam", "siyam"],
   },
 
-  // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 B, 4 D, 5 C, 6 B,
-  // 7 A, 8 C, 9 B, 10 C)
+  // Arrange the Words (Easy mode: one item, added; the lesson has no Arrange
+  // the Words activity). The card shows the English ("Make this sentence in
+  // Kapampangan: …").
+  // Added for Easy mode, from Lesson 1's Arrange the Words; to be confirmed
+  // by a Kapampangan speaker. The title and instructions.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form a correct Kapampangan sentence.",
+    items: [
+      // Added for Easy mode, from the situations (D. Giving Quantities); to
+      // be confirmed by a Kapampangan speaker.
+      {
+        id: "1",
+        words: ["kilu", "Metung", "a"],
+        answer: ["Metung", "a", "kilu"],
+        display: "Metung a kilu.",
+        meaning: "One kilogram.",
+        // Added for Easy mode, from the lesson's situations; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        distractors: ["ini", "pisu"],
+      },
+    ],
+  },
+
+  // VIII. Lesson Assessment (Easy mode: the lesson's questions 5 and 8;
+  // answer key: 1 C, 2 C). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson3.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: "What is the Kapampangan word for the number 6?",
-        options: [
-          { key: "A", text: "Pitu" },
-          { key: "B", text: "Anam" },
-          { key: "C", text: "Lima" },
-          { key: "D", text: "Walu" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "What is the correct Kapampangan translation of 15?",
-        options: [
-          { key: "A", text: "Labing apat" },
-          { key: "B", text: "Labing anam" },
-          { key: "C", text: "Labing lima" },
-          { key: "D", text: "Labing atlu" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: 'What number does "Adwampulu\'t lima" represent?',
-        options: [
-          { key: "A", text: "20" },
-          { key: "B", text: "25" },
-          { key: "C", text: "35" },
-          { key: "D", text: "45" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What is the Kapampangan word for 70?",
-        options: [
-          { key: "A", text: "Anam a pulu" },
-          { key: "B", text: "Walung pulu" },
-          { key: "C", text: "Siyam a pulu" },
-          { key: "D", text: "Pitung pulu" },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
         prompt: "Which expression asks about the price of an item?",
         options: [
           { key: "A", text: "Pilan na kang banua?" },
@@ -650,57 +536,13 @@ export const kapampanganLesson3: StructuredLesson = {
         answerKey: "C",
       },
       {
-        id: 6,
-        prompt: "What is the correct Kapampangan translation of 100?",
-        options: [
-          { key: "A", text: "Metung a libu" },
-          { key: "B", text: "Dinalan" },
-          { key: "C", text: "Apulu" },
-          { key: "D", text: "Limang pulu" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What is the Kapampangan translation of 42?",
-        options: [
-          { key: "A", text: "Apat a pulu't adwa" },
-          { key: "B", text: "Adwang pulu't apat" },
-          { key: "C", text: "Atlung pulu't adwa" },
-          { key: "D", text: "Apat a pulu't apat" },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
+        id: 2,
         prompt: 'What does "Pilan na kang banua?" mean?',
         options: [
           { key: "A", text: "How much is this?" },
           { key: "B", text: "How many do you have?" },
           { key: "C", text: "How old are you?" },
           { key: "D", text: "Where are you from?" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "What is the correct Kapampangan translation of 89?",
-        options: [
-          { key: "A", text: "Siyam a pulu't walu" },
-          { key: "B", text: "Walung pulu't siyam" },
-          { key: "C", text: "Pitung pulu't siyam" },
-          { key: "D", text: "Walung pulu't walu" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What is the sum of lima and lima?",
-        options: [
-          { key: "A", text: "Walu" },
-          { key: "B", text: "Siyam" },
-          { key: "C", text: "Apulu" },
-          { key: "D", text: "Labing metung" },
         ],
         answerKey: "C",
       },
@@ -713,9 +555,15 @@ export const kapampanganLesson3: StructuredLesson = {
   // matching parts of the lesson, as in Tagalog Lesson 3: number-pattern
   // exercises = the number recognition and fill-in exercises; everyday
   // situation activities = the guided conversations.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson3.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Complete matching activity", xp: 5 },
       {
         section: "sentences",
         label: "Finish number-pattern exercises",
@@ -727,7 +575,8 @@ export const kapampanganLesson3: StructuredLesson = {
         xp: 10,
       },
       { section: "speaking", label: "Complete speaking practice", xp: 10 },
-      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
+      // Adjusted for Easy mode
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
     badge: {

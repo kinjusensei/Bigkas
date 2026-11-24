@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -398,19 +397,28 @@ export const kapampanganLesson4: StructuredLesson = {
     },
   ],
 
-  // VII. Activity 1 (answer key: 1 C, 2 D, 3 A, 4 B, 5 E)
+  // VII. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
-    pairs: matchPairs(
-      ["Lunes", "Miyerkules", "Biernes", "Dominggu", "Sabadu"],
-      ["Friday", "Sunday", "Monday", "Wednesday", "Saturday"],
-      "C D A B E",
-    ),
+    pairs: [
+      { id: "1", term: "Lunes", answer: "Monday" },
+      { id: "2", term: "Miyerkules", answer: "Wednesday" },
+      { id: "3", term: "Biernes", answer: "Friday" },
+      { id: "4", term: "Dominggu", answer: "Sunday" },
+      { id: "5", term: "Sabadu", answer: "Saturday" },
+    ],
+    // Added for Easy mode, from the lesson's table of days; to be confirmed
+    // by a Kapampangan speaker. Wrong answers for the matching step.
+    distractors: ["Tuesday", "Thursday"],
   },
 
-  // VII. Activity 2 (answer key: 1 B, 2 C, 3 C, 4 D, 5 B)
+  // VII. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 2 and 5;
+  // answer key: 1 B, 2 C, 3 B). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -429,23 +437,6 @@ export const kapampanganLesson4: StructuredLesson = {
       ),
       choice(
         3,
-        'What does "Nanung oras na?" mean?',
-        [
-          "What day is it?",
-          "What month is it?",
-          "What time is it?",
-          "What is your birthday?",
-        ],
-        "C",
-      ),
-      choice(
-        4,
-        "What is the Kapampangan word for tomorrow?",
-        ["Kaybengi", "Ngeni", "Mamaya", "Bukas"],
-        "D",
-      ),
-      choice(
-        5,
         'What does "Alas-dose ning ugtu" mean?',
         [
           "Twelve midnight",
@@ -458,7 +449,9 @@ export const kapampanganLesson4: StructuredLesson = {
     ],
   },
 
-  // VII. Activity 3 (answers from the document's answer key)
+  // VII. Activity 3 (Easy mode: the lesson's items 1 and 2). Answers from the
+  // lesson's answer key. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
@@ -466,9 +459,6 @@ export const kapampanganLesson4: StructuredLesson = {
       [
         ["Ing aldo pegkatapus ning Lunes ya ing ___.", "Martes"],
         ["Ing bulan pegkatapus ning Abril ya ing ___.", "Mayu"],
-        ["Ing aldo bayu ing Dominggu ya ing ___.", "Sabadu"],
-        ["The Kapampangan word for yesterday is ____.", "Kaybengi"],
-        ["The Kapampangan word for month is ___.", "Bulan"],
       ],
       {
         title: "Fill in the Blanks",
@@ -476,120 +466,49 @@ export const kapampanganLesson4: StructuredLesson = {
           "Complete each sentence using the correct Kapampangan word.",
       },
     ),
+    // Added for Easy mode, from the listening list (months) and the
+    // activity's own word bank; to be confirmed by a Kapampangan speaker.
+    // None is an answer in this lesson.
+    distractors: ["Huniu", "Marsu", "Bulan"],
   },
 
-  // VII. Activity 4
+  // VII. Activity 4 (Easy mode: the lesson's item 3). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "ngeni / Lunes / ya", "Lunes ya ngeni.", "Today is Monday."),
       arrange(
-        "2",
-        "kaarawan / Mayu / keng / ku / ing / ya",
-        "Keng Mayu ya ing kaarawan ku.",
-        "My birthday is in May.",
-      ),
-      arrange(
-        "3",
+        "1",
         "klase / alas-otsu / ing / ku / ya",
         "Alas-otsu ya ing klase ku.",
         "My class is at eight.",
+        // Added for Easy mode, from the lesson's questions; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        ["petsa", "oras"],
       ),
-      arrange("4", "bukas / magkikita / tamu", "Magkikita tamu bukas.", "We will meet tomorrow."),
-      arrange("5", "ngeni / petsa / nanung / ya", "Nanung petsa ya ngeni?", "What is the date today?"),
     ],
   },
 
-  // VIII. Lesson Assessment (answer key: 1 B, 2 C, 3 C, 4 C, 5 C, 6 B,
-  // 7 D, 8 B, 9 B, 10 C)
+  // VIII. Lesson Assessment (Easy mode: the lesson's questions 2 and 3;
+  // answer key: 1 C, 2 C). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Kapampangan word for Tuesday?",
-        ["Lunes", "Martes", "Huebes", "Sabadu"],
-        "B",
-      ),
-      choice(
-        2,
         "What is the Kapampangan word for December?",
         ["Nobiembri", "Uktubri", "Disiembri", "Septiembri"],
         "C",
       ),
       choice(
-        3,
+        2,
         "What does Kaybengi mean?",
         ["Tomorrow", "Today", "Yesterday", "Later"],
-        "C",
-      ),
-      choice(
-        4,
-        "How do you ask someone what time it is?",
-        [
-          "Nanung aldo ya ngeni?",
-          "Nanung bulan na ngeni?",
-          "Nanung oras na?",
-          "Kapilan ya ing kaarawan mu?",
-        ],
-        "C",
-      ),
-      choice(
-        5,
-        "What does Alas-otsu ning bengi mean?",
-        [
-          "Eight in the morning",
-          "Eight in the afternoon",
-          "Eight in the evening",
-          "Eight at noon",
-        ],
-        "C",
-      ),
-      choice(
-        6,
-        "Which day comes before Friday?",
-        ["Miyerkules", "Huebes", "Sabadu", "Dominggu"],
-        "B",
-      ),
-      choice(
-        7,
-        "What is the Kapampangan word for month?",
-        ["Aldo", "Banua", "Oras", "Bulan"],
-        "D",
-      ),
-      choice(
-        8,
-        'What does "Nanung petsa ya ngeni?" mean?',
-        [
-          "What day is it today?",
-          "What is the date today?",
-          "What time is it?",
-          "What month is it?",
-        ],
-        "B",
-      ),
-      choice(
-        9,
-        'What does "Keng Mayu ya ing kaarawan ku" mean?',
-        [
-          "My birthday was in May.",
-          "My birthday is in May.",
-          "My birthday is tomorrow.",
-          "My birthday is today.",
-        ],
-        "B",
-      ),
-      choice(
-        10,
-        "What does Alas-tres ning gatpanapun mean?",
-        [
-          "Three in the morning",
-          "Three at noon",
-          "Three in the afternoon",
-          "Three at midnight",
-        ],
         "C",
       ),
     ],
@@ -598,44 +517,13 @@ export const kapampanganLesson4: StructuredLesson = {
   // VII. Activity 5: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; one is inferred
   // (see kapampanganLesson4Notes).
+  // Easy mode keeps one phrase (the lesson's phrase 20); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson4.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and phrases, then repeat them aloud.",
-    phrases: phrases([
-      ["Lunes", "Monday"],
-      ["Martes", "Tuesday"],
-      ["Miyerkules", "Wednesday"],
-      ["Huebes", "Thursday"],
-      ["Biernes", "Friday"],
-      ["Sabadu", "Saturday"],
-      ["Dominggu", "Sunday"],
-      ["Eneru", "January"],
-      ["Pebreru", "February"],
-      ["Marsu", "March"],
-      ["Abril", "April"],
-      ["Mayu", "May"],
-      ["Huniu", "June"],
-      ["Huliu", "July"],
-      ["Agostu", "August"],
-      ["Septiembri", "September"],
-      ["Uktubri", "October"],
-      ["Nobiembri", "November"],
-      ["Disiembri", "December"],
-      ["Nanung aldo ya ngeni?", "What day is it today?"],
-      ["Nanung petsa ya ngeni?", "What is the date today?"],
-      ["Nanung oras na?", "What time is it?"],
-      ["Kapilan ya ing kaarawan mu?", "When is your birthday?"],
-      ["Nanung oras ya ing klase mu?", "What time is your class?"],
-      ["Atin kung klase keng Lunes.", "I have class on Monday."],
-      ["Keng Disiembri ya ing bakasyun mi.", "Our vacation is in December."],
-      [
-        "Alas-siyete ning abak ya ing klase ku.",
-        "My class is at seven in the morning.",
-      ],
-      ["Magkikita tamu bukas.", "We will meet tomorrow."],
-      ["Abala ku ngeni ning gatpanapun.", "I am busy this afternoon."],
-    ]),
+    phrases: phrases([["Nanung aldo ya ngeni?", "What day is it today?"]]),
   },
 
   // V. Practice (no answer key in the document).
@@ -651,13 +539,21 @@ export const kapampanganLesson4: StructuredLesson = {
   // IX. Gamification Integration. Same mapping as the Tagalog Lesson 4:
   // days and months practice = the matching activity; time expression
   // practice = the multiple choice, fill-in and arrange exercises.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson4.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Vocabulary Review", xp: 10 },
-      { section: "match", label: "Days and Months Practice", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Days and Months Practice", xp: 5 },
       { section: "sentences", label: "Time Expression Practice", xp: 10 },
       { section: "conversation", label: "Guided Conversation", xp: 10 },
-      { section: "assessment", label: "Lesson Assessment", xp: 20 },
+      // Adjusted for Easy mode
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "assessment", label: "Lesson Assessment", xp: 15 },
     ],
     total: 60,
     badge: {

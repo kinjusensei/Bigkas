@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -517,19 +516,29 @@ export const kapampanganLesson6: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 B, 2 A, 3 D, 4 C, 5 E)
+  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson6.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
-    pairs: matchPairs(
-      ["Nasi", "Danum", "Manuk", "Tinapay", "Saging"],
-      ["Water", "Cooked rice", "Bread", "Chicken", "Banana"],
-      "B A D C E",
-    ),
+    pairs: [
+      { id: "1", term: "Nasi", answer: "Cooked rice" },
+      { id: "2", term: "Danum", answer: "Water" },
+      { id: "3", term: "Manuk", answer: "Chicken" },
+      { id: "4", term: "Tinapay", answer: "Bread" },
+      { id: "5", term: "Saging", answer: "Banana" },
+    ],
+    // Added for Easy mode, from the listening list (Gatas, Pitlog); to be
+    // confirmed by a Kapampangan speaker. Wrong answers for the matching
+    // step.
+    distractors: ["Milk", "Egg"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 C, 3 C, 4 C, 5 B)
+  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 2 and 3;
+  // answer key: 1 B, 2 C, 3 C). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson6.md.
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -552,157 +561,83 @@ export const kapampanganLesson6: StructuredLesson = {
         ["Bitter", "Sour", "Delicious", "Salty"],
         "C",
       ),
-      choice(
-        4,
-        "Which of the following means water?",
-        ["Gatas", "Kape", "Danum", "Tsa"],
-        "C",
-      ),
-      choice(
-        5,
-        "What does Buri ku ing adobo mean?",
-        ["I dislike adobo.", "I want adobo.", "I cooked adobo.", "I bought adobo."],
-        "B",
-      ),
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (answers from the
-  // document's answer key).
+  // 8. Activities 3 and 5 share the fill-in step (Easy mode: the lesson's
+  // items 3 and 6). Answers from the lesson's answer key. The left-out items
+  // are in docs/easy-mode-removed/kapampangan-lesson6.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: [
       ...fills(
         "fill",
         [
-          ["Ing Kapampangan word para king cooked rice ya ing ____.", "Nasi"],
-          ["Ing pamangan king abak ya ing sasabyan a ____.", "Almusal"],
           ["Ing Kapampangan word para king fish ya ing ____.", "Sdâ"],
-          ["Istung mauhaw ka, kailangan mung uminum ning ____.", "Danum"],
-          ["Ing Kapampangan word para king delicious ya ing ____.", "Masalui"],
         ],
         {
           title: "Fill in the Blanks",
           instructions:
             "Complete each sentence using the correct Kapampangan word.",
+          wordBank: ["Sdâ", "Matamis"],
         },
       ),
       ...fills(
-        "taste",
+        "fill2",
         [
           ["A candy that tastes sweet. ________", "Matamis"],
-          ["A lemon that tastes sour. ________", "Maslam"],
-          ["A dish with too much salt. ________", "Maalat"],
-          ["A spicy chili dish. ________", "Maanghang"],
-          ["A bitter vegetable. ________", "Mapait"],
         ],
         {
           title: "Identify the Taste",
           instructions:
             "Choose the correct Kapampangan word that describes each food.",
-          wordBank: ["Matamis", "Maslam", "Maalat", "Maanghang", "Mapait"],
+          wordBank: ["Sdâ", "Matamis"],
         },
       ),
     ],
+    // Added for Easy mode, from the activity's word bank and the multiple
+    // choice options; to be confirmed by a Kapampangan speaker. None is an
+    // answer in this lesson.
+    distractors: ["Maalat", "Karne"],
   },
 
-  // 8. Activity 4 (see kapampanganLesson6Notes for item 4)
+  // 8. Activity 4 (Easy mode: the lesson's item 5). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson6.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "ku / adobo / buri / ing", "Buri ku ing adobo.", "I want adobo."),
-      arrange("2", "masalui / ing / pamangan", "Masalui ing pamangan.", "The food is delicious."),
-      arrange("3", "ku / na / mabayat", "Mabayat na ku.", "I'm hungry."),
       arrange(
-        "4",
-        "danum / baso / metung / ning / pasaup / ku / a / a",
-        "Pasaup ku ning metung a baso a danum.",
-        "Please give me a glass of water.",
+        "1",
+        "paburitu / sinigang / ku / ing",
+        "Paburitu ku ing sinigang.",
+        "My favorite is sinigang.",
+        // Added for Easy mode, from the lesson's sentences; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        ["adobo", "pamangan"],
       ),
-      arrange("5", "paburitu / sinigang / ku / ing", "Paburitu ku ing sinigang.", "My favorite is sinigang."),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 A, 3 C, 4 B, 5 D, 6 A, 7 C,
-  // 8 C, 9 B, 10 B)
+  // 9. Lesson Assessment (Easy mode: the lesson's questions 3 and 4; answer
+  // key: 1 C, 2 B). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson6.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Kapampangan word for cooked rice?",
-        ["Pale", "Nasi", "Tinapay", "Gulay"],
-        "B",
-      ),
-      choice(
-        2,
-        "What does almusal mean?",
-        ["Breakfast", "Lunch", "Dinner", "Snack"],
-        "A",
-      ),
-      choice(
-        3,
         "What is the Kapampangan word for fruit?",
         ["Gulay", "Karne", "Bunga", "Sdâ"],
         "C",
       ),
       choice(
-        4,
+        2,
         "What does mauhaw mean?",
         ["Hungry", "Thirsty", "Full", "Tired"],
-        "B",
-      ),
-      choice(
-        5,
-        "Which word means spicy?",
-        ["Matamis", "Maslam", "Maalat", "Maanghang"],
-        "D",
-      ),
-      choice(
-        6,
-        'How do you say "I want water" in Kapampangan?',
-        [
-          "Buri ku ing danum.",
-          "Ali ku buri ing danum.",
-          "Minum ku ning gatas.",
-          "Masalui ing danum.",
-        ],
-        "A",
-      ),
-      choice(
-        7,
-        "What does Mabusug na ku mean?",
-        ["I am hungry.", "I am thirsty.", "I am already full.", "I am cooking."],
-        "C",
-      ),
-      choice(
-        8,
-        "Which of the following means dinner?",
-        ["Almusal", "Pananghali", "Hapunan", "Meryenda"],
-        "C",
-      ),
-      choice(
-        9,
-        "What does Paburitu ku ing mangga mean?",
-        [
-          "I don't like mangoes.",
-          "Mango is my favorite.",
-          "I am eating mangoes.",
-          "I am buying mangoes.",
-        ],
-        "B",
-      ),
-      choice(
-        10,
-        "What does Nanu ing buri mung inumen? mean?",
-        [
-          "What do you want to eat?",
-          "What do you want to drink?",
-          "What is your favorite food?",
-          "Have you eaten?",
-        ],
         "B",
       ),
     ],
@@ -711,33 +646,12 @@ export const kapampanganLesson6: StructuredLesson = {
   // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; three are
   // inferred (see kapampanganLesson6Notes).
+  // Easy mode keeps one phrase (the lesson's phrase 24); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson6.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Nasi", "Cooked rice"],
-      ["Tinapay", "Bread"],
-      ["Pitlog", "Egg"],
-      ["Manuk", "Chicken"],
-      ["Sdâ", "Fish"],
-      ["Gulay", "Vegetables"],
-      ["Bunga", "Fruits"],
-      ["Danum", "Water"],
-      ["Gatas", "Milk"],
-      ["Kape", "Coffee"],
-      ["Tsa", "Tea"],
-      ["Katas", "Juice"],
-      ["Buko juice", "Coconut water"],
-      ["Salabat", "Ginger tea"],
-      ["Nanu ing buri mung kanan?", "What do you want to eat?"],
-      ["Nanu ing buri mung inumen?", "What do you want to drink?"],
-      ["Mabayat na ku.", "I'm hungry."],
-      ["Mabusug na ku.", "I'm already full."],
-      ["Masalui ing pamangan.", "The food is delicious."],
-      ["Buri ku ing adobo at nasi.", "I want adobo and rice."],
-      ["Paburitu ku ing sinigang.", "My favorite is sinigang."],
-      ["Minum ku ning malamig a danum.", "I am drinking cold water."],
-      ["Masalui ing lutung pamangan.", "The cooked food is delicious."],
       ["Mamangan kami ning hapunan.", "We are eating dinner."],
     ]),
   },
@@ -745,13 +659,21 @@ export const kapampanganLesson6: StructuredLesson = {
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 6:
   // food and drinks practice = the matching activity; food preference
   // practice = the multiple choice, fill-in and arrange exercises.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson6.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Vocabulary Review", xp: 10 },
-      { section: "match", label: "Food and Drinks Practice", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Food and Drinks Practice", xp: 5 },
       { section: "sentences", label: "Food Preference Practice", xp: 10 },
       { section: "conversation", label: "Guided Conversation", xp: 10 },
-      { section: "assessment", label: "Lesson Assessment", xp: 20 },
+      // Adjusted for Easy mode
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "assessment", label: "Lesson Assessment", xp: 15 },
     ],
     total: 60,
     badge: {

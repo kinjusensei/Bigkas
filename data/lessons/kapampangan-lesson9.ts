@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -430,42 +429,38 @@ export const kapampanganLesson9: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 F, 2 B, 3 H, 4 E, 5 D, 6 C, 7 G, 8 A)
+  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
   matchActivity: {
     title: "Match the Question Words",
     instructions:
       "Match each Kapampangan question word with its English meaning.",
-    pairs: matchPairs(
-      ["Nanu", "Sinu", "Nukarin", "Kapilan", "Obat", "Kananu", "Pilan", "Magkanu"],
-      ["How much", "Who", "How", "Why", "When", "What", "How many", "Where"],
-      "F B H E D C G A",
-    ),
+    pairs: [
+      { id: "1", term: "Nanu", answer: "What" },
+      { id: "2", term: "Sinu", answer: "Who" },
+      { id: "3", term: "Nukarin", answer: "Where" },
+      { id: "4", term: "Kapilan", answer: "When" },
+      { id: "5", term: "Magkanu", answer: "How much" },
+    ],
+    // Added for Easy mode, from the lesson's question words (Obat, Pilan); to
+    // be confirmed by a Kapampangan speaker. Wrong answers for the matching
+    // step.
+    distractors: ["Why", "How many"],
   },
 
-  // 8. Activities 2 and 4 (answer keys: 1 B, 2 A, 3 C, 4 A, 5 B and
-  // 1 B, 2 A, 3 B, 4 B, 5 C)
+  // 8. Activities 2 and 4 (Easy mode: 3 questions: the lesson's items 6, 8
+  // and 10; answer key: 1 B, 2 B, 3 C). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
+  // Easy mode: the instructions keep only the part for the questions kept
+  // here, and the title is taken from it (the lesson's own wording, "Choose
+  // the most appropriate response"), since all three are response questions.
   choiceActivity: {
-    title: "Choose the Correct Question Word",
-    instructions:
-      "Complete each sentence using the correct question word. Then choose the most appropriate response to each question.",
+    title: "Choose the Most Appropriate Response",
+    instructions: "Choose the most appropriate response to each question.",
     questions: [
-      choice(1, "__ ing lagyu mu?", ["Sinu", "Nanu", "Nukarin", "Obat"], "B"),
       choice(
-        2,
-        "__ ka matira?",
-        ["Nukarin", "Kapilan", "Pilan", "Magkanu"],
-        "A",
-      ),
-      choice(3, "__ ing abe mu?", ["Obat", "Kananu", "Sinu", "Nanu"], "C"),
-      choice(
-        4,
-        "__ ing kaarawan mu?",
-        ["Kapilan", "Nukarin", "Sinu", "Magkanu"],
-        "A",
-      ),
-      choice(5, "__ ini?", ["Pilan", "Magkanu", "Obat", "Sinu"], "B"),
-      choice(
-        6,
+        1,
         `${RESPONSE} Nanu ing lagyu mu?`,
         [
           "Matira ku king Maynila.",
@@ -476,18 +471,7 @@ export const kapampanganLesson9: StructuredLesson = {
         "B",
       ),
       choice(
-        7,
-        `${RESPONSE} Nukarin ka mag-aral?`,
-        [
-          "Mag-aral ku king eskwelahan.",
-          "Si Ana ing abe ku.",
-          "Bukas ing pasok ku.",
-          "Adwang libru ing dala ku.",
-        ],
-        "A",
-      ),
-      choice(
-        8,
+        2,
         `${RESPONSE} Obat mag-aral ka ning Kapampangan?`,
         [
           "Keng Angeles City.",
@@ -498,145 +482,82 @@ export const kapampanganLesson9: StructuredLesson = {
         "B",
       ),
       choice(
-        9,
-        `${RESPONSE} Pilan la ding kapatad mu?`,
-        ["Keng bale.", "Adwa la ding kapatad ku.", "Labingwalu.", "Bukas."],
-        "B",
-      ),
-      choice(
-        10,
+        3,
         `${RESPONSE} Magkanu ing bag a ini?`,
-        ["Keng tindahan.", "Keng Ana.", "Limang dinalan a pesu.", "Maragul ya."],
+        [
+          "Keng tindahan.",
+          "Keng Ana.",
+          "Limang dinalan a pesu.",
+          "Maragul ya.",
+        ],
         "C",
       ),
     ],
   },
 
-  // 8. Activity 3 (answers from the document's answer key)
+  // 8. Activity 3 (Easy mode: the lesson's items 2 and 4). Answers from the
+  // lesson's answer key. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: fills(
       "fill",
       [
-        ["__ ing maestra mu?", "Sinu"],
-        ["__ ka pupunta keni?", "Kananu"],
-        ["__ la ding kapatad mu?", "Pilan"],
-        ["__ ka malungkut?", "Obat"],
-        ["__ ing kaarawan mu?", "Kapilan"],
+        // Added for Easy mode: the hint, from the matching pairs (Kananu →
+        // How, Obat → Why), because the chips hold more than one question
+        // word; to be confirmed by a Kapampangan speaker.
+        ["__ ka pupunta keni?", "Kananu", "How"],
+        // Added for Easy mode: the hint, from the matching pairs (Kananu →
+        // How, Obat → Why), because the chips hold more than one question
+        // word; to be confirmed by a Kapampangan speaker.
+        ["__ ka malungkut?", "Obat", "Why"],
       ],
       {
         title: "Fill in the Blanks",
         instructions: "Choose the correct answer from the word bank.",
-        wordBank: ["Obat", "Kananu", "Pilan", "Sinu", "Kapilan"],
       },
     ),
+    // Added for Easy mode, from the activity's word bank and the assessment
+    // (question 10); to be confirmed by a Kapampangan speaker. None is an
+    // answer in this lesson.
+    distractors: ["Pilan", "Nokanyan"],
   },
 
-  // 8. Activity 5
+  // 8. Activity 5 (Easy mode: the lesson's item 4). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan question.",
     items: [
-      arrange("1", "lagyu / ing / Nanu / mu", "Nanu ing lagyu mu?", "What is your name?"),
-      arrange("2", "matira / ka / Nukarin", "Nukarin ka matira?", "Where do you live?"),
       arrange(
-        "3",
-        "kaarawan / Kapilan / ing / mu",
-        "Kapilan ing kaarawan mu?",
-        "When is your birthday?",
+        "1",
+        "ing / Sinu / maestra / mu",
+        "Sinu ing maestra mu?",
+        "Who is your teacher?",
+        // Added for Easy mode, from the lesson's question words; to be
+        // confirmed by a Kapampangan speaker. Wrong tiles; they make no other
+        // sentence with this meaning.
+        ["Pilan", "ning"],
       ),
-      arrange("4", "ing / Sinu / maestra / mu", "Sinu ing maestra mu?", "Who is your teacher?"),
-      arrange("5", "ini / Magkanu", "Magkanu ini?", "How much is this?"),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 B, 4 C, 5 C, 6 A, 7 B,
-  // 8 C, 9 A, 10 C)
+  // 9. Lesson Assessment (Easy mode: the lesson's questions 6 and 10; answer
+  // key: 1 A, 2 C). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        'Which Kapampangan word means "Who"?',
-        ["Nanu", "Sinu", "Nukarin", "Obat"],
-        "B",
-      ),
-      choice(
-        2,
-        "Which question asks about a location?",
-        [
-          "Kapilan ka mawala?",
-          "Obat ka mawala?",
-          "Nukarin ka munta?",
-          "Sinu ing kayabe mu?",
-        ],
-        "C",
-      ),
-      choice(
-        3,
-        'What does "Magkanu ini?" mean?',
-        ["What is this?", "How much is this?", "Where is this?", "Who owns this?"],
-        "B",
-      ),
-      choice(
-        4,
-        "Which question word is used to ask about a reason?",
-        ["Kananu", "Sinu", "Obat", "Nu"],
-        "C",
-      ),
-      choice(
-        5,
-        'Choose the correct answer to "Pilan na ka banua?"',
-        [
-          "Matira ku king Pampanga.",
-          "Si Ana ing abe ku.",
-          "Labingwalu a banua ku.",
-          "Alas dua na.",
-        ],
-        "C",
-      ),
-      choice(
-        6,
         "Which word is commonly used to form yes-or-no questions?",
         ["Ba", "Ning", "King", "Ing"],
         "A",
       ),
       choice(
-        7,
-        'What is the polite way to ask "Where do you live?"',
-        [
-          "Nukarin ka matira?",
-          "Nukarin pu kayu matira?",
-          "Obat ka matira?",
-          "Sinu ing matira?",
-        ],
-        "B",
-      ),
-      choice(
-        8,
-        "Which question asks about the time of an event?",
-        [
-          "Sinu ing munta?",
-          "Obat ka munta?",
-          "Kapilan ing programa?",
-          "Magkanu ing programa?",
-        ],
-        "C",
-      ),
-      choice(
-        9,
-        'Choose the correct answer to "Obat masaya ka?"',
-        [
-          "Uling mipasa ku king pagsusulit.",
-          "Keng eskwelahan.",
-          "Si Mark.",
-          "Limang pesu.",
-        ],
-        "A",
-      ),
-      choice(
-        10,
+        2,
         'What does "Nokanyan ing bag a ini?" mean?',
         [
           "Where is this bag?",
@@ -652,21 +573,14 @@ export const kapampanganLesson9: StructuredLesson = {
   // 8. Activity 6: Listening and Speaking Practice. English meanings are
   // from the phrase tables; one is from Lesson 6 (see
   // kapampanganLesson9Notes).
+  // Easy mode keeps one phrase (the lesson's phrase 2); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson9.md.
   speaking: {
     title: "Listening and Speaking Practice",
     instructions:
       "Listen to each recorded question and choose or say an appropriate answer.",
     note: "Listen carefully to the complete question, identify the question word, understand what information is being requested, and respond using a complete Kapampangan sentence at a natural pace.",
-    phrases: phrases([
-      ["Nanu ing lagyu mu?", "What is your name?"],
-      ["Nukarin ka matira?", "Where do you live?"],
-      ["Pilan na ka banua?", "How old are you?"],
-      ["Nanu ing paburitu mung pamangan?", "What is your favorite food?"],
-      [
-        "Obat mag-aral ka ning Kapampangan?",
-        "Why are you studying Kapampangan?",
-      ],
-    ]),
+    phrases: phrases([["Nukarin ka matira?", "Where do you live?"]]),
   },
 
   // 8. Activity 7 (random prompt with the learner's own answer; no screen
@@ -690,6 +604,10 @@ export const kapampanganLesson9: StructuredLesson = {
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 9:
   // practice activities = the multiple choice, fill-in and arrange
   // exercises; the matching activity has no XP row in the document.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson9.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Complete Vocabulary Learning", xp: 10 },
@@ -698,7 +616,10 @@ export const kapampanganLesson9: StructuredLesson = {
         label: "Complete Guided Conversations",
         xp: 10,
       },
-      { section: "sentences", label: "Complete Practice Activities", xp: 15 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      // Adjusted for Easy mode
+      { section: "sentences", label: "Complete Practice Activities", xp: 10 },
       {
         section: "speaking",
         label: "Complete Listening and Speaking Practice",

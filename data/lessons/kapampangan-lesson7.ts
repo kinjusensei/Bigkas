@@ -7,7 +7,6 @@ import {
   choice,
   dialogue,
   fills,
-  matchPairs,
   phrases,
   sentences,
   words,
@@ -390,19 +389,29 @@ export const kapampanganLesson7: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (answer key: 1 C, 2 D, 3 B, 4 E, 5 A)
+  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson7.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
-    pairs: matchPairs(
-      ["Pula", "Dilaw", "Asul", "Bilog", "Tatsulok"],
-      ["Triangle", "Blue", "Red", "Yellow", "Circle"],
-      "C D B E A",
-    ),
+    pairs: [
+      { id: "1", term: "Pula", answer: "Red" },
+      { id: "2", term: "Dilaw", answer: "Yellow" },
+      { id: "3", term: "Asul", answer: "Blue" },
+      { id: "4", term: "Bilog", answer: "Circle" },
+      { id: "5", term: "Tatsulok", answer: "Triangle" },
+    ],
+    // Added for Easy mode, from the lesson's colors and shapes; to be
+    // confirmed by a Kapampangan speaker. Wrong answers for the matching
+    // step.
+    distractors: ["Green", "Square"],
   },
 
-  // 8. Activity 2 (answer key: 1 B, 2 C, 3 B, 4 C, 5 C)
+  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 3 and 5;
+  // answer key: 1 B, 2 B, 3 C). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson7.md.
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
@@ -415,24 +424,12 @@ export const kapampanganLesson7: StructuredLesson = {
       ),
       choice(
         2,
-        "Which shape has three sides?",
-        ["Bilog", "Kuwadrado", "Tatsulok", "Parihaba"],
-        "C",
-      ),
-      choice(
-        3,
         "What does puti mean?",
         ["Black", "White", "Gray", "Brown"],
         "B",
       ),
       choice(
-        4,
-        "What is the Kapampangan word for rectangle?",
-        ["Bilog", "Tatsulok", "Parihaba", "Kuwadrado"],
-        "C",
-      ),
-      choice(
-        5,
+        3,
         "What does maragul mean?",
         ["Small", "Long", "Big", "Narrow"],
         "C",
@@ -440,137 +437,66 @@ export const kapampanganLesson7: StructuredLesson = {
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (answers from the
-  // document's answer key).
+  // 8. Activities 3 and 5 share the fill-in step (Easy mode: the lesson's
+  // items 2 and 5). Answers from the lesson's answer key. The left-out items
+  // are in docs/easy-mode-removed/kapampangan-lesson7.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: [
-      ...fills(
-        "fill",
-        [
-          ["Ing kulay ning saging ya ing ____.", "Dilaw"],
-          ["Ing kulay ning uling ya ing ____.", "Maitim"],
-          ["Ing hugis a atin atlung gilid ya ing ____.", "Tatsulok"],
-          ["Ing hugis a alang tuwid a gilid ya ing ____.", "Bilog"],
-          ["Ing kabaligtaran ning maragul ya ing ____.", "Maliit"],
-        ],
-        {
-          title: "Fill in the Blanks",
-          instructions:
-            "Complete each sentence using the correct Kapampangan word.",
-        },
-      ),
-      ...fills(
-        "object",
-        [
-          ["A coin ________", "Bilog"],
-          ["A triangular road warning sign ________", "Tatsulok"],
-          ["A standard rectangular sheet of paper ________", "Parihaba"],
-          ["A square floor tile ________", "Kuwadrado"],
-          ["A round wall clock ________", "Bilog"],
-        ],
-        {
-          title: "Identify the Object",
-          instructions: "Choose the most appropriate shape for each object.",
-          wordBank: ["Bilog", "Tatsulok", "Parihaba", "Kuwadrado"],
-        },
-      ),
-    ],
+    items: fills(
+      "fill",
+      [
+        ["Ing kulay ning uling ya ing ____.", "Maitim"],
+        ["Ing kabaligtaran ning maragul ya ing ____.", "Maliit"],
+      ],
+      {
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan word.",
+      },
+    ),
+    // Added for Easy mode, from the assessment options (question 9); to be
+    // confirmed by a Kapampangan speaker. None is an answer in this lesson.
+    distractors: ["Makitid", "Makinis"],
   },
 
-  // 8. Activity 4
+  // 8. Activity 4 (Easy mode: the lesson's item 2). The card shows the
+  // English ("Make this sentence in Kapampangan: …"). The other items are in
+  // docs/easy-mode-removed/kapampangan-lesson7.md.
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange("1", "pula / bula / ing / ya", "Pula ya ing bula."),
-      arrange("2", "kulay / ini / nanung", "Nanung kulay ini?", "What color is this?"),
-      arrange("3", "hugis / bilog / ing / na", "Bilog ing hugis na.", "Its shape is round."),
-      arrange("4", "ku / asul / bag / ing", "Asul ing bag ku."),
-      arrange("5", "maliit / kahun / ing / ya", "Maliit ya ing kahun."),
+      arrange(
+        "1",
+        "kulay / ini / nanung",
+        "Nanung kulay ini?",
+        "What color is this?",
+        // Added for Easy mode, from the lesson's sentences; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        ["ing", "na"],
+      ),
     ],
   },
 
-  // 9. Lesson Assessment (answer key: 1 B, 2 C, 3 D, 4 B, 5 A, 6 C, 7 B,
-  // 8 B, 9 A, 10 C)
+  // 9. Lesson Assessment (Easy mode: the lesson's questions 3 and 7; answer
+  // key: 1 D, 2 B). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson7.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       choice(
         1,
-        "What is the Kapampangan word for red?",
-        ["Dilaw", "Pula", "Berde", "Asul"],
-        "B",
-      ),
-      choice(
-        2,
-        "What does maitim mean?",
-        ["White", "Brown", "Black", "Gray"],
-        "C",
-      ),
-      choice(
-        3,
         "Which shape has four equal sides?",
         ["Parihaba", "Tatsulok", "Bilog", "Kuwadrado"],
         "D",
       ),
       choice(
-        4,
-        "What does Nanung kulay ini? mean?",
-        [
-          "What shape is this?",
-          "What color is this?",
-          "How big is this?",
-          "What is this called?",
-        ],
-        "B",
-      ),
-      choice(
-        5,
-        "What is the Kapampangan word for circle?",
-        ["Bilog", "Kuwadrado", "Tatsulok", "Parihaba"],
-        "A",
-      ),
-      choice(
-        6,
-        "What does maliit mean?",
-        ["Big", "Wide", "Small", "Long"],
-        "C",
-      ),
-      choice(
-        7,
+        2,
         "Which word means purple?",
         ["Kahel", "Lila", "Rosas", "Abu"],
         "B",
-      ),
-      choice(
-        8,
-        "What does Tatsulok ing hugis na mean?",
-        [
-          "Its color is yellow.",
-          "It is triangular in shape.",
-          "It is round in shape.",
-          "Its shape is rectangular.",
-        ],
-        "B",
-      ),
-      choice(
-        9,
-        "What is the Kapampangan word for colorful?",
-        ["Makulay", "Maragul", "Makitid", "Makinis"],
-        "A",
-      ),
-      choice(
-        10,
-        "What does Paburitu ku ing asul mean?",
-        [
-          "I dislike blue.",
-          "I want a blue object.",
-          "My favorite is blue.",
-          "My favorite shape is a circle.",
-        ],
-        "C",
       ),
     ],
   },
@@ -578,51 +504,34 @@ export const kapampanganLesson7: StructuredLesson = {
   // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; two are inferred
   // (see kapampanganLesson7Notes).
+  // Easy mode keeps one phrase (the lesson's phrase 25); the others are in
+  // docs/easy-mode-removed/kapampangan-lesson7.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Pula", "Red"],
-      ["Asul", "Blue"],
-      ["Dilaw", "Yellow"],
-      ["Berde", "Green"],
-      ["Maitim", "Black"],
-      ["Puti", "White"],
-      ["Kahel", "Orange"],
-      ["Lila", "Purple"],
-      ["Bilog", "Circle / Round"],
-      ["Kuwadrado", "Square"],
-      ["Parihaba", "Rectangle"],
-      ["Tatsulok", "Triangle"],
-      ["Oval", "Oval"],
-      ["Bituin", "Star"],
-      ["Pusu", "Heart"],
-      ["Nanung kulay ini?", "What color is this?"],
-      ["Nanung hugis ini?", "What shape is this?"],
-      ["Paburitu ku ing asul.", "My favorite color is blue."],
-      ["Bilog ing hugis na.", "Its shape is round."],
-      ["Maragul ya ing pulang bula.", "The red ball is big."],
-      ["Dilaw ing kulay ning lapis ku.", "My pencil is yellow."],
-      ["Atin kung maitim a bag.", "I have a black bag."],
-      ["Bilog ing hugis ning orasan.", "The clock is round."],
-      ["Maliit ya ing asul a kahun.", "The blue box is small."],
-      [
-        "Pula ya ing bula at bilog ing hugis na.",
-        "The ball is red and round.",
-      ],
+      ["Pula ya ing bula at bilog ing hugis na.", "The ball is red and round."],
     ]),
   },
 
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 7:
   // color identification = the matching activity; shape identification =
   // the multiple choice, fill-in and arrange exercises.
+  // Easy mode: every step earns XP (vocabulary 10, conversation 10, matching
+  // 5, exercises 10, speaking 10, assessment 15; total 60). Rows marked
+  // "Adjusted for Easy mode" were added or had their XP changed; the original
+  // rows are in docs/easy-mode-removed/kapampangan-lesson7.md.
   rewards: {
     items: [
       { section: "vocabulary", label: "Vocabulary Review", xp: 10 },
-      { section: "match", label: "Color Identification", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "match", label: "Color Identification", xp: 5 },
       { section: "sentences", label: "Shape Identification", xp: 10 },
       { section: "conversation", label: "Guided Conversation", xp: 10 },
-      { section: "assessment", label: "Lesson Assessment", xp: 20 },
+      // Adjusted for Easy mode
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      // Adjusted for Easy mode
+      { section: "assessment", label: "Lesson Assessment", xp: 15 },
     ],
     total: 60,
     badge: {

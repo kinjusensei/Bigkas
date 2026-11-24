@@ -169,6 +169,8 @@ const expressionGroups: LessonExpressionGroup[] = [
 // VI. Activity 6: Speaking Practice. Meanings come from the vocabulary
 // tables; "Wa pu, intindian ku pu." and "Sige, sasama ku." aren't in the
 // tables, so they show no meaning.
+// Easy mode keeps one phrase (the lesson's phrase 1); the others are in
+// docs/easy-mode-removed/kapampangan-lesson2.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions:
@@ -176,17 +178,6 @@ const speaking: LessonSpeaking = {
   note: "Speaking Challenge: Record yourself saying at least five expressions. Try to pronounce each word clearly and naturally.",
   phrases: [
     { id: "1", text: "Dakal a salamat.", meaning: "Thank you very much." },
-    { id: "2", text: "Alang nanuman.", meaning: "You're welcome." },
-    { id: "3", text: "Pasensya na pu.", meaning: "I'm sorry. (Respectful)" },
-    { id: "4", text: "E ku intindian.", meaning: "I don't understand." },
-    {
-      id: "5",
-      text: "Mapalyari pu ba kung magtanung?",
-      meaning: "May I ask a question?",
-    },
-    { id: "6", text: "Wa pu, intindian ku pu." },
-    { id: "7", text: "Sige, sasama ku." },
-    { id: "8", text: "Mag-ingat ka!", meaning: "Take care." },
   ],
 };
 
@@ -336,8 +327,9 @@ export const kapampanganLesson2: StructuredLesson = {
     },
   ],
 
-  // VI. Activity 1 (answers from the document's lettering:
-  // 1 B, 2 A, 3 D, 4 C, 5 E)
+  // VI. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
+  // are kept). The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson2.md.
   matchActivity: {
     title: "Match the Expression",
     instructions: "Match each Kapampangan expression with its English meaning.",
@@ -348,60 +340,51 @@ export const kapampanganLesson2: StructuredLesson = {
       { id: "4", term: "Mayasa ku", answer: "I agree" },
       { id: "5", term: "Pasensya na", answer: "I'm sorry" },
     ],
+    // Added for Easy mode, from the expressions (Group E); to be confirmed by
+    // a Kapampangan speaker. Wrong answers for the matching step.
+    distractors: ["No problem", "Really?"],
   },
 
-  // VI. Activity 2 — the document has no answer key for this activity.
-  // Answers inferred, to be confirmed by the lesson author.
+  // VI. Activity 2 (Easy mode: 3 questions: the lesson's item 5 and
+  // assessment questions 2 and 7 (moved here); answer key: 1 C, 2 A, 3 B).
+  // The left-out items are in docs/easy-mode-removed/kapampangan-lesson2.md.
   choiceActivity: {
     title: "Choose the Appropriate Response",
     instructions: "Select the most appropriate response.",
     questions: [
+      // Added for Easy mode, from the lesson assessment (question 2); the
+      // answer is from the lesson's answer key; to be confirmed by a
+      // Kapampangan speaker.
       {
         id: 1,
-        prompt: 'Someone says, "Dakal a salamat!"',
+        prompt: 'What is the respectful way of saying "Yes" in Kapampangan?',
         options: [
-          { key: "A", text: "Alang nanuman." },
-          { key: "B", text: "E ku balu." },
-          { key: "C", text: "Adiyos" },
-          { key: "D", text: "Pasensya na." },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "You accidentally step on someone's foot.",
-        options: [
-          { key: "A", text: "Sige." },
-          { key: "B", text: "Pasensya na." },
-          { key: "C", text: "Salamat." },
-          { key: "D", text: "Talaga?" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "Your teacher asks if you understand the lesson, and you do.",
-        options: [
-          { key: "A", text: "E ku balu." },
-          { key: "B", text: "E ku intindian." },
-          { key: "C", text: "Wa pu, intindian ku pu." },
-          { key: "D", text: "Pasensya na pu." },
+          { key: "A", text: "Alì" },
+          { key: "B", text: "Sige" },
+          { key: "C", text: "Wa pu" },
+          { key: "D", text: "Siguru" },
         ],
         answerKey: "C",
       },
+      // Added for Easy mode, from the lesson assessment (question 7); the
+      // answer is from the lesson's answer key; to be confirmed by a
+      // Kapampangan speaker.
       {
-        id: 4,
-        prompt: "You want to ask your teacher a question politely.",
+        id: 2,
+        prompt:
+          'Someone tells you, "Mag-ingat ka!" What is an appropriate response?',
         options: [
-          { key: "A", text: "Mapalyari pu ba kung magtanung?" },
+          { key: "A", text: "Ika din!" },
           { key: "B", text: "E ku balu." },
-          { key: "C", text: "Mag-ingat ka." },
-          { key: "D", text: "Alang problema." },
+          { key: "C", text: "Pasensya na." },
+          { key: "D", text: "E ku mayasa." },
         ],
         answerKey: "A",
       },
+      // The lesson's multiple choice item 5. The answer is inferred in the
+      // lesson (no answer key); to be confirmed by a Kapampangan speaker.
       {
-        id: 5,
+        id: 3,
         prompt: "Your friend invites you to join an activity, and you agree.",
         options: [
           { key: "A", text: "E ku mayasa." },
@@ -414,94 +397,61 @@ export const kapampanganLesson2: StructuredLesson = {
     ],
   },
 
-  // VI. Activity 3 — sentences, hints and word bank as in the document.
-  // Answers inferred, to be confirmed by the lesson author (no answer key).
-  // Item 3 reads "Alang nanuman naman." with the word-bank answer, which
-  // doesn't match the hint "You're welcome." — kept as written.
+  // VI. Activity 3 (Easy mode: the lesson's items 1 and 4). The answer is
+  // inferred in the lesson (no answer key); to be confirmed by a Kapampangan
+  // speaker. The left-out items are in
+  // docs/easy-mode-removed/kapampangan-lesson2.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
     instructions:
       "Choose the appropriate word or expression to complete each sentence.",
-    wordBank: [
-      "Salamat",
-      "Pasensya",
-      "Alang nanuman",
-      "Mapalyari",
-      "Mag-ingat",
-    ],
     items: [
-      {
-        id: "1",
-        sentence: "Dakal a _______ king saup mu.",
-        answer: "Salamat",
-      },
+      { id: "1", sentence: "Dakal a _______ king saup mu.", answer: "Salamat" },
       {
         id: "2",
-        sentence: "_______ na! E ku misadya.",
-        answer: "Pasensya",
-      },
-      {
-        id: "3",
-        sentence: "_______ naman.",
-        hint: "You're welcome.",
-        answer: "Alang nanuman",
-      },
-      {
-        id: "4",
         sentence: "_______ pu ba kung magtanung?",
         answer: "Mapalyari",
       },
+    ],
+    // Added for Easy mode, from the activity's own word bank; to be confirmed
+    // by a Kapampangan speaker. None is an answer in this lesson.
+    distractors: ["Pasensya", "Mag-ingat"],
+  },
+
+  // Arrange the Words (Easy mode: one item, added; the lesson has no Arrange
+  // the Words activity). The card shows the English ("Make this sentence in
+  // Kapampangan: …").
+  // Added for Easy mode, from Lesson 1's Arrange the Words; to be confirmed
+  // by a Kapampangan speaker. The title and instructions.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form a correct Kapampangan sentence.",
+    items: [
+      // Added for Easy mode, from the expressions (B. Expressions of
+      // Apology); to be confirmed by a Kapampangan speaker.
       {
-        id: "5",
-        sentence: "_______ ka.",
-        hint: "Take care.",
-        answer: "Mag-ingat",
+        id: "1",
+        words: ["na", "pu", "Pasensya"],
+        answer: ["Pasensya", "na", "pu"],
+        display: "Pasensya na pu.",
+        meaning: "I'm sorry. (Respectful)",
+        // Added for Easy mode, from the lesson's expressions; to be confirmed
+        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
+        // with this meaning.
+        distractors: ["ba", "ka"],
       },
     ],
   },
 
-  // VII. Lesson Assessment (answer key: 1 B, 2 C, 3 A, 4 B, 5 C, 6 B,
-  // 7 A, 8 C)
+  // VII. Lesson Assessment (Easy mode: the lesson's questions 4 and 5; answer
+  // key: 1 B, 2 C). The other questions are in
+  // docs/easy-mode-removed/kapampangan-lesson2.md.
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
       {
         id: 1,
-        prompt: 'Which expression means "You\'re welcome"?',
-        options: [
-          { key: "A", text: "Salamat" },
-          { key: "B", text: "Alang nanuman" },
-          { key: "C", text: "Patawad" },
-          { key: "D", text: "Mag-ingat ka" },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: 'What is the respectful way of saying "Yes" in Kapampangan?',
-        options: [
-          { key: "A", text: "Alì" },
-          { key: "B", text: "Sige" },
-          { key: "C", text: "Wa pu" },
-          { key: "D", text: "Siguru" },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt:
-          "Which expression is appropriate when you accidentally hurt someone's feelings?",
-        options: [
-          { key: "A", text: "Pasensya na" },
-          { key: "B", text: "Dakal a salamat" },
-          { key: "C", text: "Mag-ingat ka" },
-          { key: "D", text: "Tutu ka" },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
         prompt: 'What does "E ku intindian" mean?',
         options: [
           { key: "A", text: "I don't know you." },
@@ -512,48 +462,13 @@ export const kapampanganLesson2: StructuredLesson = {
         answerKey: "B",
       },
       {
-        id: 5,
+        id: 2,
         prompt: "Which expression politely asks for someone's help?",
         options: [
           { key: "A", text: "Mag-ingat ka." },
           { key: "B", text: "Tutu ba?" },
           { key: "C", text: "Mapalyari mu ba kung saupan?" },
           { key: "D", text: "Alang nanuman." },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt:
-          'What is the purpose of using "pu" in Kapampangan conversations?',
-        options: [
-          { key: "A", text: "To express anger." },
-          { key: "B", text: "To show respect or politeness." },
-          { key: "C", text: "To indicate the past tense." },
-          { key: "D", text: "To ask for directions." },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt:
-          'Someone tells you, "Mag-ingat ka!" What is an appropriate response?',
-        options: [
-          { key: "A", text: "Ika din!" },
-          { key: "B", text: "E ku balu." },
-          { key: "C", text: "Pasensya na." },
-          { key: "D", text: "E ku mayasa." },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: 'Which expression means "I agree"?',
-        options: [
-          { key: "A", text: "E ku intindian." },
-          { key: "B", text: "Pasensya na." },
-          { key: "C", text: "Mayasa ku." },
-          { key: "D", text: "E ku balu." },
         ],
         answerKey: "C",
       },
