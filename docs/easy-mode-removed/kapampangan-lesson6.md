@@ -171,3 +171,107 @@ Title: Listening and Pronunciation.
 - conversation: Guided Conversation (10 XP)
 - assessment: Lesson Assessment (20 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Nasi → Cooked rice
+- Danum → Water
+- Manuk → Chicken
+- Tinapay → Bread
+- Saging → Banana
+- Distractors: Milk, Egg
+
+### Multiple choice
+
+1. What is the Kapampangan word for breakfast?
+   - A. Hapunan
+   - B. Almusal
+   - C. Pananghali
+   - D. Meryenda
+   - Answer: B. Almusal
+2. Which word means vegetables?
+   - A. Bunga
+   - B. Karne
+   - C. Gulay
+   - D. Sdâ
+   - Answer: C. Gulay
+3. What does masalui mean?
+   - A. Bitter
+   - B. Sour
+   - C. Delicious
+   - D. Salty
+   - Answer: C. Delicious
+
+### Fill in the blanks
+
+1. Ing Kapampangan word para king fish ya ing ____.
+   - Answer: Sdâ
+2. A candy that tastes sweet. ________
+   - Answer: Matamis
+- Distractors (shared by both items): Maalat, Karne
+
+### Arrange the Words
+
+1. Paburitu ku ing sinigang.
+   - Tiles: paburitu / sinigang / ku / ing
+   - Answer order: paburitu ku ing sinigang
+   - Meaning: My favorite is sinigang.
+   - Distractor tiles: adobo, pamangan
+
+### Speaking
+
+1. Mamangan kami ning hapunan. — We are eating dinner.
+
+### Lesson assessment
+
+1. What is the Kapampangan word for fruit?
+   - A. Gulay
+   - B. Karne
+   - C. Bunga
+   - D. Sdâ
+   - Answer: C. Bunga
+2. What does mauhaw mean?
+   - A. Hungry
+   - B. Thirsty
+   - C. Full
+   - D. Tired
+   - Answer: B. Thirsty
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- No changes.
+
+### In the rest of the lesson
+
+15 words changed on 15 lines, 1 of them English lesson text where only the Kapampangan word changed (marked "English").
+
+Words changed:
+
+- "gulay" (6)
+- "paburitu" (9)
+
+Lines changed (before → after):
+
+- "Gulay" → "Gule"
+- "Nanu ing paburitu mung pamangan?" → "Nanu ing paboritu mung pamangan?"
+- "Paburitu ku ing sinigang." → "Paboritu ku ing sinigang."
+- "Maragul a bagay ing pamangan king kultura ning Pilipinas, lalu na king Pampanga. Ing nasi, gulay, karne, i-sdâ, bunga, at aliwang tradisyunal a pamangan ila ing makaiktan keng pamangan." → "Maragul a bagay ing pamangan king kultura ning Pilipinas, lalu na king Pampanga. Ing nasi, gule, karne, i-sdâ, bunga, at aliwang tradisyunal a pamangan ila ing makaiktan keng pamangan."
+- "Gagamit uli ding tau ning mapuntayan a pamamagsalita istung magtalakad tungkul king pamangan, kaibat ning bage, o pagsalita king paburitu da." → "Gagamit uli ding tau ning mapuntayan a pamamagsalita istung magtalakad tungkul king pamangan, kaibat ning bage, o pagsalita king paboritu da."
+- "Ing pamangan ning Pilipinu lagi yang atin nasi at metung a ulam. Pwedeng atin yang gulay, sabaw, o aliwang kayabe." → "Ing pamangan ning Pilipinu lagi yang atin nasi at metung a ulam. Pwedeng atin yang gule, sabaw, o aliwang kayabe."
+- "Sdâ at gulay ing hapunan mi." → "Sdâ at gule ing hapunan mi."
+- "Ali ku buri ing mapait a gulay." → "Ali ku buri ing mapait a gule."
+- "Paburitu ku ing sinigang." → "Paboritu ku ing sinigang."
+- "Paburitu ku ing mangga." → "Paboritu ku ing mangga."
+- "Paburitu ku ing adobo." → "Paboritu ku ing adobo."
+- "Nanu ing paburitu mung pamangan?" → "Nanu ing paboritu mung pamangan?"
+- "Paburitu ku ing adobo." → "Paboritu ku ing adobo."
+- "Atin tamung adobo at gulay." → "Atin tamung adobo at gule."
+- (English) "Paburitu ku ing + food: this means "My favorite is..."" → "Paboritu ku ing + food: this means "My favorite is...""

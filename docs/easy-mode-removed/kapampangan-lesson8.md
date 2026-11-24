@@ -138,3 +138,90 @@ Title: Listening and Pronunciation.
 - speaking: Complete Pronunciation Practice (10 XP)
 - assessment: Pass Lesson Assessment (15 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Aso → Dog
+- Pagung → Turtle
+- Kambing → Goat
+- Paru-paru → Butterfly
+- Damulag → Carabao
+- Distractors: Horse, Cow
+
+### Multiple choice
+
+1. What is the Kapampangan word for "bird"?
+   - A. Sdâ
+   - B. Ibon
+   - C. Aso
+   - D. Pusa
+   - Answer: B. Ibon
+2. Which word means "forest"?
+   - A. Kagubatan
+   - B. Bunduk
+   - C. Ilug
+   - D. Lawa
+   - Answer: A. Kagubatan
+3. What does "Maliit" mean?
+   - A. Big
+   - B. Fast
+   - C. Small
+   - D. Tall
+   - Answer: C. Small
+
+### Fill in the blanks
+
+1. __ ya ing ibon king langit. (hint: The bird flies in the sky.)
+   - Answer: lumipad
+2. Dakal a __ king kagubatan. (hint: There are many trees in the forest.)
+   - Answer: punu
+- Distractors (shared by both items): sdâ, bulaklak, baka
+
+### Arrange the Words
+
+1. Mabilis ya tumakbu ing kabayu.
+   - Tiles: ing / Mabilis / kabayu / tumakbu / ya
+   - Answer order: Mabilis ya tumakbu ing kabayu
+   - Meaning: The horse runs fast.
+   - Distractor tiles: baka, king
+
+### Speaking
+
+1. Bituin — Star
+
+### Lesson assessment
+
+2. What is the Kapampangan word for "branch"?
+   - A. Gamat
+   - B. Dahun
+   - C. Sanga
+   - D. Batu
+   - Answer: C. Sanga
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- #5: "kakawe" → "kakewan"
+- #6: "kakawe" → "kakewan"
+
+### In the rest of the lesson
+
+3 words changed on 3 lines.
+
+Words changed:
+
+- "elepante" (2)
+- "paburitu" (1)
+
+Lines changed (before → after):
+
+- "Elepante" → "Elepanti"
+- "Nanu ing paburitu mung ayup?" → "Nanu ing paboritu mung ayup?"
+- "Maragul ya ing elepante." → "Maragul ya ing elepanti."

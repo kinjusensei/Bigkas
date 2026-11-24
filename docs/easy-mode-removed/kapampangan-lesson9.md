@@ -170,3 +170,109 @@ Title: Listening and Speaking Practice.
 - speaking: Complete Listening and Speaking Practice (10 XP)
 - assessment: Pass Lesson Assessment (15 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Nanu → What
+- Sinu → Who
+- Nukarin → Where
+- Kapilan → When
+- Magkanu → How much
+- Distractors: Why, How many
+
+### Multiple choice
+
+1. Choose the most appropriate response: Nanu ing lagyu mu?
+   - A. Matira ku king Maynila.
+   - B. Ing lagyu ku ya Carlo.
+   - C. Labingwalu a banua ku.
+   - D. Masaya ku.
+   - Answer: B. Ing lagyu ku ya Carlo.
+2. Choose the most appropriate response: Obat mag-aral ka ning Kapampangan?
+   - A. Keng Angeles City.
+   - B. Uling buri kung matuto.
+   - C. Alas otso ning abak.
+   - D. Si Maria.
+   - Answer: B. Uling buri kung matuto.
+3. Choose the most appropriate response: Magkanu ing bag a ini?
+   - A. Keng tindahan.
+   - B. Keng Ana.
+   - C. Limang dinalan a pesu.
+   - D. Maragul ya.
+   - Answer: C. Limang dinalan a pesu.
+
+### Fill in the blanks
+
+1. __ ka pupunta keni? (hint: How)
+   - Answer: Kananu
+2. __ ka malungkut? (hint: Why)
+   - Answer: Obat
+- Distractors (shared by both items): Pilan, Nokanyan
+
+### Arrange the Words
+
+1. Sinu ing maestra mu?
+   - Tiles: ing / Sinu / maestra / mu
+   - Answer order: Sinu ing maestra mu
+   - Meaning: Who is your teacher?
+   - Distractor tiles: Pilan, ning
+
+### Speaking
+
+1. Nukarin ka matira? — Where do you live?
+
+### Lesson assessment
+
+1. Which word is commonly used to form yes-or-no questions?
+   - A. Ba
+   - B. Ning
+   - C. King
+   - D. Ing
+   - Answer: A. Ba
+2. What does "Nokanyan ing bag a ini?" mean?
+   - A. Where is this bag?
+   - B. How much is this bag?
+   - C. Whose bag is this?
+   - D. What is inside this bag?
+   - Answer: C. Whose bag is this?
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- #1: "Nokarin" → "Nukarin"
+- #3: "kakaluguran" → "kaluguran"
+
+### In the rest of the lesson
+
+13 words changed on 11 lines.
+
+Words changed:
+
+- "banua" (6)
+- "mag-aral" (4)
+- "maestra" (1)
+- "kumusta" (1)
+- "paburitu" (1)
+
+Lines changed (before → after):
+
+- "Pilan na ka banua?" → "Pilan na ka banwa?"
+- "Nukarin ka mag-aral?" → "Nukarin ka magaral?"
+- "Obat mag-aral ka ning Kapampangan?" → "Obat magaral ka ning Kapampangan?"
+- "Sinu ing maestra mu?" → "Sinu ing mestra mu?"
+- "Pilan na ka banua?" → "Pilan na ka banwa?"
+- "Labingwalu a banua ku." → "Labingwalu a banwa ku."
+- "Obat mag-aral ka?" → "Obat magaral ka?"
+- "Mag-aral ku bang matuto." → "Magaral ku bang matuto."
+- "Kumusta ka! Nanu ing lagyu mu?" → "Comusta ka! Nanu ing lagyu mu?"
+- "Aku ya si Anna. Pilan na ka banua?" → "Aku ya si Anna. Pilan na ka banwa?"
+- "Labingwalu a banua ku. Ika?" → "Labingwalu a banwa ku. Ika?"
+- "Tutu? Pilan na ka banua?" → "Tutu? Pilan na ka banwa?"
+- "Nanu ing paburitu mung ayup?" → "Nanu ing paboritu mung ayup?"

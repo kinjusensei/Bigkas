@@ -172,3 +172,135 @@ Title: Listening and Pronunciation.
 - conversation: Guided Conversation (10 XP)
 - assessment: Lesson Assessment (20 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Pula → Red
+- Dilaw → Yellow
+- Asul → Blue
+- Bilog → Circle
+- Tatsulok → Triangle
+- Distractors: Green, Square
+
+### Multiple choice
+
+1. What is the Kapampangan word for green?
+   - A. Pula
+   - B. Berde
+   - C. Dilaw
+   - D. Maitim
+   - Answer: B. Berde
+2. What does puti mean?
+   - A. Black
+   - B. White
+   - C. Gray
+   - D. Brown
+   - Answer: B. White
+3. What does maragul mean?
+   - A. Small
+   - B. Long
+   - C. Big
+   - D. Narrow
+   - Answer: C. Big
+
+### Fill in the blanks
+
+1. Ing kulay ning uling ya ing ____.
+   - Answer: Maitim
+2. Ing kabaligtaran ning maragul ya ing ____.
+   - Answer: Maliit
+- Distractors (shared by both items): Makitid, Makinis
+
+### Arrange the Words
+
+1. Nanung kulay ini?
+   - Tiles: kulay / ini / nanung
+   - Answer order: nanung kulay ini
+   - Meaning: What color is this?
+   - Distractor tiles: ing, na
+
+### Speaking
+
+1. Pula ya ing bula at bilog ing hugis na. — The ball is red and round.
+
+### Lesson assessment
+
+1. Which shape has four equal sides?
+   - A. Parihaba
+   - B. Tatsulok
+   - C. Bilog
+   - D. Kuwadrado
+   - Answer: D. Kuwadrado
+2. Which word means purple?
+   - A. Kahel
+   - B. Lila
+   - C. Rosas
+   - D. Abu
+   - Answer: B. Lila
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- No changes.
+
+### In the rest of the lesson
+
+55 words changed on 39 lines, 3 of them English lesson text where only the Kapampangan word changed (marked "English").
+
+Words changed:
+
+- "berde" (5)
+- "kuwadrado" (6)
+- "tatsulok" (6)
+- "kulay" (15)
+- "hugis" (19)
+- "paburitu" (4)
+
+Lines changed (before → after):
+
+- (English) "Asul and bughaw are both used for blue. Berde and luntian are both used for green." → "Asul and bughaw are both used for blue. Berdi and luntian are both used for green."
+- "Berde" → "Berdi"
+- "Examples: Mapusyaw a asul – Light blue, Madilim a berde – Dark green, Matingkad a pula – Bright red, Matingkad a rosas – Bright pink." → "Examples: Mapusyaw a asul – Light blue, Madilim a berdi – Dark green, Matingkad a pula – Bright red, Matingkad a rosas – Bright pink."
+- "Kuwadrado" → "Kwadradu"
+- "Tatsulok" → "Tatsuluk"
+- "Kulay" → "Kule"
+- "Hugis" → "Ugis"
+- "Nanung kulay ini?" → "Nanung kule ini?"
+- "Pula ing kulay na." → "Pula ing kule na."
+- "Nanung kulay ing paburitu mu?" → "Nanung kule ing paboritu mu?"
+- "Paburitu ku ing asul." → "Paboritu ku ing asul."
+- "Buri ku ing kulay berde." → "Buri ku ing kule berdi."
+- "Nanung hugis ini?" → "Nanung ugis ini?"
+- "Bilog ing hugis na." → "Bilog ing ugis na."
+- "Nanu ing hugis ning bula?" → "Nanu ing ugis ning bula?"
+- "Kuwadrado ing hugis ning kahun." → "Kwadradu ing ugis ning kahun."
+- "Pilan a gilid ing atin ing tatsulok?" → "Pilan a gilid ing atin ing tatsuluk?"
+- "Ing kulay at hugis bayu la ning aldo-aldo a kapaligiran tamu. Makit tamu la king damit, gamit king eskwela, bale, pamangan, laruan, at aliwang bagay." → "Ing kule at ugis bayu la ning aldo-aldo a kapaligiran tamu. Makit tamu la king damit, gamit king eskwela, bale, pamangan, laruan, at aliwang bagay."
+- "Keng Kapampangan, ding kulay ila ding kulay, at ding hugis ila ding hugis." → "Keng Kapampangan, ding kule ila ding kule, at ding ugis ila ding ugis."
+- "For example: Pula – Red, Asul – Blue, Dilaw – Yellow, Bilog – Circle, Kuwadrado – Square, Tatsulok – Triangle." → "For example: Pula – Red, Asul – Blue, Dilaw – Yellow, Bilog – Circle, Kwadradu – Square, Tatsuluk – Triangle."
+- (English) "To ask about an object's color, use: Nanung kulay ini? To answer, use: [Color] ing kulay na." → "To ask about an object's color, use: Nanung kule ini? To answer, use: [Color] ing kule na."
+- "Pula ing kulay na." → "Pula ing kule na."
+- "Dilaw ing kulay na." → "Dilaw ing kule na."
+- "Berde ing kulay na." → "Berdi ing kule na."
+- (English) "To ask about the shape of an object, use: Nanung hugis ini? To answer, use: [Shape] ing hugis na." → "To ask about the shape of an object, use: Nanung ugis ini? To answer, use: [Shape] ing ugis na."
+- "Tatsulok" → "Tatsuluk"
+- "Kuwadrado" → "Kwadradu"
+- "Bilog ing hugis na." → "Bilog ing ugis na."
+- "Kuwadrado ing hugis na." → "Kwadradu ing ugis na."
+- "Tatsulok ing hugis na." → "Tatsuluk ing ugis na."
+- "Pula ya ing bula at bilog ing hugis na." → "Pula ya ing bula at bilog ing ugis na."
+- "Parihaba ya ing papel at puti ing kulay na." → "Parihaba ya ing papel at puti ing kule na."
+- "Nanung kulay ing paburitu mu?" → "Nanung kule ing paboritu mu?"
+- "Paburitu ku ing asul." → "Paboritu ku ing asul."
+- "Nanung hugis ini?" → "Nanung ugis ini?"
+- "Tatsulok ing hugis na." → "Tatsuluk ing ugis na."
+- "Nanung hugis ning bula?" → "Nanung ugis ning bula?"
+- "Bilog ing hugis na." → "Bilog ing ugis na."
+- "Kuwadrado ing hugis na." → "Kwadradu ing ugis na."

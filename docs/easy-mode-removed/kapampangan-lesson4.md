@@ -156,3 +156,131 @@ Title: Listening and Pronunciation.
 - conversation: Guided Conversation (10 XP)
 - assessment: Lesson Assessment (20 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Lunes → Monday
+- Miyerkules → Wednesday
+- Biernes → Friday
+- Dominggu → Sunday
+- Sabadu → Saturday
+- Distractors: Tuesday, Thursday
+
+### Multiple choice
+
+1. What is the Kapampangan word for Thursday?
+   - A. Martes
+   - B. Huebes
+   - C. Biernes
+   - D. Lunes
+   - Answer: B. Huebes
+2. Which month means September?
+   - A. Agostu
+   - B. Uktubri
+   - C. Septiembri
+   - D. Nobiembri
+   - Answer: C. Septiembri
+3. What does "Alas-dose ning ugtu" mean?
+   - A. Twelve midnight
+   - B. Twelve noon
+   - C. Twelve in the morning
+   - D. Twelve in the evening
+   - Answer: B. Twelve noon
+
+### Fill in the blanks
+
+1. Ing aldo pegkatapus ning Lunes ya ing ___.
+   - Answer: Martes
+2. Ing bulan pegkatapus ning Abril ya ing ___.
+   - Answer: Mayu
+- Distractors (shared by both items): Huniu, Marsu, Bulan
+
+### Arrange the Words
+
+1. Alas-otsu ya ing klase ku.
+   - Tiles: klase / alas-otsu / ing / ku / ya
+   - Answer order: alas-otsu ya ing klase ku
+   - Meaning: My class is at eight.
+   - Distractor tiles: petsa, oras
+
+### Speaking
+
+1. Nanung aldo ya ngeni? — What day is it today?
+
+### Lesson assessment
+
+1. What is the Kapampangan word for December?
+   - A. Nobiembri
+   - B. Uktubri
+   - C. Disiembri
+   - D. Septiembri
+   - Answer: C. Disiembri
+2. What does Kaybengi mean?
+   - A. Tomorrow
+   - B. Today
+   - C. Yesterday
+   - D. Later
+   - Answer: C. Yesterday
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- No changes.
+
+### In the rest of the lesson
+
+32 words changed on 30 lines, 2 of them English lesson text where only the Kapampangan word changed (marked "English").
+
+Words changed:
+
+- "lunes" (6)
+- "martes" (3)
+- "miyerkules" (3)
+- "huebes" (2)
+- "biernes" (3)
+- "huniu" (4)
+- "septiembri" (1)
+- "uktubri" (2)
+- "nobiembri" (3)
+- "mag-aral" (3)
+- "banua" (2)
+
+Lines changed (before → after):
+
+- "Lunes" → "Lunis"
+- "Martes" → "Martis"
+- "Miyerkules" → "Myerkulis"
+- "Huebes" → "Webis"
+- "Biernes" → "Byernis"
+- "Huniu" → "Hunyu"
+- "Septiembri" → "Setyembri"
+- "Uktubri" → "Oktubri"
+- "Nobiembri" → "Nobyembri"
+- "Lunes ya ngeni." → "Lunis ya ngeni."
+- "Martes ya bukas." → "Martis ya bukas."
+- "Ika-metung ning Nobiembri ya ngeni." → "Ika-metung ning Nobyembri ya ngeni."
+- "Nobiembri na ngeni." → "Nobyembri na ngeni."
+- "Atin kung klase keng Lunes." → "Atin kung klase keng Lunis."
+- "Atin kamung pagsusulit keng Biernes." → "Atin kamung pagsusulit keng Byernis."
+- "Ing oras ya ing mapilan a bageng pamagkomunikasyun king aldo-aldo. Gagamitan da ding tau ding aldo, bulan, petsa, at oras istung gagawa ya ning plano, makiyabe king iskedyul, mag-aral, o mikita." → "Ing oras ya ing mapilan a bageng pamagkomunikasyun king aldo-aldo. Gagamitan da ding tau ding aldo, bulan, petsa, at oras istung gagawa ya ning plano, makiyabe king iskedyul, magaral, o mikita."
+- "Keng Kapampangan, magamit ding mag-aral ding sumusunud a pamagsalita: Nanung aldo ya ngeni? – What day is it today? Nanung petsa ya ngeni? – What is the date today? Nanung oras na? – What time is it? Bukas na la. – Let's do it tomorrow instead. Keng Lunes tamu magkikita. – Let's meet on Monday." → "Keng Kapampangan, magamit ding magaral ding sumusunud a pamagsalita: Nanung aldo ya ngeni? – What day is it today? Nanung petsa ya ngeni? – What is the date today? Nanung oras na? – What time is it? Bukas na la. – Let's do it tomorrow instead. Keng Lunis tamu magkikita. – Let's meet on Monday."
+- "Keng leksyun a ini, magpraktis ding mag-aral a makilala at gamitan ding pamagsalita a ini king simple a pamagsalitaan." → "Keng leksyun a ini, magpraktis ding magaral a makilala at gamitan ding pamagsalita a ini king simple a pamagsalitaan."
+- "Lunes ya ngeni." → "Lunis ya ngeni."
+- "Miyerkules ya ngeni." → "Myerkulis ya ngeni."
+- "Martes ya bukas." → "Martis ya bukas."
+- "Keng Lunes ku papasok." → "Keng Lunis ku papasok."
+- "Keng Biernes ya ing pagsusulit mi." → "Keng Byernis ya ing pagsusulit mi."
+- "Huniu na ngeni." → "Hunyu na ngeni."
+- "Ika-adwampulu ning Huniu" → "Ika-adwampulu ning Hunyu"
+- "Miyerkules ya ngeni." → "Myerkulis ya ngeni."
+- "Huebes ya bukas." → "Webis ya bukas."
+- "Keng Uktubri 15." → "Keng Oktubri 15."
+- (English) "Bulan means month. Ding bulan ning banua means months of the year. Banua means year." → "Bulan means month. Ding bulan ning banwa means months of the year. Banwa means year."
+- (English) "In everyday Kapampangan, dates can be expressed using the month and a number: Eneru 5 – January 5, Marsu 12 – March 12, Huniu 25 – June 25, Disiembri 31 – December 31." → "In everyday Kapampangan, dates can be expressed using the month and a number: Eneru 5 – January 5, Marsu 12 – March 12, Hunyu 25 – June 25, Disiembri 31 – December 31."

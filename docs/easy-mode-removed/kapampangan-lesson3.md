@@ -209,3 +209,101 @@ Title: Speaking Practice.
 - speaking: Complete speaking practice (10 XP)
 - assessment: Pass lesson assessment (20 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- 5 → Lima
+- 10 → Apulu
+- 3 → Atlu
+- 8 → Walu
+- 2 → Adwa
+- Distractors: Anam, Siyam
+
+### Multiple choice
+
+1. What is 12 in Kapampangan?
+   - A. Labing adwa
+   - B. Labing lima
+   - C. Labing metung
+   - D. Labing atlu
+   - Answer: A. Labing adwa
+
+### Fill in the blanks
+
+1. Ing banua ku ya ________. (hint: 18)
+   - Answer: labing walu
+- Distractors (shared by both items): anam, siyam
+
+### Arrange the Words
+
+1. Metung a kilu.
+   - Tiles: kilu / Metung / a
+   - Answer order: Metung a kilu
+   - Meaning: One kilogram.
+   - Distractor tiles: ini, pisu
+
+### Speaking
+
+1. Metung, adwa, atlu, apat, lima. — 1, 2, 3, 4, 5
+
+### Lesson assessment
+
+1. Which expression asks about the price of an item?
+   - A. Pilan na kang banua?
+   - B. Pilan ini?
+   - C. Magkanu ya ini?
+   - D. Kumusta ka?
+   - Answer: C. Magkanu ya ini?
+2. What does "Pilan na kang banua?" mean?
+   - A. How much is this?
+   - B. How many do you have?
+   - C. How old are you?
+   - D. Where are you from?
+   - Answer: C. How old are you?
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- #5: "adwampulung" → "adwang pulung"
+- #6: "labing-pitung" → "labing pitung", "labing-walung" → "labing walung", "labing-anam" → "labing anam"
+- #10: "Labing-apat" → "Labing apat", "Labing-anam" → "Labing anam", "Labing-lima" → "Labing lima", "Labing-atlu" → "Labing atlu"
+
+### In the rest of the lesson
+
+21 words changed on 19 lines.
+
+Words changed:
+
+- "banua" (12)
+- "adwampulung" (4)
+- "libro" (4)
+- "mapalyari" (1)
+
+Lines changed (before → after):
+
+- "Pilan na kang banua?" → "Pilan na kang banwa?"
+- "Pilan na yang banua ya?" → "Pilan na yang banwa ya?"
+- "Labing walung banua ku na." → "Labing walung banwa ku na."
+- "Adwampulung banua ku na." → "Adwang pulung banwa ku na."
+- "Pilan na kang banua?" → "Pilan na kang banwa?"
+- "Labing walung banua ku na. Ika?" → "Labing walung banwa ku na. Ika?"
+- "Adwampulung banua ku na." → "Adwang pulung banwa ku na."
+- "Pilan la ding libro ing atin ka?" → "Pilan la ding libru ing atin ka?"
+- "Mapalyari ku ba kung manghiram ning metung?" → "Malyari ku ba kung manghiram ning metung?"
+- "Adwampulung pisu pu." → "Adwang pulung pisu pu."
+- "Oyni pu ing adwampulung pisu." → "Oyni pu ing adwang pulung pisu."
+- "Ing numeru ya ing mapilan a bage king aldo-aldo a pamagkomunikasyun. Gamit tamu ya nung mamagbilang tamu ning bage, mamagbili, mamagsabi ning banua, mamagtingin ning oras, at mamagbigay ning dami." → "Ing numeru ya ing mapilan a bage king aldo-aldo a pamagkomunikasyun. Gamit tamu ya nung mamagbilang tamu ning bage, mamagbili, mamagsabi ning banwa, mamagtingin ning oras, at mamagbigay ning dami."
+- "Pilan na kang banua?" → "Pilan na kang banwa?"
+- "Labing pitung banua ku." → "Labing pitung banwa ku."
+- "Aku naman ay labing walung banua." → "Aku naman ay labing walung banwa."
+- "Magkalapit lang pala ing banua tamu!" → "Magkalapit lang pala ing banwa tamu!"
+- "Pilan a libro ing dala mu?" → "Pilan a libru ing dala mu?"
+- "Atin kung limang libro." → "Atin kung limang libru."
+- "Kailangan tamu ning apulung libro." → "Kailangan tamu ning apulung libru."

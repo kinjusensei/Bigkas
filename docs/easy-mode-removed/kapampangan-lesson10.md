@@ -174,3 +174,127 @@ Title: Listening and Pronunciation.
 - speaking: Complete Listening and Speaking Practice (10 XP)
 - assessment: Pass Lesson Assessment (15 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Abe → Friend
+- Kaklase → Classmate
+- Kapitbale → Neighbor
+- Ila → They
+- Masipag → Hardworking
+- Distractors: Parent, Cousin
+
+### Multiple choice
+
+1. You want to introduce your friend Ana to Mark.
+   - A. Oyni si Ana, abe ku.
+   - B. Nukarin ya si Ana?
+   - C. Obat si Ana?
+   - D. Pilan si Ana?
+   - Answer: A. Oyni si Ana, abe ku.
+2. You want to introduce your older brother.
+   - A. Oyni ing kuya ku.
+   - B. Oyni ing kapitbale ku.
+   - C. Oyni ing maestru ku.
+   - D. Oyni ing pinsan ku.
+   - Answer: A. Oyni ing kuya ku.
+3. Which expression is used to say "Nice to meet you"?
+   - A. Paalam.
+   - B. Antabayan yu.
+   - C. Masaya ku a makilala ka.
+   - D. Ali ku asabi.
+   - Answer: C. Masaya ku a makilala ka.
+
+### Fill in the blanks
+
+1. __ ing kapatad ku. (hint: He / She)
+   - Answer: Ya
+2. Ing lagyu __ ya Mark. (hint: His / Her)
+   - Answer: Na
+- Distractors (shared by both items): Tamu, Si
+
+### Arrange the Words
+
+1. Mayap si Carlo.
+   - Tiles: Mayap / Carlo / si
+   - Answer order: Mayap si Carlo
+   - Meaning: Carlo is kind.
+   - Distractor tiles: ing, Ana
+
+### Speaking
+
+1. Oyni ing abe ku. — This is my friend.
+
+### Lesson assessment
+
+1. Which pronoun excludes the person being spoken to?
+   - A. Tamu
+   - B. Kami
+   - C. Ila
+   - D. Ya
+   - Answer: B. Kami
+2. Which sentence correctly describes a friendly person?
+   - A. Masaya ya ing bale.
+   - B. Palakaibigan ya.
+   - C. Maragul ya ing punu.
+   - D. Mabilis ya ing sasakyan.
+   - Answer: B. Palakaibigan ya.
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- #3: "kasiping-bale" → "kasiping bale", "pisan" → "pinsan"
+- #5: "Kasiping-bale" → "Kasiping bale", "Kakaluguran" → "Kaluguran"
+- #6: "Kakaluguran" → "Kaluguran", "Kasiping-bale" → "Kasiping bale"
+- #8: "kakaluguran" → "kaluguran"
+
+### In the rest of the lesson
+
+27 words changed on 26 lines, 1 of them English lesson text where only the Kapampangan word changed (marked "English").
+
+Words changed:
+
+- "kaklase" (4)
+- "maestra" (2)
+- "kuya" (3)
+- "banua" (7)
+- "paburitu" (3)
+- "mag-aral" (4)
+- "kulay" (1)
+- "kumusta" (3)
+
+Lines changed (before → after):
+
+- "Kaklase" → "Kaklasi"
+- "Maestru / Maestra" → "Maestru / Mestra"
+- "Kuya" → "Koya"
+- "Edad / Banua" → "Edad / Banwa"
+- "Paburitu" → "Paboritu"
+- "Ya ing kaklase ku." → "Ya ing kaklasi ku."
+- "Labingwalu a banua ya." → "Labingwalu a banwa ya."
+- "Mag-aral ya king kolehiyo." → "Magaral ya king kolehiyo."
+- "Ing paburitu nang kulay ya ing asul." → "Ing paboritu nang kule ya ing asul."
+- "Masipag yang mag-aral." → "Masipag yang magaral."
+- "Kumusta ka?" → "Comusta ka?"
+- "Ing leksyun a ini makapokus king pamagpakilala ning pamilya, abe, kaklase, at kakilala, kayabe ning simple a impormasyun tungkul keya." → "Ing leksyun a ini makapokus king pamagpakilala ning pamilya, abe, kaklasi, at kakilala, kayabe ning simple a impormasyun tungkul keya."
+- "Ya ing maestra ku." → "Ya ing mestra ku."
+- "Paburitu na ing adobo." → "Paboritu na ing adobo."
+- "Ya ing kuya ku." → "Ya ing koya ku."
+- "Kumusta, Mark! Masaya ku a makilala ka." → "Comusta, Mark! Masaya ku a makilala ka."
+- "Kumusta mu, Carlo. Masaya ku mu a makilala ka." → "Comusta mu, Carlo. Masaya ku mu a makilala ka."
+- "Ah, ganyan ba? Nukarin kayu mag-aral?" → "Ah, ganyan ba? Nukarin kayu magaral?"
+- "Mag-aral kami king metung a kolehiyo." → "Magaral kami king metung a kolehiyo."
+- "Ya ing kuya ku. Ing lagyu na ya Daniel." → "Ya ing koya ku. Ing lagyu na ya Daniel."
+- "Pilan na ya banua?" → "Pilan na ya banwa?"
+- "Duang pulu't adwang banua na ya." → "Duang pulu't adwang banwa na ya."
+- "Mayap a abak, klase. Atin tamung bayung kaklase ngeni." → "Mayap a abak, klase. Atin tamung bayung kaklasi ngeni."
+- "Pilan na ka banua, Joshua?" → "Pilan na ka banwa, Joshua?"
+- "Labingwalu a banua ku, pu." → "Labingwalu a banwa ku, pu."
+- (English) "Sample answer: Oyni si Maria. Abe ku ya. Labingsiyam a banua na ya. Matira ya king Angeles City. Estudyante ya king kolehiyo. Palakaibigan at masipag ya. (This is Maria. She is my friend. She is nineteen years old. She lives in Angeles City. She is a college student. She is friendly and hardworking.)" → "Sample answer: Oyni si Maria. Abe ku ya. Labingsiyam a banwa na ya. Matira ya king Angeles City. Estudyante ya king kolehiyo. Palakaibigan at masipag ya. (This is Maria. She is my friend. She is nineteen years old. She lives in Angeles City. She is a college student. She is friendly and hardworking.)"

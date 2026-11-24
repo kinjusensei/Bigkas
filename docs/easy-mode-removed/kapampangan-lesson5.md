@@ -167,3 +167,116 @@ Title: Listening and Pronunciation.
 - conversation: Guided Conversation (10 XP)
 - assessment: Lesson Assessment (20 XP)
 - Total: 60 XP
+
+## Replaced by speaker questionnaire
+
+The Easy items as they were before the speaker questionnaire (Nov 24) replaced them (commit 8ce832e), copied exactly. Items the questionnaire leaves untranslated are still in the lesson and are not listed here.
+
+### Matching
+
+- Ima → Mother
+- Kuya → Older brother
+- Apung babai → Grandmother
+- Pinsan → Cousin
+- Bunsu → Youngest child
+- Distractors: Uncle, Aunt
+
+### Multiple choice
+
+1. What is the Kapampangan word for father?
+   - A. Ima
+   - B. Tatang
+   - C. Ate
+   - D. Apung babai
+   - Answer: B. Tatang
+2. What does panganay mean?
+   - A. Youngest child
+   - B. Eldest child
+   - C. Cousin
+   - D. Grandparent
+   - Answer: B. Eldest child
+3. What does "pamilya ku" mean?
+   - A. Your family
+   - B. Their family
+   - C. My family
+   - D. Our family
+   - Answer: C. My family
+
+### Fill in the blanks
+
+1. Ing inang at ama ya ding mag ____.
+   - Answer: Magulang
+2. Ing kapatad a babai a mas matua keka ya ing ____.
+   - Answer: Ate
+- Distractors (shared by both items): Tiyu, Anak
+
+### Arrange the Words
+
+1. Maragul ya ing pamilya ku.
+   - Tiles: maragul / pamilya / ku / ing / ya
+   - Answer order: maragul ya ing pamilya ku
+   - Meaning: My family is big.
+   - Distractor tiles: anak, mabait
+
+### Speaking
+
+1. Oyni ing ima ku. — This is my mother.
+
+### Lesson assessment
+
+1. What does kapatad mean?
+   - A. Parent
+   - B. Cousin
+   - C. Sibling
+   - D. Grandparent
+   - Answer: C. Sibling
+2. What is the Kapampangan word for grandfather?
+   - A. Apung lalaki
+   - B. Apung babai
+   - C. Tito
+   - D. Pinsan
+   - Answer: A. Apung lalaki
+
+## Spelling aligned to speaker
+
+The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier form became the questionnaire's form, whole words only. Audio file paths, ids, the English wording, the review items and the source notes (…Notes, …Details) were left as they were. Each changed line has a comment with the old form.
+
+### In the Easy items
+
+- #4: "Pisan" → "Pinsan"
+- #5: "Bungsu" → "Bunsu", "Pisan" → "Pinsan"
+- #6: "Bungsu" → "Bunsu", "Pisan" → "Pinsan"
+
+### In the rest of the lesson
+
+21 words changed on 20 lines, 3 of them English lesson text where only the Kapampangan word changed (marked "English").
+
+Words changed:
+
+- "kuya" (13)
+- "panganay" (5)
+- "kumusta" (2)
+- "mag-aral" (1)
+
+Lines changed (before → after):
+
+- "Kuya" → "Koya"
+- "Panganay" → "Pangane"
+- "Oyni ing kuya ku." → "Oyni ing koya ku."
+- "Atin kang kuya?" → "Atin kang koya?"
+- "Sinu ya ing panganay?" → "Sinu ya ing pangane?"
+- "Kumusta ya ing pamilya mu?" → "Comusta ya ing pamilya mu?"
+- "Aku ing panganay." → "Aku ing pangane."
+- "Keng leksyun a ini, magpraktis ding mag-aral a gamitan ding salitang ini at gumawa ning simple a pamagsalita tungkul king pamilya da." → "Keng leksyun a ini, magpraktis ding magaral a gamitan ding salitang ini at gumawa ning simple a pamagsalita tungkul king pamilya da."
+- "Kumusta ya ing pamilya mu?" → "Comusta ya ing pamilya mu?"
+- "Si Juan ing kuya ku." → "Si Juan ing koya ku."
+- "Panganay" → "Pangane"
+- "Aku ing panganay keng magkakapatad mi." → "Aku ing pangane keng magkakapatad mi."
+- "Atiu ya king bale ing kuya mu." → "Atiu ya king bale ing koya mu."
+- "Atin kang kuya? – Alang kuya ku, pero atin kung ate." → "Atin kang koya? – Alang koya ku, pero atin kung ate."
+- "Ing lagyu ku i Ana. Maragul ya ing pamilya ku. Atin kung ima, tatang, metung a kuya, at metung a ate. Aku ing bunsu keng magkakapatad mi. Mabait at masaya ya ing pamilya ku." → "Ing lagyu ku i Ana. Maragul ya ing pamilya ku. Atin kung ima, tatang, metung a koya, at metung a ate. Aku ing bunsu keng magkakapatad mi. Mabait at masaya ya ing pamilya ku."
+- "Atin kang kuya?" → "Atin kang koya?"
+- "Wa, atin kung metung a kuya at metung a ate." → "Wa, atin kung metung a koya at metung a ate."
+- (English) "Ate refers to an older sister, while kuya refers to an older brother. These terms are also commonly used as respectful forms of address for older people." → "Ate refers to an older sister, while koya refers to an older brother. These terms are also commonly used as respectful forms of address for older people."
+- (English) "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Kuya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother." → "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Koya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother."
+- (English) "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Kuya, and Bunsu." → "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Koya, and Bunsu."
