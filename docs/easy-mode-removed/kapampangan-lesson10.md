@@ -44,6 +44,12 @@ Title: Choose the Correct Expression. Instructions: Choose the correct expressio
    - C. Oyni ing abe ku.
    - D. Kami ing abe na.
    - Answer: B. Ila ding abe ku.
+8. You want to describe your friend as kind.
+   - A. Mayap ya ing abe ku.
+   - B. Malayu ya ing abe ku.
+   - C. Mamahal ya ing abe ku.
+   - D. Matas ya ing abe ku.
+   - Answer: A. Mayap ya ing abe ku.
 9. You are introducing two classmates.
    - A. Ya ing kaklase ku.
    - B. Ila ding kaklase ku.
@@ -152,6 +158,7 @@ Title: Listening and Pronunciation.
    - C. Masaya ku a makilala ka.
    - D. Ali ku asabi.
    - Answer: C. Masaya ku a makilala ka.
+   - Now in multiple choice
 10. Which sentence means "They are my classmates"?
    - A. Ya ing kaklase ku.
    - B. Ila ding kaklase ku.

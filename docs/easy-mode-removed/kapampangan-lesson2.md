@@ -2,6 +2,12 @@
 
 Copied exactly from the lesson as it was before Easy mode (commit 6723a7c), for review by the lesson author and a Kapampangan speaker. Ids are left out; items keep their original numbers. "Now in …" marks an item that Easy mode moved to another step rather than dropped. Vocabulary, notes, conversations and extra activities are unchanged and are not listed.
 
+## Matching pairs
+
+Title: Match the Expression. Instructions: Match each Kapampangan expression with its English meaning.
+
+3. Mag-ingat ka → Take care
+
 ## Multiple choice
 
 Title: Choose the Appropriate Response. Instructions: Select the most appropriate response.

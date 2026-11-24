@@ -7,7 +7,7 @@ Statuses: "From lesson" (copied, with the lesson's answer key); "From lesson; di
 | Lesson | Title | Items | Added, to confirm | Inferred in source, to confirm | Pass mark |
 |---|---|---|---|---|---|
 | 1 | Basic Greetings and Self-Introduction | 10 | 1 | 3 | 70% |
-| 2 | Common Expressions and Responses | 10 | 1 | 3 | 70% |
+| 2 | Common Expressions and Responses | 10 | 2 | 3 | 70% |
 | 3 | Numbers and Counting | 10 | 1 | 5 | 70% |
 | 4 | Days, Months, and Time | 10 | 0 | 0 | 70% |
 | 5 | Family Members and Relationships | 10 | 0 | 0 | 70% |
@@ -21,7 +21,7 @@ Statuses: "From lesson" (copied, with the lesson's answer key); "From lesson; di
 
 | # | Activity | Question / prompt | Choices or pairs | Correct answer | Status |
 |---|---|---|---|---|---|
-| 1 | Matching | Match the Kapampangan expression with its English meaning. | Kumusta? → How are you?; Mayap a bengi → Good evening; Mayap a gatpanapun → Good afternoon; Ika → You; Lagyu → Name. Distractors: Yes, No, Friend | Each pair as listed | Added, to confirm (pairs Mayap a gatpanapun → Good afternoon, Ika → You, Lagyu → Name, from the vocabulary); distractors added |
+| 1 | Matching | Match the Kapampangan expression with its English meaning. | Kumusta? → How are you?; Mayap a bengi → Good evening; Mayap a gatpanapun → Good afternoon; Ika → You; Lagyu → Name. Distractors: Yes, No, Friend | Each pair as listed | Added, to confirm (pairs Mayap a gatpanapun → Good afternoon, Ika → You, Lagyu → Name, from the lesson's vocabulary); distractors added |
 | 2 | Multiple choice (moved from assessment #1); L1 had no multiple choice activity | Which expression means "Good morning"? | A. Mayap a bengi<br>B. Mayap a abak<br>C. Paalam<br>D. Salamat | B. Mayap a abak | From lesson |
 | 3 | Multiple choice (moved from assessment #2) | What does "Nanu ya ing lagyu mu?" mean? | A. Where are you from?<br>B. How old are you?<br>C. What is your name?<br>D. How are you? | C. What is your name? | From lesson |
 | 4 | Multiple choice (moved from assessment #4) | What is the meaning of "Salamat"? | A. Goodbye<br>B. Thank you<br>C. Good morning<br>D. Excuse me | B. Thank you | From lesson |
@@ -38,12 +38,12 @@ Total: 10 · Passing is decided by #9–10 (passPercent: 70%)
 
 | # | Activity | Question / prompt | Choices or pairs | Correct answer | Status |
 |---|---|---|---|---|---|
-| 1 | Matching | Match each Kapampangan expression with its English meaning. | Alang nanuman → You're welcome; E ku balu → I don't know; Mag-ingat ka → Take care; Mayasa ku → I agree; Pasensya na → I'm sorry. Distractors: No problem, Really? | Each pair as listed | From lesson; distractors added, to confirm |
+| 1 | Matching | Match each Kapampangan expression with its English meaning. | Alang nanuman → You're welcome; E ku balu → I don't know; Ayos la → It's okay; Mayasa ku → I agree; Pasensya na → I'm sorry. Distractors: No problem, Really? | Each pair as listed | Added, to confirm (pair Ayos la → It's okay, from the expressions (E. Expressions Used in Everyday Conversations)); distractors added |
 | 2 | Multiple choice (moved from assessment #2) | What is the respectful way of saying "Yes" in Kapampangan? | A. Alì<br>B. Sige<br>C. Wa pu<br>D. Siguru | C. Wa pu | From lesson |
 | 3 | Multiple choice (moved from assessment #7) | Someone tells you, "Mag-ingat ka!" What is an appropriate response? | A. Ika din!<br>B. E ku balu.<br>C. Pasensya na.<br>D. E ku mayasa. | A. Ika din! | From lesson |
 | 4 | Multiple choice | Your friend invites you to join an activity, and you agree. | A. E ku mayasa.<br>B. Sige, sasama ku.<br>C. Patawad.<br>D. E ku intindian. | B. Sige, sasama ku. | Inferred in source, to confirm (no answer key) |
-| 5 | Fill in the blank | Dakal a _______ king saup mu. | Chips: Salamat, Mapalyari, Pasensya, Mag-ingat<br>Distractors: Pasensya, Mag-ingat | Salamat | Inferred in source, to confirm; distractors added |
-| 6 | Fill in the blank | _______ pu ba kung magtanung? | Chips: Salamat, Mapalyari, Pasensya, Mag-ingat<br>Distractors: Pasensya, Mag-ingat | Mapalyari | Inferred in source, to confirm; distractors added |
+| 5 | Fill in the blank | Dakal a _______ king saup mu. | Chips: Salamat, Mapalyari, Pasensya, Siguru<br>Distractors: Pasensya, Siguru | Salamat | Inferred in source, to confirm; distractors added |
+| 6 | Fill in the blank | _______ pu ba kung magtanung? | Chips: Salamat, Mapalyari, Pasensya, Siguru<br>Distractors: Pasensya, Siguru | Mapalyari | Inferred in source, to confirm; distractors added |
 | 7 | Arrange the words | Make this sentence in Kapampangan: “I'm sorry. (Respectful)” | Tiles: na, pu, Pasensya, ba (distractor), ka (distractor) | Pasensya na pu. | Added, to confirm (from the expressions (B. Expressions of Apology); the lesson has no Arrange the Words activity) |
 | 8 | Speaking | Dakal a salamat. — Thank you very much. | — | Dakal a salamat. | From lesson |
 | 9 | Lesson assessment (question 4) | What does "E ku intindian" mean? | A. I don't know you.<br>B. I don't understand.<br>C. I don't agree.<br>D. I don't want it. | B. I don't understand. | From lesson |
@@ -161,8 +161,8 @@ Total: 10 · Passing is decided by #9–10 (passPercent: 70%)
 | 2 | Multiple choice | Choose the most appropriate response: Nanu ing lagyu mu? | A. Matira ku king Maynila.<br>B. Ing lagyu ku ya Carlo.<br>C. Labingwalu a banua ku.<br>D. Masaya ku. | B. Ing lagyu ku ya Carlo. | From lesson |
 | 3 | Multiple choice | Choose the most appropriate response: Obat mag-aral ka ning Kapampangan? | A. Keng Angeles City.<br>B. Uling buri kung matuto.<br>C. Alas otso ning abak.<br>D. Si Maria. | B. Uling buri kung matuto. | From lesson |
 | 4 | Multiple choice | Choose the most appropriate response: Magkanu ing bag a ini? | A. Keng tindahan.<br>B. Keng Ana.<br>C. Limang dinalan a pesu.<br>D. Maragul ya. | C. Limang dinalan a pesu. | From lesson |
-| 5 | Fill in the blank | __ ka pupunta keni? (hint: How) | Chips: Kananu, Obat, Pilan, Nokanyan<br>Distractors: Pilan, Nokanyan | Kananu | From lesson; distractors added, to confirm (hint added from the lesson's matching pairs) |
-| 6 | Fill in the blank | __ ka malungkut? (hint: Why) | Chips: Kananu, Obat, Pilan, Nokanyan<br>Distractors: Pilan, Nokanyan | Obat | From lesson; distractors added, to confirm (hint added from the lesson's matching pairs) |
+| 5 | Fill in the blank | __ ka pupunta keni? (hint: How) | Chips: Kananu, Obat, Pilan, Nokanyan<br>Distractors: Pilan, Nokanyan | Kananu | From lesson; distractors added, to confirm (hint added from the matching pairs (Kananu → How, Obat → Why)) |
+| 6 | Fill in the blank | __ ka malungkut? (hint: Why) | Chips: Kananu, Obat, Pilan, Nokanyan<br>Distractors: Pilan, Nokanyan | Obat | From lesson; distractors added, to confirm (hint added from the matching pairs (Kananu → How, Obat → Why)) |
 | 7 | Arrange the words | Make this sentence in Kapampangan: “Who is your teacher?” | Tiles: ing, Sinu, maestra, mu, Pilan (distractor), ning (distractor) | Sinu ing maestra mu? | From lesson; distractors added, to confirm |
 | 8 | Speaking | Nukarin ka matira? — Where do you live? | — | Nukarin ka matira? | From lesson |
 | 9 | Lesson assessment (question 6) | Which word is commonly used to form yes-or-no questions? | A. Ba<br>B. Ning<br>C. King<br>D. Ing | A. Ba | From lesson |
@@ -177,9 +177,9 @@ Total: 10 · Passing is decided by #9–10 (passPercent: 70%)
 | 1 | Matching | Match each Kapampangan word with its English meaning. | Abe → Friend; Kaklase → Classmate; Kapitbale → Neighbor; Ila → They; Masipag → Hardworking. Distractors: Parent, Cousin | Each pair as listed | From lesson; distractors added, to confirm |
 | 2 | Multiple choice | You want to introduce your friend Ana to Mark. | A. Oyni si Ana, abe ku.<br>B. Nukarin ya si Ana?<br>C. Obat si Ana?<br>D. Pilan si Ana? | A. Oyni si Ana, abe ku. | From lesson |
 | 3 | Multiple choice | You want to introduce your older brother. | A. Oyni ing kuya ku.<br>B. Oyni ing kapitbale ku.<br>C. Oyni ing maestru ku.<br>D. Oyni ing pinsan ku. | A. Oyni ing kuya ku. | From lesson |
-| 4 | Multiple choice | You want to describe your friend as kind. | A. Mayap ya ing abe ku.<br>B. Malayu ya ing abe ku.<br>C. Mamahal ya ing abe ku.<br>D. Matas ya ing abe ku. | A. Mayap ya ing abe ku. | From lesson |
-| 5 | Fill in the blank | __ ing kapatad ku. | Chips: Ya, Na, Tamu, Si<br>Distractors: Tamu, Si | Ya | From lesson; distractors added, to confirm |
-| 6 | Fill in the blank | Ing lagyu __ ya Mark. | Chips: Ya, Na, Tamu, Si<br>Distractors: Tamu, Si | Na | From lesson; distractors added, to confirm |
+| 4 | Multiple choice (moved from assessment #8) | Which expression is used to say "Nice to meet you"? | A. Paalam.<br>B. Antabayan yu.<br>C. Masaya ku a makilala ka.<br>D. Ali ku asabi. | C. Masaya ku a makilala ka. | From lesson |
+| 5 | Fill in the blank | __ ing kapatad ku. (hint: He / She) | Chips: Ya, Na, Tamu, Si<br>Distractors: Tamu, Si | Ya | From lesson; distractors added, to confirm (hint added from the lesson's pronoun table (Ya → He / She, Na → His / Her)) |
+| 6 | Fill in the blank | Ing lagyu __ ya Mark. (hint: His / Her) | Chips: Ya, Na, Tamu, Si<br>Distractors: Tamu, Si | Na | From lesson; distractors added, to confirm (hint added from the lesson's pronoun table (Ya → He / She, Na → His / Her)) |
 | 7 | Arrange the words | Make this sentence in Kapampangan: “Carlo is kind.” | Tiles: Mayap, Carlo, si, ing (distractor), Ana (distractor) | Mayap si Carlo. | From lesson; distractors added, to confirm |
 | 8 | Speaking | Oyni ing abe ku. — This is my friend. | — | Oyni ing abe ku. | From lesson |
 | 9 | Lesson assessment (question 6) | Which pronoun excludes the person being spoken to? | A. Tamu<br>B. Kami<br>C. Ila<br>D. Ya | B. Kami | From lesson |
@@ -193,7 +193,7 @@ Every item below was added, changed or inferred, or uses a phrase the lesson doc
 
 ### Lesson 1: Basic Greetings and Self-Introduction
 
-- #1 matching pairs Mayap a gatpanapun → Good afternoon, Ika → You, Lagyu → Name: added from the vocabulary
+- #1 matching pairs Mayap a gatpanapun → Good afternoon, Ika → You, Lagyu → Name: added from the lesson's vocabulary
 - #1 matching distractors Yes, No, Friend: added
 - #5 "Aku": answer inferred in the lesson
 - #6 "Mayap": answer inferred in the lesson
@@ -203,6 +203,7 @@ Every item below was added, changed or inferred, or uses a phrase the lesson doc
 
 ### Lesson 2: Common Expressions and Responses
 
+- #1 matching pair Ayos la → It's okay: added from the expressions (E. Expressions Used in Everyday Conversations)
 - #1 matching distractors No problem, Really?: added
 - #1 "Alang nanuman": the document marks this phrase "(?)"
 - #1 "Mayasa ku": the document marks this phrase "(?)"
@@ -210,7 +211,7 @@ Every item below was added, changed or inferred, or uses a phrase the lesson doc
 - #5 "Salamat": answer inferred in the lesson
 - #6 "Mapalyari": answer inferred in the lesson
 - #6 "Mapalyari": the document marks this phrase "(?)"
-- #5–6 fill-in distractors Pasensya, Mag-ingat: added
+- #5–6 fill-in distractors Pasensya, Siguru: added
 - #7 "Pasensya na pu.": added from the expressions (B. Expressions of Apology)
 - #7 distractor tiles ba, ka: added
 - #10 "Mapalyari mu ba kung saupan?": the document marks this phrase "(?)"
@@ -280,8 +281,8 @@ Every item below was added, changed or inferred, or uses a phrase the lesson doc
 
 - #1 matching distractors Why, How many: added
 - #1 "Kapilan": the document marks this phrase "(?)"
-- #5 hint "How": added from the matching pairs
-- #6 hint "Why": added from the matching pairs
+- #5 hint "How": added from the matching pairs (Kananu → How, Obat → Why)
+- #6 hint "Why": added from the matching pairs (Kananu → How, Obat → Why)
 - #6 "Obat": the document marks this phrase "(?)"
 - #5–6 fill-in distractors Pilan, Nokanyan: added
 - #7 distractor tiles Pilan, ning: added
@@ -290,10 +291,33 @@ Every item below was added, changed or inferred, or uses a phrase the lesson doc
 ### Lesson 10: Introducing Other People
 
 - #1 matching distractors Parent, Cousin: added
+- #4 "Masaya ku a makilala ka.": the document marks this phrase "(?)"
+- #5 hint "He / She": added from the lesson's pronoun table (Ya → He / She, Na → His / Her)
 - #5 "Ya": the document marks this phrase "(?)"
+- #6 hint "His / Her": added from the lesson's pronoun table (Ya → He / She, Na → His / Her)
 - #5–6 fill-in distractors Tamu, Si: added
 - #7 distractor tiles ing, Ana: added
 
 ## Repeated across lessons
 
-No correct answer or question prompt is repeated across Kapampangan Lessons 1–10.
+A word counts as tested when it is a matching term or meaning, a correct answer, or the word a question asks about (for example "What does Maliit mean?" tests "Maliit"). No word is tested twice inside one lesson, and no question prompt is repeated across lessons.
+
+These are tested in more than one of Lessons 1–10:
+
+- "salamat": L1 #4 (multiple choice), L2 #5 (fill in the blank)
+- "maliit": L7 #6 (fill in the blank), L8 #4 (multiple choice)
+
+## Spelling to check
+
+Words written in more than one way across Kapampangan Lessons 1–10 (whole lessons, not only the Easy items): the forms differ only by a space, hyphen, apostrophe, accent or doubled letter. They may be correct variants; a Kapampangan speaker should confirm which spelling the lessons should use. Nothing was changed.
+
+- "paalam" (L1, L10) vs "paalaam" (L1)
+- "labing pitu" (L3) vs "labingpitu" (L9)
+- "labing walu" (L3) vs "labingwalu" (L9, L10)
+- "labing siyam" (L3) vs "labingsiyam" (L9)
+- "alas-singku" (L4) vs "alas singku" (L9)
+- "kapitbale" (L10) vs "kapit-bale" (L10)
+
+Also check (different wording, same meaning):
+
+- "Masaya ku akilala daka." (L1 #8, speaking) vs "Masaya ku a makilala ka." (L10 #4, multiple choice): both "Nice to meet you"
