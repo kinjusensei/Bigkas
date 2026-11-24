@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -429,158 +425,180 @@ export const kapampanganLesson9: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson9.md.
   matchActivity: {
     title: "Match the Question Words",
     instructions:
       "Match each Kapampangan question word with its English meaning.",
+    // From speaker questionnaire (Nov 24), item #1. Spelling aligned (Nov
+    // 24): "Nokarin" → "Nukarin".
     pairs: [
       { id: "1", term: "Nanu", answer: "What" },
-      { id: "2", term: "Sinu", answer: "Who" },
+      { id: "2", term: "Ninu", answer: "Who" },
       { id: "3", term: "Nukarin", answer: "Where" },
       { id: "4", term: "Kapilan", answer: "When" },
-      { id: "5", term: "Magkanu", answer: "How much" },
+      { id: "5", term: "Obat", answer: "Why" },
     ],
-    // Added for Easy mode, from the lesson's question words (Obat, Pilan); to
-    // be confirmed by a Kapampangan speaker. Wrong answers for the matching
-    // step.
-    distractors: ["Why", "How many"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["How", "How much", "How many"],
   },
 
-  // 8. Activities 2 and 4 (Easy mode: 3 questions: the lesson's items 6, 8
-  // and 10; answer key: 1 B, 2 B, 3 C). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson9.md.
-  // Easy mode: the instructions keep only the part for the questions kept
-  // here, and the title is taken from it (the lesson's own wording, "Choose
-  // the most appropriate response"), since all three are response questions.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Choose the Most Appropriate Response",
+    title: "Choose the Correct Answer",
     instructions: "Choose the most appropriate response to each question.",
     questions: [
-      choice(
-        1,
-        `${RESPONSE} Nanu ing lagyu mu?`,
-        [
-          "Matira ku king Maynila.",
-          "Ing lagyu ku ya Carlo.",
-          "Labingwalu a banua ku.",
-          "Masaya ku.",
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "______ ini? (How much is this?)",
+        options: [
+          { key: "A", text: "Pilan" },
+          { key: "B", text: "Magkanu" },
+          { key: "C", text: "Obat" },
+          { key: "D", text: "Ninu" },
         ],
-        "B",
-      ),
-      choice(
-        2,
-        `${RESPONSE} Obat mag-aral ka ning Kapampangan?`,
-        [
-          "Keng Angeles City.",
-          "Uling buri kung matuto.",
-          "Alas otso ning abak.",
-          "Si Maria.",
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #3. Spelling aligned (Nov
+      // 24): "kakaluguran" → "kaluguran".
+      {
+        id: 2,
+        prompt: "Choose the most appropriate response: Nukarin ka magaral?",
+        options: [
+          { key: "A", text: "Magaral ku king eskwela." },
+          { key: "B", text: "I Ana ing kaluguran ku." },
+          { key: "C", text: "Bukas ing pasuk ku." },
+          { key: "D", text: "Adwang libru ing daralan ku." },
         ],
-        "B",
-      ),
-      choice(
-        3,
-        `${RESPONSE} Magkanu ing bag a ini?`,
-        [
-          "Keng tindahan.",
-          "Keng Ana.",
-          "Limang dinalan a pesu.",
-          "Maragul ya.",
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt:
+          "Choose the most appropriate response: Obat magaral kang Kapampangan?",
+        options: [
+          { key: "A", text: "King Angeles City." },
+          { key: "B", text: "Uling buri kung mabiasa." },
+          { key: "C", text: "Alas-otsu ning abak." },
+          { key: "D", text: "I Maria." },
         ],
-        "C",
-      ),
+        answerKey: "B",
+      },
     ],
   },
 
-  // 8. Activity 3 (Easy mode: the lesson's items 2 and 4). Answers from the
-  // lesson's answer key. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson9.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: fills(
-      "fill",
-      [
-        // Added for Easy mode: the hint, from the matching pairs (Kananu →
-        // How, Obat → Why), because the chips hold more than one question
-        // word; to be confirmed by a Kapampangan speaker.
-        ["__ ka pupunta keni?", "Kananu", "How"],
-        // Added for Easy mode: the hint, from the matching pairs (Kananu →
-        // How, Obat → Why), because the chips hold more than one question
-        // word; to be confirmed by a Kapampangan speaker.
-        ["__ ka malungkut?", "Obat", "Why"],
-      ],
+    items: [
+      // From speaker questionnaire (Nov 24), item #5.
+      // Its distractors "Nokanyan" are the earlier Easy distractors (from the
+      // lesson), added because the questionnaire's other chips are answers
+      // elsewhere in this lesson; to be confirmed by a Kapampangan speaker.
       {
+        id: "1",
+        sentence: "______ ka minta keni?",
+        hint: "How",
+        answer: "Makananu",
         title: "Fill in the Blanks",
         instructions: "Choose the correct answer from the word bank.",
+        wordBank: ["Pilan", "Makananu"],
+        distractors: ["Nokanyan"],
       },
-    ),
-    // Added for Easy mode, from the activity's word bank and the assessment
-    // (question 10); to be confirmed by a Kapampangan speaker. None is an
-    // answer in this lesson.
-    distractors: ["Pilan", "Nokanyan"],
+      // From speaker questionnaire (Nov 24), item #6.
+      // Its distractors "Nokanyan" are the earlier Easy distractors (from the
+      // lesson), added because the questionnaire's other chips are answers
+      // elsewhere in this lesson; to be confirmed by a Kapampangan speaker.
+      {
+        id: "2",
+        sentence: "______ la reng kapatad mu?",
+        hint: "How many",
+        answer: "Pilan",
+        title: "Fill in the Blanks",
+        instructions: "Choose the correct answer from the word bank.",
+        wordBank: ["Makananu", "Pilan"],
+        distractors: ["Nokanyan"],
+      },
+    ],
   },
 
-  // 8. Activity 5 (Easy mode: the lesson's item 4). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson9.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan question.",
     items: [
-      arrange(
-        "1",
-        "ing / Sinu / maestra / mu",
-        "Sinu ing maestra mu?",
-        "Who is your teacher?",
-        // Added for Easy mode, from the lesson's question words; to be
-        // confirmed by a Kapampangan speaker. Wrong tiles; they make no other
-        // sentence with this meaning.
-        ["Pilan", "ning"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7.
+      {
+        id: "1",
+        words: ["ninu", "mestra", "mu", "ing"],
+        answer: ["ninu", "ing", "mestra", "mu"],
+        display: "Ninu ing mestra mu?",
+        meaning: "Who is your teacher?",
+        distractors: ["ku"],
+      },
     ],
   },
 
-  // 9. Lesson Assessment (Easy mode: the lesson's questions 6 and 10; answer
-  // key: 1 A, 2 C). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson9.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "Which word is commonly used to form yes-or-no questions?",
-        ["Ba", "Ning", "King", "Ing"],
-        "A",
-      ),
-      choice(
-        2,
-        'What does "Nokanyan ing bag a ini?" mean?',
-        [
-          "Where is this bag?",
-          "How much is this bag?",
-          "Whose bag is this?",
-          "What is inside this bag?",
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "Which word is commonly used to form yes-or-no questions?",
+        options: [
+          { key: "A", text: "Wari" },
+          { key: "B", text: "Ning" },
+          { key: "C", text: "King" },
+          { key: "D", text: "Ing" },
         ],
-        "C",
-      ),
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: 'What does "Kaninu ya ing bag a ini?" mean?',
+        options: [
+          { key: "A", text: "Where is this bag?" },
+          { key: "B", text: "How much is this bag?" },
+          { key: "C", text: "Whose bag is this?" },
+          { key: "D", text: "What is inside this bag?" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
 
   // 8. Activity 6: Listening and Speaking Practice. English meanings are
   // from the phrase tables; one is from Lesson 6 (see
   // kapampanganLesson9Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 2); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson9.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson9.md.
   speaking: {
     title: "Listening and Speaking Practice",
     instructions:
       "Listen to each recorded question and choose or say an appropriate answer.",
     note: "Listen carefully to the complete question, identify the question word, understand what information is being requested, and respond using a complete Kapampangan sentence at a natural pace.",
-    phrases: phrases([["Nukarin ka matira?", "Where do you live?"]]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8.
+      {
+        id: "1",
+        text: "Nukarin ka makatuknang?",
+        meaning: "Where do you live?",
+      },
+    ],
   },
 
   // 8. Activity 7 (random prompt with the learner's own answer; no screen

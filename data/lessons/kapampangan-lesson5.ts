@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -435,127 +431,174 @@ export const kapampanganLesson5: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson5.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
       { id: "1", term: "Ima", answer: "Mother" },
-      { id: "2", term: "Kuya", answer: "Older brother" },
+      { id: "2", term: "Koya", answer: "Older brother" },
       { id: "3", term: "Apung babai", answer: "Grandmother" },
       { id: "4", term: "Pinsan", answer: "Cousin" },
       { id: "5", term: "Bunsu", answer: "Youngest child" },
     ],
-    // Added for Easy mode, from the listening list (Tiyu, Tiya); to be
-    // confirmed by a Kapampangan speaker. Wrong answers for the matching
-    // step.
-    distractors: ["Uncle", "Aunt"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["Uncle", "Older sister", "Father"],
   },
 
-  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 3 and 5;
-  // answer key: 1 B, 2 B, 3 C). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson5.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for father?",
-        ["Ima", "Tatang", "Ate", "Apung babai"],
-        "B",
-      ),
-      choice(
-        2,
-        "What does panganay mean?",
-        ["Youngest child", "Eldest child", "Cousin", "Grandparent"],
-        "B",
-      ),
-      choice(
-        3,
-        'What does "pamilya ku" mean?',
-        ["Your family", "Their family", "My family", "Our family"],
-        "C",
-      ),
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "What is the Kapampangan word for father?",
+        options: [
+          { key: "A", text: "Ima" },
+          { key: "B", text: "Tata" },
+          { key: "C", text: "Atsi" },
+          { key: "D", text: "Apung babai" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #3.
+      {
+        id: 2,
+        prompt: "What does pangane mean?",
+        options: [
+          { key: "A", text: "Youngest child" },
+          { key: "B", text: "Eldest child" },
+          { key: "C", text: "Cousin" },
+          { key: "D", text: "Grandparent" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #4. Spelling aligned (Nov
+      // 24): "Pisan" → "Pinsan".
+      {
+        id: 3,
+        prompt: "What is the Kapampangan word for grandfather?",
+        options: [
+          { key: "A", text: "Apung lalaki" },
+          { key: "B", text: "Apung babai" },
+          { key: "C", text: "Bapa" },
+          { key: "D", text: "Pinsan" },
+        ],
+        answerKey: "A",
+      },
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (Easy mode: the lesson's
-  // items 1 and 2). Answers from the lesson's answer key. The left-out items
-  // are in docs/easy-mode-removed/kapampangan-lesson5.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: fills(
-      "fill",
-      [
-        ["Ing inang at ama ya ding mag ____.", "Magulang"],
-        ["Ing kapatad a babai a mas matua keka ya ing ____.", "Ate"],
-      ],
+    items: [
+      // From speaker questionnaire (Nov 24), item #5. Spelling aligned (Nov
+      // 24): "Bungsu" → "Bunsu", "Pisan" → "Pinsan".
+      // Its distractors "Tiyu" are the earlier Easy distractors (from the
+      // lesson), added because the questionnaire's other chips are answers
+      // elsewhere in this lesson; to be confirmed by a Kapampangan speaker.
       {
+        id: "1",
+        sentence: "Ing ima at tata ilang ________.",
+        answer: "Pengari",
         title: "Fill in the Blanks",
         instructions:
           "Complete each sentence with the correct Kapampangan word.",
+        wordBank: ["Pengari", "Atsi"],
+        distractors: ["Tiyu"],
       },
-    ),
-    // Added for Easy mode, from the listening list; to be confirmed by a
-    // Kapampangan speaker. None is an answer in this lesson.
-    distractors: ["Tiyu", "Anak"],
+      // From speaker questionnaire (Nov 24), item #6. Spelling aligned (Nov
+      // 24): "Bungsu" → "Bunsu", "Pisan" → "Pinsan".
+      // Its distractors "Tiyu" are the earlier Easy distractors (from the
+      // lesson), added because the questionnaire's other chips are answers
+      // elsewhere in this lesson; to be confirmed by a Kapampangan speaker.
+      {
+        id: "2",
+        sentence: "Ing kapatad a babai a mas matwa keka ausan deng ________.",
+        answer: "Atsi",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence with the correct Kapampangan word.",
+        wordBank: ["Pengari", "Atsi"],
+        distractors: ["Tiyu"],
+      },
+    ],
   },
 
-  // 8. Activity 4 (Easy mode: the lesson's item 2). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson5.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange(
-        "1",
-        "maragul / pamilya / ku / ing / ya",
-        "Maragul ya ing pamilya ku.",
-        "My family is big.",
-        // Added for Easy mode, from the lesson's sentences; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        ["anak", "mabait"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7.
+      {
+        id: "1",
+        words: ["maragul", "pamilya", "ing", "ku"],
+        answer: ["maragul", "ing", "pamilya", "ku"],
+        display: "Maragul ing pamilya ku.",
+        meaning: "My family is big.",
+        distractors: ["mu", "da"],
+      },
     ],
   },
 
-  // 9. Lesson Assessment (Easy mode: the lesson's questions 2 and 4; answer
-  // key: 1 C, 2 A). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson5.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "What does kapatad mean?",
-        ["Parent", "Cousin", "Sibling", "Grandparent"],
-        "C",
-      ),
-      choice(
-        2,
-        "What is the Kapampangan word for grandfather?",
-        ["Apung lalaki", "Apung babai", "Tito", "Pinsan"],
-        "A",
-      ),
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "What does kapatad mean?",
+        options: [
+          { key: "A", text: "Parent" },
+          { key: "B", text: "Cousin" },
+          { key: "C", text: "Sibling" },
+          { key: "D", text: "Grandparent" },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: "What does Maganaka la reng pengari ku mean?",
+        options: [
+          { key: "A", text: "My parents are kind." },
+          { key: "B", text: "My siblings are kind." },
+          { key: "C", text: "My grandparents are kind." },
+          { key: "D", text: "My cousins are kind." },
+        ],
+        answerKey: "A",
+      },
     ],
   },
 
   // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; two are inferred
   // (see kapampanganLesson5Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 15); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson5.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson5.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
-    phrases: phrases([["Oyni ing ima ku.", "This is my mother."]]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8.
+      { id: "1", text: "Ini ing ima ku.", meaning: "This is my mother." },
+    ],
   },
 
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 5:

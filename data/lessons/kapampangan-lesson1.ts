@@ -209,19 +209,21 @@ const vocabulary: LessonVocabularyItem[] = [
 // Activity 4: Speaking Practice. English meanings are from the lesson
 // where it gives them; "Salamat king saup mu." and "Paalam! Mag-ingat
 // ka!" follow the Tagalog lesson's meanings, to be confirmed.
-// Easy mode keeps one phrase (the lesson's phrase 5, which has a recording);
-// the others are in docs/easy-mode-removed/kapampangan-lesson1.md.
+// Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+// phrases replaced are in docs/easy-mode-removed/kapampangan-lesson1.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions: "Read the following sentences aloud.",
   note: "Learners should listen to the model pronunciation before recording their own voices.",
   practiceLessonId: "kapampangan_1",
   phrases: [
+    // From speaker questionnaire (Nov 24), item #8. Spelling aligned (Nov
+    // 24): "abac" → "abak".
     {
       id: "1",
-      text: "Masaya ku akilala daka.",
-      meaning: "Nice to meet you.",
-      audioUrl: require("../../assets/audio/kapampangan/Masaya ku akilala daka.m4a"),
+      text: "Mayap a abak",
+      meaning: "Good morning",
+      audioUrl: require("../../assets/audio/kapampangan/Mayap a abak.m4a"),
     },
   ],
 };
@@ -329,60 +331,127 @@ export const kapampanganLesson1: StructuredLesson = {
     ],
   },
 
-  // Activity 1 (Easy mode: 5 pairs. Pairs 4 and 5 of the lesson's activity
-  // are kept; the others are added from the lesson's vocabulary, since the
-  // multiple choice and assessment test those words). The left-out items are
-  // in docs/easy-mode-removed/kapampangan-lesson1.md.
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
+  // docs/easy-mode-removed/kapampangan-lesson1.md.
   matchActivity: {
     title: "Match the Greeting",
     instructions: "Match the Kapampangan expression with its English meaning.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
-      { id: "1", term: "Kumusta?", answer: "How are you?" },
-      { id: "2", term: "Mayap a bengi", answer: "Good evening" },
-      // Added for Easy mode, from the lesson's vocabulary; to be confirmed by
-      // a Kapampangan speaker.
-      { id: "3", term: "Mayap a gatpanapun", answer: "Good afternoon" },
-      // Added for Easy mode, from the lesson's vocabulary; to be confirmed by
-      // a Kapampangan speaker.
-      { id: "4", term: "Ika", answer: "You" },
-      // Added for Easy mode, from the lesson's vocabulary; to be confirmed by
-      // a Kapampangan speaker.
-      { id: "5", term: "Lagyu", answer: "Name" },
+      { id: "1", term: "Mayap a gatpanapun", answer: "Good afternoon" },
+      { id: "2", term: "Salamat", answer: "Thank you" },
+      { id: "3", term: "Mako naku", answer: "Goodbye" },
+      { id: "4", term: "Mayap a bengi", answer: "Good evening" },
+      { id: "5", term: "Comusta?", answer: "How are you?" },
     ],
-    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by a
-    // Kapampangan speaker. Wrong answers for the matching step.
-    distractors: ["Yes", "No", "Friend"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["You're welcome", "See you later", "Good day", "Good morning"],
   },
 
-  // Multiple choice (Easy mode: 3 questions: the lesson's assessment
-  // questions 1, 2 and 4 (moved here); answer key: 1 B, 2 C, 3 B). The
-  // left-out items are in docs/easy-mode-removed/kapampangan-lesson1.md.
-  // Added for Easy mode, from the lesson's assessment; to be confirmed by a
-  // Kapampangan speaker. Lesson 1 has no multiple choice activity; the title
-  // and instructions are added.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
     questions: [
-      // Added for Easy mode, from the lesson assessment (question 1); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #2.
       {
         id: 1,
-        prompt: 'Which expression means "Good morning"?',
+        prompt: 'What does "Wa naman" mean?',
         options: [
-          { key: "A", text: "Mayap a bengi" },
-          { key: "B", text: "Mayap a abak" },
-          { key: "C", text: "Paalam" },
-          { key: "D", text: "Salamat" },
+          { key: "A", text: "Of course / Certainly" },
+          { key: "B", text: "I'm sorry / Excuse me" },
+          { key: "C", text: "Good / Fine" },
+          { key: "D", text: "Name" },
+        ],
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Nov 24), item #3.
+      {
+        id: 2,
+        prompt: 'What does "ali" mean?',
+        options: [
+          { key: "A", text: "Yes" },
+          { key: "B", text: "No" },
+          { key: "C", text: "I / Me" },
+          { key: "D", text: "You" },
         ],
         answerKey: "B",
       },
-      // Added for Easy mode, from the lesson assessment (question 2); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #4. Spelling aligned (Nov
+      // 24): "nokarin" → "nukarin".
       {
-        id: 2,
+        id: 3,
+        prompt: 'What does "Taga nukarin ka?" mean?',
+        options: [
+          { key: "A", text: "Where are you from?" },
+          { key: "B", text: "How old are you?" },
+          { key: "C", text: "Nice to meet you." },
+          { key: "D", text: "I am Ana." },
+        ],
+        answerKey: "A",
+      },
+    ],
+  },
+
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions:
+      "Complete each sentence using the appropriate Kapampangan word.",
+    items: [
+      // From speaker questionnaire (Nov 24), item #5.
+      {
+        id: "1",
+        sentence: "Salamat kekang ___________.",
+        hint: "help",
+        answer: "saup",
+        wordBank: ["saup", "Mayap", "Kaluguran", "Masaya", "Iya i"],
+      },
+      // From speaker questionnaire (Nov 24), item #6.
+      {
+        id: "2",
+        sentence: "___________ naman. Salamat!",
+        hint: "Fine",
+        answer: "Mayap",
+        wordBank: ["Masaya", "Kaluguran", "Iya i", "saup", "Mayap"],
+      },
+    ],
+  },
+
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form a correct Kapampangan sentence.",
+    items: [
+      // From speaker questionnaire (Nov 24), item #7. Tiles changed so they
+      // build the answer: added "daka"; left out "kitang", "ikinagagalak".
+      {
+        id: "1",
+        words: ["ku", "Masaya", "akilala", "daka"],
+        answer: ["Masaya", "ku", "akilala", "daka"],
+        display: "Masaya ku akilala daka.",
+        meaning: "Nice to meet you",
+      },
+    ],
+  },
+
+  speaking,
+
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
+  assessment: {
+    instructions: "Choose the correct answer for each question.",
+    passPercent: 70,
+    questions: [
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
         prompt: 'What does "Nanu ya ing lagyu mu?" mean?',
         options: [
           { key: "A", text: "Where are you from?" },
@@ -392,98 +461,17 @@ export const kapampanganLesson1: StructuredLesson = {
         ],
         answerKey: "C",
       },
-      // Added for Easy mode, from the lesson assessment (question 4); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
-      {
-        id: 3,
-        prompt: 'What is the meaning of "Salamat"?',
-        options: [
-          { key: "A", text: "Goodbye" },
-          { key: "B", text: "Thank you" },
-          { key: "C", text: "Good morning" },
-          { key: "D", text: "Excuse me" },
-        ],
-        answerKey: "B",
-      },
-    ],
-  },
-
-  // Activity 2 (Easy mode: the lesson's items 3 and 4). The answer is
-  // inferred in the lesson (no answer key); to be confirmed by a Kapampangan
-  // speaker. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson1.md.
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions:
-      "Complete each sentence using the appropriate Kapampangan word.",
-    items: [
-      { id: "1", sentence: "___________ i Juan.", hint: "I am", answer: "Aku" },
-      {
-        id: "2",
-        sentence: "___________ naman. Salamat!",
-        hint: "Fine",
-        answer: "Mayap",
-      },
-    ],
-    // Added for Easy mode, from the lesson's vocabulary; to be confirmed by a
-    // Kapampangan speaker. None is an answer in this lesson.
-    distractors: ["Ali", "Kaluguran"],
-  },
-
-  // Activity 3 (Easy mode: the lesson's item 3). The card shows the English
-  // ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson1.md.
-  arrangeWords: {
-    title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Kapampangan sentence.",
-    items: [
-      // The lesson's item 3. The answer is inferred in the lesson (no answer
-      // key); to be confirmed by a Kapampangan speaker.
-      {
-        id: "1",
-        words: ["ku", "Pampanga", "Taga"],
-        answer: ["Taga", "Pampanga", "ku"],
-        display: "Taga Pampanga ku.",
-        meaning: "I am from Pampanga.",
-        // Added for Easy mode, from the lesson's sentences; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        distractors: ["ing", "mu"],
-      },
-    ],
-  },
-
-  speaking,
-
-  // Lesson Assessment (Easy mode: the lesson's questions 3 and 5; answer key:
-  // 1 A, 2 C). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson1.md.
-  assessment: {
-    instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
-    questions: [
-      {
-        id: 1,
-        prompt: "Which sentence correctly introduces your name?",
-        options: [
-          { key: "A", text: "Aku i Maria." },
-          { key: "B", text: "Kumusta si Maria?" },
-          { key: "C", text: "Paalam si Maria." },
-          { key: "D", text: "Salamat si Maria." },
-        ],
-        answerKey: "A",
-      },
+      // From speaker questionnaire (Nov 24), item #10.
       {
         id: 2,
-        prompt: "Which expression is appropriate when ending a conversation?",
+        prompt: "Which sentence correctly introduces your name?",
         options: [
-          { key: "A", text: "Kumusta?" },
-          { key: "B", text: "Mayap a gatpanapun" },
-          { key: "C", text: "Paalam" },
-          { key: "D", text: "Nanu ya ing lagyu mu?" },
+          { key: "A", text: "Yaku I berto" },
+          { key: "B", text: "Comusta ya I maria?" },
+          { key: "C", text: "Mako naku Maria." },
+          { key: "D", text: "Salamat." },
         ],
-        answerKey: "C",
+        answerKey: "A",
       },
     ],
   },

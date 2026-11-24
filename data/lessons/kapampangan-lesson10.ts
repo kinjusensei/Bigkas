@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -475,157 +471,171 @@ export const kapampanganLesson10: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson10.md.
   matchActivity: {
     title: "Match the Vocabulary",
     instructions: "Match each Kapampangan word with its English meaning.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
-      { id: "1", term: "Abe", answer: "Friend" },
-      { id: "2", term: "Kaklase", answer: "Classmate" },
-      { id: "3", term: "Kapitbale", answer: "Neighbor" },
-      { id: "4", term: "Ila", answer: "They" },
-      { id: "5", term: "Masipag", answer: "Hardworking" },
+      { id: "1", term: "Kaluguran", answer: "Friend" },
+      { id: "2", term: "Kaklasi", answer: "Classmate" },
+      { id: "3", term: "Pengari", answer: "Parent" },
+      { id: "4", term: "Pinsan", answer: "Cousin" },
+      { id: "5", term: "Kasiping bale", answer: "Neighbor" },
     ],
-    // Added for Easy mode, from the lesson's vocabulary (Magulang, Pinsan);
-    // to be confirmed by a Kapampangan speaker. Wrong answers for the
-    // matching step.
-    distractors: ["Parent", "Cousin"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["He / She", "They", "Hardworking"],
   },
 
-  // 8. Activities 2 and 5 (Easy mode: 3 questions: the lesson's items 6 and
-  // 7 and assessment question 8 (moved here); answer key: 1 A, 2 A, 3 C).
-  // Item 8 ("describe your friend as kind" → Mayap ya ing abe ku.) was cut
-  // because Arrange the Words tests "Mayap" too. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Choose the Correct Expression",
-    instructions:
-      "Choose the correct expression. For each situation, choose the most appropriate expression.",
+    instructions: "Choose the correct expression. For each situation, choose the most appropriate expression.",
     questions: [
-      choice(
-        1,
-        "You want to introduce your friend Ana to Mark.",
-        [
-          "Oyni si Ana, abe ku.",
-          "Nukarin ya si Ana?",
-          "Obat si Ana?",
-          "Pilan si Ana?",
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: 'Which pronoun means "He" or "She"?',
+        options: [
+          { key: "A", text: "Ila" },
+          { key: "B", text: "Ikami" },
+          { key: "C", text: "Iya" },
+          { key: "D", text: "Itamu" },
         ],
-        "A",
-      ),
-      choice(
-        2,
-        "You want to introduce your older brother.",
-        [
-          "Oyni ing kuya ku.",
-          "Oyni ing kapitbale ku.",
-          "Oyni ing maestru ku.",
-          "Oyni ing pinsan ku.",
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #3. Spelling aligned (Nov
+      // 24): "kasiping-bale" → "kasiping bale", "pisan" → "pinsan".
+      {
+        id: 2,
+        prompt: "You want to introduce your older brother.",
+        options: [
+          { key: "A", text: "Ini ing koya ku." },
+          { key: "B", text: "Ini ing kasiping bale ku." },
+          { key: "C", text: "Ini ing mestra ku." },
+          { key: "D", text: "Ini ing pinsan ku." },
         ],
-        "A",
-      ),
-      // Added for Easy mode, from the lesson assessment (question 8); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
-      choice(
-        3,
-        'Which expression is used to say "Nice to meet you"?',
-        [
-          "Paalam.",
-          "Antabayan yu.",
-          "Masaya ku a makilala ka.",
-          "Ali ku asabi.",
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt: "You are introducing two classmates.",
+        options: [
+          { key: "A", text: "Iya ing kaklasi ku." },
+          { key: "B", text: "Ila reng kaklasi ku." },
+          { key: "C", text: "Ini ing kaklasi ku." },
+          { key: "D", text: "Iya kaklasi ne." },
         ],
-        "C",
-      ),
+        answerKey: "B",
+      },
     ],
   },
 
-  // 8. Activity 3 (Easy mode: the lesson's items 2 and 5). Answers from the
-  // lesson's answer key. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: fills(
-      "fill",
-      [
-        // Added for Easy mode: the hints, from the lesson's pronoun table
-        // (Ya → He / She, Na → His / Her); to be confirmed by a Kapampangan
-        // speaker.
-        ["__ ing kapatad ku.", "Ya", "He / She"],
-        ["Ing lagyu __ ya Mark.", "Na", "His / Her"],
-      ],
+    items: [
+      // From speaker questionnaire (Nov 24), item #5. Spelling aligned (Nov
+      // 24): "Kasiping-bale" → "Kasiping bale", "Kakaluguran" → "Kaluguran".
       {
+        id: "1",
+        sentence: "______ yang magaral aldo-aldo.",
+        answer: "Masipag",
         title: "Fill in the Blanks",
         instructions: "Choose the correct word from the word bank.",
+        wordBank: ["Na", "Ila", "Masipag"],
       },
-    ),
-    // Added for Easy mode, from the multiple choice options and the lesson's
-    // sentences; to be confirmed by a Kapampangan speaker. None is an answer
-    // in this lesson.
-    distractors: ["Tamu", "Si"],
+      // From speaker questionnaire (Nov 24), item #6. Spelling aligned (Nov
+      // 24): "Kakaluguran" → "Kaluguran", "Kasiping-bale" → "Kasiping bale".
+      {
+        id: "2",
+        sentence: "Ing lagyu ______ ay Mark.",
+        answer: "Na",
+        title: "Fill in the Blanks",
+        instructions: "Choose the correct word from the word bank.",
+        wordBank: ["Masipag", "Ila", "Na"],
+      },
+    ],
   },
 
-  // 8. Activity 4 (Easy mode: the lesson's item 3). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange(
-        "1",
-        "Mayap / Carlo / si",
-        "Mayap si Carlo.",
-        "Carlo is kind.",
-        // Added for Easy mode, from the lesson's sentences; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        ["ing", "Ana"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7. Tiles changed so they
+      // build the answer: added "i".
+      {
+        id: "1",
+        words: ["maganaka", "Carlo", "ya", "i"],
+        answer: ["maganaka", "ya", "i", "Carlo"],
+        display: "Maganaka ya i Carlo.",
+        meaning: "Carlo is kind.",
+        distractors: ["nang", "tahimik"],
+      },
     ],
   },
 
-  // 9. Lesson Assessment (Easy mode: the lesson's questions 6 and 9; answer
-  // key: 1 B, 2 B). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "Which pronoun excludes the person being spoken to?",
-        ["Tamu", "Kami", "Ila", "Ya"],
-        "B",
-      ),
-      choice(
-        2,
-        "Which sentence correctly describes a friendly person?",
-        [
-          "Masaya ya ing bale.",
-          "Palakaibigan ya.",
-          "Maragul ya ing punu.",
-          "Mabilis ya ing sasakyan.",
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "Which pronoun excludes the person being spoken to?",
+        options: [
+          { key: "A", text: "Itamu" },
+          { key: "B", text: "Ikami" },
+          { key: "C", text: "Ila" },
+          { key: "D", text: "Iya" },
         ],
-        "B",
-      ),
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: "Which sentence correctly describes a friendly person?",
+        options: [
+          { key: "A", text: "Masaya ya ing bale." },
+          { key: "B", text: "Makikaluguran ya." },
+          { key: "C", text: "Maragul ya ing pun." },
+          { key: "D", text: "Mabilis ya ing saken." },
+        ],
+        answerKey: "B",
+      },
     ],
   },
 
   // 8. Activity 6: Listening and Pronunciation. English meanings are from
   // the vocabulary and phrase tables; one is inferred (see
   // kapampanganLesson10Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 6); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson10.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson10.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and sentences, then repeat them aloud.",
     note: "Focus on clear pronunciation of each syllable, proper pacing, correct use of ya and ila, and natural pronunciation of complete sentences.",
-    phrases: phrases([["Oyni ing abe ku.", "This is my friend."]]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8. Spelling aligned (Nov
+      // 24): "kakaluguran" → "kaluguran".
+      {
+        id: "1",
+        text: "Ini ing kaluguran ku.",
+        meaning: "This is my friend.",
+      },
+    ],
   },
 
   // 8. Activity 7 (profile card with the learner's own sentences; no

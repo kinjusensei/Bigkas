@@ -1,14 +1,19 @@
 // Run with: npm test
 // Easy mode rules for Kapampangan Lessons 1–10 (10 items each). Fails if a
 // lesson doesn't have 1 matching activity with 5 pairs and 2–4 distractors,
-// 3 multiple-choice questions, 2 fill-in-the-blank items with 2–4
-// distractors, 1 Arrange the Words item with an English meaning and 1–2
-// distractor tiles, 1 speaking phrase and 2 assessment questions (pass mark
-// 70%); repeats a correct answer inside the lesson; has a distractor equal
-// to a correct answer; has a fill-in item without a hint whose chips hold
-// more than one question word; has a multiple-choice blank without its
-// English; shares an identical question prompt with another lesson; or
-// leaves a step without XP (each lesson's rewards total 60).
+// 3 multiple-choice questions, 2 fill-in-the-blank items each offering its
+// answer and 2–7 wrong chips, 1 Arrange the Words item with an English
+// meaning and 0–3 distractor tiles, 1 speaking phrase and 2 assessment
+// questions (pass mark 70%); repeats a correct answer inside the lesson; has
+// a distractor or wrong chip equal to a correct answer (a fill-in may offer
+// the other fill-in's answer, as the default word bank does); has a fill-in
+// item without a hint whose chips hold more than one question word; has a
+// multiple-choice blank without its English; shares an identical question
+// prompt with another lesson; or leaves a step without XP (each lesson's
+// rewards total 60).
+//
+// The items come from the speaker questionnaire (Nov 24), whose fill-ins
+// have their own chips and whose arrange items have 0–3 spare tiles.
 //
 // Lesson files are loaded the same way as in easyMode.test.ts: add ".ts"
 // to relative imports, transpile with TypeScript, and stub require() for
@@ -58,7 +63,13 @@ type Question = {
   options: { key: string; text: string }[];
   answerKey: string;
 };
-type FillItem = { sentence: string; answer: string; hint?: string; wordBank?: string[] };
+type FillItem = {
+  sentence: string;
+  answer: string;
+  hint?: string;
+  wordBank?: string[];
+  distractors?: string[];
+};
 type ArrangeItem = {
   display: string;
   words: string[];
@@ -80,8 +91,20 @@ type Lesson = {
 };
 
 const EASY_LESSONS = Array.from({ length: 10 }, (_, i) => `kapampangan-lesson${i + 1}.ts`);
-// Kapampangan question words (Lesson 9's table, plus "Nokanyan" = whose).
-const QUESTION_WORDS = ["nanu", "sinu", "nukarin", "kapilan", "obat", "kananu", "pilan", "magkanu", "nokanyan"];
+// Kapampangan question words (Lesson 9's table, plus "Nokanyan" = whose),
+// with the speaker questionnaire's spellings (Ninu, Nokarin, Makananu,
+// Kaninu).
+const QUESTION_WORDS = [
+  "nanu", "sinu", "ninu", "nukarin", "nokarin", "kapilan", "obat", "kananu",
+  "makananu", "pilan", "magkanu", "nokanyan", "kaninu",
+];
+
+/** The chips a fill-in item offers, as FillBlanksSection builds them. */
+const fillChips = (fill: NonNullable<Lesson["fillInBlanks"]>, item: FillItem) => [
+  ...(item.wordBank ?? fill.wordBank ?? fill.items.map((x) => x.answer)),
+  ...(fill.distractors ?? []),
+  ...(item.distractors ?? []),
+];
 
 async function loadLesson(file: string): Promise<Lesson> {
   const mod = await import(pathToFileURL(path.join(lessonsDir, file)).href);
@@ -186,12 +209,17 @@ describe("Easy mode: Kapampangan Lessons 1–10", async () => {
 
     test(`${file}: distractor counts`, () => {
       const match = lesson.matchActivity?.distractors?.length ?? 0;
-      const fill = lesson.fillInBlanks?.distractors?.length ?? 0;
       assert.ok(match >= 2 && match <= 4, `matching has ${match} distractors`);
-      assert.ok(fill >= 2 && fill <= 4, `fill-in has ${fill} distractors`);
+      const fill = lesson.fillInBlanks;
+      for (const item of fill?.items ?? []) {
+        const chips = fillChips(fill!, item).map(normalize);
+        assert.ok(chips.includes(normalize(item.answer)), `"${item.sentence}" doesn't offer its answer`);
+        const wrong = new Set(chips.filter((c) => c !== normalize(item.answer))).size;
+        assert.ok(wrong >= 2 && wrong <= 7, `"${item.sentence}" has ${wrong} wrong chips`);
+      }
       for (const item of lesson.arrangeWords?.items ?? []) {
         const tiles = item.distractors?.length ?? 0;
-        assert.ok(tiles >= 1 && tiles <= 2, `"${item.display}" has ${tiles} distractor tiles`);
+        assert.ok(tiles <= 3, `"${item.display}" has ${tiles} distractor tiles`);
       }
     });
 
@@ -233,13 +261,22 @@ describe("Easy mode: Kapampangan Lessons 1–10", async () => {
     });
 
     test(`${file}: no distractor is a correct answer`, () => {
-      const answers = new Set(correctAnswers(lesson).map(({ text }) => normalize(text)));
+      const all = correctAnswers(lesson);
+      const answers = new Set(all.map(({ text }) => normalize(text)));
+      // Wrong fill-in chips may be the other fill-in's answer, not another step's.
+      const outsideFill = new Set(
+        all.filter(({ step }) => !step.startsWith("fill")).map(({ text }) => normalize(text)),
+      );
       const distractors = [
         ...(lesson.matchActivity?.distractors ?? []),
-        ...(lesson.fillInBlanks?.distractors ?? []),
         ...(lesson.arrangeWords?.items ?? []).flatMap((item) => item.distractors ?? []),
       ];
       assert.deepEqual(distractors.filter((d) => answers.has(normalize(d))), []);
+      const fill = lesson.fillInBlanks;
+      const chips = (fill?.items ?? []).flatMap((item) =>
+        fillChips(fill!, item).filter((c) => normalize(c) !== normalize(item.answer)),
+      );
+      assert.deepEqual(chips.filter((c) => outsideFill.has(normalize(c))), []);
     });
 
     test(`${file}: no question prompt repeats inside the lesson`, () => {
@@ -250,10 +287,7 @@ describe("Easy mode: Kapampangan Lessons 1–10", async () => {
     test(`${file}: fill-ins with several question-word chips have a hint`, () => {
       const fill = lesson.fillInBlanks;
       for (const item of fill?.items ?? []) {
-        const chips = [
-          ...(item.wordBank ?? fill?.wordBank ?? fill?.items.map((x) => x.answer) ?? []),
-          ...(fill?.distractors ?? []),
-        ];
+        const chips = fillChips(fill!, item);
         const words = new Set(chips.map(normalize).filter((c) => QUESTION_WORDS.includes(c)));
         if (words.size > 1) assert.ok(item.hint?.trim(), `"${item.sentence}" needs a hint`);
       }

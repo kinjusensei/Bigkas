@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -389,129 +385,163 @@ export const kapampanganLesson7: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson7.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
-      { id: "1", term: "Pula", answer: "Red" },
-      { id: "2", term: "Dilaw", answer: "Yellow" },
+      { id: "1", term: "Malutu", answer: "Red" },
+      { id: "2", term: "Dilu", answer: "Yellow" },
       { id: "3", term: "Asul", answer: "Blue" },
-      { id: "4", term: "Bilog", answer: "Circle" },
-      { id: "5", term: "Tatsulok", answer: "Triangle" },
+      { id: "4", term: "Mabilug", answer: "Circle" },
+      { id: "5", term: "Tatsuluk", answer: "Triangle" },
     ],
-    // Added for Easy mode, from the lesson's colors and shapes; to be
-    // confirmed by a Kapampangan speaker. Wrong answers for the matching
-    // step.
-    distractors: ["Green", "Square"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["Square", "Black", "Green"],
   },
 
-  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 3 and 5;
-  // answer key: 1 B, 2 B, 3 C). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson7.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for green?",
-        ["Pula", "Berde", "Dilaw", "Maitim"],
-        "B",
-      ),
-      choice(
-        2,
-        "What does puti mean?",
-        ["Black", "White", "Gray", "Brown"],
-        "B",
-      ),
-      choice(
-        3,
-        "What does maragul mean?",
-        ["Small", "Long", "Big", "Narrow"],
-        "C",
-      ),
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "What is the Kapampangan word for green?",
+        options: [
+          { key: "A", text: "Malutu" },
+          { key: "B", text: "Berdi" },
+          { key: "C", text: "Dilu" },
+          { key: "D", text: "Matuling" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #3.
+      {
+        id: 2,
+        prompt: "What does maputi mean?",
+        options: [
+          { key: "A", text: "Black" },
+          { key: "B", text: "White" },
+          { key: "C", text: "Gray" },
+          { key: "D", text: "Brown" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt: "What does maragul mean?",
+        options: [
+          { key: "A", text: "Small" },
+          { key: "B", text: "Long" },
+          { key: "C", text: "Big" },
+          { key: "D", text: "Narrow" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (Easy mode: the lesson's
-  // items 2 and 5). Answers from the lesson's answer key. The left-out items
-  // are in docs/easy-mode-removed/kapampangan-lesson7.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: fills(
-      "fill",
-      [
-        ["Ing kulay ning uling ya ing ____.", "Maitim"],
-        ["Ing kabaligtaran ning maragul ya ing ____.", "Maliit"],
-      ],
+    items: [
+      // From speaker questionnaire (Nov 24), item #5.
       {
+        id: "1",
+        sentence: "Ing kule ning uling ay ________.",
+        answer: "Matuling",
         title: "Fill in the Blanks",
         instructions:
           "Complete each sentence using the correct Kapampangan word.",
+        wordBank: ["Maputi", "Batuin", "Matuling"],
       },
-    ),
-    // Added for Easy mode, from the assessment options (question 9); to be
-    // confirmed by a Kapampangan speaker. None is an answer in this lesson.
-    distractors: ["Makitid", "Makinis"],
+      // From speaker questionnaire (Nov 24), item #6.
+      {
+        id: "2",
+        sentence: "A square floor tile ________",
+        answer: "Kwadradu",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan word.",
+        wordBank: ["Batuin", "Kwadradu", "Maputi", "Parikaba"],
+      },
+    ],
   },
 
-  // 8. Activity 4 (Easy mode: the lesson's item 2). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson7.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange(
-        "1",
-        "kulay / ini / nanung",
-        "Nanung kulay ini?",
-        "What color is this?",
-        // Added for Easy mode, from the lesson's sentences; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        ["ing", "na"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7.
+      {
+        id: "1",
+        words: ["ugis", "ing", "niti", "mabilug"],
+        answer: ["mabilug", "ing", "ugis", "niti"],
+        display: "Mabilug ing ugis niti.",
+        meaning: "Its shape is round.",
+        distractors: ["kule"],
+      },
     ],
   },
 
-  // 9. Lesson Assessment (Easy mode: the lesson's questions 3 and 7; answer
-  // key: 1 D, 2 B). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson7.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "Which shape has four equal sides?",
-        ["Parihaba", "Tatsulok", "Bilog", "Kuwadrado"],
-        "D",
-      ),
-      choice(
-        2,
-        "Which word means purple?",
-        ["Kahel", "Lila", "Rosas", "Abu"],
-        "B",
-      ),
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "What does Nanung kule ini? mean?",
+        options: [
+          { key: "A", text: "What shape is this?" },
+          { key: "B", text: "What color is this?" },
+          { key: "C", text: "How big is this?" },
+          { key: "D", text: "What is this called?" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: "Which word means purple?",
+        options: [
+          { key: "A", text: "Kahel" },
+          { key: "B", text: "Ubi" },
+          { key: "C", text: "Rosas" },
+          { key: "D", text: "Abu" },
+        ],
+        answerKey: "B",
+      },
     ],
   },
 
   // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; two are inferred
   // (see kapampanganLesson7Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 25); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson7.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson7.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
-    phrases: phrases([
-      ["Pula ya ing bula at bilog ing hugis na.", "The ball is red and round."],
-    ]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8.
+      { id: "1", text: "Nanung ugis ini?", meaning: "What shape is this?" },
+    ],
   },
 
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 7:

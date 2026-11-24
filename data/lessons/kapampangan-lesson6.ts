@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -516,144 +512,167 @@ export const kapampanganLesson6: StructuredLesson = {
     },
   ],
 
-  // 8. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson6.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
       { id: "1", term: "Nasi", answer: "Cooked rice" },
       { id: "2", term: "Danum", answer: "Water" },
       { id: "3", term: "Manuk", answer: "Chicken" },
-      { id: "4", term: "Tinapay", answer: "Bread" },
+      { id: "4", term: "Tinape", answer: "Bread" },
       { id: "5", term: "Saging", answer: "Banana" },
     ],
-    // Added for Easy mode, from the listening list (Gatas, Pitlog); to be
-    // confirmed by a Kapampangan speaker. Wrong answers for the matching
-    // step.
-    distractors: ["Milk", "Egg"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["Fish", "Milk", "Egg"],
   },
 
-  // 8. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 2 and 3;
-  // answer key: 1 B, 2 C, 3 C). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson6.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for breakfast?",
-        ["Hapunan", "Almusal", "Pananghali", "Meryenda"],
-        "B",
-      ),
-      choice(
-        2,
-        "Which word means vegetables?",
-        ["Bunga", "Karne", "Gulay", "Sdâ"],
-        "C",
-      ),
-      choice(
-        3,
-        "What does masalui mean?",
-        ["Bitter", "Sour", "Delicious", "Salty"],
-        "C",
-      ),
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "What is the Kapampangan word for breakfast?",
+        options: [
+          { key: "A", text: "Apunan" },
+          { key: "B", text: "Almusal" },
+          { key: "C", text: "Ugtuan" },
+          { key: "D", text: "Meryenda" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #3.
+      {
+        id: 2,
+        prompt: "Which word means vegetables?",
+        options: [
+          { key: "A", text: "Prutas" },
+          { key: "B", text: "Karne" },
+          { key: "C", text: "Gule" },
+          { key: "D", text: "Asan" },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt: "What does manyaman mean?",
+        options: [
+          { key: "A", text: "Bitter" },
+          { key: "B", text: "Sour" },
+          { key: "C", text: "Delicious" },
+          { key: "D", text: "Salty" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
 
-  // 8. Activities 3 and 5 share the fill-in step (Easy mode: the lesson's
-  // items 3 and 6). Answers from the lesson's answer key. The left-out items
-  // are in docs/easy-mode-removed/kapampangan-lesson6.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: [
-      ...fills(
-        "fill",
-        [
-          ["Ing Kapampangan word para king fish ya ing ____.", "Sdâ"],
-        ],
-        {
-          title: "Fill in the Blanks",
-          instructions:
-            "Complete each sentence using the correct Kapampangan word.",
-          wordBank: ["Sdâ", "Matamis"],
-        },
-      ),
-      ...fills(
-        "fill2",
-        [
-          ["A candy that tastes sweet. ________", "Matamis"],
-        ],
-        {
-          title: "Identify the Taste",
-          instructions:
-            "Choose the correct Kapampangan word that describes each food.",
-          wordBank: ["Sdâ", "Matamis"],
-        },
-      ),
+      // From speaker questionnaire (Nov 24), item #5.
+      {
+        id: "1",
+        sentence: "Ing Kapampangan word for fish is ________.",
+        answer: "Asan",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan word.",
+        wordBank: ["Ebun", "Asan", "Gatas", "Malat"],
+      },
+      // From speaker questionnaire (Nov 24), item #6.
+      {
+        id: "2",
+        sentence: "A lemon that tastes sour. ________",
+        answer: "Maslam",
+        title: "Identify the Taste",
+        instructions:
+          "Choose the correct Kapampangan word that describes each food.",
+        wordBank: ["Malat", "Mayumu", "Mapait", "Ebun", "Maparas", "Gatas", "Maslam"],
+      },
     ],
-    // Added for Easy mode, from the activity's word bank and the multiple
-    // choice options; to be confirmed by a Kapampangan speaker. None is an
-    // answer in this lesson.
-    distractors: ["Maalat", "Karne"],
   },
 
-  // 8. Activity 4 (Easy mode: the lesson's item 5). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson6.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange(
-        "1",
-        "paburitu / sinigang / ku / ing",
-        "Paburitu ku ing sinigang.",
-        "My favorite is sinigang.",
-        // Added for Easy mode, from the lesson's sentences; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        ["adobo", "pamangan"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7.
+      {
+        id: "1",
+        words: ["sigang", "ku", "ing", "paboritu"],
+        answer: ["paboritu", "ku", "ing", "sigang"],
+        display: "Paboritu ku ing sigang.",
+        meaning: "My favorite is sinigang.",
+        distractors: ["mu", "adobo"],
+      },
     ],
   },
 
-  // 9. Lesson Assessment (Easy mode: the lesson's questions 3 and 4; answer
-  // key: 1 C, 2 B). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson6.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for fruit?",
-        ["Gulay", "Karne", "Bunga", "Sdâ"],
-        "C",
-      ),
-      choice(
-        2,
-        "What does mauhaw mean?",
-        ["Hungry", "Thirsty", "Full", "Tired"],
-        "B",
-      ),
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "What does Mabsi na ku mean?",
+        options: [
+          { key: "A", text: "I am hungry." },
+          { key: "B", text: "I am thirsty." },
+          { key: "C", text: "I am already full." },
+          { key: "D", text: "I am cooking." },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: "What does Nanu ing buri mung inuman? mean?",
+        options: [
+          { key: "A", text: "What do you want to eat?" },
+          { key: "B", text: "What do you want to drink?" },
+          { key: "C", text: "What is your favorite food?" },
+          { key: "D", text: "Have you eaten?" },
+        ],
+        answerKey: "B",
+      },
     ],
   },
 
   // 8. Activity 6: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; three are
   // inferred (see kapampanganLesson6Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 24); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson6.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson6.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
-    phrases: phrases([
-      ["Mamangan kami ning hapunan.", "We are eating dinner."],
-    ]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8.
+      {
+        id: "1",
+        text: "Nanu ing buri mung kanan?",
+        meaning: "What do you want to eat?",
+      },
+    ],
   },
 
   // 10. Gamification Integration. Same mapping as the Tagalog Lesson 6:

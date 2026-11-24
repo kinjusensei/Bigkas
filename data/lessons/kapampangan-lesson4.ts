@@ -3,11 +3,7 @@ import {
   StructuredLesson,
 } from "../../types/structuredLesson";
 import {
-  arrange,
-  choice,
   dialogue,
-  fills,
-  phrases,
   sentences,
   words,
 } from "./lessonHelpers";
@@ -397,133 +393,168 @@ export const kapampanganLesson4: StructuredLesson = {
     },
   ],
 
-  // VII. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson4.md.
   matchActivity: {
     title: "Matching Type",
     instructions:
       "Match the Kapampangan words in Column A with their English meanings in Column B.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
-      { id: "1", term: "Lunes", answer: "Monday" },
-      { id: "2", term: "Miyerkules", answer: "Wednesday" },
-      { id: "3", term: "Biernes", answer: "Friday" },
+      { id: "1", term: "Lunis", answer: "Monday" },
+      { id: "2", term: "Myerkulis", answer: "Wednesday" },
+      { id: "3", term: "Byernis", answer: "Friday" },
       { id: "4", term: "Dominggu", answer: "Sunday" },
       { id: "5", term: "Sabadu", answer: "Saturday" },
     ],
-    // Added for Easy mode, from the lesson's table of days; to be confirmed
-    // by a Kapampangan speaker. Wrong answers for the matching step.
+    // From speaker questionnaire (Nov 24): its unused English options.
     distractors: ["Tuesday", "Thursday"],
   },
 
-  // VII. Activity 2 (Easy mode: 3 questions: the lesson's items 1, 2 and 5;
-  // answer key: 1 B, 2 C, 3 B). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson4.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
     instructions: "Choose the correct answer.",
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for Thursday?",
-        ["Martes", "Huebes", "Biernes", "Lunes"],
-        "B",
-      ),
-      choice(
-        2,
-        "Which month means September?",
-        ["Agostu", "Uktubri", "Septiembri", "Nobiembri"],
-        "C",
-      ),
-      choice(
-        3,
-        'What does "Alas-dose ning ugtu" mean?',
-        [
-          "Twelve midnight",
-          "Twelve noon",
-          "Twelve in the morning",
-          "Twelve in the evening",
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "What is the Kapampangan word for Thursday?",
+        options: [
+          { key: "A", text: "Martis" },
+          { key: "B", text: "Webis" },
+          { key: "C", text: "Byernis" },
+          { key: "D", text: "Lunis" },
         ],
-        "B",
-      ),
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #3.
+      {
+        id: 2,
+        prompt: "Which month means September?",
+        options: [
+          { key: "A", text: "Agostu" },
+          { key: "B", text: "Oktubri" },
+          { key: "C", text: "Setyembri" },
+          { key: "D", text: "Nobyembri" },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt: "What does Nanung oras na? mean?",
+        options: [
+          { key: "A", text: "What day is it?" },
+          { key: "B", text: "What month is it?" },
+          { key: "C", text: "What time is it?" },
+          { key: "D", text: "What is your birthday?" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
 
-  // VII. Activity 3 (Easy mode: the lesson's items 1 and 2). Answers from the
-  // lesson's answer key. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson4.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    items: fills(
-      "fill",
-      [
-        ["Ing aldo pegkatapus ning Lunes ya ing ___.", "Martes"],
-        ["Ing bulan pegkatapus ning Abril ya ing ___.", "Mayu"],
-      ],
+    items: [
+      // From speaker questionnaire (Nov 24), item #5.
       {
+        id: "1",
+        sentence: "Ing aldo kaybat ning Lunis ay _______.",
+        answer: "Martis",
         title: "Fill in the Blanks",
         instructions:
           "Complete each sentence using the correct Kapampangan word.",
+        wordBank: ["Martis", "Mayu", "Marsu", "Hunyu"],
       },
-    ),
-    // Added for Easy mode, from the listening list (months) and the
-    // activity's own word bank; to be confirmed by a Kapampangan speaker.
-    // None is an answer in this lesson.
-    distractors: ["Huniu", "Marsu", "Bulan"],
+      // From speaker questionnaire (Nov 24), item #6.
+      {
+        id: "2",
+        sentence: "Ing bulan kaybat ning Abril ay _______.",
+        answer: "Mayu",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan word.",
+        wordBank: ["Martis", "Marsu", "Mayu", "Hunyu"],
+      },
+    ],
   },
 
-  // VII. Activity 4 (Easy mode: the lesson's item 3). The card shows the
-  // English ("Make this sentence in Kapampangan: …"). The other items are in
-  // docs/easy-mode-removed/kapampangan-lesson4.md.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      arrange(
-        "1",
-        "klase / alas-otsu / ing / ku / ya",
-        "Alas-otsu ya ing klase ku.",
-        "My class is at eight.",
-        // Added for Easy mode, from the lesson's questions; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        ["petsa", "oras"],
-      ),
+      // From speaker questionnaire (Nov 24), item #7.
+      {
+        id: "1",
+        words: ["bukas", "tamu", "mikit"],
+        answer: ["mikit", "tamu", "bukas"],
+        display: "Mikit tamu bukas.",
+        meaning: "We will meet tomorrow.",
+        distractors: ["napun", "ing"],
+      },
     ],
   },
 
-  // VIII. Lesson Assessment (Easy mode: the lesson's questions 2 and 3;
-  // answer key: 1 C, 2 C). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson4.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
-      choice(
-        1,
-        "What is the Kapampangan word for December?",
-        ["Nobiembri", "Uktubri", "Disiembri", "Septiembri"],
-        "C",
-      ),
-      choice(
-        2,
-        "What does Kaybengi mean?",
-        ["Tomorrow", "Today", "Yesterday", "Later"],
-        "C",
-      ),
+      // From speaker questionnaire (Nov 24), item #9.
+      {
+        id: 1,
+        prompt: "What does Nanung petsa ngeni? mean?",
+        options: [
+          { key: "A", text: "What day is it today?" },
+          { key: "B", text: "What is the date today?" },
+          { key: "C", text: "What time is it?" },
+          { key: "D", text: "What month is it?" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt: "What does Alas-tres ning gatpanapun mean?",
+        options: [
+          { key: "A", text: "Three in the morning" },
+          { key: "B", text: "Three at noon" },
+          { key: "C", text: "Three in the afternoon" },
+          { key: "D", text: "Three at midnight" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
 
   // VII. Activity 5: Listening and Pronunciation (Parts A–D). English
   // meanings are from the vocabulary and phrase tables; one is inferred
   // (see kapampanganLesson4Notes).
-  // Easy mode keeps one phrase (the lesson's phrase 20); the others are in
-  // docs/easy-mode-removed/kapampangan-lesson4.md.
+  // Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+  // phrases replaced are in docs/easy-mode-removed/kapampangan-lesson4.md.
   speaking: {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and phrases, then repeat them aloud.",
-    phrases: phrases([["Nanung aldo ya ngeni?", "What day is it today?"]]),
+    phrases: [
+      // From speaker questionnaire (Nov 24), item #8.
+      {
+        id: "1",
+        text: "Nanung aldo ngeni?",
+        meaning: "What day is it today?",
+      },
+    ],
   },
 
   // V. Practice (no answer key in the document).

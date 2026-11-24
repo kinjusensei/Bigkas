@@ -169,15 +169,16 @@ const expressionGroups: LessonExpressionGroup[] = [
 // VI. Activity 6: Speaking Practice. Meanings come from the vocabulary
 // tables; "Wa pu, intindian ku pu." and "Sige, sasama ku." aren't in the
 // tables, so they show no meaning.
-// Easy mode keeps one phrase (the lesson's phrase 1); the others are in
-// docs/easy-mode-removed/kapampangan-lesson2.md.
+// Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+// phrases replaced are in docs/easy-mode-removed/kapampangan-lesson2.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions:
     "Listen to the model pronunciation, then repeat the following expressions.",
   note: "Speaking Challenge: Record yourself saying at least five expressions. Try to pronounce each word clearly and naturally.",
   phrases: [
-    { id: "1", text: "Dakal a salamat.", meaning: "Thank you very much." },
+    // From speaker questionnaire (Nov 24), item #8.
+    { id: "1", text: "E ku aintindian", meaning: "I don't understand." },
   ],
 };
 
@@ -327,156 +328,164 @@ export const kapampanganLesson2: StructuredLesson = {
     },
   ],
 
-  // VI. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson2.md.
   matchActivity: {
     title: "Match the Expression",
     instructions: "Match each Kapampangan expression with its English meaning.",
+    // From speaker questionnaire (Nov 24), item #1. Spelling aligned (Nov
+    // 24): "alang nanu man" → "alang nanuman".
     pairs: [
-      { id: "1", term: "Alang nanuman", answer: "You're welcome" },
+      { id: "1", term: "alang nanuman", answer: "You're welcome" },
       { id: "2", term: "E ku balu", answer: "I don't know" },
-      // Added for Easy mode, from the expressions (E. Expressions Used in
-      // Everyday Conversations), in place of "Mag-ingat ka → Take care",
-      // which gave away multiple choice question 2; to be confirmed by a
-      // Kapampangan speaker.
-      { id: "3", term: "Ayos la", answer: "It's okay" },
-      { id: "4", term: "Mayasa ku", answer: "I agree" },
+      { id: "3", term: "Alang problema", answer: "No problem" },
+      { id: "4", term: "Makyabe ku", answer: "I agree" },
       { id: "5", term: "Pasensya na", answer: "I'm sorry" },
     ],
-    // Added for Easy mode, from the expressions (Group E); to be confirmed by
-    // a Kapampangan speaker. Wrong answers for the matching step.
-    distractors: ["No problem", "Really?"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["I disagree", "Please help me", "Just a moment", "Thank you"],
   },
 
-  // VI. Activity 2 (Easy mode: 3 questions: the lesson's item 5 and
-  // assessment questions 2 and 7 (moved here); answer key: 1 C, 2 A, 3 B).
-  // The left-out items are in docs/easy-mode-removed/kapampangan-lesson2.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Choose the Appropriate Response",
     instructions: "Select the most appropriate response.",
     questions: [
-      // Added for Easy mode, from the lesson assessment (question 2); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #2. Spelling aligned (Nov
+      // 24): "aintindyan" → "aintindian".
       {
         id: 1,
-        prompt: 'What is the respectful way of saying "Yes" in Kapampangan?',
+        prompt: "Your teacher asks if you understand the lesson, and you do.",
         options: [
-          { key: "A", text: "Alì" },
-          { key: "B", text: "Sige" },
-          { key: "C", text: "Wa pu" },
-          { key: "D", text: "Siguru" },
+          { key: "A", text: "E ku balu" },
+          { key: "B", text: "Ali ke aintindian" },
+          { key: "C", text: "Opu, aintindian ku" },
+          { key: "D", text: "Pasensya na" },
         ],
         answerKey: "C",
       },
-      // Added for Easy mode, from the lesson assessment (question 7); the
-      // answer is from the lesson's answer key; to be confirmed by a
-      // Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #3.
       {
         id: 2,
-        prompt:
-          'Someone tells you, "Mag-ingat ka!" What is an appropriate response?',
-        options: [
-          { key: "A", text: "Ika din!" },
-          { key: "B", text: "E ku balu." },
-          { key: "C", text: "Pasensya na." },
-          { key: "D", text: "E ku mayasa." },
-        ],
-        answerKey: "A",
-      },
-      // The lesson's multiple choice item 5. The answer is inferred in the
-      // lesson (no answer key); to be confirmed by a Kapampangan speaker.
-      {
-        id: 3,
         prompt: "Your friend invites you to join an activity, and you agree.",
         options: [
-          { key: "A", text: "E ku mayasa." },
-          { key: "B", text: "Sige, sasama ku." },
-          { key: "C", text: "Patawad." },
-          { key: "D", text: "E ku intindian." },
+          { key: "A", text: "Ali ko makiayun" },
+          { key: "B", text: "Sige, tuki ku" },
+          { key: "C", text: "Sensya na" },
+          { key: "D", text: "Ali ke aintindian" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Nov 24), item #4.
+      {
+        id: 3,
+        prompt: 'What does "Ustu ka" mean?',
+        options: [
+          { key: "A", text: "Maybe" },
+          { key: "B", text: "You're right." },
+          { key: "C", text: "Really?" },
+          { key: "D", text: "It's okay." },
         ],
         answerKey: "B",
       },
     ],
   },
 
-  // VI. Activity 3 (Easy mode: the lesson's items 1 and 4). The answer is
-  // inferred in the lesson (no answer key); to be confirmed by a Kapampangan
-  // speaker. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson2.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
     instructions:
       "Choose the appropriate word or expression to complete each sentence.",
     items: [
-      { id: "1", sentence: "Dakal a _______ king saup mu.", answer: "Salamat" },
+      // From speaker questionnaire (Nov 24), item #5.
+      {
+        id: "1",
+        sentence: "Dakal a_______ keng saup yu.",
+        answer: "Salamat",
+        wordBank: [
+          "Talaga",
+          "Siguru",
+          "Pasensya",
+          "Sagli mu",
+          "Mimingat",
+          "Salamat",
+          "Paalam",
+        ],
+      },
+      // From speaker questionnaire (Nov 24), item #6.
       {
         id: "2",
-        sentence: "_______ pu ba kung magtanung?",
-        answer: "Mapalyari",
+        sentence: "________ ku pung mangutang?",
+        answer: "Malyari",
+        wordBank: [
+          "Malyari",
+          "Pasensya",
+          "Salamat",
+          "Sagli mu",
+          "Mimingat",
+          "Talaga",
+          "Mako naku",
+        ],
       },
     ],
-    // Added for Easy mode, from the activity's own word bank ("Pasensya") and
-    // the expressions ("Siguru", in place of "Mag-ingat", which hinted at
-    // multiple choice question 2); to be confirmed by a Kapampangan speaker.
-    // None is an answer in this lesson.
-    distractors: ["Pasensya", "Siguru"],
   },
 
-  // Arrange the Words (Easy mode: one item, added; the lesson has no Arrange
-  // the Words activity). The card shows the English ("Make this sentence in
-  // Kapampangan: …").
-  // Added for Easy mode, from Lesson 1's Arrange the Words; to be confirmed
-  // by a Kapampangan speaker. The title and instructions.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      // Added for Easy mode, from the expressions (B. Expressions of
-      // Apology); to be confirmed by a Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #7.
       {
         id: "1",
-        words: ["na", "pu", "Pasensya"],
-        answer: ["Pasensya", "na", "pu"],
-        display: "Pasensya na pu.",
-        meaning: "I'm sorry. (Respectful)",
-        // Added for Easy mode, from the lesson's expressions; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        distractors: ["ba", "ka"],
+        words: ["pagiampa", "ku", "E"],
+        answer: ["E", "ku", "pagiampa"],
+        display: "E ku pagiampa",
+        meaning: "I didn't mean to.",
+        distractors: ["sadya", "ali", "ko"],
       },
     ],
   },
 
-  // VII. Lesson Assessment (Easy mode: the lesson's questions 4 and 5; answer
-  // key: 1 B, 2 C). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson2.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
+      // Waiting for speaker: the questionnaire's item #9 asks about "po"
+      // (still Tagalog), so the earlier item is kept; to be confirmed by a
+      // Kapampangan speaker. Spelling aligned (Nov 24): "Mapalyari" →
+      // "Malyari".
       {
         id: 1,
-        prompt: 'What does "E ku intindian" mean?',
-        options: [
-          { key: "A", text: "I don't know you." },
-          { key: "B", text: "I don't understand." },
-          { key: "C", text: "I don't agree." },
-          { key: "D", text: "I don't want it." },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
         prompt: "Which expression politely asks for someone's help?",
         options: [
           { key: "A", text: "Mag-ingat ka." },
           { key: "B", text: "Tutu ba?" },
-          { key: "C", text: "Mapalyari mu ba kung saupan?" },
+          { key: "C", text: "Malyari mu ba kung saupan?" },
           { key: "D", text: "Alang nanuman." },
         ],
         answerKey: "C",
+      },
+      // From speaker questionnaire (Nov 24), item #10.
+      {
+        id: 2,
+        prompt:
+          'Someone tells you, "Mimingat ka!" What is an appropriate response?',
+        options: [
+          { key: "A", text: "Ika rin!" },
+          { key: "B", text: "E ku balu" },
+          { key: "C", text: "Pasensya na." },
+          { key: "D", text: "ali ku bisa" },
+        ],
+        answerKey: "A",
       },
     ],
   },

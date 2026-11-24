@@ -270,13 +270,14 @@ const recognition = (
 // VII. Activity 6: Speaking Practice. Meanings and respellings are from
 // the number tables and section V ("Magkanu pu ini?" is as written in the
 // activity; the table has "Magkanu ya ini?").
-// Easy mode keeps one phrase (the lesson's phrase 1); the others are in
-// docs/easy-mode-removed/kapampangan-lesson3.md.
+// Easy mode keeps one phrase: the speaker questionnaire's item #8. The
+// phrases replaced are in docs/easy-mode-removed/kapampangan-lesson3.md.
 const speaking: LessonSpeaking = {
   title: "Speaking Practice",
   instructions: "Listen to the audio pronunciation and repeat the following:",
   note: "Speaking challenge: Count from 1 to 20 aloud without looking at the vocabulary table. Then record yourself asking and answering a question about someone's age.",
   phrases: [
+    // From speaker questionnaire (Nov 24), item #8.
     {
       id: "1",
       text: "Metung, adwa, atlu, apat, lima.",
@@ -404,145 +405,166 @@ export const kapampanganLesson3: StructuredLesson = {
     },
   ],
 
-  // VII. Activity 1 (Easy mode: 5 pairs. All 5 pairs of the lesson's activity
-  // are kept). The left-out items are in
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (Nov 24),
+  // item #1: the pairs follow its answer key's letters; the English options
+  // it doesn't use are the distractors. The items replaced are in
   // docs/easy-mode-removed/kapampangan-lesson3.md.
   matchActivity: {
     title: "Match the Numbers",
     instructions: "Match each number with its correct Kapampangan translation.",
+    // From speaker questionnaire (Nov 24), item #1.
     pairs: [
-      { id: "1", term: "5", answer: "Lima" },
-      { id: "2", term: "10", answer: "Apulu" },
-      { id: "3", term: "3", answer: "Atlu" },
-      { id: "4", term: "8", answer: "Walu" },
-      { id: "5", term: "2", answer: "Adwa" },
+      { id: "1", term: "Lima", answer: "Five" },
+      { id: "2", term: "Apulu", answer: "Ten" },
+      { id: "3", term: "Atlu", answer: "Three" },
+      { id: "4", term: "Walu", answer: "Eight" },
+      { id: "5", term: "Adwa", answer: "Two" },
     ],
-    // Added for Easy mode, from the speaking practice ("Anam, pitu, walu,
-    // siyam, apulu."); to be confirmed by a Kapampangan speaker. Wrong
-    // answers for the matching step.
-    distractors: ["Anam", "Siyam"],
+    // From speaker questionnaire (Nov 24): its unused English options.
+    distractors: ["Four", "Nine", "Seven"],
   },
 
-  // Multiple choice (Easy mode: 3 questions: the lesson's items 2, 4 and 5;
-  // answer key: 1 A, 2 C, 3 B). The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson3.md.
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Number Recognition",
     instructions: "Choose the correct Kapampangan word for each number.",
     questions: [
-      // The lesson's multiple choice item 2. The answer is from the lesson's
-      // number tables (the document has no answer key); to be confirmed by a
+      // From speaker questionnaire (Nov 24), item #2.
+      {
+        id: 1,
+        prompt: "What is 12 in Kapampangan?",
+        options: [
+          { key: "A", text: "Labing adwa" },
+          { key: "B", text: "Labing lima" },
+          { key: "C", text: "Labing metung" },
+          { key: "D", text: "Labing atlu" },
+        ],
+        answerKey: "A",
+      },
+      // Waiting for speaker: the questionnaire's item #3 "What is 25" has
+      // Tagalog options, so the earlier item is kept; to be confirmed by a
       // Kapampangan speaker.
-      recognition(
-        1,
-        "12",
-        ["Labing adwa", "Labing lima", "Labing metung", "Labing atlu"],
-        "Labing adwa",
-      ),
-      // The lesson's multiple choice item 4. The answer is from the lesson's
-      // number tables (the document has no answer key); to be confirmed by a
+      {
+        id: 2,
+        prompt: "What is 70 in Kapampangan?",
+        options: [
+          { key: "A", text: "Anam a pulu" },
+          { key: "B", text: "Walung pulu" },
+          { key: "C", text: "Pitung pulu" },
+          { key: "D", text: "Siyam a pulu" },
+        ],
+        answerKey: "C",
+      },
+      // Waiting for speaker: the questionnaire's item #4 "What is 100" has
+      // Tagalog options, so the earlier item is kept; to be confirmed by a
       // Kapampangan speaker.
-      recognition(
-        2,
-        "70",
-        ["Anam a pulu", "Walung pulu", "Pitung pulu", "Siyam a pulu"],
-        "Pitung pulu",
-      ),
-      // The lesson's multiple choice item 5. The answer is from the lesson's
-      // number tables (the document has no answer key); to be confirmed by a
-      // Kapampangan speaker.
-      recognition(
-        3,
-        "100",
-        ["Metung a libu", "Dinalan", "Apulu", "Limang pulu"],
-        "Dinalan",
-      ),
+      {
+        id: 3,
+        prompt: "What is 100 in Kapampangan?",
+        options: [
+          { key: "A", text: "Metung a libu" },
+          { key: "B", text: "Dinalan" },
+          { key: "C", text: "Apulu" },
+          { key: "D", text: "Limang pulu" },
+        ],
+        answerKey: "B",
+      },
     ],
   },
 
-  // VII. Activities 2–5 in one step (Easy mode: the lesson's items 20 and
-  // 21). The answer is inferred in the lesson (no answer key); to be
-  // confirmed by a Kapampangan speaker. The left-out items are in
-  // docs/easy-mode-removed/kapampangan-lesson3.md.
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own word bank from the questionnaire,
+  // less any chip that is the correct answer of another step.
   fillInBlanks: {
     title: "Fill in the Blanks",
     items: [
+      // Waiting for speaker: the questionnaire's item #5 "20 = ___" has
+      // Tagalog choices, so the earlier item is kept, with its earlier
+      // distractors as its own; to be confirmed by a Kapampangan speaker.
+      // Spelling aligned (Nov 24): "adwampulung" → "adwang pulung".
       {
         id: "1",
-        sentence: "Ing banua ku ya ________.",
-        hint: "18",
-        answer: "labing walu",
-        title: "Fill in the Blanks",
-        instructions:
-          "Complete each sentence using the correct Kapampangan number.",
-      },
-      {
-        id: "2",
         sentence: "Ing kwaderno ya mangabayaran ning _______ pisu.",
         hint: "20",
-        answer: "adwampulung",
+        answer: "adwang pulung",
         title: "Fill in the Blanks",
         instructions:
           "Complete each sentence using the correct Kapampangan number.",
+        distractors: ["siyam"],
+      },
+      // From speaker questionnaire (Nov 24), item #6. Spelling aligned (Nov
+      // 24): "labing-pitung" → "labing pitung", "labing-walung" → "labing
+      // walung", "labing-anam" → "labing anam".
+      {
+        id: "2",
+        sentence: "Ing edad ku________ banwa.",
+        hint: "18",
+        answer: "labing walung",
+        title: "Fill in the Blanks",
+        instructions:
+          "Complete each sentence using the correct Kapampangan number.",
+        wordBank: [
+          "apulung",
+          "adwang pulung",
+          "labing pitung",
+          "labing walung",
+          "limang",
+          "labing anam a",
+          "atlung",
+        ],
       },
     ],
-    // Added for Easy mode, from the speaking practice ("Anam, pitu, walu,
-    // siyam, apulu."); to be confirmed by a Kapampangan speaker. None is an
-    // answer in this lesson.
-    distractors: ["anam", "siyam"],
   },
 
-  // Arrange the Words (Easy mode: one item, added; the lesson has no Arrange
-  // the Words activity). The card shows the English ("Make this sentence in
-  // Kapampangan: …").
-  // Added for Easy mode, from Lesson 1's Arrange the Words; to be confirmed
-  // by a Kapampangan speaker. The title and instructions.
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Kapampangan: …").
   arrangeWords: {
     title: "Arrange the Words",
     instructions: "Arrange the words to form a correct Kapampangan sentence.",
     items: [
-      // Added for Easy mode, from the situations (D. Giving Quantities); to
-      // be confirmed by a Kapampangan speaker.
+      // From speaker questionnaire (Nov 24), item #7. Tiles changed so they
+      // build the answer: added "Singkwenta".
       {
         id: "1",
-        words: ["kilu", "Metung", "a"],
-        answer: ["Metung", "a", "kilu"],
-        display: "Metung a kilu.",
-        meaning: "One kilogram.",
-        // Added for Easy mode, from the lesson's situations; to be confirmed
-        // by a Kapampangan speaker. Wrong tiles; they make no other sentence
-        // with this meaning.
-        distractors: ["ini", "pisu"],
+        words: ["ini", "pesus", "Singkwenta"],
+        answer: ["Singkwenta", "pesus", "ini"],
+        display: "Singkwenta pesus ini.",
+        meaning: "This costs fifty pesos.",
+        distractors: ["limang pulung", "aku"],
       },
     ],
   },
 
-  // VIII. Lesson Assessment (Easy mode: the lesson's questions 5 and 8;
-  // answer key: 1 C, 2 C). The other questions are in
-  // docs/easy-mode-removed/kapampangan-lesson3.md.
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
     instructions: "Choose the correct answer.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Nov 24), item #9.
       {
         id: 1,
-        prompt: "Which expression asks about the price of an item?",
+        prompt: "What is the Kapampangan word for the number 6?",
         options: [
-          { key: "A", text: "Pilan na kang banua?" },
-          { key: "B", text: "Pilan ini?" },
-          { key: "C", text: "Magkanu ya ini?" },
-          { key: "D", text: "Kumusta ka?" },
+          { key: "A", text: "Pitu" },
+          { key: "B", text: "Anam" },
+          { key: "C", text: "Lima" },
+          { key: "D", text: "Walu" },
         ],
-        answerKey: "C",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Nov 24), item #10. Spelling aligned (Nov
+      // 24): "Labing-apat" → "Labing apat", "Labing-anam" → "Labing anam",
+      // "Labing-lima" → "Labing lima", "Labing-atlu" → "Labing atlu".
       {
         id: 2,
-        prompt: 'What does "Pilan na kang banua?" mean?',
+        prompt: "What is the correct Kapampangan translation of 15?",
         options: [
-          { key: "A", text: "How much is this?" },
-          { key: "B", text: "How many do you have?" },
-          { key: "C", text: "How old are you?" },
-          { key: "D", text: "Where are you from?" },
+          { key: "A", text: "Labing apat" },
+          { key: "B", text: "Labing anam" },
+          { key: "C", text: "Labing lima" },
+          { key: "D", text: "Labing atlu" },
         ],
         answerKey: "C",
       },
