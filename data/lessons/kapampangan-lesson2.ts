@@ -336,7 +336,11 @@ export const kapampanganLesson2: StructuredLesson = {
     pairs: [
       { id: "1", term: "Alang nanuman", answer: "You're welcome" },
       { id: "2", term: "E ku balu", answer: "I don't know" },
-      { id: "3", term: "Mag-ingat ka", answer: "Take care" },
+      // Added for Easy mode, from the expressions (E. Expressions Used in
+      // Everyday Conversations), in place of "Mag-ingat ka → Take care",
+      // which gave away multiple choice question 2; to be confirmed by a
+      // Kapampangan speaker.
+      { id: "3", term: "Ayos la", answer: "It's okay" },
       { id: "4", term: "Mayasa ku", answer: "I agree" },
       { id: "5", term: "Pasensya na", answer: "I'm sorry" },
     ],
@@ -413,9 +417,11 @@ export const kapampanganLesson2: StructuredLesson = {
         answer: "Mapalyari",
       },
     ],
-    // Added for Easy mode, from the activity's own word bank; to be confirmed
-    // by a Kapampangan speaker. None is an answer in this lesson.
-    distractors: ["Pasensya", "Mag-ingat"],
+    // Added for Easy mode, from the activity's own word bank ("Pasensya") and
+    // the expressions ("Siguru", in place of "Mag-ingat", which hinted at
+    // multiple choice question 2); to be confirmed by a Kapampangan speaker.
+    // None is an answer in this lesson.
+    distractors: ["Pasensya", "Siguru"],
   },
 
   // Arrange the Words (Easy mode: one item, added; the lesson has no Arrange

@@ -494,14 +494,15 @@ export const kapampanganLesson10: StructuredLesson = {
     distractors: ["Parent", "Cousin"],
   },
 
-  // 8. Activities 2 and 5 (Easy mode: 3 questions: the lesson's items 6, 7
-  // and 8; answer key: 1 A, 2 A, 3 A). The left-out items are in
+  // 8. Activities 2 and 5 (Easy mode: 3 questions: the lesson's items 6 and
+  // 7 and assessment question 8 (moved here); answer key: 1 A, 2 A, 3 C).
+  // Item 8 ("describe your friend as kind" → Mayap ya ing abe ku.) was cut
+  // because Arrange the Words tests "Mayap" too. The left-out items are in
   // docs/easy-mode-removed/kapampangan-lesson10.md.
-  // Easy mode: the instructions keep only the part for the questions kept
-  // here.
   choiceActivity: {
     title: "Choose the Correct Expression",
-    instructions: "For each situation, choose the most appropriate expression.",
+    instructions:
+      "Choose the correct expression. For each situation, choose the most appropriate expression.",
     questions: [
       choice(
         1,
@@ -525,16 +526,19 @@ export const kapampanganLesson10: StructuredLesson = {
         ],
         "A",
       ),
+      // Added for Easy mode, from the lesson assessment (question 8); the
+      // answer is from the lesson's answer key; to be confirmed by a
+      // Kapampangan speaker.
       choice(
         3,
-        "You want to describe your friend as kind.",
+        'Which expression is used to say "Nice to meet you"?',
         [
-          "Mayap ya ing abe ku.",
-          "Malayu ya ing abe ku.",
-          "Mamahal ya ing abe ku.",
-          "Matas ya ing abe ku.",
+          "Paalam.",
+          "Antabayan yu.",
+          "Masaya ku a makilala ka.",
+          "Ali ku asabi.",
         ],
-        "A",
+        "C",
       ),
     ],
   },
@@ -547,8 +551,11 @@ export const kapampanganLesson10: StructuredLesson = {
     items: fills(
       "fill",
       [
-        ["__ ing kapatad ku.", "Ya"],
-        ["Ing lagyu __ ya Mark.", "Na"],
+        // Added for Easy mode: the hints, from the lesson's pronoun table
+        // (Ya → He / She, Na → His / Her); to be confirmed by a Kapampangan
+        // speaker.
+        ["__ ing kapatad ku.", "Ya", "He / She"],
+        ["Ing lagyu __ ya Mark.", "Na", "His / Her"],
       ],
       {
         title: "Fill in the Blanks",
