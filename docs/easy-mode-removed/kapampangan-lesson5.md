@@ -249,7 +249,7 @@ The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier
 
 ### In the rest of the lesson
 
-21 words changed on 20 lines, 3 of them English lesson text where only the Kapampangan word changed (marked "English").
+22 words changed on 21 lines, 3 of them English lesson text where only the Kapampangan word changed (marked "English").
 
 Words changed:
 
@@ -257,6 +257,7 @@ Words changed:
 - "panganay" (5)
 - "kumusta" (2)
 - "mag-aral" (1)
+- "nokarin" (1)
 
 Lines changed (before → after):
 
@@ -280,3 +281,4 @@ Lines changed (before → after):
 - (English) "Ate refers to an older sister, while kuya refers to an older brother. These terms are also commonly used as respectful forms of address for older people." → "Ate refers to an older sister, while koya refers to an older brother. These terms are also commonly used as respectful forms of address for older people."
 - (English) "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Kuya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother." → "For example: Ima – Mother, Tatang – Father, Ate – Older sister, Koya – Older brother, Bunsu – Youngest child or sibling, Apung lalaki – Grandfather, Apung babai – Grandmother."
 - (English) "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Kuya, and Bunsu." → "Example family structure: Grandparents: Apung lalaki and Apung babai. Parents: Ima and Tatang. Children: Ate, Koya, and Bunsu."
+- "Nokarin la matira?" → "Nukarin la matira?"

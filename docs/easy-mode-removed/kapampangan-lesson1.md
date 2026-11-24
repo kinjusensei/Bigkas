@@ -160,7 +160,7 @@ The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier
 
 ### In the rest of the lesson
 
-20 words changed on 18 lines.
+23 words changed on 21 lines.
 
 Words changed:
 
@@ -168,6 +168,7 @@ Words changed:
 - "aku i" (9)
 - "kaklase" (1)
 - "banua" (3)
+- "nokarin" (3)
 
 Lines changed (before → after):
 
@@ -191,3 +192,6 @@ Lines changed (before → after):
 - "Taga Pampanga ku. Kumusta ka naman?" → "Taga Pampanga ku. Comusta ka naman?"
 - "Aku i _______." → "Yaku i _______."
 - "_________ a banua na ku." → "_________ a banwa na ku."
+- "Taga nokarin ka?" → "Taga nukarin ka?"
+- "Taga nokarin ka?" → "Taga nukarin ka?"
+- "Masaya ku din a makilala daka! Taga nokarin ka?" → "Masaya ku din a makilala daka! Taga nukarin ka?"

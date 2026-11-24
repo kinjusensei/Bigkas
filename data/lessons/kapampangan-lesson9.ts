@@ -92,7 +92,8 @@ const expressionGroups: LessonExpressionGroup[] = [
     items: words([
       ["Nanu", "What", "na-nu"],
       ["Sinu", "Who", "si-nu"],
-      ["Nukarin / Nokarin", "Where", "nu-ka-rin"],
+      // Spelling aligned to speaker (Nov 24); was "Nokarin"
+      ["Nukarin", "Where", "nu-ka-rin"],
       ["Kapilan", "When", "ka-pi-lan"],
       ["Obat", "Why", "o-bat"],
       ["Kananu / Makananu", "How", "ka-na-nu"],

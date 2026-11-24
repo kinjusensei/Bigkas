@@ -251,7 +251,7 @@ The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier
 
 ### In the rest of the lesson
 
-13 words changed on 11 lines.
+14 words changed on 12 lines.
 
 Words changed:
 
@@ -260,6 +260,7 @@ Words changed:
 - "maestra" (1)
 - "kumusta" (1)
 - "paburitu" (1)
+- "nokarin" (1)
 
 Lines changed (before → after):
 
@@ -276,3 +277,4 @@ Lines changed (before → after):
 - "Labingwalu a banua ku. Ika?" → "Labingwalu a banwa ku. Ika?"
 - "Tutu? Pilan na ka banua?" → "Tutu? Pilan na ka banwa?"
 - "Nanu ing paburitu mung ayup?" → "Nanu ing paboritu mung ayup?"
+- "Nukarin / Nokarin" → "Nukarin"

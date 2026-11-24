@@ -213,15 +213,19 @@ The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier
 
 ### In the rest of the lesson
 
-3 words changed on 3 lines.
+6 words changed on 6 lines.
 
 Words changed:
 
 - "elepante" (2)
 - "paburitu" (1)
+- "nokarin" (3)
 
 Lines changed (before → after):
 
 - "Elepante" → "Elepanti"
 - "Nanu ing paburitu mung ayup?" → "Nanu ing paboritu mung ayup?"
 - "Maragul ya ing elepante." → "Maragul ya ing elepanti."
+- "Nokarin matira ding ibon?" → "Nukarin matira ding ibon?"
+- "Keng leksyun a ini, makaklaman da ding lagyu ning animal, halaman, lugar, at bagay king kalikasan. Magpraktis la mu ding maglawe ning animal, magsabi nung nokarin la matira, at gumawa ning simple a pangungusap." → "Keng leksyun a ini, makaklaman da ding lagyu ning animal, halaman, lugar, at bagay king kalikasan. Magpraktis la mu ding maglawe ning animal, magsabi nung nukarin la matira, at gumawa ning simple a pangungusap."
+- "At nokarin matira ding manuk?" → "At nukarin matira ding manuk?"

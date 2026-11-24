@@ -277,12 +277,12 @@ The earlier form became the questionnaire's form everywhere in Lessons 1–10 ex
 
 Kumusta → Comusta · Aku i → Yaku i · Mapalyari → Malyari · banua → banwa · adwampulung → adwang pulung · Lunes → Lunis · Martes → Martis · Miyerkules → Myerkulis · Huebes → Webis · Biernes → Byernis · Septiembri → Setyembri · Uktubri → Oktubri · Nobiembri → Nobyembri · Huniu → Hunyu · Kuya → Koya · panganay → pangane · Gulay → Gule · Paburitu → Paboritu · Tatsulok → Tatsuluk · Kuwadrado → Kwadradu · Berde → Berdi · hugis → ugis · kulay → kule · elepante → elepanti · maestra → mestra · libro → libru · mag-aral → magaral · kaklase → kaklasi
 
+Added in a second pass: Nokarin → Nukarin (L1, L2, L5, L8, L9) · intindian → aintindian (L2). The L9 vocabulary entry "Nukarin / Nokarin" is now just "Nukarin".
+
 ### Still written two ways
 
-The Easy-item choices above were applied only to the Easy items, so the rest of these lessons still has the other form:
+Left as they are (decided Nov 24):
 
-- "Nokarin" / "nokarin" (L1, L2, L5, L8, L9 vocabulary and conversations) vs "Nukarin" (L9, L10)
-- "intindian" (L2 vocabulary and conversations) vs "aintindian" (L2 #8)
 - "Tatang" (L5, L10) vs "Tata" (L5 #2, #5)
 - "Makikaluguran" (L10 #10) vs "Kaluguran" (L1, L10 #1)
 - "Maestru / Mestra" (L10 vocabulary): only "maestra" became "mestra"; "Maestru" was not on the list

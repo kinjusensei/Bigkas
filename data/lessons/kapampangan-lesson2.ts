@@ -162,8 +162,10 @@ const expressionGroups: LessonExpressionGroup[] = [
     items: [
       { term: "Antabayan mu.", meaning: "Just a moment." },
       { term: "E ku balu.", meaning: "I don't know." },
-      { term: "Intindian ku.", meaning: "I understand." },
-      { term: "E ku intindian.", meaning: "I don't understand." },
+      // Spelling aligned to speaker (Nov 24); was "Intindian"
+      { term: "Aintindian ku.", meaning: "I understand." },
+      // Spelling aligned to speaker (Nov 24); was "intindian"
+      { term: "E ku aintindian.", meaning: "I don't understand." },
       { term: "Tutu ba?", meaning: "Really? / Is that true?" },
       { term: "Talaga?", meaning: "Really?" },
       { term: "Mag-ingat ka.", meaning: "Take care." },
@@ -327,7 +329,8 @@ export const kapampanganLesson2: StructuredLesson = {
           text: "Ma'am, malyari pu ba kung magtanung?",
         },
         { speaker: "Guro", text: "Wa naman. Nanu ya iyan?" },
-        { speaker: "Estudyante", text: "E ku intindian ing aralin tamu." },
+        // Spelling aligned to speaker (Nov 24); was "intindian"
+        { speaker: "Estudyante", text: "E ku aintindian ing aralin tamu." },
         { speaker: "Guro", text: "Sige. Ulitan tamung pasibayu." },
         { speaker: "Estudyante", text: "Dakal a salamat pu!" },
       ],
@@ -336,7 +339,8 @@ export const kapampanganLesson2: StructuredLesson = {
       situation: "Situation 4: Making Plans with a Friend",
       lines: [
         { speaker: "Ana", text: "Sasama ka ba keng amin mamaya?" },
-        { speaker: "Mark", text: "Siguru. Nokarin kayu mamunta?" },
+        // Spelling aligned to speaker (Nov 24); was "Nokarin"
+        { speaker: "Mark", text: "Siguru. Nukarin kayu mamunta?" },
         { speaker: "Ana", text: "Mamunta kami king parke." },
         { speaker: "Mark", text: "Sige! Sasama ku." },
         { speaker: "Ana", text: "Ayos! Magkikita tamu mamaya!" },
@@ -554,7 +558,8 @@ export const kapampanganLesson2: StructuredLesson = {
         // Spelling aligned to speaker (Nov 24); was "Mapalyari"
         "Ana: Malyari mu ba kung saupan?",
         "Mark: Wa naman! Nanu ya ing kailangan mu?",
-        "Ana: E ku intindian ing tanung a ini.",
+        // Spelling aligned to speaker (Nov 24); was "intindian"
+        "Ana: E ku aintindian ing tanung a ini.",
         "Mark: Sige, saupan daka.",
         "Ana: ___________!",
         "Mark: __________!",

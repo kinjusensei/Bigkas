@@ -185,7 +185,7 @@ The questionnaire's spelling (Nov 24) is used throughout the lesson. The earlier
 
 ### In the rest of the lesson
 
-18 words changed on 17 lines.
+23 words changed on 22 lines.
 
 Words changed:
 
@@ -193,6 +193,8 @@ Words changed:
 - "mapalyari" (11)
 - "kaklase" (1)
 - "kumusta" (5)
+- "intindian" (4)
+- "nokarin" (1)
 
 Lines changed (before → after):
 
@@ -214,3 +216,8 @@ Lines changed (before → after):
 - "Mapalyari mu ba kung pahiramin ning lapis?" → "Malyari mu ba kung pahiramin ning lapis?"
 - "Ma'am, mapalyari pu ba kung magtanung?" → "Ma'am, malyari pu ba kung magtanung?"
 - "Ana: Mapalyari mu ba kung saupan?" → "Ana: Malyari mu ba kung saupan?"
+- "Intindian ku." → "Aintindian ku."
+- "E ku intindian." → "E ku aintindian."
+- "E ku intindian ing aralin tamu." → "E ku aintindian ing aralin tamu."
+- "Siguru. Nokarin kayu mamunta?" → "Siguru. Nukarin kayu mamunta?"
+- "Ana: E ku intindian ing tanung a ini." → "Ana: E ku aintindian ing tanung a ini."

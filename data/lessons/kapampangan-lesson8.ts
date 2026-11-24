@@ -222,7 +222,8 @@ const situationGroups: LessonExpressionGroup[] = [
       // Spelling aligned to speaker (Nov 24); was "paburitu"
       ["Nanu ing paboritu mung ayup?", "What is your favorite animal?"],
       ["Pilan a ayup ing makikit mu?", "How many animals can you see?"],
-      ["Nokarin matira ding ibon?", "Where do birds live?"],
+      // Spelling aligned to speaker (Nov 24); was "Nokarin"
+      ["Nukarin matira ding ibon?", "Where do birds live?"],
       ["Nanu ing kakanan ning aso?", "What does a dog eat?"],
     ]),
   },
@@ -265,7 +266,8 @@ export const kapampanganLesson8: StructuredLesson = {
   // 3. Lesson Introduction
   intro: [
     "Ding animal at kalikasan bayu la ning aldo-aldo a bie. Makakit tamu ning animal king bale, king bukid, king kagubatan, at king aliwang kapaligiran. Ing pamag-aral king lagyu da king Kapampangan makatulung bang ilawe ya ing mundung kaluguran tamu.",
-    "Keng leksyun a ini, makaklaman da ding lagyu ning animal, halaman, lugar, at bagay king kalikasan. Magpraktis la mu ding maglawe ning animal, magsabi nung nokarin la matira, at gumawa ning simple a pangungusap.",
+    // Spelling aligned to speaker (Nov 24); was "nokarin"
+    "Keng leksyun a ini, makaklaman da ding lagyu ning animal, halaman, lugar, at bagay king kalikasan. Magpraktis la mu ding maglawe ning animal, magsabi nung nukarin la matira, at gumawa ning simple a pangungusap.",
     "Real-life applications: naming animals seen at home or outside, talking about pets and farm animals, describing animals and their characteristics, identifying natural places such as mountains, rivers, and forests, and talking about the weather and surroundings.",
   ],
 
@@ -395,7 +397,8 @@ export const kapampanganLesson8: StructuredLesson = {
         ["Marco", "Mangan la ning damu.", "They eat grass."],
         [
           "Lara",
-          "At nokarin matira ding manuk?",
+          // Spelling aligned to speaker (Nov 24); was "nokarin"
+          "At nukarin matira ding manuk?",
           "And where do chickens live?",
         ],
         ["Marco", "Matira la king kulungan da.", "They live in a chicken coop."],

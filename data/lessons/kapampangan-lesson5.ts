@@ -440,7 +440,8 @@ export const kapampanganLesson5: StructuredLesson = {
           "Wa, madalas kung bisitan ya.",
           "Yes, I often visit them.",
         ],
-        ["Person A", "Nokarin la matira?", "Where do they live?"],
+        // Spelling aligned to speaker (Nov 24); was "Nokarin"
+        ["Person A", "Nukarin la matira?", "Where do they live?"],
         ["Person B", "Keng probinsya la matira.", "They live in the province."],
         [
           "Person A",

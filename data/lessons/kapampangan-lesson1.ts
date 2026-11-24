@@ -298,7 +298,8 @@ export const kapampanganLesson1: StructuredLesson = {
     },
     {
       label: "Pattern 4: Asking Where Someone Is From",
-      pattern: "Taga nokarin ka?",
+      // Spelling aligned to speaker (Nov 24); was "nokarin"
+      pattern: "Taga nukarin ka?",
     },
   ],
   sentences: [
@@ -306,7 +307,8 @@ export const kapampanganLesson1: StructuredLesson = {
     { text: "Yaku i Ana.", meaning: "I am Ana.", audioUrl: require("../../assets/audio/kapampangan/Aku I ana.m4a") },
     { text: "Ing lagyu ku i Ana.", meaning: "My name is Ana.", audioUrl: require("../../assets/audio/kapampangan/Ing lagyu ku I ana.m4a") },
     { text: "Nanu ya ing lagyu mu?", meaning: "What is your name?", audioUrl: require("../../assets/audio/kapampangan/Nanu ya ing lagyu mu.m4a") },
-    { text: "Taga nokarin ka?", meaning: "Where are you from?", audioUrl: require("../../assets/audio/kapampangan/Taga nokarin ka.m4a") },
+    // Spelling aligned to speaker (Nov 24); was "nokarin"
+    { text: "Taga nukarin ka?", meaning: "Where are you from?", audioUrl: require("../../assets/audio/kapampangan/Taga nokarin ka.m4a") },
     { text: "Taga Angeles City ku.", meaning: "I am from Angeles City.", audioUrl: require("../../assets/audio/kapampangan/Taga Angeles city ku.m4a") },
     { text: "Masaya ku akilala daka.", meaning: "Nice to meet you.", audioUrl: require("../../assets/audio/kapampangan/Masaya ku akilala daka.m4a") },
     // Spelling aligned to speaker (Nov 24); was "banua"
@@ -329,7 +331,8 @@ export const kapampanganLesson1: StructuredLesson = {
       { speaker: "Mark", text: "Yaku i Mark. Masaya ku akilala daka." },
       {
         speaker: "Ana",
-        text: "Masaya ku din a makilala daka! Taga nokarin ka?",
+        // Spelling aligned to speaker (Nov 24); was "nokarin"
+        text: "Masaya ku din a makilala daka! Taga nukarin ka?",
       },
       // Spelling aligned to speaker (Nov 24); was "Kumusta"
       { speaker: "Mark", text: "Taga Pampanga ku. Comusta ka naman?" },
