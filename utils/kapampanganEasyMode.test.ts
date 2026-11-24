@@ -128,6 +128,41 @@ function correctAnswers(lesson: Lesson): { step: string; text: string }[] {
   return out;
 }
 
+/**
+ * The words each item tests: the matching term and its meaning; the
+ * correct answer of every step; and for a question, also the words its
+ * prompt asks about — quoted text ('What does "Maliit" mean?') or the
+ * word in "What does X mean?". So "What does Maliit mean?" → Small and a
+ * fill-in whose answer is "Maliit" both test "maliit".
+ */
+function testedWords(lesson: Lesson): { step: string; words: string[] }[] {
+  const asked = (prompt: string) => {
+    const quoted = [...prompt.matchAll(/["“]([^"”]+)["”]/g)].map((m) => m[1]);
+    const unquoted = prompt.match(/^What does ([^"“].*?) mean\??$/)?.[1];
+    return [...quoted, ...(unquoted ? [unquoted] : [])];
+  };
+  const out: { step: string; words: string[] }[] = [];
+  lesson.matchActivity?.pairs.forEach((pair, i) =>
+    out.push({ step: `matching pair ${i + 1}`, words: [pair.term, pair.answer] }),
+  );
+  lesson.choiceActivity?.questions.forEach((q, i) =>
+    out.push({ step: `choice ${i + 1}`, words: [correctText(q), ...asked(q.prompt)] }),
+  );
+  lesson.fillInBlanks?.items.forEach((item, i) =>
+    out.push({ step: `fill ${i + 1}`, words: [item.answer] }),
+  );
+  lesson.arrangeWords?.items.forEach((item, i) =>
+    out.push({ step: `arrange ${i + 1}`, words: [item.display] }),
+  );
+  lesson.speaking?.phrases.forEach((phrase, i) =>
+    out.push({ step: `speaking ${i + 1}`, words: [phrase.text] }),
+  );
+  lesson.assessment?.questions.forEach((q, i) =>
+    out.push({ step: `assessment ${i + 1}`, words: [correctText(q), ...asked(q.prompt)] }),
+  );
+  return out.map(({ step, words }) => ({ step, words: [...new Set(words.map(normalize))] }));
+}
+
 const questions = (lesson: Lesson) => [
   ...(lesson.choiceActivity?.questions ?? []),
   ...(lesson.assessment?.questions ?? []),
@@ -180,6 +215,19 @@ describe("Easy mode: Kapampangan Lessons 1–10", async () => {
         const first = seen.get(key);
         if (first !== undefined) repeats.push(`"${text}" (${first} and ${step})`);
         else seen.set(key, step);
+      }
+      assert.deepEqual(repeats, []);
+    });
+
+    test(`${file}: no word is tested in two items`, () => {
+      const seen = new Map<string, string>();
+      const repeats: string[] = [];
+      for (const { step, words } of testedWords(lesson)) {
+        for (const word of words) {
+          const first = seen.get(word);
+          if (first !== undefined && first !== step) repeats.push(`"${word}" (${first} and ${step})`);
+          else seen.set(word, step);
+        }
       }
       assert.deepEqual(repeats, []);
     });
