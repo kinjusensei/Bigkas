@@ -9,6 +9,16 @@ import { kapampanganLesson7 } from "./kapampangan-lesson7";
 import { kapampanganLesson8 } from "./kapampangan-lesson8";
 import { kapampanganLesson9 } from "./kapampangan-lesson9";
 import { kapampanganLesson10 } from "./kapampangan-lesson10";
+import { kapampanganLesson11 } from "./kapampangan-lesson11";
+import { kapampanganLesson12 } from "./kapampangan-lesson12";
+import { kapampanganLesson13 } from "./kapampangan-lesson13";
+import { kapampanganLesson14 } from "./kapampangan-lesson14";
+import { kapampanganLesson15 } from "./kapampangan-lesson15";
+import { kapampanganLesson16 } from "./kapampangan-lesson16";
+import { kapampanganLesson17 } from "./kapampangan-lesson17";
+import { kapampanganLesson18 } from "./kapampangan-lesson18";
+import { kapampanganLesson19 } from "./kapampangan-lesson19";
+import { kapampanganLesson20 } from "./kapampangan-lesson20";
 import { tagalogLesson1 } from "./tagalog-lesson1";
 import { tagalogLesson2 } from "./tagalog-lesson2";
 import { tagalogLesson3 } from "./tagalog-lesson3";
@@ -103,6 +113,17 @@ export const structuredLessonsById: Record<string, StructuredLesson> = {
   [kapampanganLesson8.lessonId]: kapampanganLesson8,
   [kapampanganLesson9.lessonId]: kapampanganLesson9,
   [kapampanganLesson10.lessonId]: kapampanganLesson10,
+  // Intermediate mode, from the speaker questionnaire (Part 2).
+  [kapampanganLesson11.lessonId]: kapampanganLesson11,
+  [kapampanganLesson12.lessonId]: kapampanganLesson12,
+  [kapampanganLesson13.lessonId]: kapampanganLesson13,
+  [kapampanganLesson14.lessonId]: kapampanganLesson14,
+  [kapampanganLesson15.lessonId]: kapampanganLesson15,
+  [kapampanganLesson16.lessonId]: kapampanganLesson16,
+  [kapampanganLesson17.lessonId]: kapampanganLesson17,
+  [kapampanganLesson18.lessonId]: kapampanganLesson18,
+  [kapampanganLesson19.lessonId]: kapampanganLesson19,
+  [kapampanganLesson20.lessonId]: kapampanganLesson20,
   [tagalogLesson11.lessonId]: tagalogLesson11,
   [tagalogLesson12.lessonId]: tagalogLesson12,
   [tagalogLesson13.lessonId]: tagalogLesson13,
