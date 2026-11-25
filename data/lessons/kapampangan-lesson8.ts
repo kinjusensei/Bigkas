@@ -2,11 +2,7 @@ import {
   LessonExpressionGroup,
   StructuredLesson,
 } from "../../types/structuredLesson";
-import {
-  dialogue,
-  sentences,
-  words,
-} from "./lessonHelpers";
+import { dialogue, sentences, words } from "./lessonHelpers";
 
 // Kapampangan Lesson 8 — copied from "Kapampangan_Lesson_8.docx", a
 // translation of the Tagalog Lesson 8. The animal and nature words and
@@ -401,7 +397,11 @@ export const kapampanganLesson8: StructuredLesson = {
           "At nukarin matira ding manuk?",
           "And where do chickens live?",
         ],
-        ["Marco", "Matira la king kulungan da.", "They live in a chicken coop."],
+        [
+          "Marco",
+          "Matira la king kulungan da.",
+          "They live in a chicken coop.",
+        ],
       ]),
     },
     {

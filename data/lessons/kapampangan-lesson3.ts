@@ -1,9 +1,8 @@
 import {
   LessonAssessmentQuestion,
   LessonExpressionGroup,
-  LessonFillBlankItem,
   LessonSpeaking,
-  StructuredLesson,
+  StructuredLesson
 } from "../../types/structuredLesson";
 
 // Kapampangan Lesson 3 — copied from "Kapampangan_Lesson_3.pdf", a
@@ -504,9 +503,9 @@ export const kapampanganLesson3: StructuredLesson = {
       // Spelling aligned (Nov 24): "adwampulung" → "adwang pulung".
       {
         id: "1",
-        sentence: "Ing kwaderno ya mangabayaran ning _______ pisu.",
+        sentence: "Ing kwaderno ya mangabayaran ning _______ pesus.",
         hint: "20",
-        answer: "adwang pulung",
+        answer: "bente",
         title: "Fill in the Blanks",
         instructions:
           "Complete each sentence using the correct Kapampangan number.",

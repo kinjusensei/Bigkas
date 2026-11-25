@@ -136,7 +136,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       { term: "Pakiusap.", meaning: "Please. / A request." },
       { term: "Saupan mu ku.", meaning: "Please help me." },
       // Spelling aligned to speaker (Nov 24); was "Mapalyari"
-      { term: "Malyari mu ba kung saupan?", meaning: "Can you help me?" },
+      { term: "Malyari pu ba manyad saup?", meaning: "Can you help me?" },
       {
         // Spelling aligned to speaker (Nov 24); was "Mapalyari"
         term: "Malyari pu ba kung magtanung?",
