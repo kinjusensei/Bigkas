@@ -4,7 +4,7 @@ Generated from data/lessons/kapampangan-lesson11.ts to kapampangan-lesson20.ts. 
 
 Each lesson has 15 items in the questionnaire's order: #1 matching (5 pairs; the English options its answer key doesn't use are the distractors), #2–6 multiple choice, #7–9 Arrange the words (a situation card "What would you say?"; the English meaning shows after checking), #10–12 speaking, #13–15 lesson assessment. Pass mark 66% (2 of 3 assessment questions). 60 XP per lesson, every step earning XP. The vocabulary step shows only the matching pairs.
 
-Lesson 12 #2 is the only held item (see "Waiting for speaker" and docs/kapampangan/intermediate-held-for-speaker.md); utils/kapampanganIntermediateMode.test.ts requires 15 items and 5 matching pairs for every other lesson. The items filled on Nov 26 come from the speaker's check sheet (kapampangan-intermediate-11-items-for-speaker.docx) and are marked "Speaker-provided" or "Speaker-confirmed".
+Lesson 12 #2 is the only held item (see "Waiting for speaker" and docs/kapampangan/speaker-checklist.md); utils/kapampanganIntermediateMode.test.ts requires 15 items and 5 matching pairs for every other lesson. The items filled on Nov 26 come from the speaker's check sheet (kapampangan-intermediate-11-items-for-speaker.docx) and are marked "Speaker-provided" or "Speaker-confirmed".
 
 | Lesson | Title | Items | From speaker | Waiting | Pass mark |
 |---|---|---|---|---|---|
@@ -241,7 +241,7 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 ## Waiting for speaker
 
-Not imported; the slot stays empty until the speaker answers (also in docs/kapampangan/intermediate-held-for-speaker.md):
+Not imported; the slot stays empty until the speaker answers (also in docs/kapampangan/speaker-checklist.md):
 
 - L12 #2: "The hospital is across from the park." Answer "King arap ning parke". The speaker says arap/harapan = front, so this does not mean "across from". Needs the Kapampangan for "across from the park".
 
@@ -269,7 +269,7 @@ Differences between the sheet and what was entered:
 
 The only exception in utils/kapampanganIntermediateMode.test.ts (SPELLING_EXCEPTIONS):
 
-- L13 #9: "Nokarin" kept as the speaker wrote it (the Easy choice is "Nukarin", which is also this lesson's matching term). Listed in docs/kapampangan/intermediate-held-for-speaker.md.
+- L13 #9: "Nokarin" kept as the speaker wrote it (the Easy choice is "Nukarin", which is also this lesson's matching term). Listed in docs/kapampangan/speaker-checklist.md.
 
 Resolved Nov 26: L13 #8–9 distractors replaced, L14 #3 prompt shortened (see above). The test now checks that no distractor is a correct answer and no answer is inside its own prompt, with no exceptions.
 

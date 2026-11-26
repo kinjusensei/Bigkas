@@ -57,3 +57,32 @@ sentence still reads correctly.
   Easy mode.
 
 Which spelling should Lesson 13 use?
+
+## Advanced (Lessons 21–30)
+
+The full question list is docs/advanced-mode-kapampangan-questions.md.
+
+### Lesson 30: can't be released until the passage is translated
+
+L30 #17–20 (assessment) ask about the reading passage "Metung a Makabuluhang
+Karanasan", which isn't in the questionnaire. The four questions are in the
+app, but no passage is shown. Needed: the Kapampangan passage. The Tagalog
+passage to translate is in docs/kapampangan/l30-passage-for-speaker.md.
+
+### Spelling to check
+
+Kept exactly as written in Part 3; Easy mode uses "aintindian" and
+"Comusta". Which spelling should the Advanced lessons use?
+
+- "Aintindyan" / "aintindyan": L21 #15 (speaking), L23 #2 and #4 (options),
+  L27 #1 (matching term), L27 #4 (option), L27 #9 (arrange answer and tile),
+  L29 #2 (option).
+- "Komusta" / "komusta": L23 #18 (option), L28 #9 (arrange answer and tile).
+
+### To confirm
+
+- L25 #5: the second option set is used (A. mekipagkit · B. makipagkit na
+  ngeni · C. makipagkit pa mu), answer C. The answer line also said "or B.
+  makipagkit".
+- L27 #8: the second choice set is used (apasa na · apasa pa · apapasa),
+  answer "apasa pa".
