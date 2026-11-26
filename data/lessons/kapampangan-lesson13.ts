@@ -1,18 +1,14 @@
 import { StructuredLesson } from "../../types/structuredLesson";
 
-// Kapampangan Lesson 13 (Intermediate mode: 10 of 15 items, 5 waiting for speaker; pass mark 66%).
+// Kapampangan Lesson 13 (Intermediate mode: 15 items; pass mark 66%).
 // Every Kapampangan word, sentence and answer is from the speaker
 // questionnaire (docs/kapampangan/kapampangan-questionnaire-with-answers.docx,
 // Part 2 · Intermediate), copied exactly except for the mechanical fixes
 // noted on each item. The English intro, titles and instructions are not
 // from the questionnaire.
 //
-// Waiting for speaker (not imported; see docs/intermediate-mode-kapampangan-questions.md):
-// - #8 (arrange): Missing in the questionnaire (Lesson 13 has only one Arrange the words item).
-// - #9 (arrange): Missing in the questionnaire (Lesson 13 has only one Arrange the words item).
-// - #10 (speaking): Missing in the questionnaire (Lesson 13 has no Speaking items).
-// - #11 (speaking): Missing in the questionnaire (Lesson 13 has no Speaking items).
-// - #12 (speaking): Missing in the questionnaire (Lesson 13 has no Speaking items).
+// Items #8–12 were missing from the questionnaire; they are speaker-provided
+// (docs: kapampangan-intermediate-11-items-for-speaker.docx, Part A).
 
 export const kapampanganLesson13: StructuredLesson = {
   lessonId: "kapampangan_13",
@@ -128,7 +124,7 @@ export const kapampanganLesson13: StructuredLesson = {
     ],
   },
 
-  // Arrange the Words (#7). The card shows the situation ("What
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
   // would you say?"); the English meaning shows after the check.
   arrangeWords: {
     title: "Arrange the Words",
@@ -145,6 +141,50 @@ export const kapampanganLesson13: StructuredLesson = {
         situation: "You’re enrolling at a new school and want to know the deadline. Ask the staff politely.",
         distractors: ["bayad"],
       },
+      // Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx,
+      // item 1), item #8. The speaker wrote it without the "?".
+      // Distractors "bayad" and "programa" (from #6's options and prompt),
+      // on the developer's instruction; they replace "nukarin" and
+      // "kapilan", which are this lesson's matching terms.
+      {
+        id: "2",
+        words: ["kailangan", "tamu", "ba", "magparehistru"],
+        answer: ["Kailangan", "tamu", "ba", "magparehistru"],
+        display: "Kailangan tamu ba magparehistru?",
+        meaning: "Do we need to register?",
+        situation: "Your friend tells you about a school competition. Ask whether the two of you need to sign up.",
+        distractors: ["bayad", "programa"],
+      },
+      // Speaker-provided (item 2), item #9. Spelled "Nokarin" as the speaker
+      // wrote it (the Easy choice is "Nukarin"; see the review doc).
+      // Distractors "palengki" and "programa" (from #6's options and
+      // prompt), on the developer's instruction; they replace "kapilan" and
+      // "ninu".
+      {
+        id: "3",
+        words: ["nokarin", "ya", "maganap", "ini"],
+        answer: ["Nokarin", "ya", "maganap", "ini"],
+        display: "Nokarin ya maganap ini?",
+        meaning: "Where will it be held?",
+        situation: "You heard there’s a competition on Saturday. Ask about its venue.",
+        distractors: ["palengki", "programa"],
+      },
+    ],
+  },
+
+  // Speaking (3 phrases: #10, #11, #12). Speaker-provided
+  // (kapampangan-intermediate-11-items-for-speaker.docx, items 3–5).
+  speaking: {
+    title: "Speaking Practice",
+    instructions: "Say each sentence aloud in Kapampangan.",
+    phrases: [
+      // Speaker-provided (item 3), item #10.
+      { id: "1", text: "Nanu nanu pu reng kailangan a dokumentu?", meaning: "What are the required documents?" },
+      // Speaker-provided (item 4), item #11.
+      { id: "2", text: "Makananu ko pu mag apply?", meaning: "How can I apply?" },
+      // Speaker-provided (item 5), item #12. The speaker's sheet ends it
+      // with "?"; written with "." as instructed.
+      { id: "3", text: "Salamat pu kekayung oras.", meaning: "Thank you for your time." },
     ],
   },
 
@@ -193,14 +233,14 @@ export const kapampanganLesson13: StructuredLesson = {
     ],
   },
 
-  // Every step earns XP; total 60. No speaking step yet (waiting for speaker), so
-  // its 10 XP is shared by the practice activities and the assessment.
+  // Every step earns XP; total 60.
   rewards: {
     items: [
       { section: "vocabulary", label: "Complete Vocabulary Learning", xp: 10 },
       { section: "match", label: "Complete the Matching Activity", xp: 10 },
-      { section: "sentences", label: "Complete Practice Activities", xp: 20 },
-      { section: "assessment", label: "Pass Lesson Assessment", xp: 20 },
+      { section: "sentences", label: "Complete Practice Activities", xp: 15 },
+      { section: "speaking", label: "Complete Speaking Practice", xp: 10 },
+      { section: "assessment", label: "Pass Lesson Assessment", xp: 15 },
     ],
     total: 60,
   },

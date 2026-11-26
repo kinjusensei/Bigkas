@@ -1,14 +1,14 @@
 import { StructuredLesson } from "../../types/structuredLesson";
 
-// Kapampangan Lesson 17 (Intermediate mode: 15 of 15 items; pass mark 66%).
+// Kapampangan Lesson 17 (Intermediate mode: 15 items; pass mark 66%).
 // Every Kapampangan word, sentence and answer is from the speaker
 // questionnaire (docs/kapampangan/kapampangan-questionnaire-with-answers.docx,
 // Part 2 · Intermediate), copied exactly except for the mechanical fixes
 // noted on each item. The English intro, titles and instructions are not
 // from the questionnaire.
 //
-// Waiting for speaker (not imported; see docs/intermediate-mode-kapampangan-questions.md):
-// - #1 (match pair): The pair "Silyo" = "Bowl": please confirm the word and its meaning.
+// The Silyo pair was held and is now speaker-confirmed (Bowl = silyo;
+// kapampangan-intermediate-11-items-for-speaker.docx, Part B, item 10).
 
 export const kapampanganLesson17: StructuredLesson = {
   lessonId: "kapampangan_17",
@@ -32,20 +32,23 @@ export const kapampanganLesson17: StructuredLesson = {
     { term: "Bayaran", meaning: "Bill" },
     { term: "Tinidor", meaning: "Fork" },
     { term: "Luklukan", meaning: "Chair" },
+    // Speaker-confirmed (Bowl = silyo).
+    { term: "Silyo", meaning: "Bowl" },
   ],
 
-  // Matching (4 pairs): the pairs follow the answer key's letters; the
+  // Matching (5 pairs): the pairs follow the answer key's letters; the
   // English options it doesn't use are the distractors.
   matchActivity: {
     title: "Match the Vocabulary",
     instructions: "Match the Kapampangan words with their English meanings.",
-    // Matching: pair "Silyo" = "Bowl" held; its meaning is not used as a distractor either.
     // From speaker questionnaire (Part 2), item #1.
     pairs: [
       { id: "1", term: "Resibu", answer: "Receipt" },
       { id: "2", term: "Bayaran", answer: "Bill" },
       { id: "3", term: "Tinidor", answer: "Fork" },
       { id: "4", term: "Luklukan", answer: "Chair" },
+      // Speaker-confirmed (Bowl = silyo).
+      { id: "5", term: "Silyo", answer: "Bowl" },
     ],
     // From speaker questionnaire (Part 2): its unused English options.
     distractors: ["Drinking glass", "Knife", "Plate"],

@@ -1,14 +1,15 @@
 import { StructuredLesson } from "../../types/structuredLesson";
 
-// Kapampangan Lesson 19 (Intermediate mode: 14 of 15 items, 1 waiting for speaker; pass mark 66%).
+// Kapampangan Lesson 19 (Intermediate mode: 15 items; pass mark 66%).
 // Every Kapampangan word, sentence and answer is from the speaker
 // questionnaire (docs/kapampangan/kapampangan-questionnaire-with-answers.docx,
 // Part 2 · Intermediate), copied exactly except for the mechanical fixes
 // noted on each item. The English intro, titles and instructions are not
 // from the questionnaire.
 //
-// Waiting for speaker (not imported; see docs/intermediate-mode-kapampangan-questions.md):
-// - #2 (choice): The prompt asks "What does gumising mean?"; "gumising" looks like the Tagalog form (L11 #13 has "gigising"). Please confirm the Kapampangan word.
+// #2 was held ("gumising" is Tagalog) and is now speaker-provided
+// ("migising"; kapampangan-intermediate-11-items-for-speaker.docx, Part B,
+// item 11).
 
 export const kapampanganLesson19: StructuredLesson = {
   lessonId: "kapampangan_19",
@@ -52,14 +53,27 @@ export const kapampanganLesson19: StructuredLesson = {
     distractors: ["To read", "To run", "To walk"],
   },
 
-  // Multiple choice (4 questions: #3, #4, #5, #6).
+  // Multiple choice (5 questions: #2, #3, #4, #5, #6).
   choiceActivity: {
     title: "Choose the Correct Answer",
     instructions: "Choose the correct answer.",
     questions: [
-      // From speaker questionnaire (Part 2), item #3.
+      // From speaker questionnaire (Part 2), item #2. Speaker-provided:
+      // "migising" replaces the Tagalog "gumising"; options unchanged.
       {
         id: 1,
+        prompt: "What does migising mean?",
+        options: [
+          { key: "A", text: "To sleep" },
+          { key: "B", text: "To wake up" },
+          { key: "C", text: "To eat" },
+          { key: "D", text: "To walk" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #3.
+      {
+        id: 2,
         prompt: "Which word means “to rest”?",
         options: [
           { key: "A", text: "Magpaynawa" },
@@ -71,7 +85,7 @@ export const kapampanganLesson19: StructuredLesson = {
       },
       // From speaker questionnaire (Part 2), item #4.
       {
-        id: 2,
+        id: 3,
         title: "Identify the Frequency Expression",
         prompt: "Parati",
         options: [
@@ -83,7 +97,7 @@ export const kapampanganLesson19: StructuredLesson = {
       },
       // From speaker questionnaire (Part 2), item #5.
       {
-        id: 3,
+        id: 4,
         title: "Identify the Frequency Expression",
         prompt: "Maralas",
         options: [
@@ -95,7 +109,7 @@ export const kapampanganLesson19: StructuredLesson = {
       },
       // From speaker questionnaire (Part 2), item #6.
       {
-        id: 4,
+        id: 5,
         title: "Identify the Frequency Expression",
         prompt: "Misan-misan",
         options: [

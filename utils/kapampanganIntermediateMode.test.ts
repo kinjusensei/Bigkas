@@ -1,6 +1,6 @@
 // Run with: npm test
-// Intermediate mode rules for Kapampangan Lessons 11–20 (15 items each, less
-// the items waiting for the speaker). Fails if a lesson doesn't have
+// Intermediate mode rules for Kapampangan Lessons 11–20 (15 items each; only
+// Lesson 12 has 14, with #2 still waiting for the speaker). Fails if a lesson doesn't have
 // 1 matching activity with 5 pairs and 2–4 distractors, 5 multiple-choice
 // questions, 3 Arrange the Words items, 3 speaking phrases and 3 assessment
 // questions (pass mark 66%), counting the held slots in HELD below as
@@ -8,14 +8,17 @@
 // or an English meaning, whose tiles don't build its answer exactly, or
 // with a distractor tile that is one of its answer words; repeats a correct
 // answer or a tested word inside the lesson; has a distractor equal to a
-// correct answer of the lesson; shares a question prompt or arrange
+// correct answer of the lesson; has a question whose answer is inside its
+// own prompt; shares a question prompt or arrange
 // situation with another lesson; uses a spelling Easy mode replaced; or
 // leaves a step without XP (each lesson's rewards total 60).
 //
 // The items come from the speaker questionnaire, Part 2 · Intermediate
-// (docs/kapampangan/kapampangan-questionnaire-with-answers.docx). The held
-// items are listed in docs/intermediate-mode-kapampangan-questions.md under
-// "Waiting for speaker".
+// (docs/kapampangan/kapampangan-questionnaire-with-answers.docx), and the
+// speaker's answers to the check sheet
+// (kapampangan-intermediate-11-items-for-speaker.docx). The held item is in
+// docs/kapampangan/intermediate-held-for-speaker.md; the speaker's text kept
+// against a rule is in SPELLING_EXCEPTIONS.
 //
 // Lesson files are loaded the same way as in easyMode.test.ts: add ".ts"
 // to relative imports, transpile with TypeScript, and stub require() for
@@ -90,19 +93,24 @@ type Lesson = {
 const FULL = { pairs: 5, choice: 5, arrange: 3, speaking: 3, assessment: 3 };
 type Counts = typeof FULL;
 
-// Slots waiting for the speaker (not imported), per lesson.
+// Slots waiting for the speaker (not imported), per lesson. The only one:
+// L12 #2 (the speaker says "arap/harapan" = front, so "King arap ning
+// parke" doesn't mean "across from"). Every other lesson has 15 items.
 const HELD: Record<number, Partial<Counts>> = {
-  12: { choice: 1 }, // #2: does "arap" mean across from?
-  13: { arrange: 2, speaking: 3 }, // #8–9 and #10–12 missing
-  14: { pairs: 1, choice: 1, assessment: 1 }, // Itamu pair, #2 "kata", #15 Mi vs Kekami
-  17: { pairs: 1 }, // Silyo pair
-  19: { choice: 1 }, // #2 gumising
+  12: { choice: 1 },
 };
 
 const LESSON_NUMBERS = Array.from({ length: 10 }, (_, i) => i + 11);
 
 // Easy-mode spelling choices that must hold in the new lessons too.
 const REPLACED_SPELLINGS = [/\bkomusta\b/i, /\baintindyan\b/i, /\bnokarin\b/i];
+
+// Speaker-provided text kept exactly as written although it breaks a rule
+// above; each is listed in docs/intermediate-mode-kapampangan-questions.md.
+// Lesson 13 #9 "Nokarin ya maganap ini?" (Easy spells it "Nukarin").
+const SPELLING_EXCEPTIONS: Record<number, string[]> = {
+  13: ["Nokarin ya maganap ini?", "nokarin", "Nokarin"],
+};
 
 async function loadLesson(file: string): Promise<Lesson> {
   const mod = await import(pathToFileURL(path.join(lessonsDir, file)).href);
@@ -288,13 +296,29 @@ describe("Intermediate mode: Kapampangan Lessons 11–20", async () => {
       assert.deepEqual(distractors.filter((d) => answers.has(normalize(d))), []);
     });
 
+    test(`${file}: no answer appears inside its own prompt`, () => {
+      const inside: string[] = [];
+      for (const q of questions(lesson)) {
+        // Compare as whole words: "kata" in "… kata king …", not "makatuki".
+        const words = (text: string) =>
+          ` ${normalize(text).replace(/[^\p{L}\p{N}'-]+/gu, " ").trim()} `;
+        if (words(q.prompt).includes(words(correctText(q)))) {
+          inside.push(`"${correctText(q)}" in "${q.prompt}"`);
+        }
+      }
+      assert.deepEqual(inside, []);
+    });
+
     test(`${file}: no question prompt repeats inside the lesson`, () => {
       const list = questions(lesson).map((q) => normalize(`${q.title ?? ""} ${q.prompt}`));
       assert.deepEqual(list.filter((p, i) => list.indexOf(p) !== i), []);
     });
 
     test(`${file}: Easy-mode spellings (Comusta, aintindian, Nukarin)`, () => {
-      const found = kapampanganText(lesson).filter((t) => REPLACED_SPELLINGS.some((re) => re.test(t)));
+      const allowed = new Set(SPELLING_EXCEPTIONS[n] ?? []);
+      const found = kapampanganText(lesson).filter(
+        (t) => !allowed.has(t) && REPLACED_SPELLINGS.some((re) => re.test(t)),
+      );
       assert.deepEqual(found, []);
     });
 
