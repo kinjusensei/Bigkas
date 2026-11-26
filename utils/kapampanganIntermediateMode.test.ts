@@ -17,7 +17,7 @@
 // (docs/kapampangan/kapampangan-questionnaire-with-answers.docx), and the
 // speaker's answers to the check sheet
 // (kapampangan-intermediate-11-items-for-speaker.docx). The held item is in
-// docs/kapampangan/intermediate-held-for-speaker.md; the speaker's text kept
+// docs/kapampangan/speaker-checklist.md; the speaker's text kept
 // against a rule is in SPELLING_EXCEPTIONS.
 //
 // Lesson files are loaded the same way as in easyMode.test.ts: add ".ts"
