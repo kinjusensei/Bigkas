@@ -4,19 +4,19 @@ Generated from data/lessons/kapampangan-lesson11.ts to kapampangan-lesson20.ts. 
 
 Each lesson has 15 items in the questionnaire's order: #1 matching (5 pairs; the English options its answer key doesn't use are the distractors), #2–6 multiple choice, #7–9 Arrange the words (a situation card "What would you say?"; the English meaning shows after checking), #10–12 speaking, #13–15 lesson assessment. Pass mark 66% (2 of 3 assessment questions). 60 XP per lesson, every step earning XP. The vocabulary step shows only the matching pairs.
 
-Held items (see "Waiting for speaker") leave their slot empty; utils/kapampanganIntermediateMode.test.ts allows exactly those slots.
+Lesson 12 #2 is the only held item (see "Waiting for speaker" and docs/kapampangan/intermediate-held-for-speaker.md); utils/kapampanganIntermediateMode.test.ts requires 15 items and 5 matching pairs for every other lesson. The items filled on Nov 26 come from the speaker's check sheet (kapampangan-intermediate-11-items-for-speaker.docx) and are marked "Speaker-provided" or "Speaker-confirmed".
 
 | Lesson | Title | Items | From speaker | Waiting | Pass mark |
 |---|---|---|---|---|---|
 | 11 | Common Daily Conversations | 15 | 15 | 0 | 66% |
 | 12 | Giving Directions and Locations | 14 | 14 | 1 | 66% |
-| 13 | Asking for Information | 10 | 10 | 5 | 66% |
-| 14 | Pronouns and Common Verbs | 13 (matching has 4 pairs) | 13 | 2 | 66% |
+| 13 | Asking for Information | 15 | 15 | 0 | 66% |
+| 14 | Pronouns and Common Verbs | 15 | 15 | 0 | 66% |
 | 15 | Basic Sentence Structure | 15 | 15 | 0 | 66% |
 | 16 | Constructing More Complex Sentences | 15 | 15 | 0 | 66% |
-| 17 | Ordering Food | 15 (matching has 4 pairs) | 15 | 0 | 66% |
+| 17 | Ordering Food | 15 | 15 | 0 | 66% |
 | 18 | Shopping and Buying | 15 | 15 | 0 | 66% |
-| 19 | Talking About Daily Activities | 14 | 14 | 1 | 66% |
+| 19 | Talking About Daily Activities | 15 | 15 | 0 | 66% |
 | 20 | Describing People, Places, and Things | 15 | 15 | 0 | 66% |
 
 ## Kapampangan Lesson 11: Common Daily Conversations
@@ -46,7 +46,7 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 | # | Activity | Question / prompt | Choices, pairs or tiles | Correct answer | Status |
 |---|---|---|---|---|---|
 | 1 | Matching | Match each Kapampangan word with its English meaning. | Kaili → Left; Tulid → Straight; Arapan → Front; Pangulu → North; Mauli → South. Distractors: Right, West, Behind | Each pair as listed | From speaker questionnaire (Part 2) |
-| 2 | Choice | The hospital is across from the park. | — | — | Waiting for speaker: The prompt says "across from"; the answer "King arap ning parke" — does arap mean across from, or in front of? |
+| 2 | Choice | The hospital is across from the park. | — | — | Waiting for speaker: the questionnaire's answer is "King arap ning parke", but the speaker says arap/harapan = front (Part B item 6), so it doesn't mean "across from". Needs the Kapampangan for "across from the park". |
 | 3 | Multiple choice | The parking area is behind the building. | A. King arap ning gusali<br>B. King lele ning gusali<br>C. King gulut ning gusali<br>D. King kilub ning gusali | C. King gulut ning gusali | From speaker questionnaire (Part 2) |
 | 4 | Multiple choice | The pharmacy is near the market. | A. Marayu king palengki<br>B. Malapit king palengki<br>C. King lalam ning palengki<br>D. King babo ning palengki | B. Malapit king palengki | From speaker questionnaire (Part 2) |
 | 5 | Multiple choice | [Identify the Correct Direction] You are facing north. You need to go east. Which way should you turn? | A. Kumanan<br>B. Kumaili<br>C. Dumiretsu<br>D. Tuknang | A. Kumanan | From speaker questionnaire (Part 2) |
@@ -74,24 +74,24 @@ Total: 14 (1 waiting for speaker) · Passing is decided by the assessment (passP
 | 5 | Multiple choice | [Identify the Polite Expression] You want someone to explain a word. | A. Nanu pu ing buri nang sabyan ning salitang ini?<br>B. Ninu ing sinabi kaniti?<br>C. Kapilan ya sinabi ini?<br>D. Nukarin ya menibat ini? | A. Nanu pu ing buri nang sabyan ning salitang ini? | From speaker questionnaire (Part 2) |
 | 6 | Multiple choice | [Identify the Correct Follow-up Question] Initial Question: Kapilan ya mag-umpisa ing programa? Response: King Lunes. | A. Magkanu ing bayad?<br>B. Nanung oras ya mag-umpisa ini?<br>C. Ninu ing sinali kaniti?<br>D. Nukarin ing palengki? | B. Nanung oras ya mag-umpisa ini? | From speaker questionnaire (Part 2) |
 | 7 | Arrange the words | What would you say? You’re enrolling at a new school and want to know the deadline. Ask the staff politely. | Tiles: Kapilan, pamagpalista, pu, ing, ning, aldo, tawling. Distractors: bayad | Kapilan pu ing tawling aldo ning pamagpalista? — “When is the last day of enrollment?” | From speaker questionnaire (Part 2); Arrange: distractor tile "nukarin" left out: it is a correct answer of another step in this lesson. |
-| 8 | Arrange | (missing) | — | — | Waiting for speaker: Missing in the questionnaire (Lesson 13 has only one Arrange the words item). |
-| 9 | Arrange | (missing) | — | — | Waiting for speaker: Missing in the questionnaire (Lesson 13 has only one Arrange the words item). |
-| 10 | Speaking | (missing) | — | — | Waiting for speaker: Missing in the questionnaire (Lesson 13 has no Speaking items). |
-| 11 | Speaking | (missing) | — | — | Waiting for speaker: Missing in the questionnaire (Lesson 13 has no Speaking items). |
-| 12 | Speaking | (missing) | — | — | Waiting for speaker: Missing in the questionnaire (Lesson 13 has no Speaking items). |
+| 8 | Arrange the words | What would you say? Your friend tells you about a school competition. Ask whether the two of you need to sign up. | Tiles: kailangan, tamu, ba, magparehistru. Distractors: bayad, programa | Kailangan tamu ba magparehistru? — “Do we need to register?” | Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx, Part A item 1). The sheet has no "?". Distractors "bayad" and "programa" (from #6) on the developer's instruction, replacing the matching terms "nukarin" and "kapilan". |
+| 9 | Arrange the words | What would you say? You heard there’s a competition on Saturday. Ask about its venue. | Tiles: nokarin, ya, maganap, ini. Distractors: palengki, programa | Nokarin ya maganap ini? — “Where will it be held?” | Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx, Part A item 2). Spelled "Nokarin" as written (Easy uses "Nukarin"; kept, see "Kept as given"). Distractors "palengki" and "programa" (from #6) on the developer's instruction, replacing "kapilan" and "ninu". |
+| 10 | Speaking | Say this in Kapampangan: “What are the required documents?” | — | Nanu nanu pu reng kailangan a dokumentu? | Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx, Part A item 3) |
+| 11 | Speaking | Say this in Kapampangan: “How can I apply?” | — | Makananu ko pu mag apply? | Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx, Part A item 4) |
+| 12 | Speaking | Say this in Kapampangan: “Thank you for your time.” | — | Salamat pu kekayung oras. | Speaker-provided (kapampangan-intermediate-11-items-for-speaker.docx, Part A item 5). The sheet ends it with "?"; written with "." as instructed. |
 | 13 | Lesson assessment | Which question asks for a reason? | A. Obat melyari ini?<br>B. Nukarin melyari ini?<br>C. Kapilan melyari ini?<br>D. Ninu ing atyu karin? | A. Obat melyari ini? | From speaker questionnaire (Part 2) |
 | 14 | Lesson assessment | Which question asks about the number of participants? | A. Ninu ing kalahok?<br>B. Kapilan ing kalahok?<br>C. Pilan la reng kalahok?<br>D. Nukarin ing kalahok? | C. Pilan la reng kalahok? | From speaker questionnaire (Part 2) |
 | 15 | Lesson assessment | What does “Ustu pu wari ing pamagintindi ku?” mean? | A. Do I have the correct address?<br>B. Is my understanding correct?<br>C. Can I ask another question?<br>D. Where should I go? | B. Is my understanding correct? | From speaker questionnaire (Part 2) |
 
-Total: 10 (5 waiting for speaker) · Passing is decided by the assessment (passPercent: 66%)
+Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 ## Kapampangan Lesson 14: Pronouns and Common Verbs
 
 | # | Activity | Question / prompt | Choices, pairs or tiles | Correct answer | Status |
 |---|---|---|---|---|---|
-| 1 | Matching | Match the Kapampangan pronoun with its English meaning. | Yaku → I; Iya → He / She; Ikayu → You (plural or respectful singular); Ila → They. Distractors: We, including the listener, Mine, Our, excluding the listener | Each pair as listed | From speaker questionnaire (Part 2); Matching: pair "Itamu" = "Ours, including the listener" held; its meaning is not used as a distractor either. |
-| 2 | Choice | Ika at yaku munta kata king aklatan. Mag-aral ______ karin. (You and I are going to the library. We will study there.) | — | — | Waiting for speaker: The answer "kata" is already in the sentence ("Ika at yaku munta kata king aklatan. Mag-aral ______ karin."), so the blank gives it away. |
-| 3 | Multiple choice | Yaku at deng kakaluguran ku mako kami, pero e ka kayabe. Mako ______ pota. (My friends and I are leaving, but you are not coming along. We are leaving later.) | A. tamu<br>B. kami<br>C. kayu<br>D. ya | B. kami | From speaker questionnaire (Part 2) |
+| 1 | Matching | Match the Kapampangan pronoun with its English meaning. | Yaku → I; Iya → He / She; Ikayu → You (plural or respectful singular); Ila → They; Itamu → We, including the listener. Distractors: Mine, Our, excluding the listener, Ours, including the listener | Each pair as listed | From speaker questionnaire (Part 2); Itamu pair Speaker-confirmed (speaker: Itamu = tayo; Part B item 7): the questionnaire's key gave "Ours, including the listener", now a distractor. |
+| 2 | Multiple choice | Mag-aral ______ karin. (You and I will study there.) | A. kami<br>B. la<br>C. kata<br>D. mi | C. kata | From speaker questionnaire (Part 2); prompt changed on developer's instruction, to confirm by speaker (first sentence "Ika at yaku munta kata king aklatan." removed because it contained the answer; English changed to "You and I will study there."). The speaker left Part B item 8 blank. Wrong options "kami" and "mi" are the answers of #3 and #15. |
+| 3 | Multiple choice | Mako ______ pota. (My friends and I are leaving, but you are not coming along. We are leaving later.) | A. tamu<br>B. kami<br>C. kayu<br>D. ya | B. kami | From speaker questionnaire (Part 2); prompt changed on developer's instruction, to confirm by speaker (first sentence "Yaku at deng kakaluguran ku mako kami, pero e ka kayabe." removed because it contained the answer). Options and answer unchanged. |
 | 4 | Multiple choice | [Identify the Verb Aspect] Mengan kung ugtuan. | A. Completed<br>B. Ongoing<br>C. Contemplated | A. Completed | From speaker questionnaire (Part 2) |
 | 5 | Multiple choice | [Identify the Verb Aspect] Mamasa yang libru. | A. Completed<br>B. Ongoing<br>C. Contemplated | B. Ongoing | From speaker questionnaire (Part 2) |
 | 6 | Multiple choice | [Identify the Verb Aspect] Munta kami king iskwela bukas. | A. Completed<br>B. Ongoing<br>C. Contemplated | C. Contemplated | From speaker questionnaire (Part 2) |
@@ -103,9 +103,9 @@ Total: 10 (5 waiting for speaker) · Passing is decided by the assessment (passP
 | 12 | Speaking | Say this in Kapampangan: “Of course! You can join us.” | — | Siyempre! Malyari kang tuki kekami. | From speaker questionnaire (Part 2) |
 | 13 | Lesson assessment | Which sentence means “I am eating breakfast”? | A. Mengan kung almusal.<br>B. Mamangan kung almusal.<br>C. Mangan kung almusal.<br>D. Matudtud kung almusal. | B. Mamangan kung almusal. | From speaker questionnaire (Part 2) |
 | 14 | Lesson assessment | What does “Kanaku ya ing bag a ini” mean? | A. This bag is yours.<br>B. This bag is mine.<br>C. This bag is theirs.<br>D. This bag is ours. | B. This bag is mine. | From speaker questionnaire (Part 2) |
-| 15 | Assessment | Which pronoun form commonly expresses “our” while excluding the listener? | — | — | Waiting for speaker: The Answer line says "C. Kekami" but option C is "Mi" (option D is "Kekami"). Which is the "our, excluding the listener" form? |
+| 15 | Lesson assessment | Which pronoun form commonly expresses “our” while excluding the listener? | A. Tamu<br>B. Kekatamu<br>C. Mi<br>D. Kekami | C. Mi | From speaker questionnaire (Part 2), options as written; answer Speaker-confirmed ("Mi", Part B item 9; the Answer line said "C. Kekami"). |
 
-Total: 13 (2 waiting for speaker) · Passing is decided by the assessment (passPercent: 66%); with 2 questions, both must be correct
+Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 ## Kapampangan Lesson 15: Basic Sentence Structure
 
@@ -155,7 +155,7 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 | # | Activity | Question / prompt | Choices, pairs or tiles | Correct answer | Status |
 |---|---|---|---|---|---|
-| 1 | Matching | Match the Kapampangan words with their English meanings. | Resibu → Receipt; Bayaran → Bill; Tinidor → Fork; Luklukan → Chair. Distractors: Drinking glass, Knife, Plate | Each pair as listed | From speaker questionnaire (Part 2); Matching: pair "Silyo" = "Bowl" held; its meaning is not used as a distractor either. |
+| 1 | Matching | Match the Kapampangan words with their English meanings. | Resibu → Receipt; Bayaran → Bill; Tinidor → Fork; Luklukan → Chair; Silyo → Bowl. Distractors: Drinking glass, Knife, Plate | Each pair as listed | From speaker questionnaire (Part 2); Silyo pair Speaker-confirmed (Bowl = silyo; Part B item 10). |
 | 2 | Multiple choice | What does Makisuyu pung danum mean? | A. I want to sell water.<br>B. May I have some water, please?<br>C. Where is the water?<br>D. The water is cold. | B. May I have some water, please? | From speaker questionnaire (Part 2) |
 | 3 | Multiple choice | Which expression asks for the price? | A. Nanu pu ini?<br>B. Magkanu pu ini?<br>C. Nukarin pu ini?<br>D. Kapilan pu ini? | B. Magkanu pu ini? | From speaker questionnaire (Part 2) |
 | 4 | Multiple choice | [Choose the Correct Expression] You want to ask for a menu. | A. Magkanu pu ini?<br>B. Malyari ke pu bang akit ing menu?<br>C. Bill na pu. | B. Malyari ke pu bang akit ing menu? | From speaker questionnaire (Part 2) |
@@ -200,7 +200,7 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 | # | Activity | Question / prompt | Choices, pairs or tiles | Correct answer | Status |
 |---|---|---|---|---|---|
 | 1 | Matching | Match each Kapampangan word with its English meaning. | Maglinis → To clean; Mag-aral → To study; Matudtud → To sleep; Mandilu → To take a bath; Maglutu → To cook. Distractors: To read, To run, To walk | Each pair as listed | From speaker questionnaire (Part 2) |
-| 2 | Choice | What does gumising mean? | — | — | Waiting for speaker: The prompt asks "What does gumising mean?"; "gumising" looks like the Tagalog form (L11 #13 has "gigising"). Please confirm the Kapampangan word. |
+| 2 | Multiple choice | What does migising mean? | A. To sleep<br>B. To wake up<br>C. To eat<br>D. To walk | B. To wake up | Speaker-provided (Part B item 11): "migising" replaces the Tagalog "gumising"; options unchanged. Wrong option "To sleep" is the #1 meaning of Matudtud. |
 | 3 | Multiple choice | Which word means “to rest”? | A. Magpaynawa<br>B. Maglinis<br>C. Maglutu<br>D. Magmalan | A. Magpaynawa | From speaker questionnaire (Part 2) |
 | 4 | Multiple choice | [Identify the Frequency Expression] Parati | A. Rarely<br>B. Always<br>C. Sometimes | B. Always | From speaker questionnaire (Part 2) |
 | 5 | Multiple choice | [Identify the Frequency Expression] Maralas | A. Often<br>B. Never<br>C. Once | A. Often | From speaker questionnaire (Part 2) |
@@ -215,7 +215,7 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 | 14 | Lesson assessment | Which expression means “rarely”? | A. Parati<br>B. Maralas<br>C. Bihira<br>D. Aldo-aldo | C. Bihira | From speaker questionnaire (Part 2) |
 | 15 | Lesson assessment | What does kaybat ning klase mean? | A. Before class<br>B. During class<br>C. After class<br>D. Tomorrow’s class | C. After class | From speaker questionnaire (Part 2) |
 
-Total: 14 (1 waiting for speaker) · Passing is decided by the assessment (passPercent: 66%)
+Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 ## Kapampangan Lesson 20: Describing People, Places, and Things
 
@@ -241,21 +241,37 @@ Total: 15 · Passing is decided by the assessment (passPercent: 66%)
 
 ## Waiting for speaker
 
-Not imported; the slot stays empty until the speaker answers:
+Not imported; the slot stays empty until the speaker answers (also in docs/kapampangan/intermediate-held-for-speaker.md):
 
-- L12 #2: The prompt says "across from"; the answer "King arap ning parke" — does arap mean across from, or in front of?
-- L13 #8: Missing in the questionnaire (Lesson 13 has only one Arrange the words item).
-- L13 #9: Missing in the questionnaire (Lesson 13 has only one Arrange the words item).
-- L13 #10: Missing in the questionnaire (Lesson 13 has no Speaking items).
-- L13 #11: Missing in the questionnaire (Lesson 13 has no Speaking items).
-- L13 #12: Missing in the questionnaire (Lesson 13 has no Speaking items).
-- L14 #1 (one matching pair; the other 4 pairs are used): The pair "Itamu" = "Ours, including the listener": the same table also offers "We, including the listener", and #15 lists "Kekatamu" as a form. Which meaning does Itamu have?
-- L14 #2: The answer "kata" is already in the sentence ("Ika at yaku munta kata king aklatan. Mag-aral ______ karin."), so the blank gives it away.
-- L14 #15: The Answer line says "C. Kekami" but option C is "Mi" (option D is "Kekami"). Which is the "our, excluding the listener" form?
-- L17 #1 (one matching pair; the other 4 pairs are used): The pair "Silyo" = "Bowl": please confirm the word and its meaning.
-- L19 #2: The prompt asks "What does gumising mean?"; "gumising" looks like the Tagalog form (L11 #13 has "gigising"). Please confirm the Kapampangan word.
+- L12 #2: "The hospital is across from the park." Answer "King arap ning parke". The speaker says arap/harapan = front, so this does not mean "across from". Needs the Kapampangan for "across from the park".
 
-Lessons below 15 items because of held items: L12 (14), L13 (10), L14 (13), L19 (14); L14 and L17 have 4 matching pairs. L13 has no speaking step, so its 10 speaking XP goes to the practice activities (+5) and the assessment (+5). L14 has 2 assessment questions, so at 66% both must be correct.
+Lesson 12 has 14 items; every other lesson has 15 items and 5 matching pairs.
+
+## Filled from the speaker's check sheet (Nov 26)
+
+Source: kapampangan-intermediate-11-items-for-speaker.docx. Kapampangan copied as given in the instructions; differences from the sheet are noted below.
+
+- L13 #8–9 (arrange), #10–12 (speaking): Speaker-provided (Part A items 1–5). Rewards include speaking again (vocabulary 10, matching 10, practice 15, speaking 10, assessment 15).
+- L14 #1: Itamu → "We, including the listener", Speaker-confirmed ("Tayo = us the listener").
+- L14 #2: prompt shortened to "Mag-aral ______ karin. (You and I will study there.)" on the developer's instruction; the speaker left this item blank. To confirm by speaker.
+- L14 #3: prompt shortened to "Mako ______ pota. (…)" on the developer's instruction (its first sentence contained the answer "kami"). To confirm by speaker.
+- L13 #8–9: distractor tiles replaced on the developer's instruction (#8: bayad, programa; #9: palengki, programa), so no tile is one of the lesson's matching terms.
+- L14 #15: answer "Mi", Speaker-confirmed.
+- L17 #1: Silyo → Bowl, Speaker-confirmed.
+- L19 #2: "What does migising mean?", Speaker-provided.
+
+Differences between the sheet and what was entered:
+
+- L13 #8: the sheet writes "Kailangan tamu ba magparehistru" without "?"; entered with "?".
+- L13 #12: the sheet writes "Salamat pu kekayung oras?"; entered with ".".
+
+## Kept as given although it breaks a rule
+
+The only exception in utils/kapampanganIntermediateMode.test.ts (SPELLING_EXCEPTIONS):
+
+- L13 #9: "Nokarin" kept as the speaker wrote it (the Easy choice is "Nukarin", which is also this lesson's matching term). Listed in docs/kapampangan/intermediate-held-for-speaker.md.
+
+Resolved Nov 26: L13 #8–9 distractors replaced, L14 #3 prompt shortened (see above). The test now checks that no distractor is a correct answer and no answer is inside its own prompt, with no exceptions.
 
 ## Changed from the questionnaire
 
@@ -266,7 +282,7 @@ Mechanical fixes only, using the speaker's own words:
 - L13 #1: Matching: used the second table (Nukarin, Kapilan, Makananu, Isanu, Nuanti), which matches the answer key; the first table (Nokarin, Kapilan, Makananu, Nanu, Gaano) is ignored.
 - L13 #4: The Answer line says "Pasensya na pu, malyari pu bang ulitin la reng tagubilin?"; the option text "Pasensya na pu, malyari pu bang ulitan la reng tagubilin?" is used.
 - L13 #7: Arrange: distractor tile "nukarin" left out: it is a correct answer of another step in this lesson.
-- L14 #1: Matching: pair "Itamu" = "Ours, including the listener" held; its meaning is not used as a distractor either.
+- L14 #1: Matching: the key paired "Itamu" with "Ours, including the listener"; replaced with the speaker's "We, including the listener" (Nov 26), and "Ours, including the listener" is now a distractor.
 - L14 #7: Arrange: distractor tile "kami" left out: it is a correct answer of another step in this lesson.
 - L15 #8: Arrange: tiles changed so they build "Miglutu kung adobu.": added "kung" (from the answer); the speaker's other tiles stay as distractors.
 - L15 #8: Arrange: distractor tiles "ing", "ku", "king" left out: each is a correct answer of another step in this lesson.
@@ -274,7 +290,7 @@ Mechanical fixes only, using the speaker's own words:
 - L16 #8: Arrange: tiles changed so they build "Sana makakua kang matas a marka.": added "kang" (from the answer); the speaker's other tiles stay as distractors.
 - L16 #8: Arrange: distractor tiles "inya", "uling" left out: each is a correct answer of another step in this lesson.
 - L16 #12: Spelling (Easy choice): "Aintindyan ku, pero kailangan me pa muring ipasa." → "Aintindian ku, pero kailangan me pa muring ipasa.".
-- L17 #1: Matching: pair "Silyo" = "Bowl" held; its meaning is not used as a distractor either.
+- L17 #1: Matching: the Silyo → Bowl pair was held, then speaker-confirmed (Nov 26).
 - L18 #8: Arrange: tiles changed so they build "Makisuyu mu rin pu metung a kilung patatas.": added "kilung" (from the answer); the speaker's other tiles stay as distractors.
 - L18 #8: Arrange: duplicate tile "a" dropped.
 - L19 #9: Arrange: distractor tile "bihira" left out: it is a correct answer of another step in this lesson.
@@ -306,13 +322,14 @@ A word counts as tested when it is a matching term or meaning, a correct answer,
 
 ## Spelling to check
 
-Applied from the Easy choices: "Comusta" (not "Komusta": L11 #10), "aintindian" (not "aintindyan": L16 #12), "Nukarin" (not "Nokarin": only in L13's first matching table, which is not used).
+Applied from the Easy choices: "Comusta" (not "Komusta": L11 #10), "aintindian" (not "aintindyan": L16 #12), "Nukarin" (not "Nokarin": L13's first matching table, not used). Exception: L13 #9 keeps the speaker's "Nokarin" (see above).
 
 Not changed; please choose:
 
 - "iskwela" (L12 #12, L14 #6, L15 #15) vs "eskwela" / "eskwelahan" (Lessons 1–10)
 - "palakakaluguran" = Friendly (L20 #5) vs "Makikaluguran" (L10 #10) and "Palakaibigan" (Lessons 1–10 lesson text)
 - "Maralas": "Usually" in L11 #1, "Often" in L19 #5 (L19 #9 and #10 use it for "usually")
-- "Mag-aral" (L11 #13 option, L14 #2 (held), L15 #15 option, L19 #1) and "Meg-aral" / "meg-aral" (L16 #7, #10) vs "Magaral" (the Easy choice: mag-aral → magaral)
+- "Mag-aral" (L11 #13 option, L14 #2, L15 #15 option, L19 #1) and "Meg-aral" / "meg-aral" (L16 #7, #10) vs "Magaral" (the Easy choice: mag-aral → magaral)
 - "kakaluguran" (L14 #3, "deng kakaluguran ku") vs "Kaluguran" (the Easy choice)
-- "gigising" (L11 #13, L14 #11) vs "gumising" (L19 #2, held)
+- "gigising" (L11 #13, L14 #11) vs "migising" (L19 #2, speaker-provided)
+- "Nokarin" (L13 #9, speaker-provided) vs "Nukarin" (L13 #1 and Lessons 1–10)
