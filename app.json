@@ -5,38 +5,39 @@
     "scheme": "bigkas",
     "version": "1.0.10",
     "orientation": "portrait",
-    "icon": "./assets/images/logo.png",
+    "icon": "./assets/images/bigkas-icon-v2.png",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": false
     },
     "android": {
-      "permissions": ["android.permission.RECORD_AUDIO"],
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ],
       "package": "com.otheseussorganization.bigkas",
       "predictiveBackGestureEnabled": false,
       "adaptiveIcon": {
-        "foregroundImage": "./assets/images/bigkas-icon-foreground.png",
-        "monochromeImage": "./assets/images/bigkas-icon-monochrome.png",
+        "foregroundImage": "./assets/images/bigkas-icon-foreground-v2.png",
+        "monochromeImage": "./assets/images/bigkas-icon-monochrome-v2.png",
         "backgroundColor": "#410FA3"
       }
     },
     "plugins": [
       [
         "expo-build-properties",
-        { "android": { "usesCleartextTraffic": true } }
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
       ],
       "expo-router",
       "expo-speech-recognition",
       [
-        "expo-audio",
-        {
-          "microphonePermission": "Bigkas uses the microphone for optional speaking practice."
-        }
-      ],
-      [
         "expo-splash-screen",
         {
-          "image": "./assets/images/logo.png",
+          "image": "./assets/images/logo-splash-text.png",
+          "imageWidth": 220,
           "resizeMode": "contain",
           "backgroundColor": "#410FA3"
         }
@@ -47,8 +48,7 @@
         {
           "microphonePermission": "Allow Bigkas to access your microphone to check pronunciation and tone."
         }
-      ],
-      "expo-build-properties"
+      ]
     ],
     "experiments": {
       "typedRoutes": true

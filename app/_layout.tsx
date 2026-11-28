@@ -1,9 +1,16 @@
 import { FaceDetectionProvider } from "@infinitered/react-native-mlkit-face-detection";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Stack, usePathname, useRouter } from "expo-router";
+import * as SplashScreen from "expo-splash-screen";
 import { useEffect } from "react";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { supabase } from "../services/supabase";
+
+// Keep the splash (eagle + "Bigkas") up until RootLayout hides it.
+SplashScreen.preventAutoHideAsync().catch(() => {});
+
+// How long the splash stays after the app has mounted.
+const SPLASH_HOLD_MS = 1000;
 
 // Older versions saved the last screen here to reopen it on launch.
 const OLD_LAST_ROUTE_KEY = "@bigkas_last_route";
@@ -66,6 +73,14 @@ function StartupRoute() {
 }
 
 export default function RootLayout() {
+  // Hold the splash for a moment so the logo can be seen, then hide it.
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      SplashScreen.hideAsync().catch(() => {});
+    }, SPLASH_HOLD_MS);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     // Gesture-handler gestures (e.g. the Story screen's dialect swipe) only
     // work inside this root view.

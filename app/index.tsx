@@ -1,18 +1,30 @@
 import { useRouter } from "expo-router";
-import { Image, Pressable, StyleSheet, Text, View } from "react-native";
+import {
+  Image,
+  Pressable,
+  StyleSheet,
+  Text,
+  View,
+  useWindowDimensions,
+} from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function WelcomeScreen() {
   const router = useRouter();
+  const { width, height } = useWindowDimensions();
+
+  // 75% of screen width, but never more than 36% of screen height or 320px
+  const logoSize = Math.min(width * 0.75, height * 0.36, 320);
 
   return (
     <SafeAreaView style={styles.container}>
       {/* Logo area */}
       <View style={styles.logoArea}>
         <Image
-          source={require("../assets/images/logo.png")}
-          style={styles.logo}
+          source={require("../assets/images/logo-eagle.png")}
+          style={[styles.logo, { width: logoSize, height: logoSize }]}
           resizeMode="contain"
+          accessibilityLabel="Bigkas logo"
         />
         <Text style={styles.appName}>Bigkas</Text>
         <Text style={styles.tagline}>
@@ -71,7 +83,8 @@ const styles = StyleSheet.create({
     justifyContent: "center",
     gap: 14,
   },
-  logo: { width: 140, height: 140, marginBottom: 8 },
+  // The PNG is black lines on transparency; tintColor paints them white.
+  logo: { width: 280, height: 280, marginBottom: -6, tintColor: "#FFFFFF" },
   appName: {
     fontSize: 38,
     fontWeight: "800",

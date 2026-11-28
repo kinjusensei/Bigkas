@@ -51,7 +51,8 @@ import BottomNav, {
 } from "./components/BottomNav";
 import NotificationBell from "./components/NotificationBell";
 
-const mascotImage = require("../assets/images/bigkas-mascot.png");
+// Same eagle as the welcome screen; tinted white in styles.heroMascot.
+const mascotImage = require("../assets/images/logo-eagle.png");
 
 // Lessons shown on the Home path at a time.
 const PATH_LENGTH = 5;
@@ -1369,16 +1370,20 @@ const styles = StyleSheet.create({
     backgroundColor: "rgba(255,255,255,0.06)",
   },
 
+  // The eagle PNG is wide (about 9:5), so the box is wider than tall.
   heroMascot: {
     position: "absolute",
-    top: 12,
-    right: 10,
-    width: 64,
-    height: 64,
+    top: 8,
+    right: 4,
+    width: 110,
+    height: 80,
+    tintColor: "#FFFFFF",
   },
 
+  // About 15% of the PNG's left side is empty, so the text can come a
+  // little closer than the box's full width.
   heroHeading: {
-    paddingRight: 64,
+    paddingRight: 100,
   },
 
   heroLessonLabel: {
