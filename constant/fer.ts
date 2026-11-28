@@ -1,8 +1,11 @@
 // Switches for the trained-FER pipeline (components/fer, services/FERInferenceService.ts).
 //
-// Collecting training photos: dev builds only, and even there nothing is
+import { FER_DATA_COLLECTION } from "./devFlags";
+
+// Collecting training photos: only while FER_DATA_COLLECTION
+// (constant/devFlags.ts) is on, in dev builds, and even then nothing is
 // saved until the learner agrees on the visible "Help train" card.
-export const FER_DATA_COLLECTION_ENABLED = __DEV__;
+export const FER_DATA_COLLECTION_ENABLED = __DEV__ && FER_DATA_COLLECTION;
 
 // Running the trained model. Off until a real model replaces the empty
 // placeholder at assets/models/fer_bigkas.tflite (see

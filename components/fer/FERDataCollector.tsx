@@ -28,7 +28,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Modal, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import type { CameraPhotoOutput } from "react-native-vision-camera";
 
-import { FER_COLLECT_INTERVAL_MS } from "../../constant/fer";
+import { FER_COLLECT_INTERVAL_MS, FER_DATA_COLLECTION_ENABLED } from "../../constant/fer";
 import { captureFaceImage } from "../../services/ferCapture";
 import {
   FER_SELF_REPORT_OPTIONS,
@@ -60,8 +60,11 @@ export function FERDataCollector({
   photoOutput,
   onEmotionSelfReport,
   showSelfReportAfterSeconds = 30,
-  dataCollectionMode = false,
+  dataCollectionMode: requested = false,
 }: Props) {
+  // Also needs FER_DATA_COLLECTION (constant/devFlags.ts): while that's off,
+  // no card, no consent prompt and no photos, whatever the caller passes.
+  const dataCollectionMode = requested && FER_DATA_COLLECTION_ENABLED;
   const [consent, setConsent] = useState<boolean | null>(consentThisRun);
   const [showReport, setShowReport] = useState(false);
   const [saved, setSaved] = useState(0);

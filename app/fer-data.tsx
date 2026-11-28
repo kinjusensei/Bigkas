@@ -5,18 +5,23 @@ import { StyleSheet, Text, TouchableOpacity } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 import { FERDataExporter } from "../components/fer/FERDataExporter";
+import { FER_DATA_COLLECTION_ENABLED } from "../constant/fer";
 
 export default function FERDataScreen() {
   if (!__DEV__) return <Redirect href="/" />;
   return (
     <SafeAreaView style={styles.screen}>
-      <TouchableOpacity
-        style={styles.collectBtn}
-        onPress={() => router.push("/fer-collect")}
-        accessibilityRole="button"
-      >
-        <Text style={styles.collectText}>📸 Collect Photos Now</Text>
-      </TouchableOpacity>
+      {/* Collection is off (FER_DATA_COLLECTION in constant/devFlags.ts);
+          export and delete below still work on the saved photos. */}
+      {FER_DATA_COLLECTION_ENABLED ? (
+        <TouchableOpacity
+          style={styles.collectBtn}
+          onPress={() => router.push("/fer-collect")}
+          accessibilityRole="button"
+        >
+          <Text style={styles.collectText}>📸 Collect Photos Now</Text>
+        </TouchableOpacity>
+      ) : null}
       <FERDataExporter />
     </SafeAreaView>
   );

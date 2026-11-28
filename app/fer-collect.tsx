@@ -33,7 +33,11 @@ import {
   writeFrameMeta,
 } from "../components/fer/ferStorage";
 import CameraUnavailableNotice from "../components/camera/CameraUnavailableNotice";
-import { FER_COLLECT_INTERVAL_MS, FER_MODEL_ENABLED } from "../constant/fer";
+import {
+  FER_COLLECT_INTERVAL_MS,
+  FER_DATA_COLLECTION_ENABLED,
+  FER_MODEL_ENABLED,
+} from "../constant/fer";
 import { useCameraActive } from "../hooks/useCameraActive";
 import { type CameraProblem, classifyCameraError } from "../utils/cameraErrors";
 import { useFERInference } from "../services/FERInferenceService";
@@ -104,12 +108,12 @@ export default function FERCollectScreen() {
   }, []);
 
   useEffect(() => {
-    if (__DEV__ && !hasPermission) requestPermission();
+    if (__DEV__ && FER_DATA_COLLECTION_ENABLED && !hasPermission) requestPermission();
   }, [hasPermission, requestPermission]);
 
   const captureOne = useCallback(
     async (label: FERLabel) => {
-      if (capturingRef.current) return;
+      if (capturingRef.current || !FER_DATA_COLLECTION_ENABLED) return;
       capturingRef.current = true;
       setCapturing(true);
       try {
@@ -146,6 +150,9 @@ export default function FERCollectScreen() {
   }, [autoMode, selectedLabel, captureOne, problem, cameraActive]);
 
   if (!__DEV__) return <Redirect href="/" />;
+  // Collection is off (FER_DATA_COLLECTION in constant/devFlags.ts): back to
+  // the FER data screen, where saved photos can still be exported.
+  if (!FER_DATA_COLLECTION_ENABLED) return <Redirect href="/fer-data" />;
 
   if (problem) {
     return (
