@@ -22,24 +22,29 @@ export type PresetAvatar = {
 
 export const PRESET_AVATARS: PresetAvatar[] = [
   {
-    id: "tarsier_boy",
-    label: "Tarsier Boy",
-    source: require("../assets/images/Tarsier Boy.png"),
+    id: "Girl_1",
+    label: "",
+    source: require("../assets/images/Girl_1.png"),
   },
   {
-    id: "tarsier_girl",
-    label: "Tarsier Girl",
-    source: require("../assets/images/Tarsier Girl.png"),
+    id: "Girl_2",
+    label: "",
+    source: require("../assets/images/Girl_2.png"),
   },
   {
-    id: "tarsier_student",
-    label: "Student",
-    source: require("../assets/images/Tarsier Student.png"),
+    id: "Girl_3",
+    label: "",
+    source: require("../assets/images/Girl_3.png"),
   },
   {
-    id: "tarsier_scholar",
-    label: "Scholar",
-    source: require("../assets/images/Tarsier Scholar.png"),
+    id: "Boy_1",
+    label: "",
+    source: require("../assets/images/Boy_1.png"),
+  },
+  {
+    id: "Boy_2",
+    label: "",
+    source: require("../assets/images/Boy_2.png"),
   },
 ];
 
