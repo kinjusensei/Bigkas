@@ -2,8 +2,8 @@ import { Ionicons } from "@expo/vector-icons";
 import { useState } from "react";
 import {
   ActivityIndicator,
+  Alert,
   StyleSheet,
-  Switch,
   Text,
   TouchableOpacity,
   View,
@@ -56,9 +56,31 @@ const TONE_LABELS: Record<ExpectedTone, string> = {
   high: "High pitch",
 };
 
+// Speaking design ("Speaking option A").
+const SPEAK = {
+  label: "#5B4FB0",
+  cardBackground: "#EEEDFB",
+  cardBorder: "#5B4FB0",
+  phrase: "#3F2FA0",
+  english: "#1B1A3A",
+};
+
+const PRIVACY_TEXT =
+  "With camera hints on, a camera frame is sent about once a second to the " +
+  "Bigkas server (LibreFace) over HTTPS and deleted right after; if the " +
+  "server can't be reached, your phone reads it instead. Speech recognition " +
+  "uses your phone's speech service; if it misses a word, your recording is " +
+  "checked by Sapin-sapin AI on the Bigkas server and then deleted. Your " +
+  "recording is kept on the phone only so you can hear yourself, until you " +
+  "leave this activity. Nothing here changes your score.";
+
 // Speaking practice: setup → recording → feedback for one phrase. The
 // flow owns the session and the bottom bar. Expression is a practice
 // insight only; voice and pitch are feedback, never a score.
+//
+// Setup and recording fit one screen (LessonShell `fill`): the camera takes
+// the space the phrase card and footer leave (SessionCamera, 220 px up to
+// half the screen), then the phrase label and card. Feedback scrolls.
 //
 // Camera hints stay on for the whole activity once turned on (and are
 // remembered for other lessons and stories) until the learner turns them
@@ -68,6 +90,7 @@ const TONE_LABELS: Record<ExpectedTone, string> = {
 export default function SpeakingSection(props: Props) {
   const { hasPermission } = useCameraPermission();
   const cameraOn = props.cameraHints && hasPermission;
+  const fill = props.phase !== "feedback";
   const view =
     props.phase === "recording" ? (
       <RecordingView {...props} />
@@ -77,59 +100,35 @@ export default function SpeakingSection(props: Props) {
       <SetupView {...props} />
     );
   return (
-    <>
+    <View style={fill ? styles.fillColumn : styles.column}>
       {cameraOn ? (
         <SessionCamera
-          compact={props.phase !== "recording"}
+          size={fill ? "fill" : "fixed"}
+          recording={
+            props.phase === "recording" && props.session.status === "recording"
+          }
           takeKey={props.takeKey}
           sessionId={`${props.lessonId ?? "lesson"}_phrase${props.phrase.id}`}
           expression={props.expression}
           onExpression={props.onExpression}
           onTurnOff={() => props.onCameraHintsChange(false)}
         />
+      ) : props.phase === "setup" ? (
+        <CameraOffPanel {...props} />
       ) : null}
       {view}
-    </>
+    </View>
   );
 }
 
-function PhraseHeader({
-  phrase,
-  index,
-  total,
-}: Pick<Props, "phrase" | "index" | "total">) {
-  return (
-    <Text style={lessonStyles.label}>
-      PHRASE {index + 1} OF {total}
-    </Text>
-  );
-}
-
-function SetupView({
-  phrase,
-  index,
-  total,
-  targetTone,
-  targetExpression,
-  session,
-  audio,
-  micEnabled,
-  onMicEnabledChange,
-  cameraHints,
-  onCameraHintsChange,
-}: Props) {
+// Shown where the camera goes while camera hints are off. Camera
+// permission is asked only when the learner turns this on.
+function CameraOffPanel({ onCameraHintsChange }: Props) {
   const { hasPermission, requestPermission } = useCameraPermission();
-  const [cameraNotice, setCameraNotice] = useState<string | null>(null);
-  const cameraOn = cameraHints && hasPermission;
-  const modelKey = `speak-model-${phrase.id}`;
+  const [notice, setNotice] = useState<string | null>(null);
 
-  // Camera permission is asked only when the learner turns this on.
-  const handleCameraToggle = async (value: boolean) => {
-    setCameraNotice(null);
-    if (!value) {
-      onCameraHintsChange(false);
-      return;
-    }
+  const turnOn = async () => {
+    setNotice(null);
     let granted = hasPermission;
     if (!granted) {
       try {
@@ -142,51 +141,133 @@ function SetupView({
       onCameraHintsChange(true);
     } else {
       onCameraHintsChange(false);
-      setCameraNotice(
-        "Camera not allowed — that's fine, you can practise without it.",
-      );
+      setNotice("Camera not allowed — that's fine, you can practise without it.");
     }
   };
 
   return (
-    <>
-      <PhraseHeader phrase={phrase} index={index} total={total} />
-
-      <View style={styles.phraseCard}>
-        <Text style={styles.phraseText}>{phrase.text}</Text>
-        {phrase.respelling ? (
-          <Text style={styles.respelling}>{phrase.respelling}</Text>
-        ) : null}
-        {phrase.meaning ? (
-          <Text style={styles.meaning}>{phrase.meaning}</Text>
-        ) : null}
-        {targetTone || targetExpression ? (
-          <View style={styles.chipRow}>
-            {targetTone ? (
-              <View style={styles.chip}>
-                <Ionicons
-                  name="pulse-outline"
-                  size={14}
-                  color={LESSON_COLORS.purple}
-                />
-                <Text style={styles.chipText}>{TONE_LABELS[targetTone]}</Text>
-              </View>
-            ) : null}
-            {targetExpression ? (
-              <View style={styles.chip}>
-                <Ionicons
-                  name="happy-outline"
-                  size={14}
-                  color={LESSON_COLORS.purple}
-                />
-                <Text style={styles.chipText}>Mood: {targetExpression}</Text>
-              </View>
-            ) : null}
-          </View>
-        ) : null}
+    <View style={styles.cameraOff}>
+      <Ionicons name="camera-outline" size={22} color={SPEAK.label} />
+      <View style={styles.cameraOffText}>
+        <Text style={styles.cameraOffTitle}>Camera hints are off</Text>
+        <Text style={styles.cameraOffBody}>
+          {notice ??
+            "Optional. LibreFace reads your expression as a practice insight. Never scored."}
+        </Text>
       </View>
+      <TouchableOpacity
+        style={styles.cameraOffButton}
+        onPress={() => void turnOn()}
+        accessibilityRole="button"
+        accessibilityLabel="Turn on camera hints"
+      >
+        <Text style={styles.cameraOffButtonText}>Turn on</Text>
+      </TouchableOpacity>
+    </View>
+  );
+}
 
-      <View style={lessonStyles.card}>
+// "PHRASE 1 OF 2", with the microphone switch and privacy note on the
+// right in setup.
+function PhraseHeader({
+  index,
+  total,
+  micEnabled,
+  onMicEnabledChange,
+}: {
+  index: number;
+  total: number;
+  micEnabled?: boolean;
+  onMicEnabledChange?: (value: boolean) => void;
+}) {
+  return (
+    <View style={styles.labelRow}>
+      <Text style={styles.label}>
+        PHRASE {index + 1} OF {total}
+      </Text>
+      {onMicEnabledChange ? (
+        <View style={styles.labelLinks}>
+          <TouchableOpacity
+            onPress={() => onMicEnabledChange(!micEnabled)}
+            style={styles.labelLink}
+            hitSlop={{ top: 12, bottom: 12, left: 8, right: 8 }}
+            accessibilityRole="switch"
+            accessibilityLabel="Microphone"
+            accessibilityHint="Needed to hear your words and pitch."
+            accessibilityState={{ checked: !!micEnabled }}
+          >
+            <Ionicons
+              name={micEnabled ? "mic" : "mic-off-outline"}
+              size={14}
+              color={SPEAK.label}
+            />
+            <Text style={styles.labelLinkText}>
+              {micEnabled ? "Mic on" : "Mic off"}
+            </Text>
+          </TouchableOpacity>
+          <TouchableOpacity
+            onPress={() => Alert.alert("Privacy", PRIVACY_TEXT)}
+            style={styles.labelLink}
+            hitSlop={{ top: 12, bottom: 12, left: 8, right: 8 }}
+            accessibilityRole="button"
+            accessibilityLabel="Privacy"
+          >
+            <Ionicons name="lock-closed-outline" size={14} color={SPEAK.label} />
+            <Text style={styles.labelLinkText}>Privacy</Text>
+          </TouchableOpacity>
+        </View>
+      ) : null}
+    </View>
+  );
+}
+
+// The phrase card for setup and recording: phrase, English and Listen,
+// the target chips, and the pitch guide.
+function PhraseCard({
+  phrase,
+  targetTone,
+  targetExpression,
+  audio,
+  session,
+  recording,
+}: Props & { recording: boolean }) {
+  const modelKey = `speak-model-${phrase.id}`;
+  const words = recording ? matchWords(phrase.text, session.transcript) : null;
+  // The phone missed words and Sapin-sapin AI is checking the recording.
+  const sapinChecking =
+    recording && session.status === "processing" && !!session.sapinChecking;
+
+  return (
+    <View style={styles.phraseCard}>
+      <View style={styles.phraseRow}>
+        <View style={styles.phraseTexts}>
+          {words ? (
+            <Text style={styles.phraseText} accessibilityLiveRegion="polite">
+              {words.map((word, wordIndex) => (
+                <Text
+                  key={`${word.word}-${wordIndex}`}
+                  style={[
+                    word.status !== "missed" && styles.liveWordHeard,
+                    sapinChecking &&
+                      word.status === "missed" &&
+                      styles.liveWordMissed,
+                  ]}
+                >
+                  {wordIndex > 0 ? " " : ""}
+                  {word.word}
+                </Text>
+              ))}
+            </Text>
+          ) : (
+            <Text style={styles.phraseText}>{phrase.text}</Text>
+          )}
+          {phrase.respelling ? (
+            <Text style={styles.respelling}>{phrase.respelling}</Text>
+          ) : null}
+          {phrase.meaning ? (
+            <Text style={styles.meaning}>{phrase.meaning}</Text>
+          ) : null}
+        </View>
         <TouchableOpacity
           style={styles.listenButton}
           onPress={() =>
@@ -200,118 +281,90 @@ function SetupView({
         >
           <Ionicons
             name={audio.playingKey === modelKey ? "stop" : "volume-high"}
-            size={20}
+            size={18}
             color="#FFFFFF"
           />
-          <Text style={styles.listenText}>Listen to the model</Text>
-        </TouchableOpacity>
-        {audio.notice ? (
-          <Text style={[lessonStyles.notice, styles.gapTop]}>
-            {audio.notice}
+          <Text style={styles.listenText}>
+            {audio.playingKey === modelKey ? "Stop" : "Listen"}
           </Text>
-        ) : null}
-        <View style={styles.gapTop}>
-          <PitchGraph
-            guide={guideContour(phrase.text, targetTone)}
-            band={targetTone ? TONE_BANDS[targetTone] : undefined}
-            height={70}
+        </TouchableOpacity>
+      </View>
+
+      {recording && session.transcript ? (
+        <Text style={styles.heard} numberOfLines={2}>
+          {sapinChecking ? "The phone heard" : "Heard:"} “{session.transcript}”
+        </Text>
+      ) : null}
+
+      {targetTone || targetExpression ? (
+        <View style={styles.chipRow}>
+          {targetTone ? (
+            <View style={styles.chip}>
+              <Ionicons name="pulse-outline" size={14} color={SPEAK.label} />
+              <Text style={styles.chipText}>{TONE_LABELS[targetTone]}</Text>
+            </View>
+          ) : null}
+          {targetExpression ? (
+            <View style={styles.chip}>
+              <Ionicons name="happy-outline" size={14} color={SPEAK.label} />
+              <Text style={styles.chipText}>Mood: {targetExpression}</Text>
+            </View>
+          ) : null}
+        </View>
+      ) : null}
+
+      <View style={styles.pitchGuide}>
+        <PitchGraph
+          guide={guideContour(phrase.text, targetTone)}
+          band={targetTone ? TONE_BANDS[targetTone] : undefined}
+          height={44}
+          // Pitch is worked out from the recording after Stop
+          // (useSpeakingSession), so the purple line appears in feedback.
+          legendText="Dashed: model pitch · Purple: your voice (after Stop)"
+        />
+      </View>
+
+      {recording && session.status === "recording" ? (
+        <View
+          style={styles.levelTrack}
+          accessible
+          accessibilityLabel={`Voice level ${Math.round(session.volume * 100)} percent`}
+        >
+          <View
+            style={[
+              styles.levelFill,
+              { width: `${Math.round(session.volume * 100)}%` },
+            ]}
           />
         </View>
-      </View>
-
-      <View style={lessonStyles.card}>
-        <SwitchRow
-          icon="mic-outline"
-          title="Microphone"
-          body="Needed to hear your words and pitch."
-          value={micEnabled}
-          onChange={onMicEnabledChange}
-        />
-        <View style={styles.divider} />
-        <SwitchRow
-          icon="camera-outline"
-          title="Camera hints"
-          body="Optional. LibreFace reads your expression as a practice insight. Stays on until you turn it off. Never scored."
-          value={cameraOn}
-          onChange={handleCameraToggle}
-        />
-        {cameraNotice ? (
-          <Text style={[lessonStyles.notice, styles.gapTop]}>
-            {cameraNotice}
-          </Text>
-        ) : null}
-      </View>
-
-      <View style={styles.privacy}>
-        <Ionicons
-          name="lock-closed-outline"
-          size={16}
-          color={LESSON_COLORS.textSecondary}
-        />
-        <Text style={styles.privacyText}>
-          With camera hints on, a camera frame is sent about once a second to
-          the Bigkas server (LibreFace) over HTTPS and deleted right after; if
-          the server can&apos;t be reached, your phone reads it instead. Speech
-          recognition uses your phone&apos;s speech service; if it misses a
-          word, your recording is checked by Sapin-sapin AI on the Bigkas server
-          and then deleted. Your recording is kept on the phone only so you can
-          hear yourself, until you leave this activity. Nothing here changes
-          your score.
-        </Text>
-      </View>
-
-      {session.notice ? (
-        <Text style={styles.notice}>{session.notice}</Text>
       ) : null}
-    </>
-  );
-}
-
-function SwitchRow({
-  icon,
-  title,
-  body,
-  value,
-  onChange,
-}: {
-  icon: "mic-outline" | "camera-outline";
-  title: string;
-  body: string;
-  value: boolean;
-  onChange: (value: boolean) => void;
-}) {
-  return (
-    <View style={styles.switchRow}>
-      <Ionicons name={icon} size={20} color={LESSON_COLORS.textSecondary} />
-      <View style={styles.switchText}>
-        <Text style={styles.switchTitle}>{title}</Text>
-        <Text style={styles.switchBody}>{body}</Text>
-      </View>
-      <Switch
-        value={value}
-        onValueChange={onChange}
-        trackColor={{ true: LESSON_COLORS.purple, false: "#D1D5DB" }}
-        thumbColor="#FFFFFF"
-        accessibilityLabel={title}
-      />
     </View>
   );
 }
 
-function RecordingView({
-  phrase,
-  index,
-  total,
-  targetTone,
-  session,
-  cameraHints,
-}: Props) {
-  const { hasPermission } = useCameraPermission();
-  const cameraOn = cameraHints && hasPermission;
-  const words = matchWords(phrase.text, session.transcript);
+function SetupView(props: Props) {
+  const { index, total, micEnabled, onMicEnabledChange, audio, session } = props;
+  return (
+    <>
+      <PhraseHeader
+        index={index}
+        total={total}
+        micEnabled={micEnabled}
+        onMicEnabledChange={onMicEnabledChange}
+      />
+      <PhraseCard {...props} recording={false} />
+      {audio.notice ? <Text style={lessonStyles.notice}>{audio.notice}</Text> : null}
+      {session.notice ? <Text style={styles.notice}>{session.notice}</Text> : null}
+    </>
+  );
+}
+
+function RecordingView(props: Props) {
+  const { index, total, session } = props;
   // The phone missed words and Sapin-sapin AI is checking the recording.
   const sapinChecking =
     session.status === "processing" && !!session.sapinChecking;
+  const words = matchWords(props.phrase.text, session.transcript);
   const heardCount = words.filter((word) => word.status === "matched").length;
   const languageName = session.sapinChecking
     ? session.sapinChecking[0].toUpperCase() + session.sapinChecking.slice(1)
@@ -319,45 +372,8 @@ function RecordingView({
 
   return (
     <>
-      <PhraseHeader phrase={phrase} index={index} total={total} />
-
-      <View style={[styles.phraseCard, !cameraOn && styles.phraseCardLarge]}>
-        <View style={styles.statusRow} accessibilityLiveRegion="polite">
-          {sapinChecking ? (
-            <ActivityIndicator size="small" color={LESSON_COLORS.purple} />
-          ) : null}
-          <Text style={styles.statusLabel}>
-            {session.status === "starting"
-              ? "Starting microphone…"
-              : session.status === "processing"
-                ? "Checking your recording…"
-                : "Listening — say the phrase"}
-          </Text>
-        </View>
-        <View style={styles.wordRow}>
-          {words.map((word, wordIndex) => (
-            <Text
-              key={`${word.word}-${wordIndex}`}
-              style={[
-                styles.liveWord,
-                !cameraOn && styles.liveWordLarge,
-                word.status !== "missed" && styles.liveWordHeard,
-                sapinChecking &&
-                  word.status === "missed" &&
-                  styles.liveWordMissed,
-              ]}
-            >
-              {word.word}
-            </Text>
-          ))}
-        </View>
-        {session.transcript ? (
-          <Text style={styles.heard}>
-            {sapinChecking ? "The phone heard" : "Heard:"} “{session.transcript}
-            ”
-          </Text>
-        ) : null}
-      </View>
+      <PhraseHeader index={index} total={total} />
+      <PhraseCard {...props} recording />
 
       {sapinChecking ? (
         <>
@@ -399,32 +415,6 @@ function RecordingView({
           </View>
         </>
       ) : null}
-
-      {!sapinChecking ? (
-        <>
-          <View style={lessonStyles.card}>
-            <Text style={styles.cardLabel}>Voice level</Text>
-            <View style={styles.levelTrack}>
-              <View
-                style={[
-                  styles.levelFill,
-                  { width: `${Math.round(session.volume * 100)}%` },
-                ]}
-              />
-            </View>
-          </View>
-
-          <View style={lessonStyles.card}>
-            <Text style={styles.cardLabel}>Pitch</Text>
-            <PitchGraph
-              guide={guideContour(phrase.text, targetTone)}
-              band={targetTone ? TONE_BANDS[targetTone] : undefined}
-              height={cameraOn ? 90 : 130}
-              placeholder="Your pitch line appears when you stop."
-            />
-          </View>
-        </>
-      ) : null}
     </>
   );
 }
@@ -449,7 +439,7 @@ function FeedbackView({
 
   return (
     <>
-      <PhraseHeader phrase={phrase} index={index} total={total} />
+      <PhraseHeader index={index} total={total} />
 
       <View style={lessonStyles.card}>
         <Text style={lessonStyles.cardTitle}>Your words</Text>
@@ -585,36 +575,111 @@ function FeedbackView({
 }
 
 const styles = StyleSheet.create({
+  // Setup and recording: fills the visible height so the camera (flex: 1)
+  // gets what the label, card and footer leave.
+  fillColumn: { flex: 1, gap: 10 },
+  column: { gap: 14 },
   gapTop: { marginTop: 10 },
-  phraseCard: {
+
+  cameraOff: {
+    flexDirection: "row",
     alignItems: "center",
-    padding: 20,
-    borderRadius: 22,
-    borderWidth: 1.5,
-    borderColor: LESSON_COLORS.purple,
-    backgroundColor: LESSON_COLORS.lavender,
+    gap: 10,
+    padding: 14,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: LESSON_COLORS.border,
+    backgroundColor: LESSON_COLORS.surface,
   },
-  phraseCardLarge: { paddingVertical: 32 },
+  cameraOffText: { flex: 1 },
+  cameraOffTitle: { color: SPEAK.english, fontSize: 15, fontWeight: "800" },
+  cameraOffBody: {
+    marginTop: 2,
+    color: LESSON_COLORS.textSecondary,
+    fontSize: 12,
+    lineHeight: 17,
+  },
+  cameraOffButton: {
+    minHeight: MIN_TOUCH,
+    minWidth: MIN_TOUCH,
+    justifyContent: "center",
+    paddingHorizontal: 14,
+    borderRadius: 12,
+    borderWidth: 1.5,
+    borderColor: SPEAK.label,
+  },
+  cameraOffButtonText: { color: SPEAK.label, fontSize: 14, fontWeight: "800" },
+
+  labelRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    gap: 8,
+  },
+  label: {
+    color: SPEAK.label,
+    fontSize: 12,
+    fontWeight: "800",
+    letterSpacing: 1.2,
+  },
+  labelLinks: { flexDirection: "row", alignItems: "center", gap: 16 },
+  labelLink: { flexDirection: "row", alignItems: "center", gap: 4, paddingVertical: 2 },
+  labelLinkText: {
+    color: SPEAK.label,
+    fontSize: 13,
+    fontWeight: "800",
+    textDecorationLine: "underline",
+  },
+
+  phraseCard: {
+    padding: 16,
+    borderRadius: 20,
+    borderWidth: 2,
+    borderColor: SPEAK.cardBorder,
+    backgroundColor: SPEAK.cardBackground,
+  },
+  phraseRow: { flexDirection: "row", alignItems: "flex-start", gap: 12 },
+  phraseTexts: { flex: 1, minWidth: 0 },
   phraseText: {
-    color: LESSON_COLORS.darkPurple,
+    color: SPEAK.phrase,
     fontSize: 28,
     fontWeight: "800",
-    textAlign: "center",
   },
   respelling: {
-    marginTop: 6,
+    marginTop: 2,
     color: LESSON_COLORS.textSecondary,
-    fontSize: 15,
+    fontSize: 13,
     fontWeight: "600",
   },
   meaning: {
-    marginTop: 8,
-    color: LESSON_COLORS.text,
-    fontSize: 17,
-    fontWeight: "800",
-    textAlign: "center",
+    marginTop: 4,
+    color: SPEAK.english,
+    fontSize: 15,
+    fontWeight: "700",
   },
-  chipRow: { flexDirection: "row", flexWrap: "wrap", gap: 8, marginTop: 12 },
+  listenButton: {
+    minHeight: MIN_TOUCH,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: 6,
+    paddingHorizontal: 14,
+    borderRadius: 12,
+    backgroundColor: SPEAK.label,
+  },
+  listenText: { color: "#FFFFFF", fontSize: 14, fontWeight: "800" },
+  heard: {
+    marginTop: 6,
+    color: LESSON_COLORS.textSecondary,
+    fontSize: 13,
+    fontStyle: "italic",
+  },
+  chipRow: {
+    flexDirection: "row",
+    flexWrap: "wrap",
+    justifyContent: "center",
+    gap: 8,
+    marginTop: 12,
+  },
   chip: {
     flexDirection: "row",
     alignItems: "center",
@@ -625,47 +690,31 @@ const styles = StyleSheet.create({
     backgroundColor: LESSON_COLORS.surface,
   },
   chipText: {
-    color: LESSON_COLORS.purple,
+    color: SPEAK.label,
     fontSize: 12,
     fontWeight: "800",
     textTransform: "capitalize",
   },
-  listenButton: {
-    minHeight: MIN_TOUCH,
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 8,
-    borderRadius: 12,
-    backgroundColor: LESSON_COLORS.purple,
+  pitchGuide: { marginTop: 10 },
+  levelTrack: {
+    height: 6,
+    marginTop: 8,
+    borderRadius: 3,
+    overflow: "hidden",
+    backgroundColor: LESSON_COLORS.surface,
   },
-  listenText: { color: "#FFFFFF", fontSize: 15, fontWeight: "800" },
-  divider: {
-    height: 1,
-    marginVertical: 12,
-    backgroundColor: LESSON_COLORS.border,
+  levelFill: {
+    height: "100%",
+    borderRadius: 3,
+    backgroundColor: SPEAK.label,
   },
-  switchRow: {
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 10,
-    minHeight: MIN_TOUCH,
+  // Darker green: 4.5:1 on the card background.
+  liveWordHeard: { color: "#15803D" },
+  liveWordMissed: {
+    color: "#7A4A00",
+    backgroundColor: "#FFF1D0",
   },
-  switchText: { flex: 1 },
-  switchTitle: { color: LESSON_COLORS.text, fontSize: 15, fontWeight: "800" },
-  switchBody: {
-    marginTop: 2,
-    color: LESSON_COLORS.textSecondary,
-    fontSize: 12,
-    lineHeight: 17,
-  },
-  privacy: { flexDirection: "row", gap: 8, paddingHorizontal: 4 },
-  privacyText: {
-    flex: 1,
-    color: LESSON_COLORS.textSecondary,
-    fontSize: 12,
-    lineHeight: 17,
-  },
+
   notice: {
     padding: 12,
     borderRadius: 12,
@@ -674,98 +723,6 @@ const styles = StyleSheet.create({
     fontSize: 14,
     lineHeight: 20,
   },
-  faceGuide: {
-    position: "absolute",
-    top: 40,
-    alignSelf: "center",
-    width: 150,
-    height: 190,
-    borderRadius: 95,
-    borderWidth: 2,
-    borderStyle: "dashed",
-    borderColor: "rgba(255,255,255,0.7)",
-  },
-  onDeviceLabel: {
-    position: "absolute",
-    right: 10,
-    top: 10,
-    flexDirection: "row",
-    alignItems: "center",
-    gap: 4,
-    paddingHorizontal: 8,
-    paddingVertical: 4,
-    borderRadius: 999,
-    backgroundColor: "rgba(0,0,0,0.5)",
-  },
-  onDeviceText: { color: "#FFFFFF", fontSize: 11, fontWeight: "700" },
-  ferHelp: { marginTop: 8, fontSize: 13, color: LESSON_COLORS.textSecondary },
-  ferDebug: {
-    marginTop: 8,
-    alignSelf: "flex-start",
-    paddingHorizontal: 8,
-    paddingVertical: 4,
-    borderRadius: 6,
-    backgroundColor: "#111827",
-    color: "#F9FAFB",
-    fontSize: 12,
-    fontWeight: "600",
-  },
-  expressionChip: {
-    flexDirection: "row",
-    alignItems: "center",
-    alignSelf: "flex-start",
-    gap: 6,
-    paddingHorizontal: 10,
-    paddingVertical: 6,
-    borderRadius: 999,
-    backgroundColor: LESSON_COLORS.surface,
-    borderWidth: 1,
-    borderColor: LESSON_COLORS.border,
-  },
-  expressionChipText: {
-    color: LESSON_COLORS.text,
-    fontSize: 12,
-    fontWeight: "700",
-    textTransform: "capitalize",
-  },
-  notScored: {
-    paddingHorizontal: 6,
-    paddingVertical: 2,
-    borderRadius: 6,
-    backgroundColor: LESSON_COLORS.page,
-  },
-  notScoredText: {
-    color: LESSON_COLORS.textSecondary,
-    fontSize: 10,
-    fontWeight: "800",
-  },
-  statusLabel: {
-    color: LESSON_COLORS.purple,
-    fontSize: 12,
-    fontWeight: "800",
-  },
-  wordRow: {
-    flexDirection: "row",
-    flexWrap: "wrap",
-    justifyContent: "center",
-    gap: 8,
-    marginTop: 10,
-  },
-  liveWord: {
-    color: LESSON_COLORS.textSecondary,
-    fontSize: 24,
-    fontWeight: "800",
-  },
-  liveWordLarge: { fontSize: 30 },
-  liveWordHeard: { color: LESSON_COLORS.green },
-  liveWordMissed: {
-    color: "#7A4A00",
-    backgroundColor: "#FFF1D0",
-    borderRadius: 8,
-    paddingHorizontal: 6,
-    overflow: "hidden",
-  },
-  statusRow: { flexDirection: "row", alignItems: "center", gap: 8 },
   steps: {
     paddingVertical: 4,
     paddingHorizontal: 16,
@@ -812,29 +769,18 @@ const styles = StyleSheet.create({
     fontWeight: "600",
     color: LESSON_COLORS.purple,
   },
-  heard: {
-    marginTop: 10,
-    color: LESSON_COLORS.textSecondary,
-    fontSize: 13,
-    fontStyle: "italic",
-    textAlign: "center",
-  },
-  cardLabel: {
-    marginBottom: 8,
-    color: LESSON_COLORS.text,
-    fontSize: 14,
-    fontWeight: "800",
-  },
-  levelTrack: {
-    height: 10,
-    borderRadius: 5,
-    overflow: "hidden",
+
+  // Feedback (unchanged).
+  notScored: {
+    paddingHorizontal: 6,
+    paddingVertical: 2,
+    borderRadius: 6,
     backgroundColor: LESSON_COLORS.page,
   },
-  levelFill: {
-    height: "100%",
-    borderRadius: 5,
-    backgroundColor: LESSON_COLORS.purple,
+  notScoredText: {
+    color: LESSON_COLORS.textSecondary,
+    fontSize: 10,
+    fontWeight: "800",
   },
   wordList: { marginTop: 10, gap: 10 },
   wordFeedback: { flexDirection: "row", alignItems: "center", gap: 10 },

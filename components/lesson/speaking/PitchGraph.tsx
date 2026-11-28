@@ -11,6 +11,8 @@ type Props = {
   height?: number;
   // Shown inside the graph when there's no learner line yet.
   placeholder?: string;
+  // One line of text instead of the swatch legend (compact speaking card).
+  legendText?: string;
 };
 
 const DOT = 4;
@@ -24,6 +26,7 @@ export default function PitchGraph({
   band,
   height = 120,
   placeholder,
+  legendText,
 }: Props) {
   const [width, setWidth] = useState(0);
   const onLayout = (event: LayoutChangeEvent) =>
@@ -97,6 +100,11 @@ export default function PitchGraph({
           </View>
         ) : null}
       </View>
+      {legendText ? (
+        <Text style={[styles.legendText, styles.legendLine]} numberOfLines={2}>
+          {legendText}
+        </Text>
+      ) : (
       <View style={styles.legend}>
         <View style={styles.legendItem}>
           <View style={[styles.legendSwatch, styles.legendGuide]} />
@@ -115,6 +123,7 @@ export default function PitchGraph({
           </View>
         ) : null}
       </View>
+      )}
     </View>
   );
 }
@@ -163,4 +172,5 @@ const styles = StyleSheet.create({
   legendLearner: { backgroundColor: LESSON_COLORS.purple },
   legendBand: { height: 10, backgroundColor: "rgba(91,80,176,0.2)" },
   legendText: { color: LESSON_COLORS.textSecondary, fontSize: 11 },
+  legendLine: { marginTop: 4, textAlign: "center" },
 });

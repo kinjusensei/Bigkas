@@ -761,6 +761,8 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
     onPress: goPreviousStep,
   };
   let primary: LessonFooterButton = { label: "Next →", onPress: goNextStep };
+  // Left of the bar when there's no previous button (speaking: recording).
+  let footerNote: string | undefined;
 
   switch (step) {
     case "overview":
@@ -1068,7 +1070,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
       break;
     case "speaking":
       if (speakingPhase === "setup") {
-        previous = { label: "Skip", onPress: nextSpeakingPhrase };
+        previous = { label: "Skip", onPress: nextSpeakingPhrase, icon: null };
         primary = micEnabled
           ? {
               label:
@@ -1077,15 +1079,25 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
                   : "Start recording",
               disabled: speaking.status === "starting",
               onPress: () => void startRecording(),
+              icon: "mic",
             }
           : { label: "Continue without mic →", onPress: nextSpeakingPhrase };
       } else if (speakingPhase === "recording") {
         previous = undefined;
+        footerNote =
+          speaking.status === "starting"
+            ? "Starting microphone…"
+            : speaking.status === "processing"
+              ? "Checking your recording…"
+              : "Say it now";
         primary = {
-          label:
-            speaking.status === "processing" ? "Checking…" : "Stop recording",
+          label: speaking.status === "processing" ? "Checking…" : "Stop",
+          accessibilityLabel:
+            speaking.status === "processing" ? "Checking" : "Stop recording",
           disabled: speaking.status !== "recording",
           onPress: speaking.stop,
+          icon: speaking.status === "processing" ? null : "stop",
+          tone: "danger",
         };
       } else {
         // Recording the phrase again is Easy only.
@@ -1161,6 +1173,10 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
       scrollKey={`${step}-${vocabIndex}-${conversationIndex}-${choiceState.index}-${choiceState.finished}-${fillState.index}-${arrangeState.index}-${assessmentState.index}-${assessmentState.finished}-${speakingIndex}-${speakingPhase}`}
       previous={previous}
       primary={primary}
+      footerNote={footerNote}
+      // Speaking setup and recording fit one screen: the camera takes the
+      // free space (SpeakingSection). Feedback scrolls as before.
+      fill={step === "speaking" && speakingPhase !== "feedback"}
     >
       {step === "overview" ? (
         <OverviewSection

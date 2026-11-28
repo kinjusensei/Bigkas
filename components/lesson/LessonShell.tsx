@@ -29,7 +29,14 @@ export type LessonFooterButton = {
   onPress: () => void;
   disabled?: boolean;
   accessibilityLabel?: string;
+  // Icon before the label. The previous button shows a back arrow unless
+  // this is set; null shows no icon.
+  icon?: keyof typeof Ionicons.glyphMap | null;
+  // "danger": red filled button (Stop while recording).
+  tone?: "danger";
 };
+
+const STOP_RED = "#B42318";
 
 type Props = {
   title: string;
@@ -44,6 +51,13 @@ type Props = {
   scrollKey: string;
   previous?: LessonFooterButton;
   primary: LessonFooterButton;
+  // Short text at the left of the bar when there's no previous button
+  // ("Say it now" while recording).
+  footerNote?: string;
+  // The content stretches to the visible height, so a child with flex: 1
+  // (the speaking camera) takes the free space. It still scrolls when the
+  // content is taller than the screen.
+  fill?: boolean;
   children: ReactNode;
 };
 
@@ -58,6 +72,8 @@ export default function LessonShell({
   scrollKey,
   previous,
   primary,
+  footerNote,
+  fill = false,
   children,
 }: Props) {
   const insets = useSafeAreaInsets();
@@ -135,7 +151,8 @@ export default function LessonShell({
           style={styles.scroll}
           contentContainerStyle={[
             styles.scrollContent,
-            { paddingBottom: footerHeight + 24 },
+            fill && styles.scrollContentFill,
+            { paddingBottom: footerHeight + (fill ? 12 : 24) },
           ]}
           showsVerticalScrollIndicator={false}
           keyboardShouldPersistTaps="handled"
@@ -159,13 +176,29 @@ export default function LessonShell({
               accessibilityLabel={previous.accessibilityLabel ?? previous.label}
               accessibilityState={{ disabled: !!previous.disabled }}
             >
-              <Ionicons name="arrow-back" size={16} color={LESSON_COLORS.purple} />
+              {previous.icon !== null ? (
+                <Ionicons
+                  name={previous.icon ?? "arrow-back"}
+                  size={16}
+                  color={LESSON_COLORS.purple}
+                />
+              ) : null}
               <Text style={styles.previousText}>{previous.label}</Text>
             </Pressable>
+          ) : footerNote ? (
+            <Text
+              style={styles.footerNote}
+              numberOfLines={2}
+              accessibilityLiveRegion="polite"
+            >
+              {footerNote}
+            </Text>
           ) : null}
           <Pressable
             style={[
               styles.nextButton,
+              footerNote && !previous && styles.nextButtonCompact,
+              primary.tone === "danger" && styles.dangerButton,
               primary.disabled && styles.disabledButton,
             ]}
             onPress={primary.onPress}
@@ -174,6 +207,9 @@ export default function LessonShell({
             accessibilityLabel={primary.accessibilityLabel ?? primary.label}
             accessibilityState={{ disabled: !!primary.disabled }}
           >
+            {primary.icon ? (
+              <Ionicons name={primary.icon} size={18} color={colors.textOnPrimary} />
+            ) : null}
             <Text style={styles.nextText}>{primary.label}</Text>
           </Pressable>
         </View>
@@ -236,6 +272,15 @@ const styles = StyleSheet.create({
   progressFill: { height: "100%", backgroundColor: LESSON_COLORS.darkPurple },
   scroll: { flex: 1 },
   scrollContent: { padding: 16, gap: 14 },
+  scrollContentFill: { flexGrow: 1 },
+  footerNote: {
+    flex: 1,
+    color: LESSON_COLORS.text,
+    fontSize: 16,
+    fontWeight: "800",
+  },
+  nextButtonCompact: { flex: 0, minWidth: 132, paddingHorizontal: 24 },
+  dangerButton: { backgroundColor: STOP_RED },
   bottomBar: {
     position: "absolute",
     left: 0,
@@ -270,6 +315,8 @@ const styles = StyleSheet.create({
   nextButton: {
     flex: 1,
     minHeight: 50,
+    flexDirection: "row",
+    gap: 8,
     paddingHorizontal: 12,
     borderRadius: 13,
     backgroundColor: LESSON_COLORS.purple,

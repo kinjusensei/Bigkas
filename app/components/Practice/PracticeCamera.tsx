@@ -290,6 +290,9 @@ type PracticeCameraProps = {
   // For screens that show their own status (Story practice's Show It).
   hideOverlays?: boolean;
   height?: number;
+  // Fill the parent's height (the parent sets the size, e.g. the lesson
+  // speaking camera). Overrides `height`.
+  fill?: boolean;
   onExpressionChange?: (expression: PracticeExpression) => void;
   // More outputs on the same camera (the FER photo output in Speaking).
   extraOutputs?: CameraOutput[];
@@ -309,6 +312,7 @@ export default function PracticeCamera({
   onContinueWithoutCamera,
   hideOverlays = false,
   height,
+  fill = false,
   onExpressionChange,
   extraOutputs,
 }: PracticeCameraProps) {
@@ -476,7 +480,13 @@ export default function PracticeCamera({
   }, [hasPermission, device, cameraReady, onUnavailable]);
 
   const notice = (kind: CameraProblem) => (
-    <View style={[styles.container, height !== undefined && { minHeight: height }]}>
+    <View
+      style={[
+        styles.container,
+        height !== undefined && { minHeight: height },
+        fill && styles.fill,
+      ]}
+    >
       <CameraUnavailableNotice
         problem={kind}
         onRetry={() => {
@@ -495,7 +505,7 @@ export default function PracticeCamera({
 
   if (!hasPermission && !device) {
     return (
-      <View style={styles.messageContainer}>
+      <View style={[styles.messageContainer, fill && styles.fill]}>
         <Text style={styles.messageText}>Checking camera permission...</Text>
       </View>
     );
@@ -506,7 +516,7 @@ export default function PracticeCamera({
     // showing the system prompt after the learner declines twice).
     if (permissionAsked) return notice("permission");
     return (
-      <View style={styles.messageContainer}>
+      <View style={[styles.messageContainer, fill && styles.fill]}>
         <Text style={styles.messageText}>Checking camera permission...</Text>
       </View>
     );
@@ -514,23 +524,30 @@ export default function PracticeCamera({
 
   if (!device) {
     return (
-      <View style={styles.messageContainer}>
+      <View style={[styles.messageContainer, fill && styles.fill]}>
         <Text style={styles.messageText}>Starting camera...</Text>
       </View>
     );
   }
 
   return (
-    <View style={styles.container}>
+    <View style={[styles.container, fill && styles.fill]}>
       <View
         style={[
           styles.cameraWrapper,
-          height !== undefined && { height, borderRadius: 22 },
+          fill
+            ? styles.fill
+            : height !== undefined
+              ? { height, borderRadius: 22 }
+              : styles.defaultHeight,
         ]}
+        accessible
+        accessibilityLabel="Front camera preview"
       >
         <Camera
           key={retryKey}
           style={styles.camera}
+          resizeMode="cover"
           device={device}
           isActive={cameraActive}
           cameraFacing="front"
@@ -597,10 +614,16 @@ const styles = StyleSheet.create({
   },
   cameraWrapper: {
     width: "100%",
-    height: 280,
     borderRadius: 20,
     overflow: "hidden",
     backgroundColor: "#111",
+  },
+  defaultHeight: {
+    height: 280,
+  },
+  // `fill`: take the parent's whole height.
+  fill: {
+    flex: 1,
   },
   camera: {
     flex: 1,
