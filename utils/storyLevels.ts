@@ -33,7 +33,10 @@ export type LockedStoryLevel = { language: TierLanguage; tierIndex: number };
 // soon. Delete a line to open that level again; nothing else needs changing, and
 // saved progress and story content aren't touched either way.
 export const LOCKED_STORY_LEVELS: readonly LockedStoryLevel[] = [
-  { language: "waray", tierIndex: 2 }, // Waray Hard: Whispers
+  // Advanced (Whispers) is closed in every language for now.
+  { language: "tagalog", tierIndex: 2 },
+  { language: "kapampangan", tierIndex: 2 },
+  { language: "waray", tierIndex: 2 },
 ];
 
 export function isStoryLevelLocked(

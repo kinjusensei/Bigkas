@@ -75,12 +75,11 @@ describe("which levels are open", () => {
       ]);
     });
 
-    // Waray Hard is switched off; see "the locked story levels switch".
-    if (language === "waray") continue;
-    test(`${language}: Easy and Intermediate complete opens Hard`, () => {
+    // Advanced is switched off in every language; see "the locked story levels switch".
+    test(`${language}: Advanced stays switched off even with every lesson passed`, () => {
       assert.deepEqual(
         openLevels(language, [...easy(language), ...intermediate(language)]),
-        [true, true, true],
+        [true, true, false],
       );
     });
   }
@@ -93,12 +92,6 @@ describe("which levels are open", () => {
     ]);
   });
 
-  test("Waray Hard stays switched off even with every lesson passed", () => {
-    assert.deepEqual(
-      openLevels("waray", [...easy("waray"), ...intermediate("waray")]),
-      [true, true, false],
-    );
-  });
 });
 
 describe("a story with no Waray text yet", () => {
@@ -159,13 +152,19 @@ describe("a story with no Waray text yet", () => {
 describe("the locked story levels switch", () => {
   const everythingPassed = () => true;
 
-  test("only Waray Hard is switched off", () => {
-    assert.deepEqual(LOCKED_STORY_LEVELS, [{ language: "waray", tierIndex: 2 }]);
+  test("Advanced is switched off in all three languages, and nothing else", () => {
+    assert.deepEqual(LOCKED_STORY_LEVELS, [
+      { language: "tagalog", tierIndex: 2 },
+      { language: "kapampangan", tierIndex: 2 },
+      { language: "waray", tierIndex: 2 },
+    ]);
   });
 
   test("it stays closed even with every lesson level open", () => {
     // The same result review mode gives in a development build.
-    assert.equal(isStoryLevelOpen("waray", 2, everythingPassed), false);
+    for (const language of ["tagalog", "kapampangan", "waray"] as const) {
+      assert.equal(isStoryLevelOpen(language, 2, everythingPassed), false);
+    }
   });
 
   test("review mode can't get around it", () => {
@@ -175,30 +174,29 @@ describe("the locked story levels switch", () => {
   });
 
   test("a learner who already started it can't open it", () => {
-    assert.equal(canOpenStoryInLevel("waray", 2, false, true), false);
-    assert.equal(canOpenStoryInLevel("waray", 2, true, true), false);
-  });
-
-  test("a learner who started another locked level keeps it", () => {
-    assert.equal(canOpenStoryInLevel("tagalog", 2, false, true), true);
-  });
-
-  test("Waray Easy and Intermediate stories still open", () => {
-    assert.equal(canOpenStoryInLevel("waray", 0, true, false), true);
-    assert.equal(canOpenStoryInLevel("waray", 1, true, false), true);
-  });
-
-  test("Tagalog and Kapampangan stories aren't affected", () => {
-    for (const language of ["tagalog", "kapampangan"] as const) {
-      for (const tier of [0, 1, 2]) {
-        assert.equal(isStoryLevelLocked(language, tier), false);
-      }
-      assert.equal(isStoryLevelOpen(language, 2, everythingPassed), true);
+    for (const language of ["tagalog", "kapampangan", "waray"] as const) {
+      assert.equal(canOpenStoryInLevel(language, 2, false, true), false);
+      assert.equal(canOpenStoryInLevel(language, 2, true, true), false);
     }
   });
 
-  test("Waray Hard lessons aren't affected", () => {
-    assert.equal(isTierUnlocked("waray", 2, everythingPassed), true);
+  test("a learner who started a level that's only locked by lessons keeps it", () => {
+    assert.equal(canOpenStoryInLevel("tagalog", 1, false, true), true);
+  });
+
+  test("Easy and Intermediate stories still open in every language", () => {
+    for (const language of ["tagalog", "kapampangan", "waray"] as const) {
+      assert.equal(canOpenStoryInLevel(language, 0, true, false), true);
+      assert.equal(canOpenStoryInLevel(language, 1, true, false), true);
+      assert.equal(isStoryLevelLocked(language, 0), false);
+      assert.equal(isStoryLevelLocked(language, 1), false);
+    }
+  });
+
+  test("Advanced lessons aren't affected", () => {
+    for (const language of ["tagalog", "kapampangan", "waray"] as const) {
+      assert.equal(isTierUnlocked(language, 2, everythingPassed), true);
+    }
   });
 
   test("the Story page opens on the highest level still open", () => {
