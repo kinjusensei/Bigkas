@@ -189,7 +189,7 @@ Total: 10 · Passing is decided by #9–10 (passPercent: 70%)
 | 7 | Arrange the words | Make this sentence in Waray: “This is my mother.” | Tiles: nanay, ko, ini. Spare tiles: tatay, hiya, sangkay | Nanay ko ini. | From speaker questionnaire |
 | 8 | Speaking | Say this in Waray: “This is my friend.” (no recording yet) | — | Sangkay ko ini. | From speaker questionnaire; alternative in the questionnaire: "Sangkay ko hiya." (He or she is my friend.) The speaking type has no field for alternatives, so it is listed here only. Same as #2's quoted sentence: could use a different item (questionnaire design, Easy review; speaker may replace) |
 | 9 | Lesson assessment | Which Waray pronoun can refer to both “he” and “she”? | A. Ako<br>B. Ikaw<br>C. Hiya<br>D. Hira | C. Hiya | From speaker questionnaire |
-| 10 | Lesson assessment | Which sentence means “She is friendly”? | A. Buotan hiya.<br>B. Makisangkayon hiya.<br>D. Malipayon hiya. | B. Makisangkayon hiya. | From speaker questionnaire; option removed pending speaker check: C. "Mauyatom hiya." left out (Mauyatom may also mean "friendly"); "Makisangkayon" to confirm by a Waray speaker (Implementation Note) |
+| 10 | Lesson assessment | Which sentence means “She is friendly”? | A. Buotan hiya.<br>B. Makisangkayon hiya.<br>C. Mauyatom hiya.<br>D. Malipayon hiya. | B. Makisangkayon hiya. | From speaker questionnaire; option C "Mauyatom hiya." restored: Part 2 (L20 #2) gives "Mauyatom / Maduruto" as "hardworking", so it is a valid wrong option (it had been removed in case Mauyatom also meant "friendly"); "Makisangkayon" to confirm by a Waray speaker (Implementation Note) |
 
 Total: 10 · Passing is decided by #9–10 (passPercent: 70%)
 
