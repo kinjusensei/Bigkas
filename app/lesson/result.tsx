@@ -295,7 +295,7 @@ export default function ResultScreen() {
       {restartInstead ? (
         <>
           <Text style={styles.restartNote}>
-            Hard lesson: start again from the beginning and review everything
+            Advanced lesson: start again from the beginning and review everything
             before you play again.
           </Text>
           <TouchableOpacity

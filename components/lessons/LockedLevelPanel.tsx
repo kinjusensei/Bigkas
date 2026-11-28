@@ -76,7 +76,7 @@ export default function LockedLevelPanel({
           color={bigkas.primary}
         />
         <Text style={styles.noteText}>
-          Hard unlocks after you finish all 10 Intermediate lessons. Your
+          Advanced unlocks after you finish all 10 Intermediate lessons. Your
           progress is tracked separately for Tagalog, Kapampangan and Waray.
         </Text>
       </View>

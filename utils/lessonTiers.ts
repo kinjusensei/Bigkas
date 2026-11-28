@@ -19,7 +19,7 @@ export const LESSONS_PER_TIER = 10;
 export const TIERS: { key: TierKey; name: string; bars: 1 | 2 | 3 }[] = [
   { key: "easy", name: "Easy", bars: 1 },
   { key: "intermediate", name: "Intermediate", bars: 2 },
-  { key: "hard", name: "Hard", bars: 3 },
+  { key: "hard", name: "Advanced", bars: 3 },
 ];
 
 export const TIER_LANGUAGES = ["tagalog", "kapampangan", "waray"] as const;

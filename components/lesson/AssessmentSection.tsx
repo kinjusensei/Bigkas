@@ -113,7 +113,7 @@ export default function AssessmentSection({
           {score.passed
             ? "You passed the assessment!"
             : onFailure === "restart-lesson"
-              ? `You need at least ${assessment.passPercent}% to pass. In Hard lessons you restart from the beginning and review everything before trying again.`
+              ? `You need at least ${assessment.passPercent}% to pass. In Advanced lessons you restart from the beginning and review everything before trying again.`
               : `You need at least ${assessment.passPercent}% to pass. Review the lesson and try again.`}
         </Text>
       </View>

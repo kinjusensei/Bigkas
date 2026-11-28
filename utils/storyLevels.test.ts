@@ -39,7 +39,7 @@ describe("story levels", () => {
   test("each story has its level", () => {
     assert.equal(levelName("deshawn"), "Easy");
     assert.equal(levelName("old-house"), "Intermediate");
-    assert.equal(levelName("whispers"), "Hard");
+    assert.equal(levelName("whispers"), "Advanced");
     assert.equal(Object.keys(STORY_TIER_INDEX).length, 3);
   });
 
