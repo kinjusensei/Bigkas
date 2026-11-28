@@ -1,3 +1,5 @@
+> **Lessons 1–10 are superseded by the Waray speaker questionnaire** (docs/waray/Waray Questionnaire.pdf, Part 1 – Easy). Their practice activities now come from it; the inferred items they replaced are in docs/easy-mode-removed/waray-lesson1..10.md. The entries below for Lessons 1–10 are kept for reference only.
+
 # Waray lessons: inferred fields
 
 Waray Lessons 1–30 now use the same fields as Tagalog Lesson 1. This file lists every value the Waray lesson plan does not give directly. **A Waray speaker has not checked any of it.**

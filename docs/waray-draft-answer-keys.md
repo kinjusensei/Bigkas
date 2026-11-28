@@ -1,3 +1,5 @@
+> **Lessons 1–10 are superseded by the Waray speaker questionnaire** (docs/waray/Waray Questionnaire.pdf, Part 1 – Easy). Their practice activities now come from it; the inferred items they replaced are in docs/easy-mode-removed/waray-lesson1..10.md. The entries below for Lessons 1–10 are kept for reference only.
+
 # Waray draft answer keys
 
 **Every answer here is inferred. None comes from an answer key in the PDF.** They were approved as drafted and now run the Waray activity steps and the Waray 30 assessment, but a Waray speaker has not checked them. Tell me what to change and I will update the lessons. No Waray was written from scratch: answers are the PDF's own options or text from its lessons.
