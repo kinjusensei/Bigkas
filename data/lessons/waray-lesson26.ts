@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, match, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson26.md.
 
 export const warayLesson26: StructuredLesson = {
   lessonId: "waray_26",
@@ -36,237 +42,56 @@ export const warayLesson26: StructuredLesson = {
     "Interpret common sayings without translating them word for word.",
     "Recognize that expressions may vary depending on the speaker, community, and situation.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What is an idiom?",
+        prompt: "What does “Maupay an buot niya” communicate?",
         options: [
-          {
-            key: "A",
-            text: "A word that always has only one meaning.",
-          },
-          {
-            key: "B",
-            text: "An expression whose intended meaning may differ from its literal meaning.",
-          },
-          {
-            key: "C",
-            text: "A sentence that contains only numbers.",
-          },
-          {
-            key: "D",
-            text: "A word used only in writing.",
-          },
+          { key: "A", text: "He/She is kind-hearted." },
+          { key: "B", text: "He/She is physically strong." },
+          { key: "C", text: "He/She is wealthy." },
+          { key: "D", text: "He/She is tall." },
         ],
-        answerKey: "B",
+        answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "What does Maupay an buot niya communicate?",
-        options: [
-          {
-            key: "A",
-            text: "He/She is kind-hearted.",
-          },
-          {
-            key: "B",
-            text: "He/She is physically strong.",
-          },
-          {
-            key: "C",
-            text: "He/She is wealthy.",
-          },
-          {
-            key: "D",
-            text: "He/She is tall.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What is the closest meaning of Ayaw kawad-i hin paglaom?",
-        options: [
-          {
-            key: "A",
-            text: "Do not lose hope.",
-          },
-          {
-            key: "B",
-            text: "Do not forget your belongings.",
-          },
-          {
-            key: "C",
-            text: "Do not leave early.",
-          },
-          {
-            key: "D",
-            text: "Do not become tired.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which expression describes a patient person?",
-        options: [
-          {
-            key: "A",
-            text: "Maluya an buot.",
-          },
-          {
-            key: "B",
-            text: "Mapailubon hiya.",
-          },
-          {
-            key: "C",
-            text: "Dako an balay.",
-          },
-          {
-            key: "D",
-            text: "Itom an bag.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Why is context important when interpreting an idiom?",
-        options: [
-          {
-            key: "A",
-            text: "It helps identify the intended meaning.",
-          },
-          {
-            key: "B",
-            text: "It changes every word into a number.",
-          },
-          {
-            key: "C",
-            text: "It removes the need to understand the expression.",
-          },
-          {
-            key: "D",
-            text: "It makes all expressions literal.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "What does Marig-on an iya buot suggest?",
-        options: [
-          {
-            key: "A",
-            text: "The person is determined or strong-willed.",
-          },
-          {
-            key: "B",
-            text: "The person is physically tall.",
-          },
-          {
-            key: "C",
-            text: "The person is hungry.",
-          },
-          {
-            key: "D",
-            text: "The person is sleepy.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
         prompt: "Which statement is primarily literal?",
         options: [
-          {
-            key: "A",
-            text: "Maupay an buot niya.",
-          },
-          {
-            key: "B",
-            text: "Marig-on an iya buot.",
-          },
-          {
-            key: "C",
-            text: "Dako an balay.",
-          },
-          {
-            key: "D",
-            text: "Ayaw kawad-i hin paglaom.",
-          },
+          { key: "A", text: "Maupay an buot niya." },
+          { key: "B", text: "Marig-on an iya buot." },
+          { key: "C", text: "Dako an balay." },
+          { key: "D", text: "Ayaw kawad-i hin paglaom." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
-        id: 8,
-        prompt: "Which expression is suitable for encouraging someone who has failed?",
+        id: 3,
+        prompt: "Why is context important when interpreting an idiom or figurative expression?",
         options: [
-          {
-            key: "A",
-            text: "Ayaw kawad-i hin paglaom.",
-          },
-          {
-            key: "B",
-            text: "Dako an balay.",
-          },
-          {
-            key: "C",
-            text: "Itom an bag.",
-          },
-          {
-            key: "D",
-            text: "Pira an presyo?",
-          },
+          { key: "A", text: "It helps identify the intended meaning." },
+          { key: "B", text: "It changes every word into a number." },
+          { key: "C", text: "It removes the need to understand the expression." },
+          { key: "D", text: "It makes all expressions literal." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 9,
-        prompt: "What should learners do when they encounter an unfamiliar regional expression?",
-        options: [
-          {
-            key: "A",
-            text: "Assume its meaning based on individual words.",
-          },
-          {
-            key: "B",
-            text: "Consider its context and ask a fluent speaker when necessary.",
-          },
-          {
-            key: "C",
-            text: "Translate it word for word without checking.",
-          },
-          {
-            key: "D",
-            text: "Ignore the expression.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
+        id: 4,
         prompt: "Why should idioms and sayings be reviewed by local language experts?",
         options: [
-          {
-            key: "A",
-            text: "Their meanings and usage may vary across communities.",
-          },
-          {
-            key: "B",
-            text: "All idioms have identical meanings in every language.",
-          },
-          {
-            key: "C",
-            text: "Local expressions never change.",
-          },
-          {
-            key: "D",
-            text: "Idioms are only used in formal writing.",
-          },
+          { key: "A", text: "Their meanings and usage may vary across communities." },
+          { key: "B", text: "All idioms have identical meanings in every language." },
+          { key: "C", text: "Local expressions never change." },
+          { key: "D", text: "Idioms are only used in formal writing." },
         ],
         answerKey: "A",
       },
@@ -286,306 +111,115 @@ export const warayLesson26: StructuredLesson = {
       ],
     },
   ],
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Identify the Meaning",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "Maupay an buot niya.",
+        prompt: "What is an idiom?",
         options: [
-          {
-            key: "A",
-            text: "He/She is kind-hearted.",
-          },
-          {
-            key: "B",
-            text: "He/She is physically tall.",
-          },
-          {
-            key: "C",
-            text: "He/She is hungry.",
-          },
+          { key: "A", text: "A word that always has only one meaning." },
+          { key: "B", text: "An expression whose intended meaning may differ from its literal meaning." },
+          { key: "C", text: "A sentence that contains only numbers." },
+          { key: "D", text: "A word used only in writing." },
         ],
-        answerKey: "A",
-        title: "Identify the Meaning",
-        instructions: "Read each expression and select the meaning that best describes it.",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "Marig-on an iya buot.",
+        prompt: "What does “Ayaw kawad-i hin paglaom” mean?",
         options: [
-          {
-            key: "A",
-            text: "He/She is strong-willed.",
-          },
-          {
-            key: "B",
-            text: "He/She is sleepy.",
-          },
-          {
-            key: "C",
-            text: "He/She is confused.",
-          },
+          { key: "A", text: "Do not forget your belongings." },
+          { key: "B", text: "Do not leave the house." },
+          { key: "C", text: "Do not lose hope." },
+          { key: "D", text: "Do not become tired." },
         ],
-        answerKey: "A",
-        title: "Identify the Meaning",
-        instructions: "Read each expression and select the meaning that best describes it.",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "Ayaw kawad-i hin paglaom.",
+        prompt: "Which expression describes a patient person?",
         options: [
-          {
-            key: "A",
-            text: "Do not lose hope.",
-          },
-          {
-            key: "B",
-            text: "Do not leave the house.",
-          },
-          {
-            key: "C",
-            text: "Do not forget your name.",
-          },
+          { key: "A", text: "Maluya an buot." },
+          { key: "B", text: "Mapailubon hiya." },
+          { key: "C", text: "Dako an balay." },
+          { key: "D", text: "Itom an bag." },
         ],
-        answerKey: "A",
-        title: "Identify the Meaning",
-        instructions: "Read each expression and select the meaning that best describes it.",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "Mapailubon hiya.",
+        prompt: "What does “Marig-on an iya buot” suggest?",
         options: [
-          {
-            key: "A",
-            text: "He/She is patient.",
-          },
-          {
-            key: "B",
-            text: "He/She is careless.",
-          },
-          {
-            key: "C",
-            text: "He/She is angry.",
-          },
+          { key: "A", text: "The person is determined or strong-willed." },
+          { key: "B", text: "The person is physically tall." },
+          { key: "C", text: "The person is hungry." },
+          { key: "D", text: "The person is sleepy." },
         ],
         answerKey: "A",
-        title: "Identify the Meaning",
-        instructions: "Read each expression and select the meaning that best describes it.",
-      },
-      {
-        id: 5,
-        prompt: "Kinahanglan hunahunaon hin maupay.",
-        options: [
-          {
-            key: "A",
-            text: "It needs to be considered carefully.",
-          },
-          {
-            key: "B",
-            text: "It needs to be forgotten.",
-          },
-          {
-            key: "C",
-            text: "It needs to be thrown away.",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Meaning",
-        instructions: "Read each expression and select the meaning that best describes it.",
-      },
-      {
-        id: 6,
-        prompt: "Dako an balay.",
-        options: [
-          {
-            key: "A",
-            text: "Literal",
-          },
-          {
-            key: "B",
-            text: "Figurative/descriptive",
-          },
-        ],
-        answerKey: "A",
-        title: "Literal or Figurative?",
-        instructions: "Identify whether each statement is primarily literal or figurative/descriptive.",
-      },
-      {
-        id: 7,
-        prompt: "Maupay an buot ni Maria.",
-        options: [
-          {
-            key: "A",
-            text: "Literal",
-          },
-          {
-            key: "B",
-            text: "Figurative/descriptive",
-          },
-        ],
-        answerKey: "B",
-        title: "Literal or Figurative?",
-        instructions: "Identify whether each statement is primarily literal or figurative/descriptive.",
-      },
-      {
-        id: 8,
-        prompt: "Itom an iya bag.",
-        options: [
-          {
-            key: "A",
-            text: "Literal",
-          },
-          {
-            key: "B",
-            text: "Figurative/descriptive",
-          },
-        ],
-        answerKey: "A",
-        title: "Literal or Figurative?",
-        instructions: "Identify whether each statement is primarily literal or figurative/descriptive.",
-      },
-      {
-        id: 9,
-        prompt: "Marig-on an iya buot.",
-        options: [
-          {
-            key: "A",
-            text: "Literal",
-          },
-          {
-            key: "B",
-            text: "Figurative/descriptive",
-          },
-        ],
-        answerKey: "B",
-        title: "Literal or Figurative?",
-        instructions: "Identify whether each statement is primarily literal or figurative/descriptive.",
-      },
-      {
-        id: 10,
-        prompt: "Mapailubon hiya.",
-        options: [
-          {
-            key: "A",
-            text: "Literal",
-          },
-          {
-            key: "B",
-            text: "Figurative/descriptive",
-          },
-        ],
-        answerKey: "B",
-        title: "Literal or Figurative?",
-        instructions: "Identify whether each statement is primarily literal or figurative/descriptive.",
       },
     ],
   },
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Complete the Conversation",
-    instructions: "Choose the appropriate expression to complete each conversation.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // The questionnaire's answer is "Ayaw kawad-i hin paglaom."; the choice and answer use the word bank's form "Ayaw kawad-i hin paglaom" (punctuation only).
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "1",
-        sentence: "A: Nasusubo ako kay napakyas ako ha akon proyekto. B: __________________________",
-        answer: "Ayaw kawad-i hin paglaom.",
-        title: "Complete the Conversation",
-        instructions: "Choose the appropriate expression to complete each conversation.",
-        wordBank: [
-          "Maupay an buot niya.",
-          "Ayaw kawad-i hin paglaom.",
-          "Mapailubon hiya.",
-          "Hunahunaa anay hin maupay.",
-          "Salamat ha imo pagdasig.",
-        ],
+        situation: "[I am sad because I did not pass the exam. Dina: …]",
+        sentence: "Nasusubo ako kay waray ako makapasar ha eksam. Dina: ______",
+        answer: "Ayaw kawad-i hin paglaom",
+        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // The questionnaire's answer is "Maupay an buot niya."; the choice and answer use the word bank's form "Maupay an buot niya" (punctuation only).
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "2",
-        sentence: "A: Ano an imo masisiring kan Ana? B: __________________________ kay pirme hiya nabulig ha iba.",
-        answer: "Maupay an buot niya.",
-        title: "Complete the Conversation",
-        instructions: "Choose the appropriate expression to complete each conversation.",
-        wordBank: [
-          "Maupay an buot niya.",
-          "Ayaw kawad-i hin paglaom.",
-          "Mapailubon hiya.",
-          "Hunahunaa anay hin maupay.",
-          "Salamat ha imo pagdasig.",
-        ],
+        situation: "[What can you say about Ana? Ben: … because she always helps others.]",
+        sentence: "Ano an imo masisiring kan Ana? Ben: ______ kay pirme hiya nabulig ha iba.",
+        answer: "Maupay an buot niya",
+        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // The questionnaire's answer is "Hunahunaa anay hin maupay."; the choice and answer use the word bank's form "Hunahunaa anay hin maupay" (punctuation only).
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "3",
-        sentence: "A: Diri ako sigurado kon ano an akon pipilion. B: __________________________",
-        answer: "Hunahunaa anay hin maupay.",
-        title: "Complete the Conversation",
-        instructions: "Choose the appropriate expression to complete each conversation.",
-        wordBank: [
-          "Maupay an buot niya.",
-          "Ayaw kawad-i hin paglaom.",
-          "Mapailubon hiya.",
-          "Hunahunaa anay hin maupay.",
-          "Salamat ha imo pagdasig.",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "A: Diri hiya nasisina bisan maiha an paghuwat. B: __________________________",
-        answer: "Mapailubon hiya.",
-        title: "Complete the Conversation",
-        instructions: "Choose the appropriate expression to complete each conversation.",
-        wordBank: [
-          "Maupay an buot niya.",
-          "Ayaw kawad-i hin paglaom.",
-          "Mapailubon hiya.",
-          "Hunahunaa anay hin maupay.",
-          "Salamat ha imo pagdasig.",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "A: Ayaw pag-undang. Makakaya mo ito. B: __________________________",
-        answer: "Salamat ha imo pagdasig.",
-        title: "Complete the Conversation",
-        instructions: "Choose the appropriate expression to complete each conversation.",
-        wordBank: [
-          "Maupay an buot niya.",
-          "Ayaw kawad-i hin paglaom.",
-          "Mapailubon hiya.",
-          "Hunahunaa anay hin maupay.",
-          "Salamat ha imo pagdasig.",
-        ],
+        situation: "[I am not sure what I will choose. Ben: …]",
+        sentence: "Diri ako sigurado kon ano an akon pipilion. Ben: ______",
+        answer: "Hunahunaa anay hin maupay",
+        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Expression Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Figurative Language Explorer Badge",
-      description: "Awarded to learners who successfully identify and interpret selected Waray expressions using context.",
-    },
+    total: 80,
+    badge: {"name":"Figurative Language Explorer Badge","description":"Awarded to learners who successfully identify and interpret selected Waray expressions using context."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -601,179 +235,112 @@ export const warayLesson26: StructuredLesson = {
     "Obtain at least 70% in the lesson assessment.",
     "Earn up to 60 XP and unlock the Figurative Language Explorer Badge.",
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Words",
-    instructions: "Match the Waray expression with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Kahulogan",
-        answer: "Meaning",
-      },
-      {
-        id: "2",
-        term: "Panultihon",
-        answer: "Saying",
-      },
-      {
-        id: "3",
-        term: "Ekspresyon",
-        answer: "Expression",
-      },
-      {
-        id: "4",
-        term: "Marig-on an buot",
-        answer: "Courageous / Strong-willed",
-      },
-      {
-        id: "5",
-        term: "Pagbati",
-        answer: "Feeling",
-      },
+      { id: "1", term: "Maupay an buot niya.", answer: "He/She is kind-hearted." },
+      { id: "2", term: "Marig-on an iya buot.", answer: "He/She is strong-willed." },
+      { id: "3", term: "Maluya an iya buot.", answer: "He/She feels discouraged." },
+      { id: "4", term: "Mapailubon hiya.", answer: "He/She is patient." },
+      { id: "5", term: "Damo an iya naeksperyensyahan.", answer: "He/She has experienced many things." },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["He/She is hungry","He/She is wealthy","He/She is physically tall"],
   },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Exception: 4 words (speaker's design).
+      // Alternative ruled out by the situation: "balay", "dako" (Dako an iya balay): the situation asks about her character.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "buot",
-          "niya",
-          "an",
-          "Maupay",
-        ],
-        answer: [
-          "Maupay",
-          "an",
-          "buot",
-          "niya",
-        ],
-        display: "Maupay an buot niya.",
+        words: ["maupay","an","iya","buot"],
+        answer: ["maupay","an","iya","buot"],
+        display: "Maupay an iya buot.",
         meaning: "He/She is kind-hearted.",
+        situation: "Your friend asks what your new neighbor is like. She often shares food and helps others. Describe her character.",
+        distractors: ["balay","dako"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Exception: 4 words (speaker's design).
+      // Alternative ruled out by the situation: "mapailubon": the situation describes determination, not patience.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "iya",
-          "an",
-          "buot",
-          "Marig-on",
-        ],
-        answer: [
-          "Marig-on",
-          "an",
-          "iya",
-          "buot",
-        ],
+        words: ["marig-on","an","iya","buot"],
+        answer: ["marig-on","an","iya","buot"],
         display: "Marig-on an iya buot.",
         meaning: "He/She is strong-willed.",
+        situation: "Your cousin never gives up, even after failing many times. Describe their determination.",
+        distractors: ["mapailubon"],
       },
+      // From speaker questionnaire (Part 3), item #11.
+      // Exception: 4 words (speaker's design).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "iya",
-          "an",
-          "Maluya",
-          "buot",
-        ],
-        answer: [
-          "Maluya",
-          "an",
-          "iya",
-          "buot",
-        ],
-        display: "Maluya an iya buot.",
-        meaning: "He/She feels discouraged.",
+        words: ["ayaw","kawad-i","hin","paglaom"],
+        answer: ["ayaw","kawad-i","hin","paglaom"],
+        display: "Ayaw kawad-i hin paglaom.",
+        meaning: "Do not lose hope.",
+        situation: "Your friend wants to give up after losing a contest. Encourage them.",
+        distractors: ["hunahuna"],
       },
+      // From speaker questionnaire (Part 3), item #12.
+      // Developer edit: added the tile "an", which the answer needs and the questionnaire's tiles leave out.
+      // Developer edit: the questionnaire gives no spare tiles; added "itom" and "kawad-i" (this lesson's words).
+      // Status: developer-written situation, to confirm.
       {
         id: "4",
-        words: [
-          "nawawad-an",
-          "basta-basta",
-          "hiya",
-          "Diri",
-          "paglaom",
-          "hin",
-        ],
-        answer: [
-          "Diri",
-          "hiya",
-          "basta-basta",
-          "nawawad-an",
-          "hin",
-          "paglaom",
-        ],
-        display: "Diri hiya basta-basta nawawad-an hin paglaom.",
-        meaning: "He/She does not easily lose hope.",
-      },
-      {
-        id: "5",
-        words: [
-          "naeksperyensyahan",
-          "Damo",
-          "an",
-          "iya",
-        ],
-        answer: [
-          "Damo",
-          "an",
-          "iya",
-          "naeksperyensyahan",
-        ],
-        display: "Damo an iya naeksperyensyahan.",
-        meaning: "He/She has experienced many things.",
+        words: ["kinahanglan","hunahunaon","mo","anay","hin","maupay","an","imo","desisyon"],
+        answer: ["kinahanglan","hunahunaon","mo","anay","hin","maupay","an","imo","desisyon"],
+        display: "Kinahanglan hunahunaon mo anay hin maupay an imo desisyon.",
+        meaning: "You need to think carefully about your decision first.",
+        situation: "Your younger brother wants to quit his job tomorrow without thinking it through. Advise him to reflect first.",
+        distractors: ["itom","kawad-i"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_26",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “He/She is kind-hearted.”
       {
         id: "1",
         text: "Maupay an buot niya.",
-        respelling: "ma-u-pay an bu-ot ni-ya",
         meaning: "He/She is kind-hearted.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “Do not lose hope.”
       {
         id: "2",
-        text: "Marig-on an iya buot.",
-        respelling: "ma-ri-gon an ee-yah bu-ot",
-        meaning: "He/She is strong-willed.",
+        text: "Ayaw kawad-i hin paglaom.",
+        meaning: "Do not lose hope.",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “He/She is patient.”
       {
         id: "3",
-        text: "Maluya an iya buot.",
-        respelling: "ma-lu-ya an ee-yah bu-ot",
-        meaning: "He/She feels discouraged.",
-      },
-      {
-        id: "4",
         text: "Mapailubon hiya.",
-        respelling: "ma-pa-i-lu-bon hee-yah",
         meaning: "He/She is patient.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “Think carefully about your decision first.”
       {
-        id: "5",
-        text: "Diri hiya basta-basta nawawad-an hin paglaom.",
-        respelling: "di-ri hee-yah bas-ta-bas-ta na-wa-wad-an hin pag-la-om",
-        meaning: "He/She does not easily lose hope.",
-      },
-      {
-        id: "6",
-        text: "Damo an iya naeksperyensyahan.",
-        respelling: "da-mo an ee-yah na-ek-sper-yen-sya-han",
-        meaning: "He/She has experienced many things.",
-      },
-      {
-        id: "7",
-        text: "May rason hiya ha iya ginhimo.",
-        respelling: "may rah-sohn hee-yah ha ee-yah gin-hi-mo",
-        meaning: "He/She has a reason for what was done.",
+        id: "4",
+        text: "Hunahunaa anay hin maupay an imo desisyon.",
+        meaning: "Think carefully about your decision first.",
       },
     ],
   },
@@ -786,128 +353,15 @@ export const warayLesson26: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson26.md.
   vocabulary: [
-    {
-      term: "Idiom / pananglitan nga diri literal an kahulogan",
-      meaning: "Idiom",
-      pronunciation: "I-di-yom",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Ekspresyon",
-      meaning: "Expression",
-      pronunciation: "Eks-pres-yon",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Panultihon",
-      meaning: "Saying",
-      pronunciation: "Pa-nul-ti-hon",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Kahulogan",
-      meaning: "Meaning",
-      pronunciation: "Ka-hu-lo-gan",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Literal nga kahulogan",
-      meaning: "Literal meaning",
-      pronunciation: "Li-te-ral nga ka-hu-lo-gan",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Diri literal nga kahulogan",
-      meaning: "Figurative meaning",
-      pronunciation: "Di-ri li-te-ral nga ka-hu-lo-gan",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Konteksto",
-      meaning: "Context",
-      pronunciation: "Kon-tek-sto",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Pagbati",
-      meaning: "Feeling",
-      pronunciation: "Pag-ba-ti",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Pamatasan / batasan",
-      meaning: "Attitude",
-      pronunciation: "Pa-ma-ta-san",
-      usage: "From this lesson's vocabulary list.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay an iya buot. Pirme hiya nabulig ha iba.",
-          translation: "He/She is kind-hearted. He/She always helps others.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay man ito nga batasan.",
-          translation: "That is a good attitude.",
-        },
-      ],
-    },
-    {
-      term: "Eksperyensya",
-      meaning: "Experience",
-      pronunciation: "Eks-per-yen-sya",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Maupay an buot",
-      meaning: "Kind-hearted",
-      pronunciation: "Ma-u-pay an bu-ot",
-      usage: "From this lesson's vocabulary list.",
-      example: [
-        {
-          speaker: "",
-          text: "Maupay an buot niya.",
-          translation: "He/She is kind-hearted. · Describing a helpful person.",
-        },
-      ],
-    },
-    {
-      term: "Marig-on an buot",
-      meaning: "Courageous / Strong-willed",
-      pronunciation: "Ma-ri-gon an bu-ot",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Maluya an buot",
-      meaning: "Discouraged",
-      pronunciation: "Ma-lu-ya an bu-ot",
-      usage: "From this lesson's vocabulary list.",
-    },
-    {
-      term: "Mapailubon",
-      meaning: "Patient",
-      pronunciation: "Ma-pa-i-lu-bon",
-      usage: "From this lesson's vocabulary list.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay man ito nga batasan.",
-          translation: "That is a good attitude.",
-        },
-        {
-          speaker: "B",
-          text: "Oo. Mapailubon liwat hiya.",
-          translation: "Yes. He/She is also patient.",
-        },
-      ],
-    },
-    {
-      term: "Mahunahunaon",
-      meaning: "Thoughtful",
-      pronunciation: "Ma-hu-na-hu-na-on",
-      usage: "From this lesson's vocabulary list.",
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Maupay an buot niya.", meaning: "He/She is kind-hearted." },
+    { term: "Marig-on an iya buot.", meaning: "He/She is strong-willed." },
+    { term: "Maluya an iya buot.", meaning: "He/She feels discouraged." },
+    { term: "Mapailubon hiya.", meaning: "He/She is patient." },
+    { term: "Damo an iya naeksperyensyahan.", meaning: "He/She has experienced many things." },
   ],
   greetings: [
     {

@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, match, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson29.md.
 
 export const warayLesson29: StructuredLesson = {
   lessonId: "waray_29",
@@ -35,237 +41,56 @@ export const warayLesson29: StructuredLesson = {
     "Demonstrate appropriate conversational responses through role-playing activities.",
     "Communicate more independently using complete sentences and context-appropriate expressions.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What does Pira an plete? mean?",
+        prompt: "What does “Sige, maupod ako” mean?",
         options: [
-          {
-            key: "A",
-            text: "How much is the fare?",
-          },
-          {
-            key: "B",
-            text: "Where is the terminal?",
-          },
-          {
-            key: "C",
-            text: "When will we arrive?",
-          },
-          {
-            key: "D",
-            text: "Who is the driver?",
-          },
+          { key: "A", text: "All right, I will come along." },
+          { key: "B", text: "I do not understand." },
+          { key: "C", text: "I need more time." },
+          { key: "D", text: "I am going home." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "Which expression means \"I need help\"?",
-        options: [
-          {
-            key: "A",
-            text: "Kinahanglan ko hin bulig.",
-          },
-          {
-            key: "B",
-            text: "Nalilipay ako.",
-          },
-          {
-            key: "C",
-            text: "Maupay nga aga.",
-          },
-          {
-            key: "D",
-            text: "Dako an balay.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What does Nawara ako mean?",
-        options: [
-          {
-            key: "A",
-            text: "I am lost.",
-          },
-          {
-            key: "B",
-            text: "I am hungry.",
-          },
-          {
-            key: "C",
-            text: "I am tired.",
-          },
-          {
-            key: "D",
-            text: "I am happy.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which expression is appropriate when meeting someone new?",
-        options: [
-          {
-            key: "A",
-            text: "Nalilipay ako nga makilala ka.",
-          },
-          {
-            key: "B",
-            text: "Pira an plete?",
-          },
-          {
-            key: "C",
-            text: "Hain an ospital?",
-          },
-          {
-            key: "D",
-            text: "May aksidente nga nahitabo.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What does Sige, maupod ako mean?",
-        options: [
-          {
-            key: "A",
-            text: "All right, I will come along.",
-          },
-          {
-            key: "B",
-            text: "I do not understand.",
-          },
-          {
-            key: "C",
-            text: "I need more time.",
-          },
-          {
-            key: "D",
-            text: "I am going home.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
         prompt: "Which expression asks for the location of the nearest hospital?",
         options: [
-          {
-            key: "A",
-            text: "Hain an pinakahirani nga ospital?",
-          },
-          {
-            key: "B",
-            text: "Pira an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo karuyag?",
-          },
-          {
-            key: "D",
-            text: "San-o an mitin?",
-          },
+          { key: "A", text: "Hain an pinakahirani nga ospital?" },
+          { key: "B", text: "Pira an imo edad?" },
+          { key: "C", text: "Ano an imo karuyag?" },
+          { key: "D", text: "San-o an mitin?" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
-        id: 7,
+        id: 3,
         prompt: "What should you do when you do not understand someone's response?",
         options: [
-          {
-            key: "A",
-            text: "Politely ask the person to repeat or explain.",
-          },
-          {
-            key: "B",
-            text: "Ignore the person.",
-          },
-          {
-            key: "C",
-            text: "Change the subject immediately.",
-          },
-          {
-            key: "D",
-            text: "End the conversation without explanation.",
-          },
+          { key: "A", text: "Politely ask the person to repeat or explain." },
+          { key: "B", text: "Ignore the person." },
+          { key: "C", text: "Change the subject immediately." },
+          { key: "D", text: "End the conversation without explanation." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 8,
-        prompt: "Which situation requires immediate and clear communication?",
-        options: [
-          {
-            key: "A",
-            text: "Reporting an accident.",
-          },
-          {
-            key: "B",
-            text: "Discussing a favorite color.",
-          },
-          {
-            key: "C",
-            text: "Describing a book.",
-          },
-          {
-            key: "D",
-            text: "Talking about a hobby.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
+        id: 4,
         prompt: "Why should learners practice situational dialogues?",
         options: [
-          {
-            key: "A",
-            text: "To apply language skills in realistic conversations.",
-          },
-          {
-            key: "B",
-            text: "To memorize unrelated words.",
-          },
-          {
-            key: "C",
-            text: "To avoid speaking with other people.",
-          },
-          {
-            key: "D",
-            text: "To eliminate the need for listening.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "What is an important part of a successful conversation?",
-        options: [
-          {
-            key: "A",
-            text: "Listening and responding appropriately.",
-          },
-          {
-            key: "B",
-            text: "Speaking without considering the situation.",
-          },
-          {
-            key: "C",
-            text: "Avoiding all questions.",
-          },
-          {
-            key: "D",
-            text: "Using the same response in every situation.",
-          },
+          { key: "A", text: "To apply language skills in realistic conversations." },
+          { key: "B", text: "To memorize unrelated words." },
+          { key: "C", text: "To avoid speaking with other people." },
+          { key: "D", text: "To eliminate the need for listening." },
         ],
         answerKey: "A",
       },
@@ -298,232 +123,112 @@ export const warayLesson29: StructuredLesson = {
       ],
     },
   ],
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Choose the Appropriate Response",
-    instructions: "Select the best response for each situation.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "Someone asks, \"Hain an terminal?\"",
+        prompt: "What does “Pira an pasahi?” mean?",
         options: [
-          {
-            key: "A",
-            text: "Aada ito hirani ha merkado.",
-          },
-          {
-            key: "B",
-            text: "Lami an pagkaon.",
-          },
-          {
-            key: "C",
-            text: "Malipayon ako.",
-          },
-          {
-            key: "D",
-            text: "Pira an imo edad?",
-          },
+          { key: "A", text: "How much is the fare?" },
+          { key: "B", text: "Where is the terminal?" },
+          { key: "C", text: "When will we arrive?" },
+          { key: "D", text: "Who is the driver?" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "You need help because someone is injured.",
+        prompt: "Which expression means “I need help”?",
         options: [
-          {
-            key: "A",
-            text: "Kinahanglan namon hin bulig. May usa nga nasamaran.",
-          },
-          {
-            key: "B",
-            text: "Karuyag ko kumaon.",
-          },
-          {
-            key: "C",
-            text: "Maupay nga gab-i.",
-          },
-          {
-            key: "D",
-            text: "Hain an eskwelahan?",
-          },
+          { key: "A", text: "Kinahanglan ko hin bulig." },
+          { key: "B", text: "Nalilipay ako." },
+          { key: "C", text: "Maupay nga aga." },
+          { key: "D", text: "Dako an balay." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "Someone invites you to a community activity.",
+        prompt: "What does “Nawara ako” mean?",
         options: [
-          {
-            key: "A",
-            text: "Sige, maupod ako.",
-          },
-          {
-            key: "B",
-            text: "Diri ako maaram han imo ngaran.",
-          },
-          {
-            key: "C",
-            text: "Pira ini?",
-          },
-          {
-            key: "D",
-            text: "Waray ako pagkaon.",
-          },
+          { key: "A", text: "I am lost." },
+          { key: "B", text: "I am hungry." },
+          { key: "C", text: "I am tired." },
+          { key: "D", text: "I am happy." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "You want to ask how much transportation costs.",
+        prompt: "Which expression is appropriate when meeting someone new?",
         options: [
-          {
-            key: "A",
-            text: "Pira an plete?",
-          },
-          {
-            key: "B",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo trabaho?",
-          },
-          {
-            key: "D",
-            text: "San-o an imo birthday?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "You want someone to repeat what they said.",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba utrahon?",
-          },
-          {
-            key: "B",
-            text: "Nalilipay ako.",
-          },
-          {
-            key: "C",
-            text: "Salamat ha pagkaon.",
-          },
-          {
-            key: "D",
-            text: "Taga diin ka?",
-          },
+          { key: "A", text: "Nalilipay ako nga makilala ka." },
+          { key: "B", text: "Pira an pasahi?" },
+          { key: "C", text: "Hain an ospital?" },
+          { key: "D", text: "May aksidente nga nahitabo." },
         ],
         answerKey: "A",
       },
     ],
   },
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Complete the Dialogue",
-    instructions: "Complete each dialogue using the expressions from the word bank.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "1",
-        sentence: "A: Maupay nga kulop! Bag-o ka ba dinhi? B: Oo, bag-o pa la ako dinhi. __________________________",
+        situation: "[A: Good afternoon! Are you new here? B: Yes, I am just new here. …]",
+        sentence: "A: Maupay nga kulop! Bag-o ka ba dinhi? B: Oo, bag-o pa la ako dinhi. ______",
         answer: "Nalilipay ako nga makilala ka.",
-        title: "Complete the Dialogue",
-        instructions: "Complete each dialogue using the expressions from the word bank.",
-        wordBank: [
-          "Hain an pinakahirani nga ospital?",
-          "Sige, maupod ako.",
-          "Pira an plete?",
-          "Kinahanglan ko hin bulig.",
-          "Nalilipay ako nga makilala ka.",
-        ],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "2",
-        sentence: "A: Karuyag mo ba umupod ha amon ha programa? B: __________________________",
+        situation: "[A: Would you like to join us at the program? B: …]",
+        sentence: "A: Karuyag mo ba umupod ha amon ha programa? B: ______",
         answer: "Sige, maupod ako.",
-        title: "Complete the Dialogue",
-        instructions: "Complete each dialogue using the expressions from the word bank.",
-        wordBank: [
-          "Hain an pinakahirani nga ospital?",
-          "Sige, maupod ako.",
-          "Pira an plete?",
-          "Kinahanglan ko hin bulig.",
-          "Nalilipay ako nga makilala ka.",
-        ],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "3",
-        sentence: "A: Paonan-o ka makadto ha bungto? B: Sakay ako hin traysikol. __________________________",
-        answer: "Pira an plete?",
-        title: "Complete the Dialogue",
-        instructions: "Complete each dialogue using the expressions from the word bank.",
-        wordBank: [
-          "Hain an pinakahirani nga ospital?",
-          "Sige, maupod ako.",
-          "Pira an plete?",
-          "Kinahanglan ko hin bulig.",
-          "Nalilipay ako nga makilala ka.",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "A: Ano an nahitabo? B: Nawara an akon pitaka. __________________________",
+        situation: "[A: What happened? B: I lost my wallet. …]",
+        sentence: "A: Ano an nahitabo? B: Nawara an akon pitaka. ______",
         answer: "Kinahanglan ko hin bulig.",
-        title: "Complete the Dialogue",
-        instructions: "Complete each dialogue using the expressions from the word bank.",
-        wordBank: [
-          "Hain an pinakahirani nga ospital?",
-          "Sige, maupod ako.",
-          "Pira an plete?",
-          "Kinahanglan ko hin bulig.",
-          "Nalilipay ako nga makilala ka.",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "A: May usa nga nasamaran. Diin kami makakadto? B: __________________________",
-        answer: "Hain an pinakahirani nga ospital?",
-        title: "Complete the Dialogue",
-        instructions: "Complete each dialogue using the expressions from the word bank.",
-        wordBank: [
-          "Hain an pinakahirani nga ospital?",
-          "Sige, maupod ako.",
-          "Pira an plete?",
-          "Kinahanglan ko hin bulig.",
-          "Nalilipay ako nga makilala ka.",
-        ],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Situation Recognition",
-        xp: 10,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations + Role-Playing Activities",
-        xp: 25,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Real-Life Communicator Badge",
-      description: "Awarded to learners who demonstrate the ability to apply Waray expressions in practical, everyday situations.",
-    },
+    total: 80,
+    badge: {"name":"Real-Life Communicator Badge","description":"Awarded to learners who demonstrate the ability to apply Waray expressions in practical, everyday situations."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -541,177 +246,111 @@ export const warayLesson29: StructuredLesson = {
     "Obtain at least 70% in the lesson assessment.",
     "Earn up to 60 XP and unlock the Real-Life Communicator Badge.",
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Words",
-    instructions: "Match the Waray expression with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Bulig",
-        answer: "Help",
-      },
-      {
-        id: "2",
-        term: "Tumawag",
-        answer: "To call",
-      },
-      {
-        id: "3",
-        term: "Kalayo",
-        answer: "Fire",
-      },
-      {
-        id: "4",
-        term: "Pamiling",
-        answer: "To look for",
-      },
-      {
-        id: "5",
-        term: "Komunidad",
-        answer: "Community",
-      },
+      { id: "1", term: "Biyahe", answer: "Travel" },
+      { id: "2", term: "Pasahero", answer: "Passenger" },
+      { id: "3", term: "Pasahi", answer: "Fare" },
+      { id: "4", term: "Ospital", answer: "Hospital" },
+      { id: "5", term: "Bulig", answer: "Help" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["Ticket","Vehicle","Driver"],
   },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Exception: 3 words (speaker's design).
+      // Alternative ruled out by the situation: "ospital", "merkado" (Hain an ospital/merkado?): the situation says you need a bus.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "an",
-          "Hain",
-          "terminal",
-        ],
-        answer: [
-          "Hain",
-          "an",
-          "terminal",
-        ],
+        words: ["hain","an","terminal"],
+        answer: ["hain","an","terminal"],
         display: "Hain an terminal?",
         meaning: "Where is the terminal?",
+        situation: "You've just arrived in a new town and need to catch a bus. Ask a local where the buses leave from.",
+        distractors: ["ospital","merkado"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Exception: 3 words (speaker's design).
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "ako",
-          "didto",
-          "Paonan-o",
-          "makakadto",
-        ],
-        answer: [
-          "Paonan-o",
-          "ako",
-          "makakadto",
-          "didto",
-        ],
-        display: "Paonan-o ako makakadto didto?",
-        meaning: "How can I get there?",
+        words: ["alayon","buligi","ako"],
+        answer: ["alayon","buligi","ako"],
+        display: "Alayon, buligi ako!",
+        meaning: "Please help me!",
+        situation: "You slipped on the road and can't get up. Call out to a passer-by.",
+        distractors: ["hin","bulig"],
       },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: the questionnaire gives no spare tiles; added "pasahi" and "terminal" (this lesson's words).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "plete",
-          "Pira",
-          "an",
-        ],
-        answer: [
-          "Pira",
-          "an",
-          "plete",
-        ],
-        display: "Pira an plete?",
-        meaning: "How much is the fare?",
+        words: ["nalilipay","ako","nga","makilala","ka"],
+        answer: ["nalilipay","ako","nga","makilala","ka"],
+        display: "Nalilipay ako nga makilala ka.",
+        meaning: "I am happy to meet you.",
+        situation: "Your friend introduces you to her cousin. Respond warmly.",
+        distractors: ["pasahi","terminal"],
       },
+      // From speaker questionnaire (Part 3), item #12.
+      // Developer edit: added the tile "nga", which the answer needs and the questionnaire's tiles leave out.
+      // Developer edit: the questionnaire gives no spare tiles; added "pinakahirani" and "gab-i" (this lesson's words).
+      // Status: developer-written situation, to confirm.
       {
         id: "4",
-        words: [
-          "lumusad",
-          "Hain",
-          "dapat",
-          "ako",
-        ],
-        answer: [
-          "Hain",
-          "ako",
-          "dapat",
-          "lumusad",
-        ],
-        display: "Hain ako dapat lumusad?",
-        meaning: "Where should I get off?",
-      },
-      {
-        id: "5",
-        words: [
-          "ako",
-          "makaabot",
-          "Alayon",
-          "kita",
-          "na",
-          "kon",
-          "sumati",
-        ],
-        answer: [
-          "Alayon",
-          "sumati",
-          "ako",
-          "kon",
-          "makaabot",
-          "na",
-          "kita",
-        ],
-        display: "Alayon, sumati ako kon makaabot na kita.",
-        meaning: "Please tell me when we arrive.",
+        words: ["kinahanglan","namon","hin","bulig","may","usa","nga","nasamaran"],
+        answer: ["kinahanglan","namon","hin","bulig","may","usa","nga","nasamaran"],
+        display: "Kinahanglan namon hin bulig. May usa nga nasamaran.",
+        meaning: "We need help. Someone has been injured.",
+        situation: "On a hike, one member of your group has fallen and hurt a leg. Call for assistance and explain.",
+        distractors: ["pinakahirani","gab-i"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_29",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “How much is the fare?”
       {
         id: "1",
-        text: "Hain an terminal?",
-        respelling: "hah-in an tehr-mee-nahl",
-        meaning: "Where is the terminal?",
+        text: "Pira an pasahi?",
+        meaning: "How much is the fare?",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “Where is the nearest hospital?”
       {
         id: "2",
-        text: "Alayon, sumati ako kon makaabot na kita.",
-        respelling: "a-la-yon su-ma-ti a-ko kon ma-ka-a-bot na ki-ta",
-        meaning: "Please tell me when we arrive.",
+        text: "Hain an pinakahirani nga ospital?",
+        meaning: "Where is the nearest hospital?",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “Would you like to join us?”
       {
         id: "3",
-        text: "May aksidente nga nahitabo.",
-        respelling: "may ak-si-den-te nga nah-hee-tah-boh",
-        meaning: "There has been an accident.",
+        text: "Karuyag mo ba umupod ha amon?",
+        meaning: "Would you like to join us?",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “Please help me!”
       {
         id: "4",
-        text: "Nawara ako.",
-        respelling: "na-wa-ra a-ko",
-        meaning: "I am lost.",
-      },
-      {
-        id: "5",
-        text: "Kay ano nga aanhi ka?",
-        respelling: "kai a-no nga a-an-hi ka",
-        meaning: "What brings you here?",
-      },
-      {
-        id: "6",
-        text: "Sulod la, alayon.",
-        respelling: "soo-lod la a-la-yon",
-        meaning: "Please come in.",
-      },
-      {
-        id: "7",
-        text: "Kinahanglan namon hin mga boluntaryo.",
-        respelling: "kee-nahng-lahn na-mon hin ma-nga bo-lun-tar-yo",
-        meaning: "We need volunteers.",
+        text: "Alayon, buligi ako!",
+        meaning: "Please help me!",
       },
     ],
   },
@@ -724,490 +363,15 @@ export const warayLesson29: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson29.md.
   vocabulary: [
-    {
-      term: "Biyahe",
-      meaning: "Travel",
-      pronunciation: "Bi-ya-he",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Pasahero",
-      meaning: "Passenger",
-      pronunciation: "Pa-sa-he-ro",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Drayber",
-      meaning: "Driver",
-      pronunciation: "Dray-ber",
-      usage: "From this lesson's word list: travel and transportation.",
-      example: [
-        {
-          speaker: "A",
-          text: "Salamat. Pira an plete ngadto ha sentro han bungto?",
-          translation: "Thank you. How much is the fare to the town center?",
-        },
-        {
-          speaker: "B",
-          text: "Mas maupay nga pakianhan mo an drayber.",
-          translation: "It would be better to ask the driver.",
-        },
-      ],
-    },
-    {
-      term: "Salakyan",
-      meaning: "Vehicle",
-      pronunciation: "Sa-lak-yan",
-      usage: "From this lesson's word list: travel and transportation.",
-      example: [
-        {
-          speaker: "",
-          text: "Makadto ba ini nga salakyan ha sentro han bungto?",
-          translation: "Does this vehicle go to the town center?",
-        },
-      ],
-    },
-    {
-      term: "Bus",
-      meaning: "Bus",
-      pronunciation: "Bus",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Dyip",
-      meaning: "Jeepney",
-      pronunciation: "Dyip",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Traysikol",
-      meaning: "Tricycle",
-      pronunciation: "Tray-si-kol",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Sakayan / baroto",
-      meaning: "Boat",
-      pronunciation: "Sa-ka-yan / Ba-ro-to",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Tiket",
-      meaning: "Ticket",
-      pronunciation: "Ti-ket",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Plete",
-      meaning: "Fare",
-      pronunciation: "Ple-te",
-      usage: "From this lesson's word list: travel and transportation.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, diri ito hirayo.",
-          translation: "Yes, it is not far.",
-        },
-        {
-          speaker: "B",
-          text: "Salamat. Pira an plete ngadto ha sentro han bungto?",
-          translation: "Thank you. How much is the fare to the town center?",
-        },
-      ],
-    },
-    {
-      term: "Destinasyon",
-      meaning: "Destination",
-      pronunciation: "Des-ti-na-syon",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Terminal",
-      meaning: "Terminal",
-      pronunciation: "Ter-mi-nal",
-      usage: "From this lesson's word list: travel and transportation.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pasayloa ako. Hain an terminal?",
-          translation: "Excuse me. Where is the terminal?",
-        },
-        {
-          speaker: "B",
-          text: "Aada ito hirani ha merkado.",
-          translation: "It is near the market.",
-        },
-      ],
-    },
-    {
-      term: "Pagbiyahe",
-      meaning: "Departure",
-      pronunciation: "Pag-bi-ya-he",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Pag-abot",
-      meaning: "Arrival",
-      pronunciation: "Pag-a-bot",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Dalan",
-      meaning: "Road",
-      pronunciation: "Da-lan",
-      usage: "From this lesson's word list: travel and transportation.",
-    },
-    {
-      term: "Emerhensya",
-      meaning: "Emergency",
-      pronunciation: "E-mer-hen-sya",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Bulig",
-      meaning: "Help",
-      pronunciation: "Bu-lig",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "A",
-          text: "Alayon, kinahanglan ko hin bulig.",
-          translation: "Please, I need help.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an nahitabo?",
-          translation: "What happened?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/bulig.aac"),
-    },
-    {
-      term: "Ospital",
-      meaning: "Hospital",
-      pronunciation: "Os-pi-tal",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "",
-          text: "Hain an pinakahirani nga ospital?",
-          translation: "Where is the nearest hospital?",
-        },
-      ],
-    },
-    {
-      term: "Klinika",
-      meaning: "Clinic",
-      pronunciation: "Kli-ni-ka",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Pulis",
-      meaning: "Police",
-      pronunciation: "Pu-lis",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "",
-          text: "Alayon, tawagi an pulis.",
-          translation: "Please call the police.",
-        },
-      ],
-    },
-    {
-      term: "Kalayo",
-      meaning: "Fire",
-      pronunciation: "Ka-la-yo",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Aksidente",
-      meaning: "Accident",
-      pronunciation: "Ak-si-den-te",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "",
-          text: "May aksidente nga nahitabo.",
-          translation: "There has been an accident.",
-        },
-      ],
-    },
-    {
-      term: "Samad",
-      meaning: "Injury",
-      pronunciation: "Sa-mad",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Nawara",
-      meaning: "Lost",
-      pronunciation: "Na-wa-ra",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an nahitabo?",
-          translation: "What happened?",
-        },
-        {
-          speaker: "B",
-          text: "Nawara an akon pitaka.",
-          translation: "My wallet is missing.",
-        },
-      ],
-    },
-    {
-      term: "Bulong",
-      meaning: "Medicine",
-      pronunciation: "Bu-long",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Doktor",
-      meaning: "Doctor",
-      pronunciation: "Dok-tor",
-      usage: "From this lesson's word list: emergency and assistance.",
-      example: [
-        {
-          speaker: "",
-          text: "May doktor ba dinhi?",
-          translation: "Is there a doctor here?",
-        },
-      ],
-    },
-    {
-      term: "Telepono",
-      meaning: "Telephone",
-      pronunciation: "Te-le-po-no",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Adres",
-      meaning: "Address",
-      pronunciation: "Ad-res",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Luwas",
-      meaning: "Safe",
-      pronunciation: "Lu-was",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Peligro",
-      meaning: "Danger",
-      pronunciation: "Pe-lig-ro",
-      usage: "From this lesson's word list: emergency and assistance.",
-    },
-    {
-      term: "Sangkay-balay / amyaw",
-      meaning: "Neighbor",
-      pronunciation: "Sang-kay-ba-lay / Am-yaw",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Bisita",
-      meaning: "Visitor",
-      pronunciation: "Bi-si-ta",
-      usage: "From this lesson's word list: social and community interactions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, karuyag ko umupod.",
-          translation: "Yes, I would like to join.",
-        },
-        {
-          speaker: "B",
-          text: "Sige. Ipapakilala ko ikaw ha iba nga mga bisita.",
-          translation: "All right. I will introduce you to the other guests.",
-        },
-      ],
-    },
-    {
-      term: "Bisita",
-      meaning: "Guest",
-      pronunciation: "Bi-si-ta",
-      usage: "From this lesson's word list: social and community interactions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, karuyag ko umupod.",
-          translation: "Yes, I would like to join.",
-        },
-        {
-          speaker: "B",
-          text: "Sige. Ipapakilala ko ikaw ha iba nga mga bisita.",
-          translation: "All right. I will introduce you to the other guests.",
-        },
-      ],
-    },
-    {
-      term: "Komunidad",
-      meaning: "Community",
-      pronunciation: "Ko-mu-ni-dad",
-      usage: "From this lesson's word list: social and community interactions.",
-      example: [
-        {
-          speaker: "",
-          text: "Taga dinhi ka ba nga komunidad?",
-          translation: "Are you from this community?",
-        },
-      ],
-    },
-    {
-      term: "Selebrasyon",
-      meaning: "Celebration",
-      pronunciation: "Se-le-bra-syon",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Katitirok",
-      meaning: "Gathering",
-      pronunciation: "Ka-ti-ti-rok",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Imbitasyon",
-      meaning: "Invitation",
-      pronunciation: "Im-bi-ta-syon",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Kooperasyon",
-      meaning: "Cooperation",
-      pronunciation: "Ko-o-pe-ra-syon",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Anunsyo",
-      meaning: "Announcement",
-      pronunciation: "A-nun-syo",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Mitin",
-      meaning: "Meeting",
-      pronunciation: "Mi-tin",
-      usage: "From this lesson's word list: social and community interactions.",
-      example: [
-        {
-          speaker: "",
-          text: "Hain pagdudumaraon an mitin?",
-          translation: "Where will the meeting be held?",
-        },
-      ],
-    },
-    {
-      term: "Bulig",
-      meaning: "Assistance",
-      pronunciation: "Bu-lig",
-      usage: "From this lesson's word list: social and community interactions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Aton pakianhan an parabaligya.",
-          translation: "Let us ask the seller.",
-        },
-        {
-          speaker: "B",
-          text: "Salamat gud ha imo bulig.",
-          translation: "Thank you very much for your help.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/bulig.aac"),
-    },
-    {
-      term: "Respeto",
-      meaning: "Respect",
-      pronunciation: "Res-pe-to",
-      usage: "From this lesson's word list: social and community interactions.",
-    },
-    {
-      term: "Magpakiana",
-      meaning: "To ask",
-      pronunciation: "Mag-pa-ki-a-na",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Bumaton",
-      meaning: "To answer",
-      pronunciation: "Bu-ma-ton",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Magsaysay",
-      meaning: "To explain",
-      pronunciation: "Mag-say-say",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Bilingon / bilngon",
-      meaning: "To find",
-      pronunciation: "Bi-ling-on / Bil-ngon",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Pamiling",
-      meaning: "To look for",
-      pronunciation: "Pa-mi-ling",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Maghulat",
-      meaning: "To wait",
-      pronunciation: "Mag-hu-lat",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Umupod",
-      meaning: "To accompany",
-      pronunciation: "U-mu-pod",
-      usage: "From this lesson's word list: useful action words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nalilipay liwat ako nga makilala ka.",
-          translation: "I am also happy to meet you.",
-        },
-        {
-          speaker: "B",
-          text: "May programa kami yana. Karuyag mo ba umupod?",
-          translation: "We have a program today. Would you like to join us?",
-        },
-      ],
-    },
-    {
-      term: "Mag-imbitar",
-      meaning: "To invite",
-      pronunciation: "Mag-im-bi-tar",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Tumawag",
-      meaning: "To call",
-      pronunciation: "Tu-ma-wag",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Magreport",
-      meaning: "To report",
-      pronunciation: "Mag-re-port",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Maggiya",
-      meaning: "To guide",
-      pronunciation: "Mag-gi-ya",
-      usage: "From this lesson's word list: useful action words.",
-    },
-    {
-      term: "Bumulig",
-      meaning: "To assist",
-      pronunciation: "Bu-mu-lig",
-      usage: "From this lesson's word list: useful action words.",
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Biyahe", meaning: "Travel" },
+    { term: "Pasahero", meaning: "Passenger" },
+    { term: "Pasahi", meaning: "Fare" },
+    { term: "Ospital", meaning: "Hospital" },
+    { term: "Bulig", meaning: "Help" },
   ],
   greetings: [
     {

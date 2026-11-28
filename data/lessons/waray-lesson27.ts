@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson27.md.
 
 export const warayLesson27: StructuredLesson = {
   lessonId: "waray_27",
@@ -35,237 +41,56 @@ export const warayLesson27: StructuredLesson = {
     "Explain tasks, responsibilities, and schedules using appropriate Waray expressions.",
     "Distinguish between formal and informal communication based on the situation.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What is the Waray word for school?",
+        prompt: "What is the Waray word for “school”?",
         options: [
-          {
-            key: "A",
-            text: "Eskwelahan",
-          },
-          {
-            key: "B",
-            text: "Ospital",
-          },
-          {
-            key: "C",
-            text: "Merkado",
-          },
-          {
-            key: "D",
-            text: "Balay",
-          },
+          { key: "A", text: "Eskwelahan" },
+          { key: "B", text: "Ospital" },
+          { key: "C", text: "Merkado" },
+          { key: "D", text: "Balay" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "What does pakiana mean?",
+        prompt: "What does “Pakiana” mean?",
         options: [
-          {
-            key: "A",
-            text: "Answer",
-          },
-          {
-            key: "B",
-            text: "Question",
-          },
-          {
-            key: "C",
-            text: "Schedule",
-          },
-          {
-            key: "D",
-            text: "Report",
-          },
+          { key: "A", text: "Answer" },
+          { key: "B", text: "Question" },
+          { key: "C", text: "Schedule" },
+          { key: "D", text: "Report" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
         id: 3,
-        prompt: "Which expression means \"Can you help me?\"",
-        options: [
-          {
-            key: "A",
-            text: "Pwede mo ba ako buligan?",
-          },
-          {
-            key: "B",
-            text: "Pira na an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "How do you say \"I have finished my work\"?",
-        options: [
-          {
-            key: "A",
-            text: "Natapos ko na an akon trabaho.",
-          },
-          {
-            key: "B",
-            text: "Gintatrabaho ko pa an akon trabaho.",
-          },
-          {
-            key: "C",
-            text: "Diri ko nasasabtan an trabaho.",
-          },
-          {
-            key: "D",
-            text: "Kinahanglan ko hin trabaho.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "Which expression is appropriate when asking a teacher a question?",
-        options: [
-          {
-            key: "A",
-            text: "Pwede ba ako magpakiana?",
-          },
-          {
-            key: "B",
-            text: "Dako an balay.",
-          },
-          {
-            key: "C",
-            text: "Lami an pagkaon.",
-          },
-          {
-            key: "D",
-            text: "Malipayon ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "What does iskedyul mean?",
-        options: [
-          {
-            key: "A",
-            text: "Schedule",
-          },
-          {
-            key: "B",
-            text: "Salary",
-          },
-          {
-            key: "C",
-            text: "Employee",
-          },
-          {
-            key: "D",
-            text: "Customer",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
         prompt: "You do not understand an instruction. Which expression should you use?",
         options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba ini igsaysay?",
-          },
-          {
-            key: "B",
-            text: "Salamat ha imo panahon.",
-          },
-          {
-            key: "C",
-            text: "Maupay nga kulop.",
-          },
-          {
-            key: "D",
-            text: "Taga diin ka?",
-          },
+          { key: "A", text: "Mahimo mo ba ini igsaysay?" },
+          { key: "B", text: "Salamat ha imo panahon." },
+          { key: "C", text: "Maupay nga kulop." },
+          { key: "D", text: "Taga diin ka?" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 8,
-        prompt: "What does Kinahanglan ko pa hin dugang nga panahon mean?",
-        options: [
-          {
-            key: "A",
-            text: "I need additional time.",
-          },
-          {
-            key: "B",
-            text: "I have finished my task.",
-          },
-          {
-            key: "C",
-            text: "I am going home.",
-          },
-          {
-            key: "D",
-            text: "I do not have an assignment.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "Which situation requires respectful communication?",
-        options: [
-          {
-            key: "A",
-            text: "Asking a supervisor for clarification.",
-          },
-          {
-            key: "B",
-            text: "Talking casually with a close friend.",
-          },
-          {
-            key: "C",
-            text: "Playing a game alone.",
-          },
-          {
-            key: "D",
-            text: "Reading a book silently.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 4,
         prompt: "Why is it important to communicate clearly at school and work?",
         options: [
-          {
-            key: "A",
-            text: "To avoid misunderstandings and coordinate responsibilities.",
-          },
-          {
-            key: "B",
-            text: "To make conversations unnecessarily complicated.",
-          },
-          {
-            key: "C",
-            text: "To avoid asking questions.",
-          },
-          {
-            key: "D",
-            text: "To prevent people from sharing information.",
-          },
+          { key: "A", text: "To avoid misunderstandings and coordinate responsibilities." },
+          { key: "B", text: "To make conversations unnecessarily complicated." },
+          { key: "C", text: "To avoid asking questions." },
+          { key: "D", text: "To prevent people from sharing information." },
         ],
         answerKey: "A",
       },
@@ -284,243 +109,128 @@ export const warayLesson27: StructuredLesson = {
       ],
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match the Waray vocabulary in Column A with its English meaning in Column B.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Eskwelahan",
-        answer: "School",
-      },
-      {
-        id: "2",
-        term: "Buruhaton",
-        answer: "Task",
-      },
-      {
-        id: "3",
-        term: "Pakiana",
-        answer: "Question",
-      },
-      {
-        id: "4",
-        term: "Asaynment",
-        answer: "Assignment",
-      },
-      {
-        id: "5",
-        term: "Iskedyul",
-        answer: "Schedule",
-      },
+      { id: "1", term: "Eskwelahan", answer: "School" },
+      { id: "2", term: "Buruhaton", answer: "Task" },
+      { id: "3", term: "Pakiana", answer: "Question" },
+      { id: "4", term: "Asaynment", answer: "Assignment" },
+      { id: "5", term: "Iskedyul", answer: "Schedule" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["Salary","Employee","Report"],
   },
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Choose the Appropriate Expression",
-    instructions: "Select the most appropriate Waray expression for each situation.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "You want to ask your teacher about an assignment.",
+        prompt: "Which expression means “Can you help me?”",
         options: [
-          {
-            key: "A",
-            text: "Pwede ba ako magpakiana?",
-          },
-          {
-            key: "B",
-            text: "Dako an balay.",
-          },
-          {
-            key: "C",
-            text: "Gutom ako.",
-          },
+          { key: "A", text: "Puydi mo ba ako buligan?" },
+          { key: "B", text: "Pira na an imo edad?" },
+          { key: "C", text: "Hain an imo balay?" },
+          { key: "D", text: "Ano an imo ngaran?" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "You need assistance with a workplace task.",
+        prompt: "What does “Natapos ko na an akon trabaho” mean?",
         options: [
-          {
-            key: "A",
-            text: "Kinahanglan ko hin bulig hini nga buruhaton.",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "C",
-            text: "Lami an pagkaon.",
-          },
+          { key: "A", text: "I am still working on my job." },
+          { key: "B", text: "I have finished my work." },
+          { key: "C", text: "I need more work." },
+          { key: "D", text: "I do not understand my work." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "You want to tell your colleague that your report is finished.",
+        prompt: "Which expression is appropriate when asking a teacher a question?",
         options: [
-          {
-            key: "A",
-            text: "Natapos ko na an akon report.",
-          },
-          {
-            key: "B",
-            text: "Waray ako maaram.",
-          },
-          {
-            key: "C",
-            text: "Taga diin ka?",
-          },
+          { key: "A", text: "Puydi ba ako magpakiana?" },
+          { key: "B", text: "Dako an balay." },
+          { key: "C", text: "Lami an pagkaon." },
+          { key: "D", text: "Malipayon ako." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "You need more time to finish your assignment.",
+        prompt: "What does “Kinahanglan ko pa hin dugang nga panahon” mean?",
         options: [
-          {
-            key: "A",
-            text: "Kinahanglan ko pa hin dugang nga panahon.",
-          },
-          {
-            key: "B",
-            text: "Maupay nga gab-i.",
-          },
-          {
-            key: "C",
-            text: "Hain an eskwelahan?",
-          },
+          { key: "A", text: "I have finished my task." },
+          { key: "B", text: "I am going home." },
+          { key: "C", text: "I need additional time." },
+          { key: "D", text: "I do not have an assignment." },
         ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "You want someone to explain an instruction again.",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba utrahon an instruksyon?",
-          },
-          {
-            key: "B",
-            text: "Pira na an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo karuyag kaunon?",
-          },
-        ],
-        answerKey: "A",
+        answerKey: "C",
       },
     ],
   },
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Complete the Conversation",
-    instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "1",
-        sentence: "Student: Maestra, __________________________ mahitungod han amon proyekto?",
-        answer: "Pwede ba ako magpakiana?",
-        title: "Complete the Conversation",
-        instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
-        wordBank: [
-          "Salamat ha imo bulig.",
-          "Pwede ba ako magpakiana?",
-          "Natapos ko na an akon trabaho.",
-          "Kinahanglan ko pa hin panahon.",
-          "Mahimo mo ba ini igsaysay?",
-        ],
+        situation: "[Student: Teacher, … about our project?]",
+        sentence: "Student: Maestra, ______ mahitungod han amon proyekto?",
+        answer: "Puydi ba ako magpakiana?",
+        wordBank: ["Puydi ba ako magpakiana?","Mahimo mo ba ini igsaysay?","Kinahanglan ko pa hin panahon.","Natapos ko na an akon trabaho.","Salamat ha imo bulig.","Diri ko nasasabtan","Maupay nga aga","Pira ini?"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "2",
-        sentence: "Student: Diri ko nasasabtan ini nga instruksyon. __________________________",
+        situation: "[Student: I do not understand this instruction. …]",
+        sentence: "Student: Diri ko nasasabtan ini nga instruksyon. ______",
         answer: "Mahimo mo ba ini igsaysay?",
-        title: "Complete the Conversation",
-        instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
-        wordBank: [
-          "Salamat ha imo bulig.",
-          "Pwede ba ako magpakiana?",
-          "Natapos ko na an akon trabaho.",
-          "Kinahanglan ko pa hin panahon.",
-          "Mahimo mo ba ini igsaysay?",
-        ],
+        wordBank: ["Puydi ba ako magpakiana?","Mahimo mo ba ini igsaysay?","Kinahanglan ko pa hin panahon.","Natapos ko na an akon trabaho.","Salamat ha imo bulig.","Diri ko nasasabtan","Maupay nga aga","Pira ini?"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Status: English meaning of the dialogue in brackets, developer-written, to confirm.
       {
         id: "3",
-        sentence: "Employee: Waray ko pa mahuman an report. __________________________",
+        situation: "[Employee: I have not finished the report yet. …]",
+        sentence: "Employee: Waray ko pa mahuman an report. ______",
         answer: "Kinahanglan ko pa hin panahon.",
-        title: "Complete the Conversation",
-        instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
-        wordBank: [
-          "Salamat ha imo bulig.",
-          "Pwede ba ako magpakiana?",
-          "Natapos ko na an akon trabaho.",
-          "Kinahanglan ko pa hin panahon.",
-          "Mahimo mo ba ini igsaysay?",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Employee: __________________________ ngan andam na ako magpasa.",
-        answer: "Natapos ko na an akon trabaho.",
-        title: "Complete the Conversation",
-        instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
-        wordBank: [
-          "Salamat ha imo bulig.",
-          "Pwede ba ako magpakiana?",
-          "Natapos ko na an akon trabaho.",
-          "Kinahanglan ko pa hin panahon.",
-          "Mahimo mo ba ini igsaysay?",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Employee: __________________________",
-        answer: "Salamat ha imo bulig.",
-        title: "Complete the Conversation",
-        instructions: "Fill in the blanks using the appropriate expressions from the word bank.",
-        wordBank: [
-          "Salamat ha imo bulig.",
-          "Pwede ba ako magpakiana?",
-          "Natapos ko na an akon trabaho.",
-          "Kinahanglan ko pa hin panahon.",
-          "Mahimo mo ba ini igsaysay?",
-        ],
+        wordBank: ["Puydi ba ako magpakiana?","Mahimo mo ba ini igsaysay?","Kinahanglan ko pa hin panahon.","Natapos ko na an akon trabaho.","Salamat ha imo bulig.","Diri ko nasasabtan","Maupay nga aga","Pira ini?"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Useful Expressions",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Professional Communicator Badge",
-      description: "Awarded to learners who demonstrate the ability to use appropriate Waray expressions in academic and workplace situations.",
-    },
+    total: 80,
+    badge: {"name":"Professional Communicator Badge","description":"Awarded to learners who demonstrate the ability to use appropriate Waray expressions in academic and workplace situations."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -538,165 +248,97 @@ export const warayLesson27: StructuredLesson = {
     "Obtain at least 70% in the lesson assessment.",
     "Earn up to 60 XP and unlock the Professional Communicator Badge.",
   ],
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Developer edit: added the tile "nga", which the answer needs and the questionnaire's tiles leave out.
+      // Alternative ruled out by the situation: "proyekto" (…hini nga proyekto): the situation says a task.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "ba",
-          "mo",
-          "buligan",
-          "ako",
-          "Pwede",
-        ],
-        answer: [
-          "Pwede",
-          "mo",
-          "ba",
-          "ako",
-          "buligan",
-        ],
-        display: "Pwede mo ba ako buligan?",
-        meaning: "Can you help me?",
-      },
-      {
-        id: "2",
-        words: [
-          "Kinahanglan",
-          "hini",
-          "ko",
-          "nga",
-          "hin",
-          "bulig",
-          "buruhaton",
-        ],
-        answer: [
-          "Kinahanglan",
-          "ko",
-          "hin",
-          "bulig",
-          "hini",
-          "nga",
-          "buruhaton",
-        ],
+        words: ["kinahanglan","ko","hin","bulig","hini","nga","buruhaton"],
+        answer: ["kinahanglan","ko","hin","bulig","hini","nga","buruhaton"],
         display: "Kinahanglan ko hin bulig hini nga buruhaton.",
         meaning: "I need help with this task.",
+        situation: "At work, you're stuck on a task your boss gave you. Ask a coworker to assist you with it.",
+        distractors: ["proyekto"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Alternative ruled out by the situation: "natapos": the situation says you're still on it.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "2",
+        words: ["gintatrabaho","ko","pa","an","akon","asaynment"],
+        answer: ["gintatrabaho","ko","pa","an","akon","asaynment"],
+        display: "Gintatrabaho ko pa an akon asaynment.",
+        meaning: "I am still working on my assignment.",
+        situation: "Your teacher asks if your homework is done. It isn't; you're still on it. Answer.",
+        distractors: ["natapos"],
+      },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: added the tile "ko", which the answer needs and the questionnaire's tiles leave out.
+      // Exception: 4 words (speaker's design).
+      // Alternative ruled out by the situation: "yana", "kakulop" (time): the situation says the next day.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "akon",
-          "Mahimo",
-          "mo",
-          "igsaysay",
-          "ini",
-          "ba",
-          "ha",
-        ],
-        answer: [
-          "Mahimo",
-          "mo",
-          "ba",
-          "ini",
-          "igsaysay",
-          "ha",
-          "akon",
-        ],
-        display: "Mahimo mo ba ini igsaysay ha akon?",
-        meaning: "Can you explain this to me?",
+        words: ["ipasa","ko","ito","buwas"],
+        answer: ["ipasa","ko","ito","buwas"],
+        display: "Ipasa ko ito buwas.",
+        meaning: "I will submit it tomorrow.",
+        situation: "Your teacher asks when you'll hand in your report. You plan to do it the next day.",
+        distractors: ["ako","kakulop","yana"],
       },
+      // From speaker questionnaire (Part 3), item #12.
+      // Exception: 4 words (speaker's design).
+      // Alternative ruled out by the situation: "panahon" (Salamat ha imo panahon): the situation says they helped you.
+      // Status: developer-written situation, to confirm.
       {
         id: "4",
-        words: [
-          "ko",
-          "mga",
-          "nasasabtan",
-          "instruksyon",
-          "Diri",
-          "an",
-        ],
-        answer: [
-          "Diri",
-          "ko",
-          "nasasabtan",
-          "an",
-          "mga",
-          "instruksyon",
-        ],
-        display: "Diri ko nasasabtan an mga instruksyon.",
-        meaning: "I do not understand the instructions.",
-      },
-      {
-        id: "5",
-        words: [
-          "ito",
-          "mo",
-          "Mahimo",
-          "utrahon",
-          "ba",
-        ],
-        answer: [
-          "Mahimo",
-          "mo",
-          "ba",
-          "utrahon",
-          "ito",
-        ],
-        display: "Mahimo mo ba utrahon ito?",
-        meaning: "Can you repeat that?",
+        words: ["salamat","ha","imo","bulig"],
+        answer: ["salamat","ha","imo","bulig"],
+        display: "Salamat ha imo bulig.",
+        meaning: "Thank you for your assistance.",
+        situation: "A coworker stayed late to help you finish your report. Thank them for helping.",
+        distractors: ["panahon"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_27",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “Good morning, Teacher.”
       {
         id: "1",
-        text: "Pwede mo ba ako buligan?",
-        respelling: "pweh-deh mo ba? a-ko bu-li-gan",
-        meaning: "Can you help me?",
-        audioUrl: require("../../assets/audio/Lesson Waray/puydi mo ba ako buligan.aac"),
+        text: "Maupay nga aga, Maestra/Maestro.",
+        meaning: "Good morning, Teacher.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “Can you explain this to me?”
       {
         id: "2",
-        text: "Alayon, hinay-hinay la pagyakan.",
-        respelling: "a-la-yon hi-nay-hi-nay la pag-ya-kan",
-        meaning: "Please speak slowly.",
+        text: "Mahimo mo ba ini igsaysay ha akon?",
+        meaning: "Can you explain this to me?",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “I have finished my work.”
       {
         id: "3",
-        text: "Ipasa ko ito buwas.",
-        respelling: "i-pa-sa ko i-to bu-was",
-        meaning: "I will submit it tomorrow.",
+        text: "Natapos ko na an akon trabaho.",
+        meaning: "I have finished my work.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “When is the deadline?”
       {
         id: "4",
-        text: "San-o magtitikang an mitin?",
-        respelling: "sahn-oh mag-ti-ti-kang an mi-tin",
-        meaning: "When will the meeting start?",
-      },
-      {
-        id: "5",
-        text: "Alayon, hulat anay hin madaliay.",
-        respelling: "a-la-yon hu-lat a-nay hin ma-da-li-ay",
-        meaning: "Please wait for a moment.",
-      },
-      {
-        id: "6",
-        text: "Ano an akon buruhaton yana?",
-        respelling: "a-no an a-kon bu-ru-ha-ton ya-na",
-        meaning: "What is my task today?",
-      },
-      {
-        id: "7",
-        text: "Natapos ko na an akon buruhaton.",
-        respelling: "na-ta-pos ko na an a-kon bu-ru-ha-ton",
-        meaning: "I have finished my task.",
+        text: "San-o an deadline?",
+        meaning: "When is the deadline?",
       },
     ],
   },
@@ -709,426 +351,15 @@ export const warayLesson27: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson27.md.
   vocabulary: [
-    {
-      term: "Eskwelahan",
-      meaning: "School",
-      pronunciation: "Es-kwe-la-han",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Klasehan",
-      meaning: "Classroom",
-      pronunciation: "Kla-se-han",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Maestra / Maestro",
-      meaning: "Teacher",
-      pronunciation: "Ma-es-tra / Ma-es-tro",
-      usage: "From this lesson's word list: school vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga, Maestra.",
-          translation: "Good morning, Teacher.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay nga aga. Ano an imo pakiana?",
-          translation: "Good morning. What is your question?",
-        },
-      ],
-    },
-    {
-      term: "Estudyante",
-      meaning: "Student",
-      pronunciation: "Es-tu-dyan-te",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Klasmet",
-      meaning: "Classmate",
-      pronunciation: "Klas-met",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Leksyon",
-      meaning: "Lesson",
-      pronunciation: "Lek-syon",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Asaynment",
-      meaning: "Assignment",
-      pronunciation: "A-sayn-ment",
-      usage: "From this lesson's word list: school vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano an aton asaynment?",
-          translation: "What is our assignment?",
-        },
-      ],
-    },
-    {
-      term: "Eksamin / eksam",
-      meaning: "Examination",
-      pronunciation: "Eks-a-min",
-      usage: "From this lesson's word list: school vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "May eksamin kami buwas.",
-          translation: "We have an examination tomorrow.",
-        },
-      ],
-    },
-    {
-      term: "Proyekto",
-      meaning: "Project",
-      pronunciation: "Pro-yek-to",
-      usage: "From this lesson's word list: school vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga. Ano an imo pakiana?",
-          translation: "Good morning. What is your question?",
-        },
-        {
-          speaker: "B",
-          text: "Karuyag ko unta magpakiana mahitungod han amon proyekto.",
-          translation: "I would like to ask about our project.",
-        },
-      ],
-    },
-    {
-      term: "Buruhaton ha balay",
-      meaning: "Homework",
-      pronunciation: "Bu-ru-ha-ton ha ba-lay",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Libro",
-      meaning: "Book",
-      pronunciation: "Li-bro",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Kwaderno",
-      meaning: "Notebook",
-      pronunciation: "Kwa-der-no",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Bolpen",
-      meaning: "Pen",
-      pronunciation: "Bol-pen",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Pakiana",
-      meaning: "Question",
-      pronunciation: "Pa-ki-a-na",
-      usage: "From this lesson's word list: school vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga, Maestra.",
-          translation: "Good morning, Teacher.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay nga aga. Ano an imo pakiana?",
-          translation: "Good morning. What is your question?",
-        },
-      ],
-    },
-    {
-      term: "Baton",
-      meaning: "Answer",
-      pronunciation: "Ba-ton",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Grado",
-      meaning: "Grade",
-      pronunciation: "Gra-do",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Iskedyul",
-      meaning: "Schedule",
-      pronunciation: "Is-ke-dyul",
-      usage: "From this lesson's word list: school vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/iskedyul.aac"),
-    },
-    {
-      term: "Asignatura",
-      meaning: "Subject",
-      pronunciation: "A-sig-na-tu-ra",
-      usage: "From this lesson's word list: school vocabulary.",
-    },
-    {
-      term: "Lugar han trabaho",
-      meaning: "Workplace",
-      pronunciation: "Lu-gar han tra-ba-ho",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Opisina",
-      meaning: "Office",
-      pronunciation: "O-pi-si-na",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Empleyado",
-      meaning: "Employee",
-      pronunciation: "Em-ple-ya-do",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Agaron / amo",
-      meaning: "Employer",
-      pronunciation: "A-ga-ron / A-mo",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Superbisor",
-      meaning: "Supervisor",
-      pronunciation: "Su-per-bi-sor",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Manedyer",
-      meaning: "Manager",
-      pronunciation: "Ma-ne-dyer",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Kaupod ha trabaho",
-      meaning: "Colleague",
-      pronunciation: "Ka-u-pod ha tra-ba-ho",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Kustomer / kliyente",
-      meaning: "Customer",
-      pronunciation: "Kus-to-mer / Kli-yen-te",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Mitin",
-      meaning: "Meeting",
-      pronunciation: "Mi-tin",
-      usage: "From this lesson's word list: workplace vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, natapos ko na an report.",
-          translation: "Yes, I have finished the report.",
-        },
-        {
-          speaker: "B",
-          text: "Mahimo mo ba ini ipakita ha aton mitin?",
-          translation: "Can you present it at our meeting?",
-        },
-      ],
-    },
-    {
-      term: "Reporte",
-      meaning: "Report",
-      pronunciation: "Re-por-te",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Buruhaton",
-      meaning: "Task",
-      pronunciation: "Bu-ru-ha-ton",
-      usage: "From this lesson's word list: workplace vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Kinahanglan ko hin bulig hini nga buruhaton.",
-          translation: "I need help with this task.",
-        },
-      ],
-    },
-    {
-      term: "Responsibilidad",
-      meaning: "Responsibility",
-      pronunciation: "Res-pon-si-bi-li-dad",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Takna han pagtapos",
-      meaning: "Deadline",
-      pronunciation: "Tak-na han pag-ta-pos",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Suweldo",
-      meaning: "Salary",
-      pronunciation: "Su-wel-do",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Pahuway",
-      meaning: "Break",
-      pronunciation: "Pa-hu-way",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Presensya",
-      meaning: "Attendance",
-      pronunciation: "Pre-sen-sya",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Aplikasyon",
-      meaning: "Application",
-      pronunciation: "A-pli-ka-syon",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Eksperyensya",
-      meaning: "Experience",
-      pronunciation: "Eks-per-yen-sya",
-      usage: "From this lesson's word list: workplace vocabulary.",
-    },
-    {
-      term: "Magpakiana",
-      meaning: "To ask",
-      pronunciation: "Mag-pa-ki-a-na",
-      usage: "From this lesson's word list: communication and action words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Karuyag ko unta magpakiana mahitungod han amon proyekto.",
-          translation: "I would like to ask about our project.",
-        },
-        {
-          speaker: "B",
-          text: "Sige. Ano man ito?",
-          translation: "Certainly. What is it?",
-        },
-      ],
-    },
-    {
-      term: "Bumaton",
-      meaning: "To answer",
-      pronunciation: "Bu-ma-ton",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Magsaysay",
-      meaning: "To explain",
-      pronunciation: "Mag-say-say",
-      usage: "From this lesson's word list: communication and action words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Mahimo mo ba ini ipakita ha aton mitin?",
-          translation: "Can you present it at our meeting?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, andam na ako magsaysay mahitungod hini.",
-          translation: "Yes, I am ready to explain it.",
-        },
-      ],
-    },
-    {
-      term: "Mamati",
-      meaning: "To listen",
-      pronunciation: "Ma-ma-ti",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Makaintindi / makasabot",
-      meaning: "To understand",
-      pronunciation: "Ma-ka-in-tin-di / Ma-ka-sa-bot",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Bumulig",
-      meaning: "To help",
-      pronunciation: "Bu-mu-lig",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Magpasa",
-      meaning: "To submit",
-      pronunciation: "Mag-pa-sa",
-      usage: "From this lesson's word list: communication and action words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Sige. Ano man ito?",
-          translation: "Certainly. What is it?",
-        },
-        {
-          speaker: "B",
-          text: "Kinahanglan ba namon magpasa hin report upod han proyekto?",
-          translation: "Do we need to submit a report together with the project?",
-        },
-      ],
-    },
-    {
-      term: "Tapuson",
-      meaning: "To finish",
-      pronunciation: "Ta-pu-son",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Mag-andam",
-      meaning: "To prepare",
-      pronunciation: "Mag-an-dam",
-      usage: "From this lesson's word list: communication and action words.",
-      example: [
-        {
-          speaker: "",
-          text: "Kinahanglan ba namon mag-andam hin report?",
-          translation: "Do we need to prepare a report?",
-        },
-      ],
-    },
-    {
-      term: "Tumambong",
-      meaning: "To attend",
-      pronunciation: "Tu-mam-bong",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Maghisgot",
-      meaning: "To discuss",
-      pronunciation: "Mag-his-got",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Magtrabaho",
-      meaning: "To work",
-      pronunciation: "Mag-tra-ba-ho",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Mag-adal",
-      meaning: "To study",
-      pronunciation: "Mag-a-dal",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Magtutdo",
-      meaning: "To teach",
-      pronunciation: "Mag-tut-do",
-      usage: "From this lesson's word list: communication and action words.",
-    },
-    {
-      term: "Magpraktis",
-      meaning: "To practice",
-      pronunciation: "Mag-prak-tis",
-      usage: "From this lesson's word list: communication and action words.",
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Eskwelahan", meaning: "School" },
+    { term: "Buruhaton", meaning: "Task" },
+    { term: "Pakiana", meaning: "Question" },
+    { term: "Asaynment", meaning: "Assignment" },
+    { term: "Iskedyul", meaning: "Schedule" },
   ],
   greetings: [
     {

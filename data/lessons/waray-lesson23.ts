@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pattern, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson23.md.
 
 export const warayLesson23: StructuredLesson = {
   lessonId: "waray_23",
@@ -43,237 +49,56 @@ export const warayLesson23: StructuredLesson = {
     "Respond appropriately to different viewpoints during conversations.",
     "Participate in short discussions using appropriate Waray expressions.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What does \"Nauyon ako ha imo\" mean?",
+        prompt: "Which expression means “I agree with you”?",
         options: [
-          {
-            key: "A",
-            text: "I disagree with you.",
-          },
-          {
-            key: "B",
-            text: "I agree with you.",
-          },
-          {
-            key: "C",
-            text: "I do not understand you.",
-          },
-          {
-            key: "D",
-            text: "I am asking you.",
-          },
+          { key: "A", text: "Iba an akon panhunahuna." },
+          { key: "B", text: "Nauyon ako ha imo." },
+          { key: "C", text: "Diri ako nauyon." },
+          { key: "D", text: "Diri ko nasasabtan." },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "Which expression means \"I disagree\"?",
+        prompt: "What does “Husto ka” mean?",
         options: [
-          {
-            key: "A",
-            text: "Husto ka.",
-          },
-          {
-            key: "B",
-            text: "Tinuod ito.",
-          },
-          {
-            key: "C",
-            text: "Diri ako nauyon.",
-          },
-          {
-            key: "D",
-            text: "Amo gud.",
-          },
+          { key: "A", text: "You are wrong." },
+          { key: "B", text: "You are confused." },
+          { key: "C", text: "You are right." },
+          { key: "D", text: "You are late." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
         id: 3,
-        prompt: "What does \"Iba an akon panhunahuna\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I have a different opinion.",
-          },
-          {
-            key: "B",
-            text: "I have the same opinion.",
-          },
-          {
-            key: "C",
-            text: "I understand your explanation.",
-          },
-          {
-            key: "D",
-            text: "I agree completely.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which expression is appropriate when politely disagreeing?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ka maaram.",
-          },
-          {
-            key: "B",
-            text: "Nasasabtan ko, pero iba an akon panhunahuna.",
-          },
-          {
-            key: "C",
-            text: "Diri ko karuyag mamati.",
-          },
-          {
-            key: "D",
-            text: "Sayop ka gud.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Husto ka\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "You are wrong.",
-          },
-          {
-            key: "B",
-            text: "You are confused.",
-          },
-          {
-            key: "C",
-            text: "You are right.",
-          },
-          {
-            key: "D",
-            text: "You are late.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "Which word means \"opinion\"?",
-        options: [
-          {
-            key: "A",
-            text: "Rason",
-          },
-          {
-            key: "B",
-            text: "Opinyon",
-          },
-          {
-            key: "C",
-            text: "Resulta",
-          },
-          {
-            key: "D",
-            text: "Hinungdan",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
         prompt: "Which sentence expresses agreement with a reason?",
         options: [
-          {
-            key: "A",
-            text: "Diri ako nauyon hito.",
-          },
-          {
-            key: "B",
-            text: "Iba an akon panhunahuna.",
-          },
-          {
-            key: "C",
-            text: "Nauyon ako kay nakakabulig ito ha mga estudyante.",
-          },
-          {
-            key: "D",
-            text: "Diri ko nasasabtan.",
-          },
+          { key: "A", text: "Diri ako nauyon hito." },
+          { key: "B", text: "Iba an akon panhunahuna." },
+          { key: "C", text: "Nauyon ako kay nakakabulig ito ha mga estudyante." },
+          { key: "D", text: "Diri ko nasasabtan." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 8,
-        prompt: "What is the purpose of explaining your reason when agreeing or disagreeing?",
-        options: [
-          {
-            key: "A",
-            text: "To make the conversation longer without purpose.",
-          },
-          {
-            key: "B",
-            text: "To help others understand your viewpoint.",
-          },
-          {
-            key: "C",
-            text: "To prevent others from speaking.",
-          },
-          {
-            key: "D",
-            text: "To avoid answering the discussion.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "Which expression means \"I understand your point\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nasasabtan ko an imo punto.",
-          },
-          {
-            key: "B",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "C",
-            text: "Pira ini?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 4,
         prompt: "What should you do when someone expresses an opinion different from yours?",
         options: [
-          {
-            key: "A",
-            text: "Ignore the person.",
-          },
-          {
-            key: "B",
-            text: "Insult the person's opinion.",
-          },
-          {
-            key: "C",
-            text: "Listen and respond respectfully.",
-          },
-          {
-            key: "D",
-            text: "Stop the discussion immediately.",
-          },
+          { key: "A", text: "Ignore the person." },
+          { key: "B", text: "Insult the person's opinion." },
+          { key: "C", text: "Listen and respond respectfully." },
+          { key: "D", text: "Stop the discussion immediately." },
         ],
         answerKey: "C",
       },
@@ -306,268 +131,128 @@ export const warayLesson23: StructuredLesson = {
       note: "Your response should include:\n• An expression of agreement or disagreement.\n• At least one reason.\n• At least one supporting example or detail.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each Waray expression with its correct English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Nauyon ako",
-        answer: "I agree",
-      },
-      {
-        id: "2",
-        term: "Diri ako nauyon",
-        answer: "I disagree",
-      },
-      {
-        id: "3",
-        term: "Iba an akon panhunahuna",
-        answer: "I have a different opinion",
-      },
-      {
-        id: "4",
-        term: "Husto ka",
-        answer: "You are right",
-      },
-      {
-        id: "5",
-        term: "Opinyon",
-        answer: "Opinion",
-      },
+      { id: "1", term: "Nauyon ako ha imo", answer: "I agree with you" },
+      { id: "2", term: "Diri ako nauyon", answer: "I disagree" },
+      { id: "3", term: "Iba an akon panhunahuna", answer: "I have a different opinion" },
+      { id: "4", term: "Husto ka", answer: "You are right" },
+      { id: "5", term: "Nasasabtan ko an imo punto", answer: "I understand your point" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["I don’t understand","I am worried","I am happy"],
   },
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Identify the Response",
-    instructions: "Read each statement and identify whether the response expresses agreement or disagreement.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "Nauyon ako ha imo.",
+        prompt: "What does “Tinuod ito” mean?",
         options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
+          { key: "A", text: "That is false." },
+          { key: "B", text: "That is true." },
+          { key: "C", text: "I disagree." },
+          { key: "D", text: "I do not understand." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "Diri ako nauyon hito.",
+        prompt: "Which expression means “I do not completely agree”?",
         options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
+          { key: "A", text: "Husto ka." },
+          { key: "B", text: "Amo gud." },
+          { key: "C", text: "Diri ako bug-os nga nauyon." },
+          { key: "D", text: "Pariho an akon panhunahuna." },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "Husto ka.",
+        prompt: "What does “Ginrirespeto ko an imo opinyon” mean?",
         options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
+          { key: "A", text: "I disagree with your opinion." },
+          { key: "B", text: "I respect your opinion." },
+          { key: "C", text: "I understand your explanation." },
+          { key: "D", text: "I support your decision." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "Iba an akon panhunahuna.",
+        prompt: "Which expression is appropriate when politely disagreeing with someone?",
         options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "Tinuod ito.",
-        options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "Diri ako bug-os nga nauyon.",
-        options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "Amo gud ito an akon panhunahuna.",
-        options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "Nasasabtan ko, pero iba an akon pagtan-aw hito.",
-        options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
+          { key: "A", text: "Diri ka maaram." },
+          { key: "B", text: "Nasasabtan ko, pero iba an akon panhunahuna." },
+          { key: "C", text: "Diri ko karuyag mamati." },
+          { key: "D", text: "Sayop ka gud." },
         ],
         answerKey: "B",
       },
     ],
   },
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Complete the Sentences",
-    instructions: "Choose the correct expression from the word bank.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        sentence: "__________, importante an pag-aram hin mga yinaknan.",
-        answer: "Para ha akon",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "Nauyon ako",
-          "Diri ako nauyon",
-          "kay",
-          "Para ha akon",
-          "Pananglitan",
-        ],
+        situation: "Your classmate makes a point you find correct. Say you're with them, and why.",
+        sentence: "______ ha imo kay husto an imo ginsiring.",
+        answer: "Nauyon ako",
+        wordBank: ["Nauyon ako","Diri ako nauyon","Kay","Para ha akon","Pananglitan","Husto ka","Iba an akon panhunahuna","Tinuod ito"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        sentence: "__________ ha imo kay husto an imo ginsiring.",
-        answer: "Nauyon ako",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "Nauyon ako",
-          "Diri ako nauyon",
-          "kay",
-          "Para ha akon",
-          "Pananglitan",
-        ],
+        situation: "Someone proposes a plan, but you know a better way to fix the problem. Object politely.",
+        sentence: "______ hito nga ideya kay may iba pa nga solusyon.",
+        answer: "Diri ako nauyon",
+        wordBank: ["Nauyon ako","Diri ako nauyon","Kay","Para ha akon","Pananglitan","Husto ka","Iba an akon panhunahuna","Tinuod ito"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        sentence: "__________ hito nga ideya kay may iba pa nga solusyon.",
-        answer: "Diri ako nauyon",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "Nauyon ako",
-          "Diri ako nauyon",
-          "kay",
-          "Para ha akon",
-          "Pananglitan",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Importante an pagpraktis __________ nakakabulig ito ha pagpauswag han aton abilidad.",
-        answer: "kay",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "Nauyon ako",
-          "Diri ako nauyon",
-          "kay",
-          "Para ha akon",
-          "Pananglitan",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "__________, mahimo kita magbasa hin mga libro kada adlaw.",
-        answer: "Pananglitan",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "Nauyon ako",
-          "Diri ako nauyon",
-          "kay",
-          "Para ha akon",
-          "Pananglitan",
-        ],
+        situation: "Explain why practice matters: join the claim to its reason.",
+        sentence: "Importante an pagpraktis ______ nakakabulig ito ha pagpauswag han aton abilidad.",
+        answer: "Kay",
+        wordBank: ["Nauyon ako","Diri ako nauyon","Kay","Para ha akon","Pananglitan","Husto ka","Iba an akon panhunahuna","Tinuod ito"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Complete the Sentences + Practice Activities",
-        xp: 25,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Respectful Communicator Badge",
-      description: "Awarded after successfully completing Lesson 23.",
-    },
+    total: 80,
+    badge: {"name":"Respectful Communicator Badge","description":"Awarded after successfully completing Lesson 23."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -580,152 +265,95 @@ export const warayLesson23: StructuredLesson = {
     "Participate in short discussions using Waray.",
     "Achieve at least 70% in the lesson assessment.",
   ],
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Alternative ruled out by the situation: "diri" (Diri ako nauyon…): the situation says you share the view.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "ha",
-          "opinyon",
-          "Nauyon",
-          "ako",
-          "imo",
-        ],
-        answer: [
-          "Nauyon",
-          "ako",
-          "ha",
-          "imo",
-          "opinyon",
-        ],
+        words: ["nauyon","ako","ha","imo","opinyon"],
+        answer: ["nauyon","ako","ha","imo","opinyon"],
         display: "Nauyon ako ha imo opinyon.",
         meaning: "I agree with your opinion.",
+        situation: "In a class discussion, a classmate shares a view you fully share. Tell them you're with them.",
+        distractors: ["diri"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Developer edit: added the tile "nga", which the answer needs and the questionnaire's tiles leave out.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "hito",
-          "mahitungod",
-          "Husto",
-          "ka",
-        ],
-        answer: [
-          "Husto",
-          "ka",
-          "mahitungod",
-          "hito",
-        ],
-        display: "Husto ka mahitungod hito.",
-        meaning: "You are right about that.",
+        words: ["diri","ako","nauyon","hito","nga","ideya"],
+        answer: ["diri","ako","nauyon","hito","nga","ideya"],
+        display: "Diri ako nauyon hito nga ideya.",
+        meaning: "I do not agree with that idea.",
+        situation: "Your neighbor proposes burning garbage on the street. You object. Tell them.",
+        distractors: ["karuyag"],
       },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: added the tile "an", which the answer needs and the questionnaire's tiles leave out.
+      // Developer edit: the questionnaire gives no spare tiles; added "mamati" and "maaram" (this lesson's words).
+      // Exception: 10 words (speaker's design).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "akon",
-          "liwat",
-          "importante",
-          "ito",
-          "Para",
-          "ha",
-        ],
-        answer: [
-          "Para",
-          "ha",
-          "akon",
-          "importante",
-          "liwat",
-          "ito",
-        ],
-        display: "Para ha akon, importante liwat ito.",
-        meaning: "I also think that it is important.",
+        words: ["nasasabtan","ko","an","imo","punto","pero","iba","an","akon","panhunahuna"],
+        answer: ["nasasabtan","ko","an","imo","punto","pero","iba","an","akon","panhunahuna"],
+        display: "Nasasabtan ko an imo punto, pero iba an akon panhunahuna.",
+        meaning: "I understand your point, but I have a different opinion.",
+        situation: "Your friend argues that phones should be banned at school. You see their reasoning, but you think otherwise. Respond respectfully.",
+        distractors: ["mamati","maaram"],
       },
+      // From speaker questionnaire (Part 3), item #12.
+      // Developer edit: the questionnaire gives no spare tiles; added "mamati" and "maaram" (this lesson's words).
+      // Status: developer-written situation, to confirm.
       {
         id: "4",
-        words: [
-          "panhunahuna",
-          "an",
-          "akon",
-          "Pariho",
-        ],
-        answer: [
-          "Pariho",
-          "an",
-          "akon",
-          "panhunahuna",
-        ],
-        display: "Pariho an akon panhunahuna.",
-        meaning: "I have the same opinion.",
-      },
-      {
-        id: "5",
-        words: [
-          "Nasuporta",
-          "ako",
-          "imo",
-          "ha",
-          "suhestyon",
-        ],
-        answer: [
-          "Nasuporta",
-          "ako",
-          "ha",
-          "imo",
-          "suhestyon",
-        ],
-        display: "Nasuporta ako ha imo suhestyon.",
-        meaning: "I support your suggestion.",
+        words: ["nauyon","ako","kay","nakakabulig","ito","ha","mga","estudyante"],
+        answer: ["nauyon","ako","kay","nakakabulig","ito","ha","mga","estudyante"],
+        display: "Nauyon ako kay nakakabulig ito ha mga estudyante.",
+        meaning: "I agree because it helps students.",
+        situation: "The principal proposes free after-school tutoring. Say you support it and give the reason: it benefits the learners.",
+        distractors: ["mamati","maaram"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_23",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “I have a different opinion.”
       {
         id: "1",
-        text: "Nauyon ako ha imo opinyon.",
-        respelling: "na-u-yon a-ko ha i-mo o-pin-yon",
-        meaning: "I agree with your opinion.",
+        text: "Iba an akon panhunahuna.",
+        meaning: "I have a different opinion.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “I agree with your opinion.”
       {
         id: "2",
-        text: "Tinuod ito.",
-        respelling: "ti-nu-od i-to",
-        meaning: "That is true.",
+        text: "Nauyon ako ha imo opinyon.",
+        meaning: "I agree with your opinion.",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “I understand, but I see it differently.”
       {
         id: "3",
-        text: "Pariho an akon panhunahuna.",
-        respelling: "pa-ri-ho an a-kon pan-hu-na-hu-na",
-        meaning: "I have the same opinion.",
+        text: "Nasasabtan ko, pero iba an akon pagtan-aw hito.",
+        meaning: "I understand, but I see it differently.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “Thank you for sharing your opinion.”
       {
         id: "4",
-        text: "Diri ako nauyon hito nga ideya.",
-        respelling: "di-ri a-ko na-u-yon hi-to nga i-de-ya",
-        meaning: "I do not agree with that idea.",
-      },
-      {
-        id: "5",
-        text: "Bangin diri ito pirme tinuod.",
-        respelling: "ba-ngin di-ri i-to peer-meh ti-nu-od",
-        meaning: "That may not always be true.",
-      },
-      {
-        id: "6",
-        text: "Nauyon ako hito nga ideya.",
-        respelling: "na-u-yon a-ko hi-to nga i-de-ya",
-        meaning: "I agree with that idea.",
-      },
-      {
-        id: "7",
-        text: "Diri ako nauyon hito.",
-        respelling: "di-ri a-ko na-u-yon hi-to",
-        meaning: "I do not agree with that.",
+        text: "Salamat ha pagpaangbit han imo opinyon.",
+        meaning: "Thank you for sharing your opinion.",
       },
     ],
   },
@@ -738,369 +366,15 @@ export const warayLesson23: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson23.md.
   vocabulary: [
-    {
-      term: "Nauyon ako",
-      meaning: "I agree",
-      pronunciation: "na-u-yon a-ko",
-      usage: "An expression of agreement.",
-      example: [
-        {
-          speaker: "A",
-          text: "Husto ka. Pero may mga bentaha liwat an online learning.",
-          translation: "You are right. But online learning also has advantages.",
-        },
-        {
-          speaker: "B",
-          text: "Nauyon ako hito. Para ha akon, kinahanglan tagdon an kahimtang han kada estudyante.",
-          translation: "I agree with that. In my opinion, we need to consider each student's situation.",
-        },
-      ],
-    },
-    {
-      term: "Nauyon ako ha imo",
-      meaning: "I agree with you",
-      pronunciation: "na-u-yon a-ko ha i-mo",
-      usage: "An expression of agreement.",
-      example: [
-        {
-          speaker: "A",
-          text: "Para ha akon, kinahanglan mag-organisa kita hin tree-planting activity ha aton komunidad.",
-          translation: "In my opinion, we should organize a tree-planting activity in our community.",
-        },
-        {
-          speaker: "B",
-          text: "Nauyon ako ha imo ideya.",
-          translation: "I agree with your idea.",
-        },
-      ],
-    },
-    {
-      term: "Husto ito",
-      meaning: "That is correct",
-      pronunciation: "hus-to i-to",
-      usage: "An expression of agreement.",
-    },
-    {
-      term: "Tinuod ito",
-      meaning: "That is true",
-      pronunciation: "ti-nu-od i-to",
-      usage: "An expression of agreement.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kay nakakabulig ito ha aton pakigkomunikar ha iba nga mga tawo.",
-          translation: "Because it helps us communicate with other people.",
-        },
-        {
-          speaker: "B",
-          text: "Tinuod ito. Kinahanglan naton tipigan an aton mga yinaknan.",
-          translation: "That is true. We need to preserve our languages.",
-        },
-      ],
-    },
-    {
-      term: "Amo gud",
-      meaning: "Exactly",
-      pronunciation: "a-mo gud",
-      usage: "An expression of agreement.",
-      example: [
-        {
-          speaker: "A",
-          text: "Tinuod ito. Kinahanglan naton tipigan an aton mga yinaknan.",
-          translation: "That is true. We need to preserve our languages.",
-        },
-        {
-          speaker: "B",
-          text: "Amo gud.",
-          translation: "Exactly.",
-        },
-      ],
-    },
-    {
-      term: "Syempre",
-      meaning: "Of course",
-      pronunciation: "syem-pre",
-      usage: "An expression of agreement.",
-      audioUrl: require("../../assets/audio/Lesson Waray/syempre.aac"),
-    },
-    {
-      term: "Amo liwat an akon panhunahuna",
-      meaning: "I think so too",
-      pronunciation: "a-mo li-wat an a-kon pan-hu-na-hu-na",
-      usage: "An expression of agreement.",
-    },
-    {
-      term: "Husto ka",
-      meaning: "You are right",
-      pronunciation: "hus-to ka",
-      usage: "An expression of agreement.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kay may mga estudyante nga waray maopay nga koneksyon ha internet.",
-          translation: "Because some students do not have a good internet connection.",
-        },
-        {
-          speaker: "B",
-          text: "Husto ka. Pero may mga bentaha liwat an online learning.",
-          translation: "You are right. But online learning also has advantages.",
-        },
-      ],
-    },
-    {
-      term: "Pariho an akon panhunahuna",
-      meaning: "I have the same opinion",
-      pronunciation: "pa-ri-ho an a-kon pan-hu-na-hu-na",
-      usage: "An expression of agreement.",
-    },
-    {
-      term: "Nasuporta ako ha imo ideya",
-      meaning: "I support your idea",
-      pronunciation: "na-su-por-ta a-ko ha i-mo i-de-ya",
-      usage: "An expression of agreement.",
-    },
-    {
-      term: "Diri ako nauyon",
-      meaning: "I disagree",
-      pronunciation: "di-ri a-ko na-u-yon",
-      usage: "An expression of disagreement.",
-      example: [
-        {
-          speaker: "",
-          text: "Diri ako nauyon hito nga ideya.",
-          translation: "I do not agree with that idea.",
-        },
-      ],
-    },
-    {
-      term: "Diri ako nauyon ha imo",
-      meaning: "I do not agree with you",
-      pronunciation: "di-ri a-ko na-u-yon ha i-mo",
-      usage: "An expression of disagreement.",
-    },
-    {
-      term: "Diri sugad an akon panhunahuna",
-      meaning: "I do not think so",
-      pronunciation: "di-ri su-gad an a-kon pan-hu-na-hu-na",
-      usage: "An expression of disagreement.",
-    },
-    {
-      term: "Iba an akon panhunahuna",
-      meaning: "I have a different opinion",
-      pronunciation: "i-ba an a-kon pan-hu-na-hu-na",
-      usage: "An expression of disagreement.",
-      example: [
-        {
-          speaker: "",
-          text: "Nasasabtan ko, pero iba an akon panhunahuna.",
-          translation: "I understand, but I have a different opinion.",
-        },
-      ],
-    },
-    {
-      term: "Diri man kinahanglan nga sugad",
-      meaning: "Not necessarily",
-      pronunciation: "di-ri man ki-nang-ha-lan nga su-gad",
-      usage: "An expression of disagreement.",
-    },
-    {
-      term: "Iba an akon pagtan-aw hito",
-      meaning: "I see it differently",
-      pronunciation: "i-ba an a-kon pag-ta-naw hi-to",
-      usage: "An expression of disagreement.",
-      example: [
-        {
-          speaker: "",
-          text: "Nasasabtan ko, pero iba an akon pagtan-aw hito.",
-          translation: "I understand, but I see it differently.",
-        },
-      ],
-    },
-    {
-      term: "Diri pirme nga tinuod ito",
-      meaning: "That is not always true",
-      pronunciation: "di-ri pir-me nga ti-nu-od i-to",
-      usage: "An expression of disagreement.",
-    },
-    {
-      term: "Diri pa ako bug-os nga kombinsido",
-      meaning: "I am not completely convinced",
-      pronunciation: "di-ri pa a-ko bu-gos nga kom-bin-si-do",
-      usage: "An expression of disagreement.",
-    },
-    {
-      term: "Para ha akon",
-      meaning: "In my opinion",
-      pronunciation: "pa-ra ha a-kon",
-      usage: "An expression for respectful discussion.",
-      example: [
-        {
-          speaker: "A",
-          text: "Para ha akon, mas masayon an online learning.",
-          translation: "In my opinion, online learning is easier.",
-        },
-        {
-          speaker: "B",
-          text: "Diri ako bug-os nga nauyon ha imo.",
-          translation: "I do not completely agree with you.",
-        },
-      ],
-    },
-    {
-      term: "Ha akon pagsabot",
-      meaning: "In my understanding",
-      pronunciation: "ha a-kon pag-sa-bot",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Nasasabtan ko an imo punto",
-      meaning: "I understand your point",
-      pronunciation: "na-sa-sab-tan ko an i-mo pun-to",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Ginrirespeto ko an imo opinyon",
-      meaning: "I respect your opinion",
-      pronunciation: "gin-ri-res-pe-to ko an i-mo o-pin-yon",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Mahimo ba ako maghatag han akon opinyon?",
-      meaning: "May I share my opinion?",
-      pronunciation: "ma-hi-mo ba a-ko mag-ha-tag han a-kon o-pin-yon",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Tugoti ako nga magsaysay",
-      meaning: "Let me explain",
-      pronunciation: "tu-go-ti a-ko nga mag-say-say",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "May pakiana ako",
-      meaning: "I have a question",
-      pronunciation: "may pa-ki-a-na a-ko",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Ano an imo rason?",
-      meaning: "What is your reason?",
-      pronunciation: "a-no an i-mo ra-son",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Nasasabtan ko, pero...",
-      meaning: "I understand, but...",
-      pronunciation: "na-sa-sab-tan ko pe-ro",
-      usage: "An expression for respectful discussion.",
-      example: [
-        {
-          speaker: "",
-          text: "Nasasabtan ko, pero iba an akon pagtan-aw hito.",
-          translation: "I understand, but I see it differently.",
-        },
-      ],
-    },
-    {
-      term: "Salamat ha pagpaangbit han imo opinyon",
-      meaning: "Thank you for sharing your opinion",
-      pronunciation: "sa-la-mat ha pag-pa-ang-bit han i-mo o-pin-yon",
-      usage: "An expression for respectful discussion.",
-    },
-    {
-      term: "Opinyon",
-      meaning: "Opinion",
-      pronunciation: "o-pin-yon",
-      usage: "Used in discussions.",
-      example: [
-        {
-          speaker: "",
-          text: "Nauyon ako ha imo opinyon.",
-          translation: "I agree with your opinion.",
-        },
-      ],
-    },
-    {
-      term: "Ideya",
-      meaning: "Idea",
-      pronunciation: "i-de-ya",
-      usage: "Used in discussions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nauyon ako ha imo ideya.",
-          translation: "I agree with your idea.",
-        },
-        {
-          speaker: "B",
-          text: "Kay ano nga nasuporta ka hito?",
-          translation: "Why do you support it?",
-        },
-      ],
-    },
-    {
-      term: "Rason",
-      meaning: "Reason",
-      pronunciation: "ra-son",
-      usage: "Used in discussions.",
-      example: [
-        {
-          speaker: "",
-          text: "Usa nga rason amo nga nakakatipid ini hin panahon.",
-          translation: "One reason is that it saves time.",
-        },
-      ],
-    },
-    {
-      term: "Ebidensya",
-      meaning: "Evidence",
-      pronunciation: "e-bi-den-sya",
-      usage: "Used in discussions.",
-    },
-    {
-      term: "Diskusyon",
-      meaning: "Discussion",
-      pronunciation: "dis-ku-syon",
-      usage: "Used in discussions.",
-    },
-    {
-      term: "Pagtan-aw",
-      meaning: "Point of view",
-      pronunciation: "pag-ta-naw",
-      usage: "Used in discussions.",
-      example: [
-        {
-          speaker: "",
-          text: "Nasasabtan ko, pero iba an akon pagtan-aw hito.",
-          translation: "I understand, but I see it differently.",
-        },
-      ],
-    },
-    {
-      term: "Pilion",
-      meaning: "Choice",
-      pronunciation: "pi-li-on",
-      usage: "Used in discussions.",
-    },
-    {
-      term: "Kaayohan",
-      meaning: "Advantage",
-      pronunciation: "ka-a-yo-han",
-      usage: "Used in discussions.",
-    },
-    {
-      term: "Kakulangan",
-      meaning: "Disadvantage",
-      pronunciation: "ka-ku-lang-an",
-      usage: "Used in discussions.",
-    },
-    {
-      term: "Desisyon",
-      meaning: "Decision",
-      pronunciation: "de-sis-yon",
-      usage: "Used in discussions.",
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Nauyon ako ha imo", meaning: "I agree with you" },
+    { term: "Diri ako nauyon", meaning: "I disagree" },
+    { term: "Iba an akon panhunahuna", meaning: "I have a different opinion" },
+    { term: "Husto ka", meaning: "You are right" },
+    { term: "Nasasabtan ko an imo punto", meaning: "I understand your point" },
   ],
   greetings: [
     {

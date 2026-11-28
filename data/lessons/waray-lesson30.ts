@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: speaking phrase, target pitch and mood, respelling, example situation.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 75%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson30.md.
 
 export const warayLesson30: StructuredLesson = {
   lessonId: "waray_30",
@@ -54,1087 +60,299 @@ export const warayLesson30: StructuredLesson = {
       ],
     },
   ],
-  assessment: {
-    passPercent: 70,
+  vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
+  // Lesson 30 note from the questionnaire: Unlike the previous lessons, Lesson 30 does not introduce a new vocabulary topic. It evaluates the learner's understanding of material from Lessons 1–29.
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson30.md.
+  vocabulary: [
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Salamat", meaning: "Thank you" },
+    { term: "Bugto", meaning: "Sibling" },
+    { term: "Kan-on", meaning: "Cooked rice" },
+    { term: "Eskwelahan", meaning: "School" },
+    { term: "Kakulop", meaning: "Yesterday" },
+  ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
+  matchActivity: {
+    title: "Match the Expressions",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
+    pairs: [
+      { id: "1", term: "Salamat", answer: "Thank you" },
+      { id: "2", term: "Bugto", answer: "Sibling" },
+      { id: "3", term: "Kan-on", answer: "Cooked rice" },
+      { id: "4", term: "Eskwelahan", answer: "School" },
+      { id: "5", term: "Kakulop", answer: "Yesterday" },
+    ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["Hospital","Tomorrow","Uncooked rice"],
+  },
+  // Multiple choice (4 questions: #2–5).
+  choiceActivity: {
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "What does salamat mean?",
+        prompt: "What does “Diri ako maaram” mean?",
         options: [
-          {
-            key: "A",
-            text: "Thank you",
-          },
-          {
-            key: "B",
-            text: "Goodbye",
-          },
-          {
-            key: "C",
-            text: "Welcome",
-          },
-          {
-            key: "D",
-            text: "Sorry",
-          },
+          { key: "A", text: "I understand." },
+          { key: "B", text: "I do not know." },
+          { key: "C", text: "I am happy." },
+          { key: "D", text: "I am hungry." },
         ],
-        answerKey: "A",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "What does bugto mean?",
+        prompt: "Which sentence means “I will study tomorrow”?",
         options: [
-          {
-            key: "A",
-            text: "Parent",
-          },
-          {
-            key: "B",
-            text: "Sibling",
-          },
-          {
-            key: "C",
-            text: "Grandparent",
-          },
-          {
-            key: "D",
-            text: "Cousin",
-          },
+          { key: "A", text: "Mag-aaram ako buwas." },
+          { key: "B", text: "Nag-aaram ako yana." },
+          { key: "C", text: "Nag-aram ako kakulop." },
+          { key: "D", text: "Nagluluto ako yana." },
         ],
-        answerKey: "B",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
+        answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "What does kan-on mean?",
+        prompt: "Which expression means “I agree”?",
         options: [
-          {
-            key: "A",
-            text: "Uncooked rice",
-          },
-          {
-            key: "B",
-            text: "Cooked rice",
-          },
-          {
-            key: "C",
-            text: "Bread",
-          },
-          {
-            key: "D",
-            text: "Fish",
-          },
+          { key: "A", text: "Diri ako nauyon." },
+          { key: "B", text: "Nauyon ako." },
+          { key: "C", text: "Nabababaraka ako." },
+          { key: "D", text: "Nasusubo ako." },
         ],
         answerKey: "B",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "What does pira mean?",
+        prompt: "Which expression means “Can you help me?”",
         options: [
-          {
-            key: "A",
-            text: "Where",
-          },
-          {
-            key: "B",
-            text: "When",
-          },
-          {
-            key: "C",
-            text: "How many or how much",
-          },
-          {
-            key: "D",
-            text: "Who",
-          },
-        ],
-        answerKey: "C",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 5,
-        prompt: "What does eskwelahan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Hospital",
-          },
-          {
-            key: "B",
-            text: "School",
-          },
-          {
-            key: "C",
-            text: "Market",
-          },
-          {
-            key: "D",
-            text: "Office",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 6,
-        prompt: "What does pahuway mean?",
-        options: [
-          {
-            key: "A",
-            text: "Rest",
-          },
-          {
-            key: "B",
-            text: "Work",
-          },
-          {
-            key: "C",
-            text: "Study",
-          },
-          {
-            key: "D",
-            text: "Travel",
-          },
+          { key: "A", text: "Puydi mo ba ako buligan?" },
+          { key: "B", text: "Pira an imo edad?" },
+          { key: "C", text: "Hain an eskwelahan?" },
+          { key: "D", text: "Ano an imo ngaran?" },
         ],
         answerKey: "A",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 7,
-        prompt: "What does maupay an buot describe?",
-        options: [
-          {
-            key: "A",
-            text: "A kind-hearted person",
-          },
-          {
-            key: "B",
-            text: "A physically tall person",
-          },
-          {
-            key: "C",
-            text: "A hungry person",
-          },
-          {
-            key: "D",
-            text: "A wealthy person",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 8,
-        prompt: "What does buruhaton mean?",
-        options: [
-          {
-            key: "A",
-            text: "Task or responsibility",
-          },
-          {
-            key: "B",
-            text: "Celebration",
-          },
-          {
-            key: "C",
-            text: "Family",
-          },
-          {
-            key: "D",
-            text: "Destination",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 9,
-        prompt: "What does kahapon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Tomorrow",
-          },
-          {
-            key: "B",
-            text: "Yesterday",
-          },
-          {
-            key: "C",
-            text: "Today",
-          },
-          {
-            key: "D",
-            text: "Later",
-          },
-        ],
-        answerKey: "B",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 10,
-        prompt: "What does matinabangon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Helpful",
-          },
-          {
-            key: "B",
-            text: "Lazy",
-          },
-          {
-            key: "C",
-            text: "Angry",
-          },
-          {
-            key: "D",
-            text: "Sleepy",
-          },
-        ],
-        answerKey: "A",
-        title: "Part A – Vocabulary Assessment",
-        instructions: "Choose the correct English meaning of the Waray word or expression.",
-      },
-      {
-        id: 11,
-        prompt: "Kumusta ka?",
-        options: [
-          {
-            key: "A",
-            text: "How are you?",
-          },
-          {
-            key: "B",
-            text: "What is your name?",
-          },
-          {
-            key: "C",
-            text: "Where are you going?",
-          },
-          {
-            key: "D",
-            text: "How old are you?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 12,
-        prompt: "Diri ako maaram.",
-        options: [
-          {
-            key: "A",
-            text: "I understand.",
-          },
-          {
-            key: "B",
-            text: "I do not know.",
-          },
-          {
-            key: "C",
-            text: "I am happy.",
-          },
-          {
-            key: "D",
-            text: "I am hungry.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 13,
-        prompt: "Hain an eskwelahan?",
-        options: [
-          {
-            key: "A",
-            text: "Where is the school?",
-          },
-          {
-            key: "B",
-            text: "Who is the teacher?",
-          },
-          {
-            key: "C",
-            text: "When is the class?",
-          },
-          {
-            key: "D",
-            text: "What is the lesson?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 14,
-        prompt: "Karuyag ko kumaon.",
-        options: [
-          {
-            key: "A",
-            text: "I want to eat.",
-          },
-          {
-            key: "B",
-            text: "I want to sleep.",
-          },
-          {
-            key: "C",
-            text: "I want to study.",
-          },
-          {
-            key: "D",
-            text: "I want to leave.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 15,
-        prompt: "Nauyon ako.",
-        options: [
-          {
-            key: "A",
-            text: "I disagree.",
-          },
-          {
-            key: "B",
-            text: "I agree.",
-          },
-          {
-            key: "C",
-            text: "I am confused.",
-          },
-          {
-            key: "D",
-            text: "I am tired.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 16,
-        prompt: "Ayaw kawad-i hin paglaom.",
-        options: [
-          {
-            key: "A",
-            text: "Do not lose hope.",
-          },
-          {
-            key: "B",
-            text: "Do not forget your belongings.",
-          },
-          {
-            key: "C",
-            text: "Do not go outside.",
-          },
-          {
-            key: "D",
-            text: "Do not be late.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 17,
-        prompt: "Pwede mo ba ako buligan?",
-        options: [
-          {
-            key: "A",
-            text: "Can you help me?",
-          },
-          {
-            key: "B",
-            text: "Can you hear me?",
-          },
-          {
-            key: "C",
-            text: "Can you see this?",
-          },
-          {
-            key: "D",
-            text: "Can you teach me?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 18,
-        prompt: "Nalilipay ako nga makilala ka.",
-        options: [
-          {
-            key: "A",
-            text: "I am happy to meet you.",
-          },
-          {
-            key: "B",
-            text: "I am going to meet you.",
-          },
-          {
-            key: "C",
-            text: "I do not know you.",
-          },
-          {
-            key: "D",
-            text: "I want to leave.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 19,
-        prompt: "Pira an plete?",
-        options: [
-          {
-            key: "A",
-            text: "How much is the fare?",
-          },
-          {
-            key: "B",
-            text: "Where is the vehicle?",
-          },
-          {
-            key: "C",
-            text: "Who is the driver?",
-          },
-          {
-            key: "D",
-            text: "When will we arrive?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 20,
-        prompt: "Natapos ko na an akon trabaho.",
-        options: [
-          {
-            key: "A",
-            text: "I have finished my work.",
-          },
-          {
-            key: "B",
-            text: "I have not started my work.",
-          },
-          {
-            key: "C",
-            text: "I need more work.",
-          },
-          {
-            key: "D",
-            text: "I am looking for work.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part B – Useful Expressions Assessment",
-        instructions: "Choose the correct interpretation of each Waray expression.",
-      },
-      {
-        id: 21,
-        prompt: "Which is the correct Waray expression for \"I am studying\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aadal ako.",
-          },
-          {
-            key: "B",
-            text: "Nag-aadal hiya.",
-          },
-          {
-            key: "C",
-            text: "Nagluto ako.",
-          },
-          {
-            key: "D",
-            text: "Nagturog ako.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 22,
-        prompt: "Which pronoun means \"we\" when including the person being addressed?",
-        options: [
-          {
-            key: "A",
-            text: "Kami",
-          },
-          {
-            key: "B",
-            text: "Kita",
-          },
-          {
-            key: "C",
-            text: "Hira",
-          },
-          {
-            key: "D",
-            text: "Hiya",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 23,
-        prompt: "Which sentence means \"The house is big\"?",
-        options: [
-          {
-            key: "A",
-            text: "Dako an balay.",
-          },
-          {
-            key: "B",
-            text: "Matahom an balay.",
-          },
-          {
-            key: "C",
-            text: "Hain an balay?",
-          },
-          {
-            key: "D",
-            text: "Bag-o an balay.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 24,
-        prompt: "Which expression introduces a reason?",
-        options: [
-          {
-            key: "A",
-            text: "Kay",
-          },
-          {
-            key: "B",
-            text: "Pero",
-          },
-          {
-            key: "C",
-            text: "O",
-          },
-          {
-            key: "D",
-            text: "Ngan",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 25,
-        prompt: "Which sentence expresses disagreement?",
-        options: [
-          {
-            key: "A",
-            text: "Nauyon ako.",
-          },
-          {
-            key: "B",
-            text: "Diri ako nauyon.",
-          },
-          {
-            key: "C",
-            text: "Husto ito.",
-          },
-          {
-            key: "D",
-            text: "Tinuod ito.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 26,
-        prompt: "Which question asks about the number or quantity of something?",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o?",
-          },
-          {
-            key: "B",
-            text: "Diin?",
-          },
-          {
-            key: "C",
-            text: "Pira?",
-          },
-          {
-            key: "D",
-            text: "San-o?",
-          },
-        ],
-        answerKey: "C",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 27,
-        prompt: "Which sentence means \"I will study tomorrow\"?",
-        options: [
-          {
-            key: "A",
-            text: "Mag-aadal ako buwas.",
-          },
-          {
-            key: "B",
-            text: "Nag-aadal ako yana.",
-          },
-          {
-            key: "C",
-            text: "Nag-aram ako kahapon.",
-          },
-          {
-            key: "D",
-            text: "Nagluluto ako yana.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 28,
-        prompt: "Which connector means \"but\"?",
-        options: [
-          {
-            key: "A",
-            text: "Ngan",
-          },
-          {
-            key: "B",
-            text: "Pero",
-          },
-          {
-            key: "C",
-            text: "Kay",
-          },
-          {
-            key: "D",
-            text: "Kon",
-          },
-        ],
-        answerKey: "B",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 29,
-        prompt: "Which sentence means \"While my mother is cooking, I am preparing the table\"?",
-        options: [
-          {
-            key: "A",
-            text: "Samtang nagluluto hi Nanay, nag-aandam ako han lamesa.",
-          },
-          {
-            key: "B",
-            text: "Nagluto hi Nanay kahapon.",
-          },
-          {
-            key: "C",
-            text: "Dako an lamesa.",
-          },
-          {
-            key: "D",
-            text: "Hain an akon Nanay?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 30,
-        prompt: "Which expression asks someone to repeat what they said?",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba utrahon?",
-          },
-          {
-            key: "B",
-            text: "Pira an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Hain an merkado?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "A",
-        title: "Part C – Grammar and Sentence Construction",
-        instructions: "Choose the sentence or expression that best completes each item.",
-      },
-      {
-        id: 31,
-        prompt: "Where did Ana go?",
-        options: [
-          {
-            key: "A",
-            text: "Market",
-          },
-          {
-            key: "B",
-            text: "School",
-          },
-          {
-            key: "C",
-            text: "Hospital",
-          },
-          {
-            key: "D",
-            text: "Park",
-          },
-        ],
-        answerKey: "B",
-        title: "Part D – Reading Comprehension",
-        instructions: "Read the following passage carefully and answer the questions.",
-        passage: "An Adlaw ha Eskwelahan\nWaray:\nUsa ka adlaw, sayo nga kinadto hi Ana ha eskwelahan. May importante hira nga proyekto nga kinahanglan ipresentar ha ira maestra.\nHan inabot hiya ha eskwelahan, nakita niya an iya mga sangkay nga nag-aandam han ira mga gamit. Nagbulig hi Ana ha pag-andam han mga dokumento ngan materyales para han presentasyon.\nHa tinikangan, kinulbaan hi Ana kay damu an nanan-aw ha ira. Pero han nagtikang na hira, nagin mas komportable hiya. Iginsaysay han ira grupo an proyekto ngan ginbaton an mga pakiana han ira maestra.\nHa kataposan, nalipay hira kay nahuman nira hin maupay an presentasyon. Nagpasalamat hi Ana ha iya mga sangkay tungod han ira pagbinuligay.\nEnglish Translation:\nOne day, Ana went to school early. They had an important project that they needed to present to their teacher.\nWhen she arrived at school, she saw her friends preparing their materials. Ana helped prepare the documents and materials for the presentation.\nAt first, Ana was nervous because many people were watching them. But when they started, she became more comfortable. Their group explained the project and answered their teacher's questions.\nFinally, they were happy because they completed the presentation successfully. Ana thanked her friends for working together.",
-      },
-      {
-        id: 32,
-        prompt: "Why did Ana go to school early?",
-        options: [
-          {
-            key: "A",
-            text: "She had an important project presentation.",
-          },
-          {
-            key: "B",
-            text: "She wanted to buy food.",
-          },
-          {
-            key: "C",
-            text: "She wanted to visit a friend.",
-          },
-          {
-            key: "D",
-            text: "She had forgotten her bag.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part D – Reading Comprehension",
-        instructions: "Read the following passage carefully and answer the questions.",
-        passage: "An Adlaw ha Eskwelahan\nWaray:\nUsa ka adlaw, sayo nga kinadto hi Ana ha eskwelahan. May importante hira nga proyekto nga kinahanglan ipresentar ha ira maestra.\nHan inabot hiya ha eskwelahan, nakita niya an iya mga sangkay nga nag-aandam han ira mga gamit. Nagbulig hi Ana ha pag-andam han mga dokumento ngan materyales para han presentasyon.\nHa tinikangan, kinulbaan hi Ana kay damu an nanan-aw ha ira. Pero han nagtikang na hira, nagin mas komportable hiya. Iginsaysay han ira grupo an proyekto ngan ginbaton an mga pakiana han ira maestra.\nHa kataposan, nalipay hira kay nahuman nira hin maupay an presentasyon. Nagpasalamat hi Ana ha iya mga sangkay tungod han ira pagbinuligay.\nEnglish Translation:\nOne day, Ana went to school early. They had an important project that they needed to present to their teacher.\nWhen she arrived at school, she saw her friends preparing their materials. Ana helped prepare the documents and materials for the presentation.\nAt first, Ana was nervous because many people were watching them. But when they started, she became more comfortable. Their group explained the project and answered their teacher's questions.\nFinally, they were happy because they completed the presentation successfully. Ana thanked her friends for working together.",
-      },
-      {
-        id: 33,
-        prompt: "What did Ana help prepare?",
-        options: [
-          {
-            key: "A",
-            text: "Food and drinks",
-          },
-          {
-            key: "B",
-            text: "Documents and presentation materials",
-          },
-          {
-            key: "C",
-            text: "Clothes and books",
-          },
-          {
-            key: "D",
-            text: "Decorations for a celebration",
-          },
-        ],
-        answerKey: "B",
-        title: "Part D – Reading Comprehension",
-        instructions: "Read the following passage carefully and answer the questions.",
-        passage: "An Adlaw ha Eskwelahan\nWaray:\nUsa ka adlaw, sayo nga kinadto hi Ana ha eskwelahan. May importante hira nga proyekto nga kinahanglan ipresentar ha ira maestra.\nHan inabot hiya ha eskwelahan, nakita niya an iya mga sangkay nga nag-aandam han ira mga gamit. Nagbulig hi Ana ha pag-andam han mga dokumento ngan materyales para han presentasyon.\nHa tinikangan, kinulbaan hi Ana kay damu an nanan-aw ha ira. Pero han nagtikang na hira, nagin mas komportable hiya. Iginsaysay han ira grupo an proyekto ngan ginbaton an mga pakiana han ira maestra.\nHa kataposan, nalipay hira kay nahuman nira hin maupay an presentasyon. Nagpasalamat hi Ana ha iya mga sangkay tungod han ira pagbinuligay.\nEnglish Translation:\nOne day, Ana went to school early. They had an important project that they needed to present to their teacher.\nWhen she arrived at school, she saw her friends preparing their materials. Ana helped prepare the documents and materials for the presentation.\nAt first, Ana was nervous because many people were watching them. But when they started, she became more comfortable. Their group explained the project and answered their teacher's questions.\nFinally, they were happy because they completed the presentation successfully. Ana thanked her friends for working together.",
-      },
-      {
-        id: 34,
-        prompt: "How did Ana feel at the beginning?",
-        options: [
-          {
-            key: "A",
-            text: "Angry",
-          },
-          {
-            key: "B",
-            text: "Nervous",
-          },
-          {
-            key: "C",
-            text: "Sleepy",
-          },
-          {
-            key: "D",
-            text: "Bored",
-          },
-        ],
-        answerKey: "B",
-        title: "Part D – Reading Comprehension",
-        instructions: "Read the following passage carefully and answer the questions.",
-        passage: "An Adlaw ha Eskwelahan\nWaray:\nUsa ka adlaw, sayo nga kinadto hi Ana ha eskwelahan. May importante hira nga proyekto nga kinahanglan ipresentar ha ira maestra.\nHan inabot hiya ha eskwelahan, nakita niya an iya mga sangkay nga nag-aandam han ira mga gamit. Nagbulig hi Ana ha pag-andam han mga dokumento ngan materyales para han presentasyon.\nHa tinikangan, kinulbaan hi Ana kay damu an nanan-aw ha ira. Pero han nagtikang na hira, nagin mas komportable hiya. Iginsaysay han ira grupo an proyekto ngan ginbaton an mga pakiana han ira maestra.\nHa kataposan, nalipay hira kay nahuman nira hin maupay an presentasyon. Nagpasalamat hi Ana ha iya mga sangkay tungod han ira pagbinuligay.\nEnglish Translation:\nOne day, Ana went to school early. They had an important project that they needed to present to their teacher.\nWhen she arrived at school, she saw her friends preparing their materials. Ana helped prepare the documents and materials for the presentation.\nAt first, Ana was nervous because many people were watching them. But when they started, she became more comfortable. Their group explained the project and answered their teacher's questions.\nFinally, they were happy because they completed the presentation successfully. Ana thanked her friends for working together.",
-      },
-      {
-        id: 35,
-        prompt: "What happened at the end?",
-        options: [
-          {
-            key: "A",
-            text: "They cancelled the presentation.",
-          },
-          {
-            key: "B",
-            text: "They went home without presenting.",
-          },
-          {
-            key: "C",
-            text: "They successfully completed the presentation.",
-          },
-          {
-            key: "D",
-            text: "They forgot their materials.",
-          },
-        ],
-        answerKey: "C",
-        title: "Part D – Reading Comprehension",
-        instructions: "Read the following passage carefully and answer the questions.",
-        passage: "An Adlaw ha Eskwelahan\nWaray:\nUsa ka adlaw, sayo nga kinadto hi Ana ha eskwelahan. May importante hira nga proyekto nga kinahanglan ipresentar ha ira maestra.\nHan inabot hiya ha eskwelahan, nakita niya an iya mga sangkay nga nag-aandam han ira mga gamit. Nagbulig hi Ana ha pag-andam han mga dokumento ngan materyales para han presentasyon.\nHa tinikangan, kinulbaan hi Ana kay damu an nanan-aw ha ira. Pero han nagtikang na hira, nagin mas komportable hiya. Iginsaysay han ira grupo an proyekto ngan ginbaton an mga pakiana han ira maestra.\nHa kataposan, nalipay hira kay nahuman nira hin maupay an presentasyon. Nagpasalamat hi Ana ha iya mga sangkay tungod han ira pagbinuligay.\nEnglish Translation:\nOne day, Ana went to school early. They had an important project that they needed to present to their teacher.\nWhen she arrived at school, she saw her friends preparing their materials. Ana helped prepare the documents and materials for the presentation.\nAt first, Ana was nervous because many people were watching them. But when they started, she became more comfortable. Their group explained the project and answered their teacher's questions.\nFinally, they were happy because they completed the presentation successfully. Ana thanked her friends for working together.",
-      },
-      {
-        id: 36,
-        prompt: "What does B's response mean?",
-        options: [
-          {
-            key: "A",
-            text: "It is near the market.",
-          },
-          {
-            key: "B",
-            text: "It is inside the school.",
-          },
-          {
-            key: "C",
-            text: "It is far from the town.",
-          },
-          {
-            key: "D",
-            text: "It is beside the beach.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part E – Conversational Understanding",
-        instructions: "Read each short dialogue and choose the most appropriate response.",
-        passage: "Situation A: Asking for Directions A: Pasayloa ako. Hain an ospital? B: Aada ito hirani ha merkado.",
-      },
-      {
-        id: 37,
-        prompt: "What does B offer to do?",
-        options: [
-          {
-            key: "A",
-            text: "Explain the instruction.",
-          },
-          {
-            key: "B",
-            text: "Leave the room.",
-          },
-          {
-            key: "C",
-            text: "Submit the assignment.",
-          },
-          {
-            key: "D",
-            text: "Buy something.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part E – Conversational Understanding",
-        instructions: "Read each short dialogue and choose the most appropriate response.",
-        passage: "Situation B: Requesting Assistance A: Diri ko nasasabtan ini nga instruksyon. B: Mahimo ko ini igsaysay ha imo.",
-      },
-      {
-        id: 38,
-        prompt: "What does B communicate?",
-        options: [
-          {
-            key: "A",
-            text: "Agreement",
-          },
-          {
-            key: "B",
-            text: "Disagreement",
-          },
-          {
-            key: "C",
-            text: "Confusion",
-          },
-          {
-            key: "D",
-            text: "Surprise",
-          },
-        ],
-        answerKey: "A",
-        title: "Part E – Conversational Understanding",
-        instructions: "Read each short dialogue and choose the most appropriate response.",
-        passage: "Situation C: Expressing an Opinion A: Para ha akon, importante an pag-aram hin mga linggwahe. B: Nauyon ako ha imo.",
-      },
-      {
-        id: 39,
-        prompt: "What does B mean?",
-        options: [
-          {
-            key: "A",
-            text: "The report is already finished.",
-          },
-          {
-            key: "B",
-            text: "The report is still being worked on.",
-          },
-          {
-            key: "C",
-            text: "The report has been lost.",
-          },
-          {
-            key: "D",
-            text: "The report has been submitted.",
-          },
-        ],
-        answerKey: "B",
-        title: "Part E – Conversational Understanding",
-        instructions: "Read each short dialogue and choose the most appropriate response.",
-        passage: "Situation D: Workplace Conversation A: Natapos mo na ba an report? B: Gintatrabaho ko pa ito.",
-      },
-      {
-        id: 40,
-        prompt: "What does B mean?",
-        options: [
-          {
-            key: "A",
-            text: "Yes, I will come along.",
-          },
-          {
-            key: "B",
-            text: "No, I am busy.",
-          },
-          {
-            key: "C",
-            text: "I do not understand.",
-          },
-          {
-            key: "D",
-            text: "I want to go home.",
-          },
-        ],
-        answerKey: "A",
-        title: "Part E – Conversational Understanding",
-        instructions: "Read each short dialogue and choose the most appropriate response.",
-        passage: "Situation E: Social Invitation A: Karuyag mo ba umupod ha amon? B: Oo, maupod ako.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
+  fillInBlanks: {
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
+    items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // Alternative ruled out by the situation: "Matahom" (Matahom an imo balay?) also fits the sentence: the situation asks where.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "1",
+        situation: "You want to visit a new classmate. Ask where they live.",
+        sentence: "______ an imo balay?",
+        answer: "Hain",
+        wordBank: ["Kay","Pero","Pira","Nagbabasa","Hain","Matahom","Buwas","Kakulop"],
+      },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // "Kakulop" is left out of the choices (speaker checklist: "Nagbabasa ... buwas", check tense/word).
+      // Status: developer-written situation, to confirm.
+      {
+        id: "2",
+        situation: "A friend asks about your plans for the next day. Say you'll be reading a book then.",
+        sentence: "Nagbabasa ako hin libro ______.",
+        answer: "Buwas",
+        wordBank: ["Kay","Pero","Pira","Nagbabasa","Hain","Matahom","Buwas"],
+      },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "3",
+        situation: "Your mother asks why you came home smiling. Give the reason: you saw your friends.",
+        sentence: "Nalipay ako ______ nakita ko an akon mga sangkay.",
+        answer: "Kay",
+        wordBank: ["Kay","Pero","Pira","Nagbabasa","Hain","Matahom","Buwas","Kakulop"],
+      },
+    ],
+  },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Exception: 2 words (speaker's design).
+      // Alternative ruled out by the situation: "nagluluto", "hiya" (Nagluluto ako / Nag-aaram hiya): the situation says you're doing homework.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "1",
+        words: ["nag-aaram","ako"],
+        answer: ["nag-aaram","ako"],
+        display: "Nag-aaram ako.",
+        meaning: "I am studying.",
+        situation: "Your mother calls you downstairs, but you're doing your homework. Say what you're doing.",
+        distractors: ["hiya","nagluluto"],
+      },
+      // From speaker questionnaire (Part 3), item #10.
+      // Exception: 3 words (speaker's design).
+      // Alternative ruled out by the situation: "matahom", "eskwelahan" (Matahom an balay / Dako an eskwelahan): the situation asks about the house's size.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "2",
+        words: ["dako","an","balay"],
+        answer: ["dako","an","balay"],
+        display: "Dako an balay.",
+        meaning: "The house is big.",
+        situation: "Your friend asks what your grandparents' house is like. It has many rooms. Describe its size.",
+        distractors: ["matahom","eskwelahan"],
+      },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: the questionnaire gives no spare tiles; added "kan-on" and "pira" (this lesson's words).
+      // Status: developer-written situation, to confirm.
+      {
+        id: "3",
+        words: ["diri","ako","nauyon","hito","nga","ideya"],
+        answer: ["diri","ako","nauyon","hito","nga","ideya"],
+        display: "Diri ako nauyon hito nga ideya.",
+        meaning: "I disagree with that idea.",
+        situation: "At a class meeting, someone proposes cancelling the reading program. You're against it. Say so.",
+        distractors: ["kan-on","pira"],
+      },
+      // From speaker questionnaire (Part 3), item #12.
+      // Alternative ruled out by the situation: "buwas" (tense): the situation says the day before.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "4",
+        words: ["nagbasa","ako","hin","libro","kakulop"],
+        answer: ["nagbasa","ako","hin","libro","kakulop"],
+        display: "Nagbasa ako hin libro kakulop.",
+        meaning: "I read a book yesterday.",
+        situation: "A classmate asks how you prepared for today's book report. You finished reading the day before. Tell them.",
+        distractors: ["buwas"],
+      },
+    ],
+  },
+  // Lesson assessment (4 questions: #17–20). Pass mark 75% (3 of 4 correct).
+  assessment: {
+    instructions: "Choose the correct answer for each question.",
+    passPercent: 75,
+    questions: [
+      // From speaker questionnaire (Part 3), item #17.
+      {
+        id: 1,
+        prompt: "Which pronoun means “we” when including the person being addressed?",
+        options: [
+          { key: "A", text: "Kami" },
+          { key: "B", text: "Kita" },
+          { key: "C", text: "Hira" },
+          { key: "D", text: "Hiya" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 3), item #18.
+      {
+        id: 2,
+        prompt: "Which connector means “but”?",
+        options: [
+          { key: "A", text: "Ngan" },
+          { key: "B", text: "Pero" },
+          { key: "C", text: "Kay" },
+          { key: "D", text: "Kon" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 3), item #19.
+      {
+        id: 3,
+        prompt: "What does “Matahom an lugar” mean?",
+        options: [
+          { key: "A", text: "The place is crowded." },
+          { key: "B", text: "The place is beautiful." },
+          { key: "C", text: "The place is far away." },
+          { key: "D", text: "The place is dangerous." },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 3), item #20.
+      {
+        id: 4,
+        prompt: "What is an important part of a successful conversation?",
+        options: [
+          { key: "A", text: "Listening and responding appropriately." },
+          { key: "B", text: "Speaking without considering the situation." },
+          { key: "C", text: "Avoiding all questions." },
+          { key: "D", text: "Using the same response in every situation." },
+        ],
+        answerKey: "A",
+      },
+    ],
+  },
+  // Every step earns XP; total 100 (same rows as Tagalog Advanced Lesson 30).
   rewards: {
     items: [
-      {
-        section: "assessment",
-        label: "Vocabulary Assessment + Expressions and Grammar + Reading and Conversation + Practical Communication + Comprehensive Assessment",
-        xp: 60,
-      },
+      { section: "vocabulary", label: "Complete vocabulary review", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 25 },
+      { section: "speaking", label: "Complete speaking practice", xp: 20 },
+      { section: "assessment", label: "Pass the comprehensive assessment", xp: 35 },
     ],
-    total: 60,
-    badge: {
-      name: "Waray Language Master Badge",
-      description: "Awarded to learners who successfully complete the Waray language course and demonstrate their understanding of vocabulary, sentence construction, comprehension, and practical communication.",
-    },
-    completionRequirement: "Complete Lessons 1–29. Complete the comprehensive assessment. Obtain at least 70% in the final assessment.",
+    total: 100,
+    badge: {"name":"Waray Language Master Badge","description":"Awarded to learners who successfully complete the Waray language course and demonstrate their understanding of vocabulary, sentence construction, comprehension, and practical communication."},
+    // Pass mark changed from 70% to 75% for Advanced mode (Lesson 30).
+    completionRequirement: "Complete Lessons 1–29. Complete the comprehensive assessment. Obtain at least 75% in the final assessment.",
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_30",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Introduce yourself. Your response should include: ● Name. ● Sample of where you are from. ● Age.
+      // Open task: the text is the questionnaire's sample answer, exactly as
+      // written; the meaning line shows the task. May be too long for the
+      // speaking screen; speaker could shorten (speaker checklist).
       {
         id: "1",
-        text: "Kumusta ka?",
-        respelling: "ku-mus-ta ka",
-        meaning: "How are you?",
-        audioUrl: require("../../assets/audio/Lesson Waray/kumusta ka.aac"),
+        text: "Maupay nga adlaw! An akon ngaran hi Maria. Taga Samar ako. Disiotso anyos ako.",
+        meaning: "Introduce yourself. Your response should include: ● Name. ● Sample of where you are from. ● Age.",
       },
+      // From speaker questionnaire (Part 3), item #14: Express your opinion. “Why is learning Waray important?”
+      // Open task: the text is the questionnaire's sample answer, exactly as
+      // written; the meaning line shows the task. May be too long for the
+      // speaking screen; speaker could shorten (speaker checklist).
       {
         id: "2",
-        text: "Diri ako maaram.",
-        respelling: "di-ri a-ko ma-a-ram",
-        meaning: "I do not know.",
-        audioUrl: require("../../assets/audio/Lesson Waray/diri ako maaram.aac"),
+        text: "Para ha akon, importante an pag-aram hin Waray kay nakakabulig ito ha pakigkomunikar ha iba nga tawo.",
+        meaning: "Express your opinion. “Why is learning Waray important?”",
       },
+      // From speaker questionnaire (Part 3), item #15: Narrate a short experience. “Tell a short story about a memorable experience.”
+      // Open task: the text is the questionnaire's sample answer, exactly as
+      // written; the meaning line shows the task. May be too long for the
+      // speaking screen; speaker could shorten (speaker checklist).
       {
         id: "3",
-        text: "Hain an eskwelahan?",
-        respelling: "HAH-in ahn es-kweh-LAH-hahn",
-        meaning: "Where is the school?",
+        text: "Usa ka adlaw, kinadto kami han akon pamilya ha baybayon. Siyahan, nag-andam kami han amon mga gamit. Katapos hito, nag-uyag kami. Ha kataposan, inuli kami nga malipayon.",
+        meaning: "Narrate a short experience. “Tell a short story about a memorable experience.”",
       },
+      // From speaker questionnaire (Part 3), item #16: Respond to a situation. Situation: Your classmate does not understand an assignment and asks you for help. Offer assistance and ask which part they do not understand.
+      // Open task: the text is the questionnaire's sample answer, exactly as
+      // written; the meaning line shows the task. May be too long for the
+      // speaking screen; speaker could shorten (speaker checklist).
       {
         id: "4",
-        text: "Nauyon ako.",
-        respelling: "na-u-yon a-ko",
-        meaning: "I agree.",
-      },
-      {
-        id: "5",
-        text: "Ayaw kawad-i hin paglaom.",
-        respelling: "a-yaw ka-wad-i hin pag-la-om",
-        meaning: "Do not lose hope.",
-      },
-      {
-        id: "6",
-        text: "Nalilipay ako nga makilala ka.",
-        respelling: "nah-lee-lee-PAI AH-koh ngah mah-kee-LAH-lah kah",
-        meaning: "I am happy to meet you.",
-        audioUrl: require("../../assets/audio/Lesson Waray/nalilipay ako nga makilala ka.aac"),
-      },
-      {
-        id: "7",
-        text: "Pira an plete?",
-        respelling: "pi-ra an ple-te",
-        meaning: "How much is the fare?",
+        text: "Oo, mabulig ako ha imo. Ano nga bahin an diri mo nasasabtan?",
+        meaning: "Respond to a situation. Situation: Your classmate does not understand an assignment and asks you for help. Offer assistance and ask which part they do not understand.",
       },
     ],
   },

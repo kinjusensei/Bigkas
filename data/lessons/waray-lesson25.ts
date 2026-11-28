@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pronunciation, fill-in, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson25.md.
 
 export const warayLesson25: StructuredLesson = {
   lessonId: "waray_25",
@@ -48,237 +54,56 @@ export const warayLesson25: StructuredLesson = {
     "Identify time expressions that provide context for an action.",
     "Construct sentences using appropriate verb forms in different situations.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "Which sentence describes an ongoing action?",
-        options: [
-          {
-            key: "A",
-            text: "Nagbasa ako kahapon.",
-          },
-          {
-            key: "B",
-            text: "Nagbabasa ako yana.",
-          },
-          {
-            key: "C",
-            text: "Magbabasa ako buwas.",
-          },
-          {
-            key: "D",
-            text: "Nagluto hiya kagab-i.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "What does \"Magbabasa ako buwas\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I read yesterday.",
-          },
-          {
-            key: "B",
-            text: "I am reading now.",
-          },
-          {
-            key: "C",
-            text: "I will read tomorrow.",
-          },
-          {
-            key: "D",
-            text: "I finished reading.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which time expression means \"yesterday\"?",
-        options: [
-          {
-            key: "A",
-            text: "Buwas",
-          },
-          {
-            key: "B",
-            text: "Yana",
-          },
-          {
-            key: "C",
-            text: "Kahapon",
-          },
-          {
-            key: "D",
-            text: "Sunod nga semana",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What is the English meaning of \"Nagbasa ako hin libro\"?",
-        options: [
-          {
-            key: "A",
-            text: "I will read a book.",
-          },
-          {
-            key: "B",
-            text: "I am reading a book.",
-          },
-          {
-            key: "C",
-            text: "I read a book.",
-          },
-          {
-            key: "D",
-            text: "I will write a book.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "Which verb means \"to cook\"?",
-        options: [
-          {
-            key: "A",
-            text: "Magbasa",
-          },
-          {
-            key: "B",
-            text: "Magluto",
-          },
-          {
-            key: "C",
-            text: "Magsurat",
-          },
-          {
-            key: "D",
-            text: "Maglakat",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
         prompt: "Which sentence describes an intended or future action?",
         options: [
-          {
-            key: "A",
-            text: "Nag-aram ako kahapon.",
-          },
-          {
-            key: "B",
-            text: "Nag-aadal ako yana.",
-          },
-          {
-            key: "C",
-            text: "Mag-aadal ako buwas.",
-          },
-          {
-            key: "D",
-            text: "Nagbasa ako hin libro.",
-          },
+          { key: "A", text: "Nag-aram ako kakulop." },
+          { key: "B", text: "Nag-aaram ako yana." },
+          { key: "C", text: "Mag-aaram ako buwas." },
+          { key: "D", text: "Nagbasa ako hin libro." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
-        id: 7,
+        id: 2,
         prompt: "What is the purpose of time expressions in a sentence?",
         options: [
-          {
-            key: "A",
-            text: "To identify the person speaking.",
-          },
-          {
-            key: "B",
-            text: "To provide information about when an action happens.",
-          },
-          {
-            key: "C",
-            text: "To replace all verbs.",
-          },
-          {
-            key: "D",
-            text: "To change a sentence into a question.",
-          },
+          { key: "A", text: "To identify the person speaking." },
+          { key: "B", text: "To provide information about when an action happens." },
+          { key: "C", text: "To replace all verbs." },
+          { key: "D", text: "To change a sentence into a question." },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
-        id: 8,
-        prompt: "What does \"Nagluto hi Nanay kagab-i\" mean?",
+        id: 3,
+        prompt: "What does “Nagluto hi Nanay kagab-i” mean?",
         options: [
-          {
-            key: "A",
-            text: "Mother is cooking now.",
-          },
-          {
-            key: "B",
-            text: "Mother will cook tomorrow.",
-          },
-          {
-            key: "C",
-            text: "Mother cooked last night.",
-          },
-          {
-            key: "D",
-            text: "Mother is going home.",
-          },
+          { key: "A", text: "Mother is cooking now." },
+          { key: "B", text: "Mother will cook tomorrow." },
+          { key: "C", text: "Mother cooked last night." },
+          { key: "D", text: "Mother is going home." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 9,
-        prompt: "Which expression means \"What will you do tomorrow?\"",
-        options: [
-          {
-            key: "A",
-            text: "Ano an imo ginbuhat kahapon?",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ginbubuhat yana?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo bubuhaton buwas?",
-          },
-          {
-            key: "D",
-            text: "Hain an imo balay?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
+        id: 4,
         prompt: "Why is it important to learn different Waray verb forms?",
         options: [
-          {
-            key: "A",
-            text: "To make every sentence longer.",
-          },
-          {
-            key: "B",
-            text: "To communicate actions and their time references more accurately.",
-          },
-          {
-            key: "C",
-            text: "To avoid using time expressions.",
-          },
-          {
-            key: "D",
-            text: "To remove verbs from sentences.",
-          },
+          { key: "A", text: "To make every sentence longer." },
+          { key: "B", text: "To communicate actions and their time references more accurately." },
+          { key: "C", text: "To avoid using time expressions." },
+          { key: "D", text: "To remove verbs from sentences." },
         ],
         answerKey: "B",
       },
@@ -309,339 +134,90 @@ export const warayLesson25: StructuredLesson = {
       note: "Use time expressions such as kahapon, yana, buwas, and sunod nga semana.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each Waray verb with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Magbasa",
-        answer: "To read",
-      },
-      {
-        id: "2",
-        term: "Magsurat",
-        answer: "To write",
-      },
-      {
-        id: "3",
-        term: "Magluto",
-        answer: "To cook",
-      },
-      {
-        id: "4",
-        term: "Maglimpyo",
-        answer: "To clean",
-      },
-      {
-        id: "5",
-        term: "Mag-adal",
-        answer: "To study",
-      },
+      { id: "1", term: "Magbasa", answer: "To read" },
+      { id: "2", term: "Magsurat", answer: "To write" },
+      { id: "3", term: "Magluto", answer: "To cook" },
+      { id: "4", term: "Maglimpyo", answer: "To clean" },
+      { id: "5", term: "Mag-aaram", answer: "To study" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["To walk","To sleep","To work"],
   },
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Identify the Time Reference",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "Nagbabasa ako hin libro yana.",
+        prompt: "Which sentence describes an ongoing action?",
         options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
+          { key: "A", text: "Nagbasa ako kakulop." },
+          { key: "B", text: "Nagbabasa ako yana." },
+          { key: "C", text: "Magbabasa ako buwas." },
+          { key: "D", text: "Nagluto hiya kagab-i." },
         ],
-        answerKey: "O",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
         id: 2,
-        prompt: "Nagluto hi Nanay kagab-i.",
+        prompt: "What does “Magbabasa ako buwas” mean?",
         options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
+          { key: "A", text: "I read yesterday." },
+          { key: "B", text: "I am reading now." },
+          { key: "C", text: "I will read tomorrow." },
+          { key: "D", text: "I finished reading." },
         ],
         answerKey: "C",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
       },
+      // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "Magbabasa ako buwas.",
+        prompt: "Which time expression means “yesterday”?",
         options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
+          { key: "A", text: "Buwas" },
+          { key: "B", text: "Yana" },
+          { key: "C", text: "Kakulop" },
+          { key: "D", text: "Sunod nga semana" },
         ],
-        answerKey: "F",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "Nag-aram kami kahapon.",
+        prompt: "What is the English meaning of “Nagbasa ako hin libro”?",
         options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
+          { key: "A", text: "I will read a book." },
+          { key: "B", text: "I am reading a book." },
+          { key: "C", text: "I read a book." },
+          { key: "D", text: "I will write a book." },
         ],
         answerKey: "C",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
-      },
-      {
-        id: 5,
-        prompt: "Magsusurat hiya hin surat.",
-        options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
-        ],
-        answerKey: "F",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
-      },
-      {
-        id: 6,
-        prompt: "Naglilimpyo hira han balay yana.",
-        options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
-        ],
-        answerKey: "O",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
-      },
-      {
-        id: 7,
-        prompt: "Nagbasa hiya hin libro.",
-        options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
-        ],
-        answerKey: "C",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
-      },
-      {
-        id: 8,
-        prompt: "Magluluto kami yana nga gab-i.",
-        options: [
-          {
-            key: "C",
-            text: "Completed action",
-          },
-          {
-            key: "O",
-            text: "Ongoing action",
-          },
-          {
-            key: "F",
-            text: "Intended or future action",
-          },
-        ],
-        answerKey: "F",
-        title: "Identify the Time Reference",
-        instructions: "Identify whether each sentence describes a completed, ongoing, or intended/future action.",
-      },
-      {
-        id: 9,
-        prompt: "__________ ako hin libro yana.",
-        options: [
-          {
-            key: "A",
-            text: "Nagbabasa",
-          },
-          {
-            key: "B",
-            text: "Nagbasa",
-          },
-          {
-            key: "C",
-            text: "Magbabasa",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the appropriate verb form from the choices.",
-      },
-      {
-        id: 10,
-        prompt: "__________ hi Nanay kagab-i.",
-        options: [
-          {
-            key: "A",
-            text: "Nagluluto",
-          },
-          {
-            key: "B",
-            text: "Nagluto",
-          },
-          {
-            key: "C",
-            text: "Magluluto",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the appropriate verb form from the choices.",
-      },
-      {
-        id: 11,
-        prompt: "__________ kami buwas.",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aadal",
-          },
-          {
-            key: "B",
-            text: "Nag-aram",
-          },
-          {
-            key: "C",
-            text: "Mag-aadal",
-          },
-        ],
-        answerKey: "C",
-        title: "Complete the Sentences",
-        instructions: "Choose the appropriate verb form from the choices.",
-      },
-      {
-        id: 12,
-        prompt: "__________ hiya hin surat yana.",
-        options: [
-          {
-            key: "A",
-            text: "Nagsusurat",
-          },
-          {
-            key: "B",
-            text: "Nagsurat",
-          },
-          {
-            key: "C",
-            text: "Magsusurat",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the appropriate verb form from the choices.",
-      },
-      {
-        id: 13,
-        prompt: "__________ hira han balay kahapon.",
-        options: [
-          {
-            key: "A",
-            text: "Naglilimpyo",
-          },
-          {
-            key: "B",
-            text: "Naglimpyo",
-          },
-          {
-            key: "C",
-            text: "Maglilimpyo",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the appropriate verb form from the choices.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Identify the Time Reference + Complete the Sentences + Describe Your Activities",
-        xp: 35,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Waray Verb Master Badge",
-      description: "Awarded after successfully completing Lesson 25.",
-    },
+    total: 80,
+    badge: {"name":"Waray Verb Master Badge","description":"Awarded after successfully completing Lesson 25."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -654,216 +230,135 @@ export const warayLesson25: StructuredLesson = {
     "Construct sentences using appropriate verb forms.",
     "Achieve at least 70% in the lesson assessment.",
   ],
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this item's own options A–D (Lesson 25 has no shared word bank).
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        sentence: "Nagbasa ako hin libro ___.",
-        hint: "I read a book yesterday.",
-        answer: "kahapon",
-        wordBank: [
-          "Magtrabaho",
-          "kahapon",
-          "Usahay",
-          "Turog",
-        ],
+        situation: "Your friend calls and asks what you're doing at this moment. You have a book open.",
+        sentence: "______ ako hin libro yana.",
+        answer: "Nagbabasa",
+        wordBank: ["Nagbabasa","Nagbasa","Magbabasa","Magsusurat"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this item's own options A–D (Lesson 25 has no shared word bank).
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        sentence: "Naglimpyo hiya han balay ___.",
-        hint: "He cleaned the house earlier.",
-        answer: "kanina",
-        wordBank: [
-          "Mag-adal",
-          "Aksyon",
-          "kanina",
-          "Maglakat",
-        ],
+        situation: "Your teacher asks who prepared your family's dinner the night before. Say it was Mother.",
+        sentence: "______ hi Nanay kagab-i.",
+        answer: "Nagluto",
+        wordBank: ["Nagluluto","Nagluto","Magluluto","Magbabasa"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this item's own options A–D (Lesson 25 has no shared word bank).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        sentence: "___ ako hin libro.",
-        hint: "I am reading a book.",
-        answer: "Nagbabasa",
-        wordBank: [
-          "Maturog",
-          "Antes",
-          "Nagbabasa",
-          "Uyag",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Nagsusurat hiya hin ___.",
-        hint: "He is writing a letter. / He/She is writing a letter.",
-        answer: "surat",
-        wordBank: [
-          "Kasagaran",
-          "Katapos",
-          "Uyag",
-          "surat",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Magbabasa ako ___.",
-        hint: "I will read tomorrow.",
-        answer: "buwas",
-        wordBank: [
-          "buwas",
-          "Adal",
-          "Yana",
-          "Turog",
-        ],
+        situation: "A friend asks your group's plan for the next day. Say you'll be studying.",
+        sentence: "______ kami buwas.",
+        answer: "Mag-aaram",
+        wordBank: ["Nag-aaram","Nag-aram","Mag-aaram","Nagbabasa"],
       },
     ],
   },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Alternative ruled out by the situation: "buwas" (tense): the situation says yesterday.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "hin",
-          "libro",
-          "kahapon",
-          "Nagbasa",
-          "ako",
-        ],
-        answer: [
-          "Nagbasa",
-          "ako",
-          "hin",
-          "libro",
-          "kahapon",
-        ],
-        display: "Nagbasa ako hin libro kahapon.",
+        words: ["nagbasa","ako","hin","libro","kakulop"],
+        answer: ["nagbasa","ako","hin","libro","kakulop"],
+        display: "Nagbasa ako hin libro kakulop.",
         meaning: "I read a book yesterday.",
+        situation: "Your friend asks what you did yesterday. You spent the time with a novel. Tell them.",
+        distractors: ["buwas"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Developer edit: multi-word tile "hi Nanay" split into single words.
+      // "Nanay" keeps its capital (a name, as in "hi Nanay").
+      // Exception: 2 words (speaker's design).
+      // Alternative ruled out by the situation: "nagbasa", "hi", "Nanay" (Nagluluto hi Nanay): the situation asks about your aunt.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "kagab-i",
-          "Nagluto",
-          "hin",
-          "panihapon",
-          "hiya",
-        ],
-        answer: [
-          "Nagluto",
-          "hiya",
-          "hin",
-          "panihapon",
-          "kagab-i",
-        ],
-        display: "Nagluto hiya hin panihapon kagab-i.",
-        meaning: "She cooked dinner last night.",
+        words: ["nagluluto","hiya"],
+        answer: ["nagluluto","hiya"],
+        display: "Nagluluto hiya.",
+        meaning: "She is cooking.",
+        situation: "Someone asks what your aunt is doing in the kitchen right now. Answer briefly.",
+        distractors: ["nagbasa","hi","Nanay"],
       },
+      // From speaker questionnaire (Part 3), item #11.
+      // Exception: 3 words (speaker's design).
+      // Alternative ruled out by the situation: "kakulop", "yana" (time): the situation says the day after today.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "kami",
-          "ha",
-          "eksam",
-          "para",
-          "Nag-aram",
-        ],
-        answer: [
-          "Nag-aram",
-          "kami",
-          "para",
-          "ha",
-          "eksam",
-        ],
-        display: "Nag-aram kami para ha eksam.",
-        meaning: "We studied for the examination.",
+        words: ["mag-aaram","kami","buwas"],
+        answer: ["mag-aaram","kami","buwas"],
+        display: "Mag-aaram kami buwas.",
+        meaning: "We will study tomorrow.",
+        situation: "Your friend asks when your study group will review for the quiz. The plan is for the day after today.",
+        distractors: ["kakulop","yana"],
       },
+      // From speaker questionnaire (Part 3), item #12.
+      // Alternative ruled out by the situation: "kakulop" (time): the situation says at this very moment.
+      // Status: developer-written situation, to confirm.
       {
         id: "4",
-        words: [
-          "balay",
-          "han",
-          "Naglimpyo",
-          "hiya",
-          "kanina",
-        ],
-        answer: [
-          "Naglimpyo",
-          "hiya",
-          "han",
-          "balay",
-          "kanina",
-        ],
-        display: "Naglimpyo hiya han balay kanina.",
-        meaning: "He cleaned the house earlier.",
-      },
-      {
-        id: "5",
-        words: [
-          "hira",
-          "Nag-uyag",
-          "kahapon",
-        ],
-        answer: [
-          "Nag-uyag",
-          "hira",
-          "kahapon",
-        ],
-        display: "Nag-uyag hira kahapon.",
-        meaning: "They played yesterday.",
+        words: ["naglilimpyo","hira","han","balay","yana"],
+        answer: ["naglilimpyo","hira","han","balay","yana"],
+        display: "Naglilimpyo hira han balay yana.",
+        meaning: "They are cleaning the house now.",
+        situation: "Your friend calls and asks to talk to your siblings. At this very moment they're busy tidying the home. Explain.",
+        distractors: ["kakulop"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_25",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “I am reading a book now.”
       {
         id: "1",
-        text: "Nagbasa ako hin libro kahapon.",
-        respelling: "nag-ba-sa a-ko hin lib-ro ka-ha-pon",
-        meaning: "I read a book yesterday.",
+        text: "Nagbabasa ako hin libro yana.",
+        meaning: "I am reading a book now.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “She cooked dinner last night.”
       {
         id: "2",
-        text: "Nagbabasa ako hin libro.",
-        respelling: "nag-ba-ba-sa a-ko hin lib-ro",
-        meaning: "I am reading a book.",
+        text: "Nagluto hiya hin panihapon kagab-i.",
+        meaning: "She cooked dinner last night.",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “We will study tomorrow.”
       {
         id: "3",
-        text: "Magbabasa ako buwas.",
-        respelling: "mag-ba-ba-sa a-ko bu-was",
-        meaning: "I will read tomorrow.",
+        text: "Mag-aaram kami buwas.",
+        meaning: "We will study tomorrow.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “What will you do tomorrow?”
       {
         id: "4",
-        text: "Ano an imo ginbuhat kahapon?",
-        respelling: "a-no an i-mo gin-boo-haht ka-ha-pon",
-        meaning: "What did you do yesterday?",
-      },
-      {
-        id: "5",
-        text: "Nagbasa ako kahapon.",
-        respelling: "nag-ba-sa a-ko ka-ha-pon",
-        meaning: "I read yesterday.",
-      },
-      {
-        id: "6",
-        text: "Nagluluto hi Nanay.",
-        respelling: "nahg-loo-loo-toh hi na-nay",
-        meaning: "Mother is cooking.",
-      },
-      {
-        id: "7",
-        text: "Nagtrabaho hiya han naglabay nga semana.",
-        respelling: "nag-tra-ba-ho hee-yah han nag-la-bay nga se-ma-na",
-        meaning: "He/She worked last week.",
+        text: "Ano an imo bubuhaton buwas?",
+        meaning: "What will you do tomorrow?",
       },
     ],
   },
@@ -876,545 +371,15 @@ export const warayLesson25: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson25.md.
   vocabulary: [
-    {
-      term: "Magbasa",
-      meaning: "To read",
-      pronunciation: "mag-ba-sa",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Magsurat",
-      meaning: "To write",
-      pronunciation: "mag-su-rat",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Mag-adal",
-      meaning: "To study",
-      pronunciation: "mag-a-dal",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Magluto",
-      meaning: "To cook",
-      pronunciation: "mag-lu-to",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Magtrabaho",
-      meaning: "To work",
-      pronunciation: "mag-tra-ba-ho",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Maglimpyo",
-      meaning: "To clean",
-      pronunciation: "mag-lim-pyo",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Maglakat",
-      meaning: "To walk",
-      pronunciation: "mag-la-kat",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Mag-uyag",
-      meaning: "To play",
-      pronunciation: "mag-u-yag",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Maturog",
-      meaning: "To sleep",
-      pronunciation: "ma-tu-rog",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Magpahuway",
-      meaning: "To rest",
-      pronunciation: "mag-pa-hu-way",
-      usage: "A common action verb.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbabasa ako han amon mga nota ha siyensya.",
-          translation: "I am reading our science notes.",
-        },
-        {
-          speaker: "B",
-          text: "May panahon ka ba nga magpahuway?",
-          translation: "Do you have time to rest?",
-        },
-      ],
-    },
-    {
-      term: "Kumaon",
-      meaning: "To eat",
-      pronunciation: "ku-ma-on",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Uminom",
-      meaning: "To drink",
-      pronunciation: "u-mi-nom",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Umuli",
-      meaning: "To go home",
-      pronunciation: "u-mu-li",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Bulig",
-      meaning: "To help",
-      pronunciation: "bu-lig",
-      usage: "A common action verb.",
-      audioUrl: require("../../assets/audio/Lesson Waray/bulig.aac"),
-    },
-    {
-      term: "Pamati",
-      meaning: "To listen",
-      pronunciation: "pa-ma-ti",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Magyakan",
-      meaning: "To speak",
-      pronunciation: "mag-ya-kan",
-      usage: "A common action verb.",
-    },
-    {
-      term: "Kahapon",
-      meaning: "Yesterday",
-      pronunciation: "ka-ha-pon",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbuhat kahapon?",
-          translation: "What did you do yesterday?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbasa ako hin libro ngan naglimpyo han balay.",
-          translation: "I read a book and cleaned the house.",
-        },
-      ],
-    },
-    {
-      term: "Yana",
-      meaning: "Today",
-      pronunciation: "ya-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kumusta? Ano an imo ginbubuhat yana?",
-          translation: "How are you? What are you doing now?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ako para ha amon eksam.",
-          translation: "I am studying for our examination.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
-    },
-    {
-      term: "Buwas",
-      meaning: "Tomorrow",
-      pronunciation: "bu-was",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo bubuhaton buwas?",
-          translation: "What will you do tomorrow?",
-        },
-        {
-          speaker: "B",
-          text: "Makadto ako ha balay han akon lolo ngan lola.",
-          translation: "I will go to my grandparents' house.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
-    },
-    {
-      term: "Yana",
-      meaning: "Now",
-      pronunciation: "ya-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kumusta? Ano an imo ginbubuhat yana?",
-          translation: "How are you? What are you doing now?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ako para ha amon eksam.",
-          translation: "I am studying for our examination.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
-    },
-    {
-      term: "Kanina",
-      meaning: "Earlier",
-      pronunciation: "ka-ni-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Naglimpyo hiya han balay kanina.",
-          translation: "He cleaned the house earlier.",
-        },
-      ],
-    },
-    {
-      term: "Ha urhi",
-      meaning: "Later",
-      pronunciation: "ha u-rhi",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Magluluto hiya ha urhi.",
-          translation: "She will cook later.",
-        },
-      ],
-    },
-    {
-      term: "Kada adlaw",
-      meaning: "Every day",
-      pronunciation: "ka-da ad-law",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Nag-aadal ako kada adlaw.",
-          translation: "I study every day.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
-    },
-    {
-      term: "Kada aga",
-      meaning: "Every morning",
-      pronunciation: "ka-da a-ga",
-      usage: "A time expression.",
-    },
-    {
-      term: "Kada gab-i",
-      meaning: "Every evening",
-      pronunciation: "ka-da gab-i",
-      usage: "A time expression.",
-    },
-    {
-      term: "Naglabay nga semana",
-      meaning: "Last week",
-      pronunciation: "nag-la-bay nga se-ma-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagtrabaho hiya han naglabay nga semana.",
-          translation: "He/She worked last week.",
-        },
-      ],
-    },
-    {
-      term: "Sunod nga semana",
-      meaning: "Next week",
-      pronunciation: "su-nod nga se-ma-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ikaw, ano an imo plano?",
-          translation: "What about you? What are your plans?",
-        },
-        {
-          speaker: "B",
-          text: "Mag-aadal ako para ha amon eksam ha sunod nga semana.",
-          translation: "I will study for our examination next week.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/sunod nga semana.aac"),
-    },
-    {
-      term: "Naglabay nga bulan",
-      meaning: "Last month",
-      pronunciation: "nag-la-bay nga bu-lan",
-      usage: "A time expression.",
-    },
-    {
-      term: "Sunod nga bulan",
-      meaning: "Next month",
-      pronunciation: "su-nod nga bu-lan",
-      usage: "A time expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/sunod nga bulan.aac"),
-    },
-    {
-      term: "Na",
-      meaning: "Already",
-      pronunciation: "na",
-      usage: "An expression related to action and time.",
-      example: [
-        {
-          speaker: "",
-          text: "Kinaon ka na ba?",
-          translation: "Have you eaten?",
-        },
-      ],
-    },
-    {
-      term: "Waray pa",
-      meaning: "Not yet",
-      pronunciation: "wa-ray pa",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Gihapon / pa",
-      meaning: "Still",
-      pronunciation: "gi-ha-pon / pa",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Antes",
-      meaning: "Before",
-      pronunciation: "an-tes",
-      usage: "An expression related to action and time.",
-      audioUrl: require("../../assets/audio/Lesson Waray/antes.aac"),
-    },
-    {
-      term: "Katapos",
-      meaning: "After",
-      pronunciation: "ka-ta-pos",
-      usage: "An expression related to action and time.",
-      example: [
-        {
-          speaker: "A",
-          text: "May panahon ka ba nga magpahuway?",
-          translation: "Do you have time to rest?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, magpapahuway ako katapos hini nga leksyon.",
-          translation: "Yes, I will rest after this lesson.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/katapos.aac"),
-    },
-    {
-      term: "Agsob",
-      meaning: "Frequently",
-      pronunciation: "ag-sob",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Usahay",
-      meaning: "Sometimes",
-      pronunciation: "u-sa-hay",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Kasagaran",
-      meaning: "Usually",
-      pronunciation: "ka-sa-ga-ran",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Pirme",
-      meaning: "Always",
-      pronunciation: "pir-me",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Diri gud",
-      meaning: "Never",
-      pronunciation: "di-ri gud",
-      usage: "An expression related to action and time.",
-    },
-    {
-      term: "Berbo",
-      meaning: "Verb",
-      pronunciation: "ber-bo",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Aksyon",
-      meaning: "Action",
-      pronunciation: "ak-syon",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Pulong nga-ugat",
-      meaning: "Root word",
-      pronunciation: "pu-long nga-u-gat",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Natapos nga aksyon",
-      meaning: "Completed action",
-      pronunciation: "na-ta-pos nga ak-syon",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Nagpapadayon nga aksyon",
-      meaning: "Ongoing action",
-      pronunciation: "nag-pa-pa-da-yon nga ak-syon",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Aksyon nga bubuhaton pa",
-      meaning: "Future action",
-      pronunciation: "ak-syon nga bu-bu-ha-ton pa",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Oras / panahon",
-      meaning: "Time",
-      pronunciation: "o-ras / pa-na-hon",
-      usage: "From this lesson's word list: verb-related terms.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbabasa ako han amon mga nota ha siyensya.",
-          translation: "I am reading our science notes.",
-        },
-        {
-          speaker: "B",
-          text: "May panahon ka ba nga magpahuway?",
-          translation: "Do you have time to rest?",
-        },
-      ],
-    },
-    {
-      term: "Sentensya",
-      meaning: "Sentence",
-      pronunciation: "sen-ten-sya",
-      usage: "From this lesson's word list: verb-related terms.",
-    },
-    {
-      term: "Basa",
-      meaning: "Read",
-      pronunciation: "ba-sa",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Surat",
-      meaning: "Write",
-      pronunciation: "su-rat",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-      example: [
-        {
-          speaker: "",
-          text: "Nagsusurat hiya hin surat.",
-          translation: "He is writing a letter. / He/She is writing a letter.",
-        },
-      ],
-    },
-    {
-      term: "Adal",
-      meaning: "Study",
-      pronunciation: "a-dal",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Luto",
-      meaning: "Cook",
-      pronunciation: "lu-to",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Trabaho",
-      meaning: "Work",
-      pronunciation: "tra-ba-ho",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Limpyo",
-      meaning: "Clean",
-      pronunciation: "LIM-pyo",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Lakat",
-      meaning: "Walk",
-      pronunciation: "lah-KAHT",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Uyag",
-      meaning: "Play",
-      pronunciation: "u-yag",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Turog",
-      meaning: "Sleep",
-      pronunciation: "tu-rog",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Pahuway",
-      meaning: "Rest",
-      pronunciation: "pah-HOO-wai",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-    },
-    {
-      term: "Nagbabasa",
-      meaning: "Reading / Is reading",
-      pronunciation: "nag-ba-ba-sa",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano nga subject an imo gin-aadman?",
-          translation: "What subject are you studying?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako han amon mga nota ha siyensya.",
-          translation: "I am reading our science notes.",
-        },
-      ],
-    },
-    {
-      term: "Nagbasa",
-      meaning: "Read / Studied",
-      pronunciation: "nag-ba-sa",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbasa ako hin libro ngan naglimpyo han balay.",
-          translation: "I read a book and cleaned the house.",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aram ka ba para ha eksam?",
-          translation: "Did you study for the examination?",
-        },
-      ],
-    },
-    {
-      term: "Magbabasa",
-      meaning: "Will read",
-      pronunciation: "mag-ba-ba-sa",
-      usage: "From the language note \"Understanding Verb Root Words\".",
-      example: [
-        {
-          speaker: "",
-          text: "Magbabasa ako buwas.",
-          translation: "I will read tomorrow.",
-        },
-      ],
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Magbasa", meaning: "To read" },
+    { term: "Magsurat", meaning: "To write" },
+    { term: "Magluto", meaning: "To cook" },
+    { term: "Maglimpyo", meaning: "To clean" },
+    { term: "Mag-aaram", meaning: "To study" },
   ],
   greetings: [
     {

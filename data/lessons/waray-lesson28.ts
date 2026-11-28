@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pronunciation, pattern, match, choice, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson28.md.
 
 export const warayLesson28: StructuredLesson = {
   lessonId: "waray_28",
@@ -35,237 +41,56 @@ export const warayLesson28: StructuredLesson = {
     "Describe characters, settings, and actions in a short narrative.",
     "Retell a short story while maintaining its main ideas and sequence of events.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
         prompt: "What is the purpose of a narrative?",
         options: [
-          {
-            key: "A",
-            text: "To describe or tell connected events.",
-          },
-          {
-            key: "B",
-            text: "To list random vocabulary.",
-          },
-          {
-            key: "C",
-            text: "To provide mathematical solutions.",
-          },
-          {
-            key: "D",
-            text: "To give only instructions.",
-          },
+          { key: "A", text: "To describe or tell connected events." },
+          { key: "B", text: "To list random vocabulary." },
+          { key: "C", text: "To provide mathematical solutions." },
+          { key: "D", text: "To give only instructions." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "What does Siyahan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Finally",
-          },
-          {
-            key: "B",
-            text: "First",
-          },
-          {
-            key: "C",
-            text: "Suddenly",
-          },
-          {
-            key: "D",
-            text: "Yesterday",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "Which expression is appropriate for introducing a story?",
-        options: [
-          {
-            key: "A",
-            text: "Usa ka adlaw...",
-          },
-          {
-            key: "B",
-            text: "Pira ini?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "D",
-            text: "Hain an merkado?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "What does Ha kataposan mean?",
-        options: [
-          {
-            key: "A",
-            text: "At the beginning",
-          },
-          {
-            key: "B",
-            text: "Suddenly",
-          },
-          {
-            key: "C",
-            text: "Finally",
-          },
-          {
-            key: "D",
-            text: "Tomorrow",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "Which connector means \"while\"?",
-        options: [
-          {
-            key: "A",
-            text: "Pero",
-          },
-          {
-            key: "B",
-            text: "Kay",
-          },
-          {
-            key: "C",
-            text: "Samtang",
-          },
-          {
-            key: "D",
-            text: "Ngan",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
         prompt: "What is the purpose of the middle part of a narrative?",
         options: [
-          {
-            key: "A",
-            text: "To explain the events and developments.",
-          },
-          {
-            key: "B",
-            text: "To introduce only the title.",
-          },
-          {
-            key: "C",
-            text: "To provide the answer key.",
-          },
-          {
-            key: "D",
-            text: "To end the story immediately.",
-          },
+          { key: "A", text: "To explain the events and developments." },
+          { key: "B", text: "To introduce only the title." },
+          { key: "C", text: "To provide the answer key." },
+          { key: "D", text: "To end the story immediately." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
-        id: 7,
+        id: 3,
         prompt: "Which expression describes an unexpected event?",
         options: [
-          {
-            key: "A",
-            text: "Tigda",
-          },
-          {
-            key: "B",
-            text: "Siyahan",
-          },
-          {
-            key: "C",
-            text: "Buwas",
-          },
-          {
-            key: "D",
-            text: "Kada adlaw",
-          },
+          { key: "A", text: "Tigda" },
+          { key: "B", text: "Siyahan" },
+          { key: "C", text: "Buwas" },
+          { key: "D", text: "Kada adlaw" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 8,
-        prompt: "What does Matahom an lugar mean?",
-        options: [
-          {
-            key: "A",
-            text: "The place is crowded.",
-          },
-          {
-            key: "B",
-            text: "The place is beautiful.",
-          },
-          {
-            key: "C",
-            text: "The place is far away.",
-          },
-          {
-            key: "D",
-            text: "The place is dangerous.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
+        id: 4,
         prompt: "Why are connecting words important in storytelling?",
         options: [
-          {
-            key: "A",
-            text: "They help organize and connect events.",
-          },
-          {
-            key: "B",
-            text: "They replace all the characters.",
-          },
-          {
-            key: "C",
-            text: "They remove the need for a beginning.",
-          },
-          {
-            key: "D",
-            text: "They make the story unrelated.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Which is the best way to make a narrative understandable?",
-        options: [
-          {
-            key: "A",
-            text: "Present events in a clear sequence and provide relevant details.",
-          },
-          {
-            key: "B",
-            text: "Mix all events without explanation.",
-          },
-          {
-            key: "C",
-            text: "Avoid describing important events.",
-          },
-          {
-            key: "D",
-            text: "Use unrelated expressions.",
-          },
+          { key: "A", text: "They help organize and connect events." },
+          { key: "B", text: "They replace all the characters." },
+          { key: "C", text: "They remove the need for a beginning." },
+          { key: "D", text: "They make the story unrelated." },
         ],
         answerKey: "A",
       },
@@ -286,198 +111,124 @@ export const warayLesson28: StructuredLesson = {
       note: "Your narrative should contain:\n• A beginning, middle, and ending.\n• At least five connected sentences.\n• At least three sequence or connecting expressions.\n• A description of at least one person, place, or experience.\n• An English translation.",
     },
   ],
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Identify the Correct Connector",
-    instructions: "Choose the most appropriate Waray connector to complete each sentence.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // Alternative ruled out by the situation: other time words also fit the sentence: the situation says the very start.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        sentence: "Nagbasa hiya ______ nagsurat hin nota.",
-        answer: "ngan",
-        title: "Identify the Correct Connector",
-        instructions: "Choose the most appropriate Waray connector to complete each sentence.",
-        wordBank: [
-          "ngan",
-          "pero",
-          "kay",
-          "samtang",
-          "katapos",
-        ],
+        situation: "You start telling about your school trip. Say what you did at the very start: getting your things ready.",
+        sentence: "______, nag-andam kami han amon mga gamit.",
+        answer: "Siyahan",
+        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // "Sunod" is left out of the choices: it means about the same as "Katapos hito".
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        sentence: "Karuyag ko umupod, ______ waray ako panahon.",
-        answer: "pero",
-        title: "Identify the Correct Connector",
-        instructions: "Choose the most appropriate Waray connector to complete each sentence.",
-        wordBank: [
-          "ngan",
-          "pero",
-          "kay",
-          "samtang",
-          "katapos",
-        ],
+        situation: "Continue the story: once your things were ready, say what came after that.",
+        sentence: "______, kinadto kami ha eskwelahan.",
+        answer: "Katapos hito",
+        wordBank: ["Siyahan","Katapos hito","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Alternative ruled out by the situation: other time words also fit the sentence: the situation says how the day finished.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        sentence: "Nalipay ako ______ nakita ko an akon pamilya.",
-        answer: "kay",
-        title: "Identify the Correct Connector",
-        instructions: "Choose the most appropriate Waray connector to complete each sentence.",
-        wordBank: [
-          "ngan",
-          "pero",
-          "kay",
-          "samtang",
-          "katapos",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "______ nagluluto hi Nanay, nag-aandam ako han lamesa.",
-        answer: "samtang",
-        title: "Identify the Correct Connector",
-        instructions: "Choose the most appropriate Waray connector to complete each sentence.",
-        wordBank: [
-          "ngan",
-          "pero",
-          "kay",
-          "samtang",
-          "katapos",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "______ han klase, kinadto kami ha librarya.",
-        answer: "katapos",
-        title: "Identify the Correct Connector",
-        instructions: "Choose the most appropriate Waray connector to complete each sentence.",
-        wordBank: [
-          "ngan",
-          "pero",
-          "kay",
-          "samtang",
-          "katapos",
-        ],
-      },
-      {
-        id: "6",
-        sentence: "__________, kinadto kami han akon mga sangkay ha parke.",
-        answer: "Usa ka adlaw",
-        title: "Complete the Narrative",
-        instructions: "Choose the correct expression from the word bank to complete the paragraph.",
-        wordBank: [
-          "Ha kataposan",
-          "Usa ka adlaw",
-          "Katapos hito",
-          "Tigda",
-          "Nalipay kami",
-        ],
-      },
-      {
-        id: "7",
-        sentence: "__________, nag-uyag kami ngan nag-istorya.",
-        answer: "Katapos hito",
-        title: "Complete the Narrative",
-        instructions: "Choose the correct expression from the word bank to complete the paragraph.",
-        wordBank: [
-          "Ha kataposan",
-          "Usa ka adlaw",
-          "Katapos hito",
-          "Tigda",
-          "Nalipay kami",
-        ],
-      },
-      {
-        id: "8",
-        sentence: "__________ nga nag-uran, salit kinadto kami ha usa nga tindahan.",
-        answer: "Tigda",
-        title: "Complete the Narrative",
-        instructions: "Choose the correct expression from the word bank to complete the paragraph.",
-        wordBank: [
-          "Ha kataposan",
-          "Usa ka adlaw",
-          "Katapos hito",
-          "Tigda",
-          "Nalipay kami",
-        ],
-      },
-      {
-        id: "9",
-        sentence: "__________, inuli kami han nahunong na an uran.",
+        situation: "End the story: say how the day finished.",
+        sentence: "______, inuli kami katapos han amon klase.",
         answer: "Ha kataposan",
-        title: "Complete the Narrative",
-        instructions: "Choose the correct expression from the word bank to complete the paragraph.",
-        wordBank: [
-          "Ha kataposan",
-          "Usa ka adlaw",
-          "Katapos hito",
-          "Tigda",
-          "Nalipay kami",
-        ],
-      },
-      {
-        id: "10",
-        sentence: "__________ kay nagkaada kami hin panahon nga mag-upod.",
-        answer: "Nalipay kami",
-        title: "Complete the Narrative",
-        instructions: "Choose the correct expression from the word bank to complete the paragraph.",
-        wordBank: [
-          "Ha kataposan",
-          "Usa ka adlaw",
-          "Katapos hito",
-          "Tigda",
-          "Nalipay kami",
-        ],
+        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
       },
     ],
   },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
-    title: "Arrange the Events",
-    instructions: "Arrange the following events in the correct chronological order by writing the appropriate sequence number.",
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Developer edit: multi-word tiles "Usa ka adlaw", "ha baybayon", "han akon pamilya" split into single words.
+      // Developer edit: the questionnaire gives no spare tiles; added "malipayon" and "pira" (this lesson's words).
+      // Exception: 10 words (speaker's design).
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "Inuli kami katapos han programa.",
-          "Nag-andam kami han amon mga gamit.",
-          "Nagkatirok kami ha eskwelahan.",
-          "Nagpresentar kami han amon proyekto.",
-        ],
-        answer: [
-          "Nag-andam kami han amon mga gamit.",
-          "Nagkatirok kami ha eskwelahan.",
-          "Nagpresentar kami han amon proyekto.",
-          "Inuli kami katapos han programa.",
-        ],
-        display: "Nag-andam kami han amon mga gamit. Nagkatirok kami ha eskwelahan. Nagpresentar kami han amon proyekto. Inuli kami katapos han programa.",
+        words: ["usa","ka","adlaw","kinadto","kami","han","akon","pamilya","ha","baybayon"],
+        answer: ["usa","ka","adlaw","kinadto","kami","han","akon","pamilya","ha","baybayon"],
+        display: "Usa ka adlaw, kinadto kami han akon pamilya ha baybayon.",
+        meaning: "One day, my family and I went to the beach.",
+        situation: "You begin telling your class about a family trip to the seaside. Start the story.",
+        distractors: ["malipayon","pira"],
+      },
+      // From speaker questionnaire (Part 3), item #10.
+      // Developer edit: added the tile "nga", which the answer needs and the questionnaire's tiles leave out.
+      // Developer edit: the questionnaire gives no spare tiles; added "baybayon" and "pamilya" (this lesson's words).
+      // Status: developer-written situation, to confirm.
+      {
+        id: "2",
+        words: ["samtang","nag-uuyag","kami","tigda","nga","nag-uran"],
+        answer: ["samtang","nag-uuyag","kami","tigda","nga","nag-uran"],
+        display: "Samtang nag-uuyag kami, tigda nga nag-uran.",
+        meaning: "While we were playing, it suddenly rained.",
+        situation: "Continue your story: in the middle of your game outside, the weather changed without warning. Tell what happened.",
+        distractors: ["baybayon","pamilya"],
+      },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: multi-word tile "Ha kataposan" split into single words.
+      // Developer edit: added the tile "nga", which the answer needs and the questionnaire's tiles leave out.
+      // Alternative ruled out by the situation: "kapoy" (…nga kapoy): the situation says a cheerful mood.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "3",
+        words: ["ha","kataposan","inuli","kami","nga","malipayon"],
+        answer: ["ha","kataposan","inuli","kami","nga","malipayon"],
+        display: "Ha kataposan, inuli kami nga malipayon.",
+        meaning: "Finally, we went home happily.",
+        situation: "End your story: after the trip, everyone went back home in a cheerful mood.",
+        distractors: ["kapoy"],
+      },
+      // From speaker questionnaire (Part 3), item #12.
+      // Developer edit: multi-word tile "mga sangkay" split into single words.
+      // Developer edit: added the tile "ko", which the answer needs and the questionnaire's tiles leave out.
+      // Developer edit: the questionnaire gives no spare tiles; added "tigda" and "hitabo" (this lesson's words).
+      // Status: developer-written situation, to confirm.
+      {
+        id: "4",
+        words: ["nalipay","ako","kay","nakita","ko","an","akon","mga","sangkay"],
+        answer: ["nalipay","ako","kay","nakita","ko","an","akon","mga","sangkay"],
+        display: "Nalipay ako kay nakita ko an akon mga sangkay.",
+        meaning: "I was happy because I saw my friends.",
+        situation: "Your mother asks how the school reunion went. You were glad because your old friends were there. Tell her how you felt and why.",
+        distractors: ["tigda","hitabo"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Sequence Recognition + Guided Narration + Practice Activities",
-        xp: 35,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Storyteller Badge",
-      description: "Awarded to learners who demonstrate the ability to organize events and communicate personal experiences through Waray narration.",
-    },
+    total: 80,
+    badge: {"name":"Storyteller Badge","description":"Awarded to learners who demonstrate the ability to organize events and communicate personal experiences through Waray narration."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -495,205 +246,107 @@ export const warayLesson28: StructuredLesson = {
     "Obtain at least 70% in the lesson assessment.",
     "Earn up to 60 XP and unlock the Storyteller Badge.",
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Words",
-    instructions: "Match the Waray expression with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Leksyon nga nahibaroan",
-        answer: "Lesson learned",
-      },
-      {
-        id: "2",
-        term: "Karakter",
-        answer: "Character",
-      },
-      {
-        id: "3",
-        term: "Sunod",
-        answer: "Next",
-      },
-      {
-        id: "4",
-        term: "Nasusubo",
-        answer: "Sad",
-      },
-      {
-        id: "5",
-        term: "Hitabo",
-        answer: "Event",
-      },
+      { id: "1", term: "Istorya", answer: "Story" },
+      { id: "2", term: "Pagsaysay", answer: "Narration" },
+      { id: "3", term: "Hitabo", answer: "Event" },
+      { id: "4", term: "Tinikangan", answer: "Beginning" },
+      { id: "5", term: "Kataposan", answer: "Ending" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["Character","Memory","Problem"],
   },
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Choose the Correct Meaning",
-    instructions: "Choose the correct English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "What does “Matahom” mean?",
+        prompt: "What does “Siyahan” mean?",
         options: [
-          {
-            key: "A",
-            text: "Beautiful",
-          },
-          {
-            key: "B",
-            text: "Finally",
-          },
-          {
-            key: "C",
-            text: "Setting",
-          },
-          {
-            key: "D",
-            text: "At that time",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "What does “Karakter” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Setting",
-          },
-          {
-            key: "B",
-            text: "Character",
-          },
-          {
-            key: "C",
-            text: "After",
-          },
-          {
-            key: "D",
-            text: "One day",
-          },
+          { key: "A", text: "Finally" },
+          { key: "B", text: "First" },
+          { key: "C", text: "Suddenly" },
+          { key: "D", text: "Yesterday" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
-        id: 3,
-        prompt: "What does “Ha urhi” mean?",
+        id: 2,
+        prompt: "Which expression is appropriate for introducing a story?",
         options: [
-          {
-            key: "A",
-            text: "Afraid",
-          },
-          {
-            key: "B",
-            text: "Experience",
-          },
-          {
-            key: "C",
-            text: "Later",
-          },
-          {
-            key: "D",
-            text: "Helpful",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What does “Ha urhi” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Easy",
-          },
-          {
-            key: "B",
-            text: "Because",
-          },
-          {
-            key: "C",
-            text: "Surprised",
-          },
-          {
-            key: "D",
-            text: "Eventually",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
-        prompt: "What does “Tinikangan” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Beginning",
-          },
-          {
-            key: "B",
-            text: "Later",
-          },
-          {
-            key: "C",
-            text: "Event",
-          },
-          {
-            key: "D",
-            text: "A long time ago",
-          },
+          { key: "A", text: "Usa ka adlaw..." },
+          { key: "B", text: "Pira ini?" },
+          { key: "C", text: "Ano an imo ngaran?" },
+          { key: "D", text: "Hain an merkado?" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 3), item #4.
+      {
+        id: 3,
+        prompt: "What does “Ha kataposan” mean?",
+        options: [
+          { key: "A", text: "At the beginning" },
+          { key: "B", text: "Suddenly" },
+          { key: "C", text: "Finally" },
+          { key: "D", text: "Tomorrow" },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 3), item #5.
+      {
+        id: 4,
+        prompt: "Which connector means “while”?",
+        options: [
+          { key: "A", text: "Pero" },
+          { key: "B", text: "Kay" },
+          { key: "C", text: "Samtang" },
+          { key: "D", text: "Ngan" },
+        ],
+        answerKey: "C",
+      },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_28",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “I want to tell you a story.”
       {
         id: "1",
         text: "Karuyag ko magsumat ha imo hin istorya.",
-        respelling: "ka-ru-yag ko mag-su-mat ha i-mo hin is-tor-ya",
         meaning: "I want to tell you a story.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “One day...”
       {
         id: "2",
-        text: "Nahitabo ini ha akon hadto.",
-        respelling: "nah-hee-tah-boh i-ni ha a-kon had-to",
-        meaning: "This happened to me before.",
+        text: "Usa ka adlaw...",
+        meaning: "One day...",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “I was very happy.”
       {
         id: "3",
-        text: "Amo ito an paagi han pagkahitabo hito.",
-        respelling: "a-mo i-to an pa-a-gi han pag-ka-hi-ta-bo hi-to",
-        meaning: "That was how it happened.",
-      },
-      {
-        id: "4",
         text: "Nalipay gud ako.",
-        respelling: "na-li-pay gud a-ko",
         meaning: "I was very happy.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “Finally...”
       {
-        id: "5",
-        text: "Waray ko laoman nga mahitatabo ito.",
-        respelling: "wa-ray ko la-o-man nga ma-hi-ta-ta-bo i-to",
-        meaning: "I did not expect that to happen.",
-      },
-      {
-        id: "6",
-        text: "Diri ko ito hingangalimtan nga eksperyensya.",
-        respelling: "di-ri ko i-to hi-nga-nga-lim-tan nga eks-per-yen-sya",
-        meaning: "It was a memorable experience.",
-      },
-      {
-        id: "7",
-        text: "Makuri adto nga adlaw.",
-        respelling: "ma-ku-ri ad-to nga ad-law",
-        meaning: "It was a difficult day.",
+        id: "4",
+        text: "Ha kataposan...",
+        meaning: "Finally...",
       },
     ],
   },
@@ -706,416 +359,15 @@ export const warayLesson28: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson28.md.
   vocabulary: [
-    {
-      term: "Istorya",
-      meaning: "Story",
-      pronunciation: "Is-tor-ya",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko magsumat ha imo hin istorya.",
-          translation: "I want to tell you a story.",
-        },
-      ],
-    },
-    {
-      term: "Pagsaysay",
-      meaning: "Narration",
-      pronunciation: "Pag-say-say",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Eksperyensya",
-      meaning: "Experience",
-      pronunciation: "Eks-per-yen-sya",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "May hinunumdoman ka ba nga makalilipay nga eksperyensya han imo kabataan?",
-          translation: "Do you remember a happy experience from your childhood?",
-        },
-        {
-          speaker: "B",
-          text: "Oo. Nahinunumdoman ko han nagkadto kami ha baybayon han akon pamilya.",
-          translation: "Yes. I remember when my family and I went to the beach.",
-        },
-      ],
-    },
-    {
-      term: "Hitabo",
-      meaning: "Event",
-      pronunciation: "Hi-ta-bo",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Tinikangan",
-      meaning: "Beginning",
-      pronunciation: "Ti-ni-ka-ngan",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Butnga",
-      meaning: "Middle",
-      pronunciation: "But-nga",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Kataposan",
-      meaning: "Ending",
-      pronunciation: "Ka-ta-po-san",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Ha kataposan...",
-          translation: "Finally...",
-        },
-      ],
-    },
-    {
-      term: "Karakter",
-      meaning: "Character",
-      pronunciation: "Ka-rak-ter",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Panguna nga karakter",
-      meaning: "Main character",
-      pronunciation: "Pa-ngu-na nga ka-rak-ter",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Lugar ngan panahon han istorya",
-      meaning: "Setting",
-      pronunciation: "Lu-gar ngan pa-na-hon han is-tor-ya",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Problema",
-      meaning: "Problem",
-      pronunciation: "Pro-ble-ma",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Solusyon",
-      meaning: "Solution",
-      pronunciation: "So-lu-syon",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Hinumdoman",
-      meaning: "Memory",
-      pronunciation: "Hi-num-do-man",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Leksyon nga nahibaroan",
-      meaning: "Lesson learned",
-      pronunciation: "Lek-syon nga na-hi-ba-ro-an",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Parasaysay",
-      meaning: "Narrator",
-      pronunciation: "Pa-ra-say-say",
-      usage: "From this lesson's word list: storytelling vocabulary.",
-    },
-    {
-      term: "Kahapon",
-      meaning: "Yesterday",
-      pronunciation: "Ka-ha-pon",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an nahitabo ha imo kahapon?",
-          translation: "What happened to you yesterday?",
-        },
-        {
-          speaker: "B",
-          text: "Kinadto ako ha merkado, pero tigda nga nag-uran.",
-          translation: "I went to the market, but it suddenly rained.",
-        },
-      ],
-    },
-    {
-      term: "Yana",
-      meaning: "Today",
-      pronunciation: "Ya-na",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
-    },
-    {
-      term: "Buwas",
-      meaning: "Tomorrow",
-      pronunciation: "Bu-was",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
-    },
-    {
-      term: "Antes",
-      meaning: "Before",
-      pronunciation: "An-tes",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/antes.aac"),
-    },
-    {
-      term: "Katapos",
-      meaning: "After",
-      pronunciation: "Ka-ta-pos",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Waray. Salit naghulat anay ako ha tindahan.",
-          translation: "No. So I waited at the store for a while.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an imo ginbuhat katapos hito?",
-          translation: "What did you do after that?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/katapos.aac"),
-    },
-    {
-      term: "Siyahan",
-      meaning: "First",
-      pronunciation: "Si-ya-han",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Sunod",
-      meaning: "Next",
-      pronunciation: "Su-nod",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Katapos / Sunod",
-      meaning: "Then",
-      pronunciation: "Ka-ta-pos / Su-nod",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbuhat katapos hito?",
-          translation: "What did you do after that?",
-        },
-        {
-          speaker: "B",
-          text: "Han humunong na an uran, inuli ako.",
-          translation: "When the rain stopped, I went home.",
-        },
-      ],
-    },
-    {
-      term: "Ha kataposan",
-      meaning: "Finally",
-      pronunciation: "Ha ka-ta-po-san",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Tigda",
-      meaning: "Suddenly",
-      pronunciation: "Tig-da",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kinadto ako ha merkado, pero tigda nga nag-uran.",
-          translation: "I went to the market, but it suddenly rained.",
-        },
-        {
-          speaker: "B",
-          text: "May dara ka ba nga payong?",
-          translation: "Did you bring an umbrella?",
-        },
-      ],
-    },
-    {
-      term: "Hito nga panahon",
-      meaning: "At that time",
-      pronunciation: "Hi-to nga pa-na-hon",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Hadto pa nga panahon",
-      meaning: "A long time ago",
-      pronunciation: "Had-to pa nga pa-na-hon",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Usa ka adlaw",
-      meaning: "One day",
-      pronunciation: "U-sa ka ad-law",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Ha urhi",
-      meaning: "Later",
-      pronunciation: "Ha u-rhi",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Ha urhi",
-      meaning: "Eventually",
-      pronunciation: "Ha u-rhi",
-      usage: "From this lesson's word list: time and sequence vocabulary.",
-    },
-    {
-      term: "Malipayon",
-      meaning: "Happy",
-      pronunciation: "Ma-li-pa-yon",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Nasusubo",
-      meaning: "Sad",
-      pronunciation: "Na-su-su-bo",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Nahahadlok",
-      meaning: "Afraid",
-      pronunciation: "Na-hahad-lok",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Nahipausa",
-      meaning: "Surprised",
-      pronunciation: "Na-hi-pa-u-sa",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Eksitado",
-      meaning: "Excited",
-      pronunciation: "Eks-i-ta-do",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Kapoy",
-      meaning: "Tired",
-      pronunciation: "Ka-poy",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Matahom",
-      meaning: "Beautiful",
-      pronunciation: "Ma-ta-hom",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Hilom",
-      meaning: "Quiet",
-      pronunciation: "Hi-lom",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Matawo",
-      meaning: "Crowded",
-      pronunciation: "Ma-ta-wo",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Makuri",
-      meaning: "Difficult",
-      pronunciation: "Ma-ku-ri",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Makuri adto nga adlaw.",
-          translation: "It was a difficult day.",
-        },
-      ],
-    },
-    {
-      term: "Masayon",
-      meaning: "Easy",
-      pronunciation: "Ma-sa-yon",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Makapainteres",
-      meaning: "Interesting",
-      pronunciation: "Ma-ka-pa-in-te-res",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Matinabangon",
-      meaning: "Helpful",
-      pronunciation: "Ma-ti-na-ba-ngon",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Maisog",
-      meaning: "Brave",
-      pronunciation: "Ma-i-sog",
-      usage: "From this lesson's word list: descriptive vocabulary.",
-    },
-    {
-      term: "Ngan",
-      meaning: "And",
-      pronunciation: "Ngan",
-      usage: "From the language note \"Connecting Events and Ideas\".",
-      example: [
-        {
-          speaker: "",
-          text: "Kinadto kami ha merkado ngan namalit hin pagkaon.",
-        },
-      ],
-    },
-    {
-      term: "Pero",
-      meaning: "But",
-      pronunciation: "Pe-ro",
-      usage: "From the language note \"Connecting Events and Ideas\".",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko umupod, pero waray ako panahon.",
-        },
-      ],
-    },
-    {
-      term: "Kay",
-      meaning: "Because",
-      pronunciation: "KAI",
-      usage: "From the language note \"Connecting Events and Ideas\".",
-      example: [
-        {
-          speaker: "",
-          text: "Nalipay ako kay nakita ko an akon mga sangkay.",
-        },
-      ],
-    },
-    {
-      term: "Kon",
-      meaning: "If / When",
-      pronunciation: "Kon",
-      usage: "From the language note \"Connecting Events and Ideas\".",
-      example: [
-        {
-          speaker: "",
-          text: "Kon may panahon ako, kinadto ako ha ira.",
-        },
-      ],
-    },
-    {
-      term: "Samtang",
-      meaning: "While",
-      pronunciation: "sam-tang",
-      usage: "From the language note \"Connecting Events and Ideas\".",
-      example: [
-        {
-          speaker: "",
-          text: "Samtang nagbabasa hiya, namamati ako hin musika.",
-        },
-      ],
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Istorya", meaning: "Story" },
+    { term: "Pagsaysay", meaning: "Narration" },
+    { term: "Hitabo", meaning: "Event" },
+    { term: "Tinikangan", meaning: "Beginning" },
+    { term: "Kataposan", meaning: "Ending" },
   ],
   greetings: [
     {

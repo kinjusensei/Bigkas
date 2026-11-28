@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pronunciation, pattern, choice, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Advanced mode (20 items; pass mark 70%): the vocabulary, matching,
+// multiple choice, fill in the blanks, arrange the words, speaking and
+// assessment are from the Waray speaker questionnaire, Part 3 · Advanced
+// (docs/waray/waray-advanced-questionnaire.txt), copied exactly except for the
+// developer edits noted on each item; each is marked "// From speaker
+// questionnaire (Part 3), item #N". The fill and arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/advanced-mode-removed/waray-lesson22.md.
 
 export const warayLesson22: StructuredLesson = {
   lessonId: "waray_22",
@@ -42,237 +48,56 @@ export const warayLesson22: StructuredLesson = {
     "Clarify information and respond to requests for explanations.",
     "Construct connected sentences that communicate reasons and explanations clearly.",
   ],
+  // Lesson assessment (4 questions: #17–20). Pass mark 70% (3 of 4 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What does \"Hinungdan\" mean?",
+        prompt: "What does “Hinungdan” mean?",
         options: [
-          {
-            key: "A",
-            text: "Example",
-          },
-          {
-            key: "B",
-            text: "Cause or reason",
-          },
-          {
-            key: "C",
-            text: "Result",
-          },
-          {
-            key: "D",
-            text: "Purpose",
-          },
+          { key: "A", text: "Example" },
+          { key: "B", text: "Cause or reason" },
+          { key: "C", text: "Result" },
+          { key: "D", text: "Purpose" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #18.
       {
         id: 2,
-        prompt: "Which word can be used to introduce a result?",
+        prompt: "Which expression means “For example”?",
         options: [
-          {
-            key: "A",
-            text: "Salit",
-          },
-          {
-            key: "B",
-            text: "Pananglitan",
-          },
-          {
-            key: "C",
-            text: "Siyahan",
-          },
-          {
-            key: "D",
-            text: "Diri",
-          },
+          { key: "A", text: "Tungod kay" },
+          { key: "B", text: "Ha kataposan" },
+          { key: "C", text: "Pananglitan" },
+          { key: "D", text: "Salit" },
         ],
-        answerKey: "A",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #19.
       {
         id: 3,
-        prompt: "What does \"Pananglitan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Because",
-          },
-          {
-            key: "B",
-            text: "Finally",
-          },
-          {
-            key: "C",
-            text: "For example",
-          },
-          {
-            key: "D",
-            text: "Therefore",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "Which expression means \"because\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hain",
-          },
-          {
-            key: "B",
-            text: "Tungod kay",
-          },
-          {
-            key: "C",
-            text: "Sugad han",
-          },
-          {
-            key: "D",
-            text: "Ha kataposan",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What is the meaning of \"Pagsaysay\"?",
-        options: [
-          {
-            key: "A",
-            text: "Explanation",
-          },
-          {
-            key: "B",
-            text: "Celebration",
-          },
-          {
-            key: "C",
-            text: "Comparison",
-          },
-          {
-            key: "D",
-            text: "Question",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "Which sentence explains a reason?",
-        options: [
-          {
-            key: "A",
-            text: "Nag-uran, salit nabasa an dalan.",
-          },
-          {
-            key: "B",
-            text: "Nagpahuway ako kay kapoy ako.",
-          },
-          {
-            key: "C",
-            text: "Pananglitan, magbasa kita.",
-          },
-          {
-            key: "D",
-            text: "Ha kataposan, umuli kami.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Siyahan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Finally",
-          },
-          {
-            key: "B",
-            text: "Next",
-          },
-          {
-            key: "C",
-            text: "First",
-          },
-          {
-            key: "D",
-            text: "Again",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 8,
-        prompt: "Which expression asks someone to explain something?",
-        options: [
-          {
-            key: "A",
-            text: "Pira ini?",
-          },
-          {
-            key: "B",
-            text: "Mahimo mo ba igsaysay?",
-          },
-          {
-            key: "C",
-            text: "Hain an eskwelahan?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
         prompt: "What is the purpose of giving examples when explaining an idea?",
         options: [
-          {
-            key: "A",
-            text: "To make information more confusing.",
-          },
-          {
-            key: "B",
-            text: "To avoid answering questions.",
-          },
-          {
-            key: "C",
-            text: "To help clarify and support the explanation.",
-          },
-          {
-            key: "D",
-            text: "To change the subject.",
-          },
+          { key: "A", text: "To make information more confusing." },
+          { key: "B", text: "To avoid answering questions." },
+          { key: "C", text: "To help clarify and support the explanation." },
+          { key: "D", text: "To change the subject." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 3), item #20.
       {
-        id: 10,
+        id: 4,
         prompt: "Which sentence shows a cause and its result?",
         options: [
-          {
-            key: "A",
-            text: "Nalilipay ako yana.",
-          },
-          {
-            key: "B",
-            text: "Dako an balay.",
-          },
-          {
-            key: "C",
-            text: "Nag-uran, salit nabasa an dalan.",
-          },
-          {
-            key: "D",
-            text: "Maupay nga aga.",
-          },
+          { key: "A", text: "Nalilipay ako yana." },
+          { key: "B", text: "Dako an balay." },
+          { key: "C", text: "Nag-uran, salit nabasa an dalan." },
+          { key: "D", text: "Maupay nga aga." },
         ],
         answerKey: "C",
       },
@@ -329,142 +154,75 @@ export const warayLesson22: StructuredLesson = {
       note: "Your explanation must include:",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
     instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Hinungdan",
-        answer: "Reason / Cause",
-      },
-      {
-        id: "2",
-        term: "Salit",
-        answer: "Therefore / So",
-      },
-      {
-        id: "3",
-        term: "Pananglitan",
-        answer: "Example",
-      },
-      {
-        id: "4",
-        term: "Pagsaysay",
-        answer: "Explanation",
-      },
-      {
-        id: "5",
-        term: "Katuyoan",
-        answer: "Purpose",
-      },
+      { id: "1", term: "Hinungdan", answer: "Cause or reason" },
+      { id: "2", term: "Salit", answer: "Therefore / So" },
+      { id: "3", term: "Pananglitan", answer: "For example" },
+      { id: "4", term: "Pagsaysay", answer: "Explanation" },
+      { id: "5", term: "Katuyoan", answer: "Purpose" },
     ],
+    // From speaker questionnaire (Part 3): its extra options.
+    distractors: ["Result","Details","Because"],
   },
+  // Fill in the Blanks (#6, #7, #8). The situation carries the English;
+  // the questionnaire gives no English for the fill sentences.
   fillInBlanks: {
-    title: "Complete the Sentences",
-    instructions: "Choose the correct expression from the word bank.",
+    title: "Fill in the Blanks",
+    instructions: "Read the situation, then choose the word or expression that completes the sentence.",
     items: [
+      // From speaker questionnaire (Part 3), item #6.
+      // Choices: this lesson's shared word bank.
+      // "Tungod kay" is left out of the choices: it also fits ("because").
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
+        situation: "Your mother asks why you lay down as soon as you got home. Give the reason.",
         sentence: "Nagpahuway ako ______ kapoy ako.",
-        answer: "kay",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "kay",
-          "salit",
-          "pananglitan",
-          "tungod kay",
-          "siyahan",
-        ],
+        answer: "Kay",
+        wordBank: ["Kay","Salit","Pananglitan","Siyahan","Ha kataposan","Diri","Sugad han"],
       },
+      // From speaker questionnaire (Part 3), item #7.
+      // Choices: this lesson's shared word bank.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
+        situation: "You come home with damp clothes. Say what the weather did and what it led to.",
         sentence: "Nag-uran, ______ nabasa an akon bado.",
-        answer: "salit",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "kay",
-          "salit",
-          "pananglitan",
-          "tungod kay",
-          "siyahan",
-        ],
+        answer: "Salit",
+        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha kataposan","Diri","Sugad han"],
       },
+      // From speaker questionnaire (Part 3), item #8.
+      // Choices: this lesson's shared word bank.
+      // Alternative ruled out by the situation: "Siyahan" and "Ha kataposan" also fit the sentence: the situation asks for an example.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        sentence: "______, kinahanglan naton mag-andam.",
-        answer: "siyahan",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "kay",
-          "salit",
-          "pananglitan",
-          "tungod kay",
-          "siyahan",
-        ],
-      },
-      {
-        id: "4",
+        situation: "Your group is listing good ways to spend free time. Offer one example.",
         sentence: "______, mahimo kita magbasa hin libro.",
-        answer: "pananglitan",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "kay",
-          "salit",
-          "pananglitan",
-          "tungod kay",
-          "siyahan",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Importante ini ______ nakakabulig ini ha aton.",
-        answer: "tungod kay",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct expression from the word bank.",
-        wordBank: [
-          "kay",
-          "salit",
-          "pananglitan",
-          "tungod kay",
-          "siyahan",
-        ],
+        answer: "Pananglitan",
+        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha kataposan","Diri","Sugad han"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 80 (same rows as Tagalog Advanced, which also
+  // keeps its guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Complete the Sentences + Practice Activities",
-        xp: 25,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 10 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 15 },
+      { section: "speaking", label: "Complete speaking practice", xp: 15 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 20 },
     ],
-    total: 60,
-    badge: {
-      name: "Clear Explanation Badge",
-      description: "Awarded after successfully completing Lesson 22.",
-    },
+    total: 80,
+    badge: {"name":"Clear Explanation Badge","description":"Awarded after successfully completing Lesson 22."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -477,287 +235,147 @@ export const warayLesson22: StructuredLesson = {
     "Respond to requests for clarification.",
     "Achieve at least 70% in the lesson assessment.",
   ],
+  // Multiple choice (4 questions: #2–5).
   choiceActivity: {
-    title: "Choose the Correct Meaning",
-    instructions: "Choose the correct English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "What does “Pagbag-o” mean?",
+        prompt: "Which Waray expression can be used to introduce a result or consequence?",
         options: [
-          {
-            key: "A",
-            text: "Happened",
-          },
-          {
-            key: "B",
-            text: "Purpose",
-          },
-          {
-            key: "C",
-            text: "Change",
-          },
-          {
-            key: "D",
-            text: "In addition",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 2,
-        prompt: "What does “Sunod” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Reason",
-          },
-          {
-            key: "B",
-            text: "Purpose",
-          },
-          {
-            key: "C",
-            text: "Another",
-          },
-          {
-            key: "D",
-            text: "Next",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 3,
-        prompt: "What does “Resulta” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Effect / Result",
-          },
-          {
-            key: "B",
-            text: "Next",
-          },
-          {
-            key: "C",
-            text: "Because",
-          },
-          {
-            key: "D",
-            text: "Specifically",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "What does “Iba pa” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Cause",
-          },
-          {
-            key: "B",
-            text: "Another",
-          },
-          {
-            key: "C",
-            text: "To need",
-          },
-          {
-            key: "D",
-            text: "Detail",
-          },
+          { key: "A", text: "Pananglitan" },
+          { key: "B", text: "Salit" },
+          { key: "C", text: "Siyahan" },
+          { key: "D", text: "Diri" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 3), item #3.
       {
-        id: 5,
-        prompt: "What does “Katuyoan” mean?",
+        id: 2,
+        prompt: "What does “Mahimo mo ba igsaysay?” mean?",
         options: [
-          {
-            key: "A",
-            text: "Specifically",
-          },
-          {
-            key: "B",
-            text: "Cause",
-          },
-          {
-            key: "C",
-            text: "Purpose",
-          },
-          {
-            key: "D",
-            text: "Such as",
-          },
+          { key: "A", text: "Can you help me?" },
+          { key: "B", text: "Can you explain?" },
+          { key: "C", text: "Can you repeat that?" },
+          { key: "D", text: "Can you give me an answer?" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 3), item #4.
+      {
+        id: 3,
+        prompt: "Which sentence expresses a cause and its result?",
+        options: [
+          { key: "A", text: "Nalilipay ako yana." },
+          { key: "B", text: "Dako an balay." },
+          { key: "C", text: "Nag-uran, salit nabasa an dalan." },
+          { key: "D", text: "Maupay nga aga." },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 3), item #5.
+      {
+        id: 4,
+        prompt: "What does “Siyahan” mean when organizing an explanation?",
+        options: [
+          { key: "A", text: "Finally" },
+          { key: "B", text: "Next" },
+          { key: "C", text: "First" },
+          { key: "D", text: "Again" },
         ],
         answerKey: "C",
       },
     ],
   },
+  // Arrange the Words (#9–12). The card shows the situation ("What would
+  // you say?"); the English meaning shows after the check. Tiles are
+  // lower-case except names; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 3), item #9.
+      // Alternative ruled out by the situation: "kapoy" (…kay kapoy ako): the situation says you had a fever.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "kay",
-          "karuyag",
-          "ako",
-          "mahibaro",
-          "Nag-aadal",
-          "ko",
-        ],
-        answer: [
-          "Nag-aadal",
-          "ako",
-          "kay",
-          "karuyag",
-          "ko",
-          "mahibaro",
-        ],
-        display: "Nag-aadal ako kay karuyag ko mahibaro.",
-        meaning: "I study because I want to learn.",
+        words: ["nagpabilin","ako","ha","balay","kay","masakit","ako"],
+        answer: ["nagpabilin","ako","ha","balay","kay","masakit","ako"],
+        display: "Nagpabilin ako ha balay kay masakit ako.",
+        meaning: "I stayed at home because I was sick.",
+        situation: "Your friend asks why you missed yesterday's party. You had a fever, so you didn't go out. Explain.",
+        distractors: ["kapoy"],
       },
+      // From speaker questionnaire (Part 3), item #10.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "hin",
-          "Kinahanglan",
-          "mapaso",
-          "naton",
-          "kay",
-          "tubig",
-        ],
-        answer: [
-          "Kinahanglan",
-          "naton",
-          "hin",
-          "tubig",
-          "kay",
-          "mapaso",
-        ],
-        display: "Kinahanglan naton hin tubig kay mapaso.",
-        meaning: "We need water because it is hot.",
-      },
-      {
-        id: "3",
-        words: [
-          "an",
-          "Nag-uran",
-          "salit",
-          "dalan",
-          "nabasa",
-        ],
-        answer: [
-          "Nag-uran",
-          "salit",
-          "nabasa",
-          "an",
-          "dalan",
-        ],
+        words: ["nag-uran","salit","nabasa","an","dalan"],
+        answer: ["nag-uran","salit","nabasa","an","dalan"],
         display: "Nag-uran, salit nabasa an dalan.",
         meaning: "It rained, so the road became wet.",
+        situation: "Your mother asks why the street outside looks slippery. Explain the weather and its result.",
+        distractors: ["dako"],
       },
+      // From speaker questionnaire (Part 3), item #11.
+      // Developer edit: the questionnaire gives no spare tiles; added "nag-uran" and "kapoy" (this lesson's words).
+      // Status: developer-written situation, to confirm.
       {
-        id: "4",
-        words: [
-          "kami",
-          "Binaha",
-          "salit",
-          "an",
-          "diri",
-          "nakalabay",
-          "dalan",
-        ],
-        answer: [
-          "Binaha",
-          "an",
-          "dalan",
-          "salit",
-          "diri",
-          "kami",
-          "nakalabay",
-        ],
-        display: "Binaha an dalan, salit diri kami nakalabay.",
-        meaning: "The road was flooded, so we could not pass.",
-      },
-      {
-        id: "5",
-        words: [
-          "magbasa",
-          "kita",
-          "mga",
-          "hin",
-          "libro",
-          "mahimo",
-          "Pananglitan",
-        ],
-        answer: [
-          "Pananglitan",
-          "mahimo",
-          "kita",
-          "magbasa",
-          "hin",
-          "mga",
-          "libro",
-        ],
+        id: "3",
+        words: ["pananglitan","mahimo","kita","magbasa","hin","mga","libro"],
+        answer: ["pananglitan","mahimo","kita","magbasa","hin","mga","libro"],
         display: "Pananglitan, mahimo kita magbasa hin mga libro.",
         meaning: "For example, we can read books.",
+        situation: "Your group is listing good ways to use free time. Give one example that involves reading.",
+        distractors: ["nag-uran","kapoy"],
+      },
+      // From speaker questionnaire (Part 3), item #12.
+      // Developer edit: the questionnaire gives no spare tiles; added "nabasa" and "salit" (this lesson's words).
+      // Status: developer-written situation, to confirm.
+      {
+        id: "4",
+        words: ["alayon","tagi","ako","hin","pananglitan"],
+        answer: ["alayon","tagi","ako","hin","pananglitan"],
+        display: "Alayon, tagi ako hin pananglitan.",
+        meaning: "Please give me an example.",
+        situation: "Your teacher explained a new grammar rule, but you need to see it used once. Ask politely.",
+        distractors: ["nabasa","salit"],
       },
     ],
   },
+  // Speaking (4 phrases: #13–16).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_22",
     phrases: [
+      // From speaker questionnaire (Part 3), item #13: Say: “I study because I want to learn.”
       {
         id: "1",
-        text: "Nagpabilin ako ha balay kay masakit ako.",
-        respelling: "nag-pa-bi-lin a-ko ha ba-lay kai ma-sa-kit a-ko",
-        meaning: "I stayed at home because I was sick.",
+        text: "Nag-aaram ako kay karuyag ko mahibaro.",
+        meaning: "I study because I want to learn.",
       },
+      // From speaker questionnaire (Part 3), item #14: Say: “Can you explain your answer?”
       {
         id: "2",
-        text: "Diri ako makakadto kay sagipo ako.",
-        respelling: "di-ri a-ko ma-ka-kad-to kai sa-gi-po a-ko",
-        meaning: "I cannot go because I am busy.",
+        text: "Mahimo mo ba igsaysay an imo baton?",
+        meaning: "Can you explain your answer?",
       },
+      // From speaker questionnaire (Part 3), item #15: Say: “I understand now.”
       {
         id: "3",
-        text: "Pananglitan, mahimo kita magbasa hin mga libro.",
-        respelling: "pah-nahng-lee-tahn mah-hee-moh ki-ta mahg-bah-sah hin ma-nga lib-ro",
-        meaning: "For example, we can read books.",
+        text: "Nasasabtan ko na yana.",
+        meaning: "I understand now.",
       },
+      // From speaker questionnaire (Part 3), item #16: Say: “Let me explain.”
       {
         id: "4",
-        text: "Nasasabtan ko an imo pagsaysay.",
-        respelling: "na-sa-sab-tan ko an i-mo pahg-sah-sai",
-        meaning: "I understand your explanation.",
-      },
-      {
-        id: "5",
-        text: "Alayon, igsaysay utro.",
-        respelling: "a-la-yon ig-say-say ut-ro",
-        meaning: "Please explain it again.",
-      },
-      {
-        id: "6",
         text: "Tugoti ako nga magsaysay.",
-        respelling: "tu-go-ti a-ko nga mag-say-say",
         meaning: "Let me explain.",
-      },
-      {
-        id: "7",
-        text: "Diri ako nakadto kay urhi na ako.",
-        respelling: "di-ri a-ko na-kad-to kai ur-hi na a-ko",
-        meaning: "I did not go because I was already late.",
       },
     ],
   },
@@ -770,307 +388,15 @@ export const warayLesson22: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Advanced mode). The
+  // earlier list is in docs/advanced-mode-removed/waray-lesson22.md.
   vocabulary: [
-    {
-      term: "Kay",
-      meaning: "Because",
-      pronunciation: "kay",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kay ano nga waray ka umiskwela kahapon?",
-          translation: "Why did you not attend school yesterday?",
-        },
-        {
-          speaker: "B",
-          text: "Waray ako umiskwela kay masakit ako.",
-          translation: "I did not attend school because I was sick.",
-        },
-      ],
-    },
-    {
-      term: "Tungod kay",
-      meaning: "Because / Due to the fact that",
-      pronunciation: "tung-od kay",
-      usage: "An expression for giving reasons.",
-    },
-    {
-      term: "Rason",
-      meaning: "Reason",
-      pronunciation: "ra-son",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "A",
-          text: "Importante ini kay nakakabulig ha aton pakigkomunikar.",
-          translation: "It is important because it helps us communicate.",
-        },
-        {
-          speaker: "B",
-          text: "May iba ka pa nga rason?",
-          translation: "Do you have another reason?",
-        },
-      ],
-    },
-    {
-      term: "Katuyoan",
-      meaning: "Purpose",
-      pronunciation: "ka-tu-yo-an",
-      usage: "An expression for giving reasons.",
-    },
-    {
-      term: "Hinungdan",
-      meaning: "Cause",
-      pronunciation: "hi-nung-dan",
-      usage: "An expression for giving reasons.",
-    },
-    {
-      term: "Pagsaysay",
-      meaning: "Explanation",
-      pronunciation: "pag-say-say",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "",
-          text: "Nasasabtan ko an imo pagsaysay.",
-          translation: "I understand your explanation.",
-        },
-      ],
-    },
-    {
-      term: "Magsaysay",
-      meaning: "To explain",
-      pronunciation: "mag-say-say",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "",
-          text: "Tugoti ako nga magsaysay.",
-          translation: "Let me explain.",
-        },
-      ],
-    },
-    {
-      term: "Sabot",
-      meaning: "To understand",
-      pronunciation: "sa-bot",
-      usage: "An expression for giving reasons.",
-    },
-    {
-      term: "Maaram",
-      meaning: "To know",
-      pronunciation: "ma-a-ram",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "A",
-          text: "Mahimo ka ba maghatag hin pananglitan?",
-          translation: "Can you give an example?",
-        },
-        {
-          speaker: "B",
-          text: "Pananglitan, kon maaram kita mag-Waray, mas masayon kita makig-istorya ha mga tawo nga nagyayakan hini nga yinaknan.",
-          translation: "For example, if we know how to speak Waray, it is easier for us to communicate with people who speak this language.",
-        },
-      ],
-    },
-    {
-      term: "Kinahanglan",
-      meaning: "To need",
-      pronunciation: "ki-nang-ha-lan",
-      usage: "An expression for giving reasons.",
-      example: [
-        {
-          speaker: "",
-          text: "Kinahanglan naton hin tubig kay mapaso.",
-          translation: "We need water because it is hot.",
-        },
-      ],
-    },
-    {
-      term: "Kinahanglanon",
-      meaning: "Necessary",
-      pronunciation: "ki-nang-ha-non",
-      usage: "An expression for giving reasons.",
-    },
-    {
-      term: "Salit",
-      meaning: "Therefore",
-      pronunciation: "sa-lit",
-      usage: "An expression for showing results.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kay ano nga urhi ka nakaabot?",
-          translation: "Why did you arrive late?",
-        },
-        {
-          speaker: "B",
-          text: "Mabug-at an trapiko, salit nadugay ako.",
-          translation: "The traffic was heavy, so I was delayed.",
-        },
-      ],
-    },
-    {
-      term: "Sugad nga resulta",
-      meaning: "As a result",
-      pronunciation: "su-gad nga re-sul-ta",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Tungod hito",
-      meaning: "Because of that",
-      pronunciation: "tung-od hi-to",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Amo ito an hinungdan",
-      meaning: "That is why",
-      pronunciation: "a-mo i-to an hi-nung-dan",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Sanglit",
-      meaning: "So / Thus",
-      pronunciation: "sang-lit",
-      usage: "An expression for showing results.",
-      example: [
-        {
-          speaker: "",
-          text: "Kapoy hiya, sanglit nagpahuway hiya.",
-          translation: "She was tired; therefore, she rested.",
-        },
-      ],
-    },
-    {
-      term: "Sugad hito",
-      meaning: "Consequently",
-      pronunciation: "su-gad hi-to",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Resulta",
-      meaning: "Effect / Result",
-      pronunciation: "re-sul-ta",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Nahitabo",
-      meaning: "Happened",
-      pronunciation: "na-hi-ta-bo",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Pagbag-o",
-      meaning: "Change",
-      pronunciation: "pag-ba-go",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Resulta",
-      meaning: "Outcome",
-      pronunciation: "re-sul-ta",
-      usage: "An expression for showing results.",
-    },
-    {
-      term: "Pananglitan",
-      meaning: "For example",
-      pronunciation: "pa-nang-li-tan",
-      usage: "An expression for providing examples and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo. Nakakabulig liwat ini ha pagpreserbar han aton kultura.",
-          translation: "Yes. It also helps preserve our culture.",
-        },
-        {
-          speaker: "B",
-          text: "Mahimo ka ba maghatag hin pananglitan?",
-          translation: "Can you give an example?",
-        },
-      ],
-    },
-    {
-      term: "Sugad han",
-      meaning: "Such as",
-      pronunciation: "su-gad han",
-      usage: "An expression for providing examples and details.",
-      example: [
-        {
-          speaker: "",
-          text: "Damo nga yinaknan ha Pilipinas, sugad han Waray ngan Kapampangan.",
-          translation: "There are many Philippine languages, such as Waray and Kapampangan.",
-        },
-      ],
-    },
-    {
-      term: "Ha espisipiko nga paagi",
-      meaning: "Specifically",
-      pronunciation: "ha es-pi-si-pi-ko nga pa-a-gi",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Dugang pa",
-      meaning: "In addition",
-      pronunciation: "du-gang pa",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Gihapon / liwat",
-      meaning: "Also",
-      pronunciation: "gi-ha-pon / li-wat",
-      usage: "An expression for providing examples and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "May iba ka pa nga rason?",
-          translation: "Do you have another reason?",
-        },
-        {
-          speaker: "B",
-          text: "Oo. Nakakabulig liwat ini ha pagpreserbar han aton kultura.",
-          translation: "Yes. It also helps preserve our culture.",
-        },
-      ],
-    },
-    {
-      term: "Iba pa",
-      meaning: "Another",
-      pronunciation: "i-ba pa",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Siyahan",
-      meaning: "First",
-      pronunciation: "si-ya-han",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Sunod",
-      meaning: "Next",
-      pronunciation: "su-nod",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Ha kataposan",
-      meaning: "Finally",
-      pronunciation: "ha ka-ta-po-san",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Detalye",
-      meaning: "Detail",
-      pronunciation: "de-tal-ye",
-      usage: "An expression for providing examples and details.",
-    },
-    {
-      term: "Katapos",
-      meaning: "Afterward",
-      pronunciation: "ka-TA-pos",
-      usage: "From the language note \"Organizing Explanations\".",
-      audioUrl: require("../../assets/audio/Lesson Waray/katapos.aac"),
-    },
+    // From speaker questionnaire (Part 3), item #1.
+    { term: "Hinungdan", meaning: "Cause or reason" },
+    { term: "Salit", meaning: "Therefore / So" },
+    { term: "Pananglitan", meaning: "For example" },
+    { term: "Pagsaysay", meaning: "Explanation" },
+    { term: "Katuyoan", meaning: "Purpose" },
   ],
   greetings: [
     {
