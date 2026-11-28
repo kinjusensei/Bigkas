@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson9.md.
 
 export const warayLesson9: StructuredLesson = {
   lessonId: "waray_9",
@@ -33,237 +36,33 @@ export const warayLesson9: StructuredLesson = {
     "Construct basic questions using familiar Waray vocabulary.",
     "Participate in a short everyday conversation using simple questions and responses.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Answer the following questions to test your understanding of the lesson. Choose the best answer for each item.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray equivalent of \"What\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o",
-          },
-          {
-            key: "B",
-            text: "Ano",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "Which question word is used to ask about a person?",
-        options: [
-          {
-            key: "A",
-            text: "Pira",
-          },
-          {
-            key: "B",
-            text: "Kay ano",
-          },
-          {
-            key: "C",
-            text: "Hin-o",
-          },
-          {
-            key: "D",
-            text: "Ano",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "What does \"Taga diin ka?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Where are you going?",
-          },
-          {
-            key: "B",
-            text: "Where are you from?",
-          },
-          {
-            key: "C",
-            text: "Who are you?",
-          },
-          {
-            key: "D",
-            text: "How old are you?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "Which Waray word means \"When\"?",
-        options: [
-          {
-            key: "A",
-            text: "San-o",
-          },
-          {
-            key: "B",
-            text: "Ano",
-          },
-          {
-            key: "C",
-            text: "Pira",
-          },
-          {
-            key: "D",
-            text: "Hin-o",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
         prompt: "What does \"Pira ini?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "What is this?",
-          },
-          {
-            key: "B",
-            text: "Who owns this?",
-          },
-          {
-            key: "C",
-            text: "How much is this?",
-          },
-          {
-            key: "D",
-            text: "Where is this?",
-          },
+          { key: "A", text: "What is this?" },
+          { key: "B", text: "Who owns this?" },
+          { key: "C", text: "How much is this?" },
+          { key: "D", text: "Where is this?" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire, item #10.
       {
-        id: 6,
-        prompt: "What is the correct Waray translation of \"How old are you?\"",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o ka?",
-          },
-          {
-            key: "B",
-            text: "Pira na an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "D",
-            text: "Taga diin ka?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "Which expression means \"Why\"?",
-        options: [
-          {
-            key: "A",
-            text: "Paonan-o",
-          },
-          {
-            key: "B",
-            text: "San-o",
-          },
-          {
-            key: "C",
-            text: "Kay ano",
-          },
-          {
-            key: "D",
-            text: "Hain",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 8,
-        prompt: "What does \"Ano ini?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "What is this?",
-          },
-          {
-            key: "B",
-            text: "Where is this?",
-          },
-          {
-            key: "C",
-            text: "Who is this?",
-          },
-          {
-            key: "D",
-            text: "When is this?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "Which question asks about the way something is done?",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o ini?",
-          },
-          {
-            key: "B",
-            text: "Paonan-o ini buhaton?",
-          },
-          {
-            key: "C",
-            text: "San-o ini?",
-          },
-          {
-            key: "D",
-            text: "Pira ini?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
+        id: 2,
         prompt: "What is the best Waray response to \"Taga diin ka?\" if you are from Samar?",
         options: [
-          {
-            key: "A",
-            text: "Disiotso anyos ako.",
-          },
-          {
-            key: "B",
-            text: "An akon ngaran hi Ana.",
-          },
-          {
-            key: "C",
-            text: "Taga Samar ako.",
-          },
-          {
-            key: "D",
-            text: "Maupay ako.",
-          },
+          { key: "A", text: "Disiotso anyos ako." },
+          { key: "B", text: "An akon ngaran hi Ana." },
+          { key: "C", text: "Taga Samar ako." },
+          { key: "D", text: "Maupay ako." },
         ],
         answerKey: "C",
       },
@@ -294,207 +93,77 @@ export const warayLesson9: StructuredLesson = {
       ],
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson9.md.
   matchActivity: {
     title: "Match the Question Words",
     instructions: "Match each Waray question word with its correct English meaning.",
     pairs: [
-      {
-        id: "1",
-        term: "Ano",
-        answer: "What",
-      },
-      {
-        id: "2",
-        term: "Hin-o",
-        answer: "Who",
-      },
-      {
-        id: "3",
-        term: "Diin",
-        answer: "Where",
-      },
-      {
-        id: "4",
-        term: "San-o",
-        answer: "When",
-      },
-      {
-        id: "5",
-        term: "Pira",
-        answer: "How many / How much",
-      },
+      { id: "1", term: "Ano", answer: "What" },
+      { id: "2", term: "Hin-o", answer: "Who" },
+      { id: "3", term: "Diin", answer: "Where" },
+      { id: "4", term: "San-o", answer: "When" },
+      { id: "5", term: "Pira", answer: "How many / How much" },
     ],
+    distractors: ["Why","How","Which"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Complete the Questions",
-    instructions: "Choose the correct Waray question word to complete each sentence.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "______ an imo ngaran?",
+        prompt: "Which Waray question word is used to ask about a person?",
         options: [
-          {
-            key: "A",
-            text: "Ano",
-          },
-          {
-            key: "B",
-            text: "Hin-o",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-          {
-            key: "E",
-            text: "Pira",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "______ ka?",
-        options: [
-          {
-            key: "A",
-            text: "Ano",
-          },
-          {
-            key: "B",
-            text: "Hin-o",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-          {
-            key: "E",
-            text: "Pira",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "Taga ______ ka?",
-        options: [
-          {
-            key: "A",
-            text: "Ano",
-          },
-          {
-            key: "B",
-            text: "Hin-o",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-          {
-            key: "E",
-            text: "Pira",
-          },
+          { key: "A", text: "Pira" },
+          { key: "B", text: "Kay ano" },
+          { key: "C", text: "Hin-o" },
+          { key: "D", text: "Ano" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire, item #3.
       {
-        id: 4,
-        prompt: "______ ka makadto?",
+        id: 2,
+        prompt: "What does \"Tikain ka?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Ano",
-          },
-          {
-            key: "B",
-            text: "Hin-o",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-          {
-            key: "E",
-            text: "Pira",
-          },
+          { key: "A", text: "Where are you going?" },
+          { key: "B", text: "Where are you from?" },
+          { key: "C", text: "Who are you?" },
+          { key: "D", text: "How old are you?" },
         ],
-        answerKey: "D",
+        answerKey: "A",
       },
+      // From speaker questionnaire, item #4.
       {
-        id: 5,
-        prompt: "______ ini?",
+        id: 3,
+        prompt: "Which Waray word means \"When\"?",
         options: [
-          {
-            key: "A",
-            text: "Ano",
-          },
-          {
-            key: "B",
-            text: "Hin-o",
-          },
-          {
-            key: "C",
-            text: "Diin",
-          },
-          {
-            key: "D",
-            text: "San-o",
-          },
-          {
-            key: "E",
-            text: "Pira",
-          },
+          { key: "A", text: "San-o" },
+          { key: "B", text: "Ano" },
+          { key: "C", text: "Pira" },
+          { key: "D", text: "Hin-o" },
         ],
-        answerKey: "E",
+        answerKey: "A",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Useful Phrases",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Question Master Badge",
-      description: "Awarded after successfully completing the lesson assessment with at least 70%.",
-    },
+    badge: {"name":"Question Master Badge","description":"Awarded after successfully completing the lesson assessment with at least 70%."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -508,212 +177,66 @@ export const warayLesson9: StructuredLesson = {
     "Take the lesson assessment.",
     "Obtain a score of at least 70% to pass.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the question using the correct Waray question word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
+      // Status: developer-added hint, to confirm (the questionnaire has none;
+      // without it another chip could also fit).
       {
         id: "1",
-        sentence: "___ an imo ngaran?",
+        sentence: "__________ an imo ngaran?",
         hint: "What is your name?",
         answer: "Ano",
-        wordBank: [
-          "Paonan-o",
-          "Dinhi",
-          "Balay",
-          "Ano",
-        ],
+        wordBank: ["Ano","Hin-o","Diin","San-o","Pira","Kay ano"],
       },
+      // From speaker questionnaire, item #6.
+      // Status: developer-added hint, to confirm (the questionnaire has none;
+      // without it another chip could also fit).
       {
         id: "2",
-        sentence: "Taga ___ ka?",
-        hint: "Where are you from?",
-        answer: "diin",
-        wordBank: [
-          "Yana",
-          "Dinhi",
-          "Pagkaon",
-          "diin",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "___ an iyo balay?",
-        hint: "Where is your house?",
-        answer: "Hain",
-        wordBank: [
-          "Pagkaon",
-          "Balay",
-          "Hain",
-          "Tubig",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "___ ka makadto?",
+        sentence: "__________ ka makadto?",
         hint: "When will you go?",
         answer: "San-o",
-        wordBank: [
-          "Didto",
-          "Yana",
-          "San-o",
-          "Balay",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Kay ano nga aada ka ___?",
-        hint: "Why are you here?",
-        answer: "dinhi",
-        wordBank: [
-          "dinhi",
-          "Tubig",
-          "Estudyante",
-          "Lugar",
-        ],
+        wordBank: ["Ano","Hin-o","Diin","San-o","Pira","Hain"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray question.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "Ano",
-          "ngaran",
-          "an",
-          "imo",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "imo",
-          "ngaran",
-        ],
+        words: ["ano","an","imo","ngaran"],
+        answer: ["ano","an","imo","ngaran"],
         display: "Ano an imo ngaran?",
         meaning: "What is your name?",
-      },
-      {
-        id: "2",
-        words: [
-          "ka",
-          "Taga",
-          "diin",
-        ],
-        answer: [
-          "Taga",
-          "diin",
-          "ka",
-        ],
-        display: "Taga diin ka?",
-        meaning: "Where are you from?",
-      },
-      {
-        id: "3",
-        words: [
-          "an",
-          "iyo",
-          "balay",
-          "Hain",
-        ],
-        answer: [
-          "Hain",
-          "an",
-          "iyo",
-          "balay",
-        ],
-        display: "Hain an iyo balay?",
-        meaning: "Where is your house?",
-      },
-      {
-        id: "4",
-        words: [
-          "ka",
-          "makadto",
-          "San-o",
-        ],
-        answer: [
-          "San-o",
-          "ka",
-          "makadto",
-        ],
-        display: "San-o ka makadto?",
-        meaning: "When will you go?",
-      },
-      {
-        id: "5",
-        words: [
-          "nga",
-          "ano",
-          "Kay",
-          "aada",
-          "ka",
-          "dinhi",
-        ],
-        answer: [
-          "Kay",
-          "ano",
-          "nga",
-          "aada",
-          "ka",
-          "dinhi",
-        ],
-        display: "Kay ano nga aada ka dinhi?",
-        meaning: "Why are you here?",
+        distractors: ["diin","ka"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson9.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_9",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Ano an imo ngaran?",
-        respelling: "AH-noh ahn EE-moh NGAH-rahn",
-        meaning: "What is your name?",
-        audioUrl: require("../../assets/audio/Lesson Waray/ano an imo ngaran.aac"),
-      },
-      {
-        id: "2",
-        text: "Kay ano nga aada ka dinhi?",
-        respelling: "KAI AH-noh ngah ah-AH-dah kah DEEN-hee",
-        meaning: "Why are you here?",
-      },
-      {
-        id: "3",
-        text: "Nasasabtan mo ba?",
-        respelling: "nah-sah-SAHB-tahn moh bah",
-        meaning: "Do you understand?",
-      },
-      {
-        id: "4",
-        text: "Ano ini?",
-        respelling: "a-no i-ni",
-        meaning: "What is this?",
-      },
-      {
-        id: "5",
-        text: "Taga Samar ako.",
-        respelling: "ta-ga sa-mar a-ko",
-        meaning: "I am from Samar.",
-        audioUrl: require("../../assets/audio/Lesson Waray/taga samar ako.aac"),
-      },
-      {
-        id: "6",
-        text: "Yana an akon klase.",
-        respelling: "ya-na an a-kon klah-seh",
-        meaning: "My class is today.",
-      },
-      {
-        id: "7",
-        text: "Nasakay ako hin dyip.",
-        respelling: "na-sa-kay a-ko hin dyip",
-        meaning: "I ride a jeepney.",
+        text: "Pira na an imo edad?",
+        meaning: "How old are you?",
       },
     ],
   },

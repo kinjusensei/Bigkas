@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pronunciation, pattern, fill-in, arrange, fourth option, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson4.md.
 
 export const warayLesson4: StructuredLesson = {
   lessonId: "waray_4",
@@ -31,239 +34,35 @@ export const warayLesson4: StructuredLesson = {
     "Ask and answer simple questions about dates and time.",
     "Use basic time expressions in everyday conversations.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose or provide the correct Waray answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for Monday?",
-        options: [
-          {
-            key: "A",
-            text: "Lunes",
-          },
-          {
-            key: "B",
-            text: "Domingo",
-          },
-          {
-            key: "C",
-            text: "Sabado",
-          },
-          {
-            key: "D",
-            text: "Ano nga bulan yana?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "What is the Waray word for Wednesday?",
-        options: [
-          {
-            key: "A",
-            text: "Huwebes",
-          },
-          {
-            key: "B",
-            text: "Miyerkoles",
-          },
-          {
-            key: "C",
-            text: "Martes",
-          },
-          {
-            key: "D",
-            text: "Buwas an Lunes.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
         prompt: "What is the Waray word for December?",
         options: [
-          {
-            key: "A",
-            text: "Hunyo",
-          },
-          {
-            key: "B",
-            text: "Oktubre",
-          },
-          {
-            key: "C",
-            text: "Disyembre",
-          },
-          {
-            key: "D",
-            text: "Martes",
-          },
+          { key: "A", text: "Hunyo" },
+          { key: "B", text: "Oktubre" },
+          { key: "C", text: "Disyembre" },
+          { key: "D", text: "Setyembre" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire, item #10.
       {
-        id: 4,
-        prompt: "What does buwas mean?",
+        id: 2,
+        prompt: "What does \"Alas-tres na\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Yesterday",
-          },
-          {
-            key: "B",
-            text: "Tomorrow",
-          },
-          {
-            key: "C",
-            text: "Today",
-          },
-          {
-            key: "D",
-            text: "Semana",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does bulan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Month",
-          },
-          {
-            key: "B",
-            text: "Day",
-          },
-          {
-            key: "C",
-            text: "Hour",
-          },
-          {
-            key: "D",
-            text: "Semana",
-          },
+          { key: "A", text: "It is three o'clock." },
+          { key: "B", text: "It is five o'clock." },
+          { key: "C", text: "It is twelve o'clock." },
+          { key: "D", text: "It is seven o'clock." },
         ],
         answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "How do you ask, \"What time is it?\"",
-        options: [
-          {
-            key: "A",
-            text: "Ano nga adlaw yana?",
-          },
-          {
-            key: "B",
-            text: "Pira na an oras?",
-          },
-          {
-            key: "C",
-            text: "Ano nga bulan yana?",
-          },
-          {
-            key: "D",
-            text: "Lunes",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What does Alas-tres na mean?",
-        options: [
-          {
-            key: "A",
-            text: "It is three o'clock.",
-          },
-          {
-            key: "B",
-            text: "It is five o'clock.",
-          },
-          {
-            key: "C",
-            text: "It is twelve o'clock.",
-          },
-          {
-            key: "D",
-            text: "Tuig",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "Translate: \"Today is Monday.\"",
-        options: [
-          {
-            key: "A",
-            text: "Lunes yana.",
-          },
-          {
-            key: "B",
-            text: "Buwas an Lunes.",
-          },
-          {
-            key: "C",
-            text: "Kahapon an Lunes.",
-          },
-          {
-            key: "D",
-            text: "Semana",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "Translate: \"See you tomorrow.\"",
-        options: [
-          {
-            key: "A",
-            text: "Kitaay kita buwas.",
-          },
-          {
-            key: "B",
-            text: "Pira na an oras?",
-          },
-          {
-            key: "C",
-            text: "Domingo yana.",
-          },
-          {
-            key: "D",
-            text: "Ano nga bulan yana?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "What is the Waray word for year?",
-        options: [
-          {
-            key: "A",
-            text: "Semana",
-          },
-          {
-            key: "B",
-            text: "Tuig",
-          },
-          {
-            key: "C",
-            text: "Minuto",
-          },
-          {
-            key: "D",
-            text: "It is five o'clock.",
-          },
-        ],
-        answerKey: "B",
       },
     ],
   },
@@ -292,197 +91,77 @@ export const warayLesson4: StructuredLesson = {
       ],
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson4.md.
   matchActivity: {
     title: "Match the Days",
     instructions: "Match each English day with its correct Waray equivalent.",
     pairs: [
-      {
-        id: "1",
-        term: "Monday",
-        answer: "Lunes",
-      },
-      {
-        id: "2",
-        term: "Wednesday",
-        answer: "Miyerkoles",
-      },
-      {
-        id: "3",
-        term: "Friday",
-        answer: "Biyernes",
-      },
-      {
-        id: "4",
-        term: "Sunday",
-        answer: "Domingo",
-      },
-      {
-        id: "5",
-        term: "Saturday",
-        answer: "Sabado",
-      },
+      { id: "1", term: "Monday", answer: "Lunes" },
+      { id: "2", term: "Wednesday", answer: "Miyerkoles" },
+      { id: "3", term: "Friday", answer: "Biyernes" },
+      { id: "4", term: "Sunday", answer: "Domingo" },
+      { id: "5", term: "Saturday", answer: "Sabado" },
     ],
+    distractors: ["Martes","Huybes"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Identify the Month",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "February",
+        prompt: "What is the Waray word for February?",
         options: [
-          {
-            key: "A",
-            text: "Pebrero",
-          },
-          {
-            key: "B",
-            text: "Agosto",
-          },
-          {
-            key: "C",
-            text: "Abril",
-          },
+          { key: "A", text: "Pebrero" },
+          { key: "B", text: "Agosto" },
+          { key: "C", text: "Abril" },
+          { key: "D", text: "Disyembre" },
         ],
         answerKey: "A",
-        title: "Identify the Month",
-        instructions: "Choose the correct Waray month.",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
-        prompt: "June",
+        prompt: "What does \"Buwas\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Marso",
-          },
-          {
-            key: "B",
-            text: "Hunyo",
-          },
-          {
-            key: "C",
-            text: "Enero",
-          },
+          { key: "A", text: "Yesterday" },
+          { key: "B", text: "Tomorrow" },
+          { key: "C", text: "Today" },
+          { key: "D", text: "Next week" },
         ],
         answerKey: "B",
-        title: "Identify the Month",
-        instructions: "Choose the correct Waray month.",
       },
+      // From speaker questionnaire, item #4.
       {
         id: 3,
-        prompt: "December",
+        prompt: "What does \"Ano na an oras?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Mayo",
-          },
-          {
-            key: "B",
-            text: "Setyembre",
-          },
-          {
-            key: "C",
-            text: "Disyembre",
-          },
+          { key: "A", text: "What day is it today?" },
+          { key: "B", text: "What month is it now?" },
+          { key: "C", text: "What time is it?" },
+          { key: "D", text: "What year is it?" },
         ],
         answerKey: "C",
-        title: "Identify the Month",
-        instructions: "Choose the correct Waray month.",
-      },
-      {
-        id: 4,
-        prompt: "______ yana. (Today)",
-        options: [
-          {
-            key: "A",
-            text: "Yana",
-          },
-          {
-            key: "B",
-            text: "Buwas",
-          },
-          {
-            key: "C",
-            text: "Kahapon",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentence",
-        instructions: "Select the correct word to complete each sentence.",
-      },
-      {
-        id: 5,
-        prompt: "Makadto ako ______. (I will go tomorrow.)",
-        options: [
-          {
-            key: "A",
-            text: "kahapon",
-          },
-          {
-            key: "B",
-            text: "buwas",
-          },
-          {
-            key: "C",
-            text: "Domingo",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentence",
-        instructions: "Select the correct word to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "Pira na an ______? (What time is it?)",
-        options: [
-          {
-            key: "A",
-            text: "adlaw",
-          },
-          {
-            key: "B",
-            text: "bulan",
-          },
-          {
-            key: "C",
-            text: "oras",
-          },
-        ],
-        answerKey: "C",
-        title: "Complete the Sentence",
-        instructions: "Select the correct word to complete each sentence.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Phrase Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Calendar Explorer Badge",
-      description: "Awarded to learners who successfully complete the lesson and demonstrate knowledge of days, months, and basic time expressions.",
-    },
+    badge: {"name":"Calendar Explorer Badge","description":"Awarded to learners who successfully complete the lesson and demonstrate knowledge of days, months, and basic time expressions."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -492,208 +171,56 @@ export const warayLesson4: StructuredLesson = {
     "Ask and answer simple questions about dates and time.",
     "Recognize common whole-hour expressions.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
+  // Item #5 ("__________ yana. (Today)", answer "Yana") is HELD: the finished
+  // sentence reads "Yana yana". See docs/waray/speaker-checklist.md.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #6.
       {
         id: "1",
-        sentence: "Ano nga ___ yana?",
-        hint: "What day is it today?",
-        answer: "adlaw",
-        wordBank: [
-          "Kulop",
-          "Buwas",
-          "Setyembre",
-          "adlaw",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Ano nga ___ yana?",
-        hint: "What month is it? / What month is it now?",
+        sentence: "Enero an siyahan nga __________ han tuig.",
         answer: "bulan",
-        wordBank: [
-          "bulan",
-          "Tuig",
-          "Oktubre",
-          "Martes",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Pira na an ___?",
-        hint: "What time is it?",
-        answer: "oras",
-        wordBank: [
-          "Lunes",
-          "Sabado",
-          "oras",
-          "Buwas",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Kitaay kita ___.",
-        hint: "See you tomorrow.",
-        answer: "buwas",
-        wordBank: [
-          "Gab-i",
-          "Bulan",
-          "buwas",
-          "Agosto",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Kinadto ako ___.",
-        hint: "I went yesterday.",
-        answer: "kahapon",
-        wordBank: [
-          "Minuto",
-          "kahapon",
-          "Buwas",
-          "Yana",
-        ],
+        wordBank: ["adlaw","oras","bulan","semana","minuto","gab-i"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "yana",
-          "nga",
-          "adlaw",
-          "Ano",
-        ],
-        answer: [
-          "Ano",
-          "nga",
-          "adlaw",
-          "yana",
-        ],
-        display: "Ano nga adlaw yana?",
-        meaning: "What day is it today?",
-      },
-      {
-        id: "2",
-        words: [
-          "nga",
-          "yana",
-          "bulan",
-          "Ano",
-        ],
-        answer: [
-          "Ano",
-          "nga",
-          "bulan",
-          "yana",
-        ],
-        display: "Ano nga bulan yana?",
-        meaning: "What month is it now?",
-      },
-      {
-        id: "3",
-        words: [
-          "an",
-          "Pira",
-          "na",
-          "oras",
-        ],
-        answer: [
-          "Pira",
-          "na",
-          "an",
-          "oras",
-        ],
-        display: "Pira na an oras?",
-        meaning: "What time is it?",
-      },
-      {
-        id: "4",
-        words: [
-          "kita",
-          "Kitaay",
-          "buwas",
-        ],
-        answer: [
-          "Kitaay",
-          "kita",
-          "buwas",
-        ],
-        display: "Kitaay kita buwas.",
-        meaning: "See you tomorrow.",
-      },
-      {
-        id: "5",
-        words: [
-          "buwas",
-          "Makadto",
-          "ako",
-        ],
-        answer: [
-          "Makadto",
-          "ako",
-          "buwas",
-        ],
+        words: ["makadto","ako","buwas"],
+        answer: ["makadto","ako","buwas"],
         display: "Makadto ako buwas.",
         meaning: "I will go tomorrow.",
+        distractors: ["kakulop","Domingo"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson4.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_4",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
         text: "Ano nga adlaw yana?",
-        respelling: "A-no nga AD-law YA-na?",
         meaning: "What day is it today?",
         audioUrl: require("../../assets/audio/Lesson Waray/ano nga adlaw yana.aac"),
-      },
-      {
-        id: "2",
-        text: "Enero yana.",
-        respelling: "e-NE-ro YA-na.",
-        meaning: "It is January.",
-      },
-      {
-        id: "3",
-        text: "Kitaay kita buwas.",
-        respelling: "ki-TA-ay KI-ta BU-was",
-        meaning: "See you tomorrow.",
-        audioUrl: require("../../assets/audio/Lesson Waray/kitaay kita buwas.aac"),
-      },
-      {
-        id: "4",
-        text: "Ano nga adlaw kita magkikita?",
-        respelling: "A-no nga AD-law KI-ta mag-ki-KI-ta?",
-        meaning: "What day will we meet?",
-      },
-      {
-        id: "5",
-        text: "Magkikita kita ha Biyernes.",
-        respelling: "mag-ki-ki-ta? ki-ta ha bi-yer-nes",
-        meaning: "We will meet on Friday.",
-      },
-      {
-        id: "6",
-        text: "Mayo an akon paborito nga bulan.",
-        respelling: "ma-yo an a-kon pa-bo-ri-to nga bu-lan",
-        meaning: "May is my favorite month.",
-      },
-      {
-        id: "7",
-        text: "May klase kami kahapon.",
-        respelling: "may klah-seh ka-mi ka-ha-pon",
-        meaning: "We had class yesterday.",
       },
     ],
   },

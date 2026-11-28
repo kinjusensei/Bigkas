@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson10.md.
 
 export const warayLesson10: StructuredLesson = {
   lessonId: "waray_10",
@@ -33,239 +36,38 @@ export const warayLesson10: StructuredLesson = {
     "Ask and answer simple questions about someone being introduced.",
     "Participate in a short conversation involving introductions.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the best answer for each question.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What does \"Sangkay ko ini\" mean?",
+        prompt: "Which Waray pronoun can refer to both “he” and “she”?",
         options: [
-          {
-            key: "A",
-            text: "This is my teacher.",
-          },
-          {
-            key: "B",
-            text: "This is my friend.",
-          },
-          {
-            key: "C",
-            text: "This is my mother.",
-          },
-          {
-            key: "D",
-            text: "This is my classmate.",
-          },
+          { key: "A", text: "Ako" },
+          { key: "B", text: "Ikaw" },
+          { key: "C", text: "Hiya" },
+          { key: "D", text: "Hira" },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire, item #10.
+      // Status: option removed pending speaker check — C "Mauyatom hiya." left
+      // out (Mauyatom may also mean "friendly"). Status: to confirm by a Waray
+      // speaker — the questionnaire's Implementation Note asks for
+      // "Makisangkayon" to be checked.
       {
         id: 2,
-        prompt: "Which Waray word means \"mother\"?",
+        prompt: "Which sentence means “She is friendly”?",
         options: [
-          {
-            key: "A",
-            text: "Tatay",
-          },
-          {
-            key: "B",
-            text: "Bugto",
-          },
-          {
-            key: "C",
-            text: "Nanay",
-          },
-          {
-            key: "D",
-            text: "Sangkay",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "What does \"Buotan hiya\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "He or she is kind.",
-          },
-          {
-            key: "B",
-            text: "He or she is angry.",
-          },
-          {
-            key: "C",
-            text: "He or she is young.",
-          },
-          {
-            key: "D",
-            text: "He or she is tired.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Which expression means \"What is his or her name?\"",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o hiya?",
-          },
-          {
-            key: "B",
-            text: "Ano an iya ngaran?",
-          },
-          {
-            key: "C",
-            text: "Taga diin ka?",
-          },
-          {
-            key: "D",
-            text: "Pira an imo edad?",
-          },
+          { key: "A", text: "Buotan hiya." },
+          { key: "B", text: "Makisangkayon hiya." },
+          { key: "D", text: "Malipayon hiya." },
         ],
         answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Klasmet ko hiya\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "He or she is my sibling.",
-          },
-          {
-            key: "B",
-            text: "He or she is my neighbor.",
-          },
-          {
-            key: "C",
-            text: "He or she is my classmate.",
-          },
-          {
-            key: "D",
-            text: "He or she is my teacher.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "Which Waray pronoun can refer to both \"he\" and \"she\"?",
-        options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Ikaw",
-          },
-          {
-            key: "C",
-            text: "Hiya",
-          },
-          {
-            key: "D",
-            text: "Hira",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Kilala mo ba hiya?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Do you know him or her?",
-          },
-          {
-            key: "B",
-            text: "Where is he or she?",
-          },
-          {
-            key: "C",
-            text: "What is his or her name?",
-          },
-          {
-            key: "D",
-            text: "How old is he or she?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "Which sentence means \"She is friendly\"?",
-        options: [
-          {
-            key: "A",
-            text: "Mahigalaon hiya.",
-          },
-          {
-            key: "B",
-            text: "Buotan hiya.",
-          },
-          {
-            key: "C",
-            text: "Maduruto hiya.",
-          },
-          {
-            key: "D",
-            text: "Malipayon hiya.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What is the Waray equivalent of \"This is my father\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nanay ko ini.",
-          },
-          {
-            key: "B",
-            text: "Tatay ko ini.",
-          },
-          {
-            key: "C",
-            text: "Bugto ko ini.",
-          },
-          {
-            key: "D",
-            text: "Sangkay ko ini.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "Which sentence introduces someone as a sibling?",
-        options: [
-          {
-            key: "A",
-            text: "Sangkay ko ini.",
-          },
-          {
-            key: "B",
-            text: "Klasmet ko hiya.",
-          },
-          {
-            key: "C",
-            text: "Bugto ko ini.",
-          },
-          {
-            key: "D",
-            text: "Maestra ko hiya.",
-          },
-        ],
-        answerKey: "C",
       },
     ],
   },
@@ -294,207 +96,80 @@ export const warayLesson10: StructuredLesson = {
       ],
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson10.md.
   matchActivity: {
     title: "Match the Vocabulary",
-    instructions: "Match each Waray word with its correct English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning. There are extra answer choices.",
+    // Status: to confirm by a Waray speaker. The questionnaire's
+    // Implementation Note lists Amay/Tatay and Iroy/Nanay as alternatives;
+    // the terms keep them as written.
     pairs: [
-      {
-        id: "1",
-        term: "Sangkay",
-        answer: "Friend",
-      },
-      {
-        id: "2",
-        term: "Nanay",
-        answer: "Mother",
-      },
-      {
-        id: "3",
-        term: "Bugto",
-        answer: "Brother or sister",
-      },
-      {
-        id: "4",
-        term: "Klasmet",
-        answer: "Classmate",
-      },
-      {
-        id: "5",
-        term: "Tatay",
-        answer: "Father",
-      },
+      { id: "1", term: "Sangkay", answer: "Friend" },
+      { id: "2", term: "Iroy/Nanay", answer: "Mother" },
+      { id: "3", term: "Bugto", answer: "Brother or sister" },
+      { id: "4", term: "Klasmet", answer: "Classmate" },
+      { id: "5", term: "Amay/Tatay", answer: "Father" },
     ],
+    distractors: ["Teacher","Neighbor","Student"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Complete the Sentences",
-    instructions: "Choose the appropriate Waray word to complete each sentence.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "______ ko ini. (This is my friend.)",
+        prompt: "What does “Sangkay ko ini” mean?",
         options: [
-          {
-            key: "A",
-            text: "Sangkay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "hiya",
-          },
-          {
-            key: "D",
-            text: "ngaran",
-          },
-          {
-            key: "E",
-            text: "Kilala",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "______ ko ini. (This is my mother.)",
-        options: [
-          {
-            key: "A",
-            text: "Sangkay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "hiya",
-          },
-          {
-            key: "D",
-            text: "ngaran",
-          },
-          {
-            key: "E",
-            text: "Kilala",
-          },
+          { key: "A", text: "This is my teacher." },
+          { key: "B", text: "This is my friend." },
+          { key: "C", text: "This is my mother." },
+          { key: "D", text: "This is my classmate." },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire, item #3.
       {
-        id: 3,
-        prompt: "Buotan ______. (He or she is kind.)",
+        id: 2,
+        prompt: "Which Waray word means “brother or sister”?",
         options: [
-          {
-            key: "A",
-            text: "Sangkay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "hiya",
-          },
-          {
-            key: "D",
-            text: "ngaran",
-          },
-          {
-            key: "E",
-            text: "Kilala",
-          },
+          { key: "A", text: "Sangkay" },
+          { key: "B", text: "Magurang" },
+          { key: "C", text: "Bugto" },
+          { key: "D", text: "Klasmet" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire, item #4.
       {
-        id: 4,
-        prompt: "Ano an iya ______? (What is his or her name?)",
+        id: 3,
+        prompt: "What does “Buotan hiya” mean?",
         options: [
-          {
-            key: "A",
-            text: "Sangkay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "hiya",
-          },
-          {
-            key: "D",
-            text: "ngaran",
-          },
-          {
-            key: "E",
-            text: "Kilala",
-          },
+          { key: "A", text: "He or she is kind." },
+          { key: "B", text: "He or she is angry." },
+          { key: "C", text: "He or she is young." },
+          { key: "D", text: "He or she is tired." },
         ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
-        prompt: "______ mo ba hiya? (Do you know him or her?)",
-        options: [
-          {
-            key: "A",
-            text: "Sangkay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "hiya",
-          },
-          {
-            key: "D",
-            text: "ngaran",
-          },
-          {
-            key: "E",
-            text: "Kilala",
-          },
-        ],
-        answerKey: "E",
+        answerKey: "A",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Useful Phrases",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "People Introducer Badge",
-      description: "Awarded after successfully completing the lesson assessment with at least 70%.",
-    },
+    badge: {"name":"People Introducer Badge","description":"Awarded after successfully completing the lesson assessment with at least 70%."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -519,201 +194,65 @@ export const warayLesson10: StructuredLesson = {
     "Asking and answering simple questions.",
     "Introducing other people.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "___ ko ini.",
+        sentence: "______ ko ini.",
         hint: "This is my friend.",
         answer: "Sangkay",
-        wordBank: [
-          "Kilala",
-          "Bugto",
-          "Ngaran",
-          "Sangkay",
-        ],
+        wordBank: ["Sangkay","Nanay","Bugto","Klasmet","Tatay","Maestra"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "___ ko ini.",
-        hint: "This is my mother.",
-        answer: "Nanay",
-        wordBank: [
-          "Buotan",
-          "Estudyante",
-          "Nanay",
-          "Aton",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "___ ko ini.",
-        hint: "This is my father.",
-        answer: "Tatay",
-        wordBank: [
-          "Imo",
-          "Buotan",
-          "Tatay",
-          "Mag-upod",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "___ ko ini.",
-        hint: "This is my brother/sister. / This is my brother or sister.",
-        answer: "Bugto",
-        wordBank: [
-          "Bugto",
-          "Kilala",
-          "Pariente",
-          "Matahom",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Sangkay ko ___.",
-        hint: "He is my friend. / He or she is my friend. / He or she is my friend.",
-        answer: "hiya",
-        wordBank: [
-          "hiya",
-          "Tawo",
-          "Maabilidad",
-          "Kilala",
-        ],
+        sentence: "Ano an iya ______?",
+        hint: "What is his or her name?",
+        answer: "ngaran",
+        wordBank: ["ngaran","relasyon","adlaw","balay","sangkay","kinaiya"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "Sangkay",
-          "ini",
-          "ko",
-        ],
-        answer: [
-          "Sangkay",
-          "ko",
-          "ini",
-        ],
-        display: "Sangkay ko ini.",
-        meaning: "This is my friend.",
-      },
-      {
-        id: "2",
-        words: [
-          "ini",
-          "ko",
-          "Nanay",
-        ],
-        answer: [
-          "Nanay",
-          "ko",
-          "ini",
-        ],
+        words: ["nanay","ko","ini"],
+        answer: ["nanay","ko","ini"],
         display: "Nanay ko ini.",
         meaning: "This is my mother.",
-      },
-      {
-        id: "3",
-        words: [
-          "ini",
-          "ko",
-          "Tatay",
-        ],
-        answer: [
-          "Tatay",
-          "ko",
-          "ini",
-        ],
-        display: "Tatay ko ini.",
-        meaning: "This is my father.",
-      },
-      {
-        id: "4",
-        words: [
-          "ko",
-          "Bugto",
-          "ini",
-        ],
-        answer: [
-          "Bugto",
-          "ko",
-          "ini",
-        ],
-        display: "Bugto ko ini.",
-        meaning: "This is my brother or sister.",
-      },
-      {
-        id: "5",
-        words: [
-          "ko",
-          "Sangkay",
-          "hiya",
-        ],
-        answer: [
-          "Sangkay",
-          "ko",
-          "hiya",
-        ],
-        display: "Sangkay ko hiya.",
-        meaning: "He or she is my friend.",
+        distractors: ["tatay","hiya","sangkay"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson10.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_10",
     phrases: [
+      // From speaker questionnaire, item #8.
+      // Alternative accepted response in the questionnaire: "Sangkay ko hiya. — He or she is my friend."
+      // The speaking type has no field for it; listed in
+      // docs/easy-mode-waray-questions.md and the speaker checklist.
       {
         id: "1",
         text: "Sangkay ko ini.",
-        respelling: "SAHNG-kai koh EE-nee",
         meaning: "This is my friend.",
-      },
-      {
-        id: "2",
-        text: "Bugto ko ini.",
-        respelling: "BOOG-toh koh EE-nee",
-        meaning: "This is my brother/sister. / This is my brother or sister.",
-      },
-      {
-        id: "3",
-        text: "Juan an iya ngaran.",
-        respelling: "HOO-ahn ahn EE-yah NGAH-rahn",
-        meaning: "His name is Juan.",
-      },
-      {
-        id: "4",
-        text: "Maestra ko hiya.",
-        respelling: "mah-ES-trah koh HEE-yah",
-        meaning: "She is my teacher.",
-      },
-      {
-        id: "5",
-        text: "Kilala mo ba hiya?",
-        respelling: "kee-LAH-lah moh bah HEE-yah",
-        meaning: "Do you know him/her? / Do you know him or her?",
-      },
-      {
-        id: "6",
-        text: "Nalilipay ako nga makilala ka.",
-        respelling: "nah-lee-lee-PAI AH-koh ngah mah-kee-LAH-lah kah",
-        meaning: "Nice to meet you.",
-        audioUrl: require("../../assets/audio/Lesson Waray/nalilipay ako nga makilala ka.aac"),
-      },
-      {
-        id: "7",
-        text: "Malipayon hiya.",
-        respelling: "mah-lee-pah-yohn hee-yah",
-        meaning: "He or she is happy.",
       },
     ],
   },

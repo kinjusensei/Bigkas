@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pattern, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson2.md.
 
 export const warayLesson2: StructuredLesson = {
   lessonId: "waray_2",
@@ -51,237 +54,33 @@ export const warayLesson2: StructuredLesson = {
     "Respond appropriately to simple questions and statements.",
     "Participate in short conversations using common Waray expressions.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the best answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for \"Yes\"?",
-        options: [
-          {
-            key: "A",
-            text: "Diri",
-          },
-          {
-            key: "B",
-            text: "Oo",
-          },
-          {
-            key: "C",
-            text: "Sige",
-          },
-          {
-            key: "D",
-            text: "Hulat",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "What does \"Diri ako maaram\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I understand.",
-          },
-          {
-            key: "B",
-            text: "I agree.",
-          },
-          {
-            key: "C",
-            text: "I don't know.",
-          },
-          {
-            key: "D",
-            text: "I am fine.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which expression means \"Thank you very much\"?",
-        options: [
-          {
-            key: "A",
-            text: "Waray sapayan.",
-          },
-          {
-            key: "B",
-            text: "Damo nga salamat.",
-          },
-          {
-            key: "C",
-            text: "Hulat anay.",
-          },
-          {
-            key: "D",
-            text: "Diri ko nasasabtan.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What should you say when you do not understand someone?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "B",
-            text: "Oo, nauyon ako.",
-          },
-          {
-            key: "C",
-            text: "Waray sapayan.",
-          },
-          {
-            key: "D",
-            text: "Salamat.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
         prompt: "What does \"Hulat anay\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Come here.",
-          },
-          {
-            key: "B",
-            text: "Wait a moment.",
-          },
-          {
-            key: "C",
-            text: "Go there.",
-          },
-          {
-            key: "D",
-            text: "Let's go.",
-          },
+          { key: "A", text: "Come here." },
+          { key: "B", text: "Wait a moment." },
+          { key: "C", text: "Go there." },
+          { key: "D", text: "Let's go." },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire, item #10.
       {
-        id: 6,
-        prompt: "Which expression means \"I agree\"?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "B",
-            text: "Nauyon ako.",
-          },
-          {
-            key: "C",
-            text: "Diri ako nauyon.",
-          },
-          {
-            key: "D",
-            text: "Diri ko nasasabtan.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What is the Waray expression for \"Can you help me?\"",
-        options: [
-          {
-            key: "A",
-            text: "Pwede mo ba ako buligan?",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "C",
-            text: "Taga diin ka?",
-          },
-          {
-            key: "D",
-            text: "Kumusta ka?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "What does \"Waray sapayan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Thank you.",
-          },
-          {
-            key: "B",
-            text: "I'm sorry.",
-          },
-          {
-            key: "C",
-            text: "You're welcome.",
-          },
-          {
-            key: "D",
-            text: "I don't know.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "Which expression should you use when asking someone to speak slowly?",
-        options: [
-          {
-            key: "A",
-            text: "Alayon, hinay-hinay la pagyakan.",
-          },
-          {
-            key: "B",
-            text: "Hulat anay.",
-          },
-          {
-            key: "C",
-            text: "Damo nga salamat.",
-          },
-          {
-            key: "D",
-            text: "Kadto didto.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
+        id: 2,
         prompt: "Someone helps you with a difficult task. What is the most appropriate response?",
         options: [
-          {
-            key: "A",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "B",
-            text: "Damo nga salamat.",
-          },
-          {
-            key: "C",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ginyakan?",
-          },
+          { key: "A", text: "Diri ako maaram." },
+          { key: "B", text: "Damo nga salamat." },
+          { key: "C", text: "Diri ko nasasabtan." },
+          { key: "D", text: "Hulat anay." },
         ],
         answerKey: "B",
       },
@@ -310,397 +109,102 @@ export const warayLesson2: StructuredLesson = {
       ],
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson2.md.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each English expression in Column A with its correct Waray translation in Column B.",
+    instructions: "Match each Waray expression with its English meaning.",
     pairs: [
-      {
-        id: "1",
-        term: "Yes",
-        answer: "Oo",
-      },
-      {
-        id: "2",
-        term: "Thank you",
-        answer: "Salamat",
-      },
-      {
-        id: "3",
-        term: "No",
-        answer: "Diri",
-      },
-      {
-        id: "4",
-        term: "You're welcome",
-        answer: "Waray sapayan",
-      },
-      {
-        id: "5",
-        term: "I don't know",
-        answer: "Diri ako maaram",
-      },
+      { id: "1", term: "Waray sapayan", answer: "You're welcome" },
+      { id: "2", term: "Diri ako maaram", answer: "I don't know" },
+      { id: "3", term: "Nauyon ako", answer: "I agree" },
+      { id: "4", term: "Pasayloa ako", answer: "I'm sorry" },
+      { id: "5", term: "Hulat anay", answer: "Wait a moment" },
     ],
+    distractors: ["Please help me","I disagree","Thank you","I understand"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "How do you say \"I don't understand\" in Waray?",
+        prompt: "Someone asks if you understand the lesson, and you do. What should you say?",
         options: [
-          {
-            key: "A",
-            text: "Nasasabtan ko.",
-          },
-          {
-            key: "B",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "C",
-            text: "Maaram ako.",
-          },
-          {
-            key: "D",
-            text: "Salamat.",
-          },
-        ],
-        answerKey: "B",
-        title: "Multiple Choice",
-        instructions: "Choose the correct Waray translation of each English expression.",
-      },
-      {
-        id: 2,
-        prompt: "What does \"Alayon, hinay-hinay la pagyakan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Please speak slowly.",
-          },
-          {
-            key: "B",
-            text: "Please come here.",
-          },
-          {
-            key: "C",
-            text: "Thank you very much.",
-          },
-          {
-            key: "D",
-            text: "I don't know.",
-          },
-        ],
-        answerKey: "A",
-        title: "Multiple Choice",
-        instructions: "Choose the correct Waray translation of each English expression.",
-      },
-      {
-        id: 3,
-        prompt: "Which expression means \"I agree\"?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "B",
-            text: "Nauyon ako.",
-          },
-          {
-            key: "C",
-            text: "Waray sapayan.",
-          },
-          {
-            key: "D",
-            text: "Hulat anay.",
-          },
-        ],
-        answerKey: "B",
-        title: "Multiple Choice",
-        instructions: "Choose the correct Waray translation of each English expression.",
-      },
-      {
-        id: 4,
-        prompt: "What does \"Hulat anay\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Let's go.",
-          },
-          {
-            key: "B",
-            text: "Come here.",
-          },
-          {
-            key: "C",
-            text: "Wait a moment.",
-          },
-          {
-            key: "D",
-            text: "I understand.",
-          },
+          { key: "A", text: "Diri ako maaram." },
+          { key: "B", text: "Diri ak nakakasabot." },
+          { key: "C", text: "Nakasabot ak." },
+          { key: "D", text: "Pasayloa ako." },
         ],
         answerKey: "C",
-        title: "Multiple Choice",
-        instructions: "Choose the correct Waray translation of each English expression.",
       },
+      // From speaker questionnaire, item #3.
       {
-        id: 5,
-        prompt: "Which expression means \"Can you help me?\"",
+        id: 2,
+        prompt: "Your friend asks if you agree with their statement. You agree. What should you say?",
         options: [
-          {
-            key: "A",
-            text: "Pwede mo ba ako buligan?",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "C",
-            text: "Taga diin ka?",
-          },
-          {
-            key: "D",
-            text: "Kumusta ka?",
-          },
-        ],
-        answerKey: "A",
-        title: "Multiple Choice",
-        instructions: "Choose the correct Waray translation of each English expression.",
-      },
-      {
-        id: 6,
-        prompt: "Someone gives you a glass of water. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "B",
-            text: "Damo nga salamat.",
-          },
-          {
-            key: "C",
-            text: "Hulat anay.",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
+          { key: "A", text: "Diri ako nauyon." },
+          { key: "B", text: "Oo, nauyon ako." },
+          { key: "C", text: "Diri ako maaram." },
+          { key: "D", text: "Pasayloa ako." },
         ],
         answerKey: "B",
-        title: "Choose the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate Waray response.",
       },
+      // From speaker questionnaire, item #4.
       {
-        id: 7,
-        prompt: "Someone says something you cannot understand. What should you say?",
+        id: 3,
+        prompt: "What does \"Puydi mo ba ako buligan?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "B",
-            text: "Oo, maupay.",
-          },
-          {
-            key: "C",
-            text: "Waray sapayan.",
-          },
-          {
-            key: "D",
-            text: "Kadto didto.",
-          },
-        ],
-        answerKey: "A",
-        title: "Choose the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate Waray response.",
-      },
-      {
-        id: 8,
-        prompt: "Someone asks if you agree with their statement, and you agree. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ako nauyon.",
-          },
-          {
-            key: "B",
-            text: "Oo, nauyon ako.",
-          },
-          {
-            key: "C",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "D",
-            text: "Pasayloa ako.",
-          },
+          { key: "A", text: "Can you repeat that?" },
+          { key: "B", text: "Can you help me?" },
+          { key: "C", text: "What did you say?" },
+          { key: "D", text: "Can you explain it?" },
         ],
         answerKey: "B",
-        title: "Choose the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate Waray response.",
-      },
-      {
-        id: 9,
-        prompt: "You need someone to wait for a moment. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Hulat anay.",
-          },
-          {
-            key: "B",
-            text: "Salamat.",
-          },
-          {
-            key: "C",
-            text: "Babay.",
-          },
-          {
-            key: "D",
-            text: "Maupay nga aga.",
-          },
-        ],
-        answerKey: "A",
-        title: "Choose the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate Waray response.",
-      },
-      {
-        id: 10,
-        prompt: "Someone helps you carry something. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ko kaya.",
-          },
-          {
-            key: "B",
-            text: "Damo nga salamat.",
-          },
-          {
-            key: "C",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "D",
-            text: "Taga Samar ako.",
-          },
-        ],
-        answerKey: "B",
-        title: "Choose the Appropriate Response",
-        instructions: "Read each situation and choose the most appropriate Waray response.",
       },
     ],
   },
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the correct word or expression from the choices.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "_____, nauyon ako.",
-        answer: "Oo",
-        title: "Fill in the Blanks",
-        instructions: "Complete each sentence using the correct word or expression from the choices.",
-        wordBank: [
-          "Oo",
-          "Diri",
-          "Salamat",
-          "Hulat",
-          "Maaram",
-        ],
+        sentence: "Damo nga __________!",
+        answer: "Salamat",
+        wordBank: ["Salamat","Hulat","Diri","Oo","Maaram","Sige","Bangin","Alayon"],
       },
+      // From speaker questionnaire, item #6.
+      // Status: developer-added hint, to confirm (the questionnaire has none;
+      // without it another chip could also fit).
       {
         id: "2",
-        sentence: "_____ ako nauyon.",
+        sentence: "__________ ako maaram.",
+        hint: "I don't know.",
         answer: "Diri",
-        title: "Fill in the Blanks",
-        instructions: "Complete each sentence using the correct word or expression from the choices.",
-        wordBank: [
-          "Oo",
-          "Diri",
-          "Salamat",
-          "Hulat",
-          "Maaram",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Damo nga _____!",
-        answer: "Salamat",
-        title: "Fill in the Blanks",
-        instructions: "Complete each sentence using the correct word or expression from the choices.",
-        wordBank: [
-          "Oo",
-          "Diri",
-          "Salamat",
-          "Hulat",
-          "Maaram",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "_____ anay, alayon.",
-        answer: "Hulat",
-        title: "Fill in the Blanks",
-        instructions: "Complete each sentence using the correct word or expression from the choices.",
-        wordBank: [
-          "Oo",
-          "Diri",
-          "Salamat",
-          "Hulat",
-          "Maaram",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "_____ ako hini nga pulong.",
-        answer: "Maaram",
-        title: "Fill in the Blanks",
-        instructions: "Complete each sentence using the correct word or expression from the choices.",
-        wordBank: [
-          "Oo",
-          "Diri",
-          "Salamat",
-          "Hulat",
-          "Maaram",
-        ],
+        wordBank: ["Oo","Diri","Salamat","Hulat","Sige","Bangin","Alayon","Pasaylo"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Useful Phrases Practice",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Waray nga Makigkomunikar Badge",
-      description: "Awarded after successfully completing Lesson 2.",
-    },
+    badge: {"name":"Waray nga Makigkomunikar Badge","description":"Awarded after successfully completing Lesson 2."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -719,136 +223,38 @@ export const warayLesson2: StructuredLesson = {
     "Ask for help.",
     "Respond appropriately in simple conversations.",
   ],
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "ito",
-          "Oo",
-          "husto",
-        ],
-        answer: [
-          "Oo",
-          "husto",
-          "ito",
-        ],
-        display: "Oo, husto ito.",
-        meaning: "Yes, that's right.",
-      },
-      {
-        id: "2",
-        words: [
-          "ako",
-          "nauyon",
-          "Diri",
-        ],
-        answer: [
-          "Diri",
-          "ako",
-          "nauyon",
-        ],
-        display: "Diri ako nauyon.",
-        meaning: "I don't agree.",
-      },
-      {
-        id: "3",
-        words: [
-          "tinuod",
-          "ito",
-          "Diri",
-        ],
-        answer: [
-          "Diri",
-          "ito",
-          "tinuod",
-        ],
-        display: "Diri ito tinuod.",
-        meaning: "That's not true.",
-      },
-      {
-        id: "4",
-        words: [
-          "Oo",
-          "ko",
-          "karuyag",
-          "ito",
-        ],
-        answer: [
-          "Oo",
-          "karuyag",
-          "ko",
-          "ito",
-        ],
-        display: "Oo, karuyag ko ito.",
-        meaning: "Yes, I want it.",
-      },
-      {
-        id: "5",
-        words: [
-          "kaya",
-          "Oo",
-          "ko",
-        ],
-        answer: [
-          "Oo",
-          "kaya",
-          "ko",
-        ],
-        display: "Oo, kaya ko.",
-        meaning: "Yes, I can.",
+        words: ["diri","ako","maaram"],
+        answer: ["diri","ako","maaram"],
+        display: "Diri ako maaram.",
+        meaning: "I don't know.",
+        distractors: ["nauyon","ko"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson2.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_2",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Oo, husto ito.",
-        respelling: "o-o hus-to i-to",
-        meaning: "Yes, that's right.",
-      },
-      {
-        id: "2",
-        text: "Tinuod ito.",
-        respelling: "ti-nu-od i-to",
-        meaning: "That's true.",
-      },
-      {
-        id: "3",
-        text: "Oo, kaya ko.",
-        respelling: "o-o ka-ya ko",
-        meaning: "Yes, I can.",
-      },
-      {
-        id: "4",
-        text: "Pwede mo ba ito utrohon?",
-        respelling: "pweh-deh mo ba? i-to ut-ro-hon",
-        meaning: "Can you repeat that?",
-      },
-      {
-        id: "5",
-        text: "Pwede mo ba ito isaysay?",
-        respelling: "pweh-deh mo ba? i-to i-say-say",
-        meaning: "Can you explain it?",
-      },
-      {
-        id: "6",
-        text: "Pwede mo ba ipakita ha akon?",
-        respelling: "pweh-deh mo ba? i-pa-ki-ta ha a-kon",
-        meaning: "Can you show me?",
-      },
-      {
-        id: "7",
-        text: "Diri pa.",
-        respelling: "di-ri pah",
-        meaning: "Not yet.",
+        text: "Diri ak nakakasabot.",
+        meaning: "I don't understand.",
       },
     ],
   },

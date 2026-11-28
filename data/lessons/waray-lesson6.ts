@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, fourth option, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson6.md.
 
 export const warayLesson6: StructuredLesson = {
   lessonId: "waray_6",
@@ -31,237 +34,33 @@ export const warayLesson6: StructuredLesson = {
     "Ask and answer simple questions about food and drinks.",
     "Use basic Waray expressions when ordering food.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the correct answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for cooked rice?",
+        prompt: "What does \"Pamahaw\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Bugas",
-          },
-          {
-            key: "B",
-            text: "Kan-on",
-          },
-          {
-            key: "C",
-            text: "Tinapay",
-          },
-          {
-            key: "D",
-            text: "Karuyag ko kumaon.",
-          },
+          { key: "A", text: "Dinner" },
+          { key: "B", text: "Lunch" },
+          { key: "C", text: "Breakfast" },
+          { key: "D", text: "Food" },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does isda mean?",
+        prompt: "How do you say \"The food is delicious\" in Waray?",
         options: [
-          {
-            key: "A",
-            text: "Fish",
-          },
-          {
-            key: "B",
-            text: "Chicken",
-          },
-          {
-            key: "C",
-            text: "Pork",
-          },
-          {
-            key: "D",
-            text: "Uhaw ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What is the Waray word for water?",
-        options: [
-          {
-            key: "A",
-            text: "Gatas",
-          },
-          {
-            key: "B",
-            text: "Kape",
-          },
-          {
-            key: "C",
-            text: "Tubig",
-          },
-          {
-            key: "D",
-            text: "Breakfast",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What does gutom mean?",
-        options: [
-          {
-            key: "A",
-            text: "Thirsty",
-          },
-          {
-            key: "B",
-            text: "Hungry",
-          },
-          {
-            key: "C",
-            text: "Full",
-          },
-          {
-            key: "D",
-            text: "Uhaw ako.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for banana?",
-        options: [
-          {
-            key: "A",
-            text: "Saging",
-          },
-          {
-            key: "B",
-            text: "Mangga",
-          },
-          {
-            key: "C",
-            text: "Nangka",
-          },
-          {
-            key: "D",
-            text: "Karuyag ko kumaon.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "What does pamahaw mean?",
-        options: [
-          {
-            key: "A",
-            text: "Dinner",
-          },
-          {
-            key: "B",
-            text: "Lunch",
-          },
-          {
-            key: "C",
-            text: "Breakfast",
-          },
-          {
-            key: "D",
-            text: "Kan-on",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "How do you say \"I am thirsty\"?",
-        options: [
-          {
-            key: "A",
-            text: "Busog ako.",
-          },
-          {
-            key: "B",
-            text: "Uhaw ako.",
-          },
-          {
-            key: "C",
-            text: "Gutom ako.",
-          },
-          {
-            key: "D",
-            text: "Tinapay",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What does Lami an pagkaon mean?",
-        options: [
-          {
-            key: "A",
-            text: "The food is delicious.",
-          },
-          {
-            key: "B",
-            text: "I want to eat.",
-          },
-          {
-            key: "C",
-            text: "I am hungry.",
-          },
-          {
-            key: "D",
-            text: "Breakfast",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What is the Waray word for egg?",
-        options: [
-          {
-            key: "A",
-            text: "Itlog",
-          },
-          {
-            key: "B",
-            text: "Ahos",
-          },
-          {
-            key: "C",
-            text: "Kamatis",
-          },
-          {
-            key: "D",
-            text: "Chicken",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "How do you say \"I want to drink water\"?",
-        options: [
-          {
-            key: "A",
-            text: "Karuyag ko kumaon.",
-          },
-          {
-            key: "B",
-            text: "Karuyag ko uminom hin tubig.",
-          },
-          {
-            key: "C",
-            text: "Diri ako naruruyag hin isda.",
-          },
-          {
-            key: "D",
-            text: "Chicken",
-          },
+          { key: "A", text: "Gutom ako." },
+          { key: "B", text: "Marasa an pagkaon." },
+          { key: "C", text: "Karuyag ko kumaon." },
+          { key: "D", text: "Busog na ako." },
         ],
         answerKey: "B",
       },
@@ -293,218 +92,77 @@ export const warayLesson6: StructuredLesson = {
       ],
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson6.md.
   matchActivity: {
     title: "Match the Food",
     instructions: "Match each English word with its correct Waray equivalent.",
     pairs: [
-      {
-        id: "1",
-        term: "Rice (cooked)",
-        answer: "Kan-on",
-      },
-      {
-        id: "2",
-        term: "Fish",
-        answer: "Isda",
-      },
-      {
-        id: "3",
-        term: "Chicken",
-        answer: "Manok",
-      },
-      {
-        id: "4",
-        term: "Banana",
-        answer: "Saging",
-      },
-      {
-        id: "5",
-        term: "Water",
-        answer: "Tubig",
-      },
+      { id: "1", term: "Cooked rice", answer: "Kan-on" },
+      { id: "2", term: "Fish", answer: "Isda" },
+      { id: "3", term: "Chicken", answer: "Manok" },
+      { id: "4", term: "Banana", answer: "Saging" },
+      { id: "5", term: "Milk", answer: "Gatas" },
     ],
+    distractors: ["Tubig","Bugas","Mangga","Tinapay"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Identify the Correct Translation",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
         prompt: "What is the Waray word for mango?",
         options: [
-          {
-            key: "A",
-            text: "Mangga",
-          },
-          {
-            key: "B",
-            text: "Nangka",
-          },
-          {
-            key: "C",
-            text: "Lubi",
-          },
+          { key: "A", text: "Mangga" },
+          { key: "B", text: "Langka" },
+          { key: "C", text: "Lubi" },
+          { key: "D", text: "Kapayas" },
         ],
         answerKey: "A",
-        title: "Identify the Correct Translation",
-        instructions: "Choose the correct Waray word.",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
         prompt: "What is the Waray word for egg?",
         options: [
-          {
-            key: "A",
-            text: "Asin",
-          },
-          {
-            key: "B",
-            text: "Itlog",
-          },
-          {
-            key: "C",
-            text: "Lana",
-          },
+          { key: "A", text: "Asin" },
+          { key: "B", text: "Bonay" },
+          { key: "C", text: "Lana" },
+          { key: "D", text: "Kamatis" },
         ],
         answerKey: "B",
-        title: "Identify the Correct Translation",
-        instructions: "Choose the correct Waray word.",
       },
+      // From speaker questionnaire, item #4.
       {
         id: 3,
-        prompt: "What is the Waray word for milk?",
+        prompt: "What does \"Busog\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Kape",
-          },
-          {
-            key: "B",
-            text: "Tsaa",
-          },
-          {
-            key: "C",
-            text: "Gatas",
-          },
+          { key: "A", text: "Hungry" },
+          { key: "B", text: "Thirsty" },
+          { key: "C", text: "Full" },
+          { key: "D", text: "Delicious" },
         ],
         answerKey: "C",
-        title: "Identify the Correct Translation",
-        instructions: "Choose the correct Waray word.",
-      },
-      {
-        id: 4,
-        prompt: "What does busog mean?",
-        options: [
-          {
-            key: "A",
-            text: "Hungry",
-          },
-          {
-            key: "B",
-            text: "Full",
-          },
-          {
-            key: "C",
-            text: "Thirsty",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Correct Translation",
-        instructions: "Choose the correct Waray word.",
-      },
-      {
-        id: 5,
-        prompt: "______ ako. (I am hungry.)",
-        options: [
-          {
-            key: "A",
-            text: "Gutom",
-          },
-          {
-            key: "B",
-            text: "Uhaw",
-          },
-          {
-            key: "C",
-            text: "Busog",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "Karuyag ko hin ______. (I want water.)",
-        options: [
-          {
-            key: "A",
-            text: "tubig",
-          },
-          {
-            key: "B",
-            text: "mangga",
-          },
-          {
-            key: "C",
-            text: "manok",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 7,
-        prompt: "Lami an ______. (The food is delicious.)",
-        options: [
-          {
-            key: "A",
-            text: "oras",
-          },
-          {
-            key: "B",
-            text: "pagkaon",
-          },
-          {
-            key: "C",
-            text: "adlaw",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Phrase Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Food Explorer Badge",
-      description: "Awarded to learners who successfully identify common foods and drinks and use basic Waray expressions related to eating and ordering food.",
-    },
+    badge: {"name":"Food Explorer Badge","description":"Awarded to learners who successfully identify common foods and drinks and use basic Waray expressions related to eating and ordering food."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -514,208 +172,62 @@ export const warayLesson6: StructuredLesson = {
     "Ask and answer simple questions about food.",
     "Use basic expressions when ordering food or requesting drinks.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "Karuyag ko ___.",
-        hint: "I want to eat.",
-        answer: "kumaon",
-        wordBank: [
-          "Repolyo",
-          "Asukar",
-          "kumaon",
-          "Asin",
-        ],
+        sentence: "__________ ako.",
+        hint: "I am hungry.",
+        answer: "Gin-gugutom",
+        wordBank: ["Gin-gugutom","Uhaw","Busog","Karuyag","Marasa","Tubig"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "Karuyag ko uminom hin ___.",
-        hint: "I want to drink water.",
+        sentence: "Karuyag ko hin __________.",
+        hint: "I want water.",
         answer: "tubig",
-        wordBank: [
-          "Utanon",
-          "Saging",
-          "tubig",
-          "Talong",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Naruruyag ako hin ___.",
-        hint: "I like fish.",
-        answer: "isda",
-        wordBank: [
-          "Sabaw",
-          "isda",
-          "Lana",
-          "Repolyo",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Naruruyag ako hin ___.",
-        hint: "I like mangoes.",
-        answer: "mangga",
-        wordBank: [
-          "Sitaw",
-          "Lana",
-          "Sibuyas",
-          "mangga",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Lami an ___.",
-        hint: "The food is delicious.",
-        answer: "pagkaon",
-        wordBank: [
-          "Pakwan",
-          "Sabaw",
-          "Repolyo",
-          "pagkaon",
-        ],
+        wordBank: ["tubig","mangga","manok","kan-on","bonay","saging"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "kumaon",
-          "ko",
-          "Karuyag",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "kumaon",
-        ],
-        display: "Karuyag ko kumaon.",
-        meaning: "I want to eat.",
-      },
-      {
-        id: "2",
-        words: [
-          "Karuyag",
-          "tubig",
-          "uminom",
-          "ko",
-          "hin",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "uminom",
-          "hin",
-          "tubig",
-        ],
+        words: ["karuyag","ko","uminom","hin","tubig"],
+        answer: ["karuyag","ko","uminom","hin","tubig"],
         display: "Karuyag ko uminom hin tubig.",
         meaning: "I want to drink water.",
-      },
-      {
-        id: "3",
-        words: [
-          "isda",
-          "ako",
-          "Naruruyag",
-          "hin",
-        ],
-        answer: [
-          "Naruruyag",
-          "ako",
-          "hin",
-          "isda",
-        ],
-        display: "Naruruyag ako hin isda.",
-        meaning: "I like fish.",
-      },
-      {
-        id: "4",
-        words: [
-          "mangga",
-          "Naruruyag",
-          "hin",
-          "ako",
-        ],
-        answer: [
-          "Naruruyag",
-          "ako",
-          "hin",
-          "mangga",
-        ],
-        display: "Naruruyag ako hin mangga.",
-        meaning: "I like mangoes.",
-      },
-      {
-        id: "5",
-        words: [
-          "pagkaon",
-          "an",
-          "Lami",
-        ],
-        answer: [
-          "Lami",
-          "an",
-          "pagkaon",
-        ],
-        display: "Lami an pagkaon.",
-        meaning: "The food is delicious.",
+        distractors: ["kumaon"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson6.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_6",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Gutom ako.",
-        respelling: "GU-tom A-ko",
-        meaning: "I am hungry.",
-      },
-      {
-        id: "2",
-        text: "Karuyag ko uminom hin tubig.",
-        respelling: "ka-ru-YAG ko u-mi-NOM hin TU-big",
-        meaning: "I want to drink water.",
-      },
-      {
-        id: "3",
-        text: "Ano an karuyag mo kumaon?",
-        respelling: "A-no an ka-ru-YAG mo ku-ma-ON?",
-        meaning: "What do you want to eat?",
-      },
-      {
-        id: "4",
-        text: "Diri ako naruruyag hin maanghang nga pagkaon.",
-        respelling: "DI-ri A-ko na-ru-RU-yag hin ma-ang-HANG nga pag-ka-ON",
-        meaning: "I do not like spicy food.",
-      },
-      {
-        id: "5",
-        text: "May mangga kami.",
-        respelling: "may mang-ga ka-mi",
-        meaning: "We have mangoes.",
-      },
-      {
-        id: "6",
-        text: "Karuyag ko hin tubig.",
-        respelling: "Ka-ru-yag ko hin tu-big",
-        meaning: "I want water.",
-      },
-      {
-        id: "7",
-        text: "Lami an mangga.",
-        respelling: "la-mi an mang-ga",
-        meaning: "Mangoes are delicious.",
+        text: "Gin-uuhaw ako.",
+        meaning: "I am thirsty.",
       },
     ],
   },

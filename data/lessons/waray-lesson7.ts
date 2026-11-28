@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, fourth option, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson7.md.
 
 export const warayLesson7: StructuredLesson = {
   lessonId: "waray_7",
@@ -31,237 +34,33 @@ export const warayLesson7: StructuredLesson = {
     "Describe familiar objects using color and shape vocabulary.",
     "Construct simple sentences describing objects around them.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the correct answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for red?",
+        prompt: "What does \"Busag an akon bado\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Pula",
-          },
-          {
-            key: "B",
-            text: "Puti",
-          },
-          {
-            key: "C",
-            text: "Itom",
-          },
-          {
-            key: "D",
-            text: "My shirt is red.",
-          },
+          { key: "A", text: "My shirt is black." },
+          { key: "B", text: "My shirt is white." },
+          { key: "C", text: "My shirt is red." },
+          { key: "D", text: "My shirt is blue." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does berde mean?",
+        prompt: "What does \"Gutiay an libro\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Yellow",
-          },
-          {
-            key: "B",
-            text: "Green",
-          },
-          {
-            key: "C",
-            text: "Blue",
-          },
-          {
-            key: "D",
-            text: "Bulak",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "What is the Waray word for black?",
-        options: [
-          {
-            key: "A",
-            text: "Asul",
-          },
-          {
-            key: "B",
-            text: "Pula",
-          },
-          {
-            key: "C",
-            text: "Itom",
-          },
-          {
-            key: "D",
-            text: "Green",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What does sirkulo mean?",
-        options: [
-          {
-            key: "A",
-            text: "Circle",
-          },
-          {
-            key: "B",
-            text: "Square",
-          },
-          {
-            key: "C",
-            text: "Triangle",
-          },
-          {
-            key: "D",
-            text: "Big",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for triangle?",
-        options: [
-          {
-            key: "A",
-            text: "Ovalo",
-          },
-          {
-            key: "B",
-            text: "Trayanggulo",
-          },
-          {
-            key: "C",
-            text: "Kuwadrado",
-          },
-          {
-            key: "D",
-            text: "Big",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "What does dako mean?",
-        options: [
-          {
-            key: "A",
-            text: "Small",
-          },
-          {
-            key: "B",
-            text: "Old",
-          },
-          {
-            key: "C",
-            text: "Big",
-          },
-          {
-            key: "D",
-            text: "My shirt is white.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "How do you ask, \"What color is this?\"",
-        options: [
-          {
-            key: "A",
-            text: "Ano nga kolor ini?",
-          },
-          {
-            key: "B",
-            text: "Ano nga adlaw yana?",
-          },
-          {
-            key: "C",
-            text: "Pira na an oras?",
-          },
-          {
-            key: "D",
-            text: "Puti",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "What does Puti an akon baro mean?",
-        options: [
-          {
-            key: "A",
-            text: "My shirt is black.",
-          },
-          {
-            key: "B",
-            text: "My shirt is white.",
-          },
-          {
-            key: "C",
-            text: "My shirt is red.",
-          },
-          {
-            key: "D",
-            text: "Green",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "What is the Waray word for flower?",
-        options: [
-          {
-            key: "A",
-            text: "Bulak",
-          },
-          {
-            key: "B",
-            text: "Bitoon",
-          },
-          {
-            key: "C",
-            text: "Butang",
-          },
-          {
-            key: "D",
-            text: "Trayanggulo",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "What does Gutiay an libro mean?",
-        options: [
-          {
-            key: "A",
-            text: "The book is big.",
-          },
-          {
-            key: "B",
-            text: "The book is new.",
-          },
-          {
-            key: "C",
-            text: "The book is small.",
-          },
-          {
-            key: "D",
-            text: "Pula",
-          },
+          { key: "A", text: "The book is big." },
+          { key: "B", text: "The book is new." },
+          { key: "C", text: "The book is small." },
+          { key: "D", text: "The book is old." },
         ],
         answerKey: "C",
       },
@@ -293,218 +92,77 @@ export const warayLesson7: StructuredLesson = {
       note: "Example:\nObject: Ball\nColor: Pula\nShape: Sirkulo\nSentence: Pula an bola.",
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson7.md.
   matchActivity: {
     title: "Match the Colors",
     instructions: "Match each English color with its correct Waray equivalent.",
     pairs: [
-      {
-        id: "1",
-        term: "Red",
-        answer: "Pula",
-      },
-      {
-        id: "2",
-        term: "Blue",
-        answer: "Asul",
-      },
-      {
-        id: "3",
-        term: "Green",
-        answer: "Berde",
-      },
-      {
-        id: "4",
-        term: "Black",
-        answer: "Itom",
-      },
-      {
-        id: "5",
-        term: "White",
-        answer: "Puti",
-      },
+      { id: "1", term: "Red", answer: "Pula" },
+      { id: "2", term: "Pink", answer: "Rosas" },
+      { id: "3", term: "Green", answer: "Berde" },
+      { id: "4", term: "Black", answer: "Itom" },
+      { id: "5", term: "White", answer: "Busag" },
     ],
+    distractors: ["Asul","Dulaw","Lila"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Identify the Shape",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "Circle",
+        prompt: "What is the Waray word for a circle?",
         options: [
-          {
-            key: "A",
-            text: "Sirkulo",
-          },
-          {
-            key: "B",
-            text: "Kuwadrado",
-          },
-          {
-            key: "C",
-            text: "Trayanggulo",
-          },
+          { key: "A", text: "Lidong" },
+          { key: "B", text: "Kuwadrado" },
+          { key: "C", text: "Trayanggulo" },
+          { key: "D", text: "Rektanggulo" },
         ],
         answerKey: "A",
-        title: "Identify the Shape",
-        instructions: "Choose the correct Waray equivalent.",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
-        prompt: "Square",
+        prompt: "What does \"Dako\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Ovalo",
-          },
-          {
-            key: "B",
-            text: "Kuwadrado",
-          },
-          {
-            key: "C",
-            text: "Rektanggulo",
-          },
-        ],
-        answerKey: "B",
-        title: "Identify the Shape",
-        instructions: "Choose the correct Waray equivalent.",
-      },
-      {
-        id: 3,
-        prompt: "Triangle",
-        options: [
-          {
-            key: "A",
-            text: "Sirkulo",
-          },
-          {
-            key: "B",
-            text: "Ovalo",
-          },
-          {
-            key: "C",
-            text: "Trayanggulo",
-          },
+          { key: "A", text: "Small" },
+          { key: "B", text: "Old" },
+          { key: "C", text: "Big" },
+          { key: "D", text: "New" },
         ],
         answerKey: "C",
-        title: "Identify the Shape",
-        instructions: "Choose the correct Waray equivalent.",
       },
+      // From speaker questionnaire, item #4.
       {
-        id: 4,
-        prompt: "Rectangle",
+        id: 3,
+        prompt: "What is the Waray word for triangle?",
         options: [
-          {
-            key: "A",
-            text: "Rektanggulo",
-          },
-          {
-            key: "B",
-            text: "Bitoon",
-          },
-          {
-            key: "C",
-            text: "Kasingkasing",
-          },
-        ],
-        answerKey: "A",
-        title: "Identify the Shape",
-        instructions: "Choose the correct Waray equivalent.",
-      },
-      {
-        id: 5,
-        prompt: "______ an bag. (The bag is black.)",
-        options: [
-          {
-            key: "A",
-            text: "Itom",
-          },
-          {
-            key: "B",
-            text: "Puti",
-          },
-          {
-            key: "C",
-            text: "Pula",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "______ an libro. (The book is small.)",
-        options: [
-          {
-            key: "A",
-            text: "Dako",
-          },
-          {
-            key: "B",
-            text: "Gutiay",
-          },
-          {
-            key: "C",
-            text: "Bag-o",
-          },
+          { key: "A", text: "Oblong" },
+          { key: "B", text: "Trayanggulo" },
+          { key: "C", text: "Kuwadrado" },
+          { key: "D", text: "Lidong" },
         ],
         answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 7,
-        prompt: "______ ini? (What shape is this?)",
-        options: [
-          {
-            key: "A",
-            text: "Ano nga porma",
-          },
-          {
-            key: "B",
-            text: "Pira na",
-          },
-          {
-            key: "C",
-            text: "Ano nga adlaw",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Phrase Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Color and Shape Explorer Badge",
-      description: "Awarded to learners who successfully identify common colors and shapes and use them to describe familiar objects in Waray.",
-    },
+    badge: {"name":"Color and Shape Explorer Badge","description":"Awarded to learners who successfully identify common colors and shapes and use them to describe familiar objects in Waray."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -514,204 +172,62 @@ export const warayLesson7: StructuredLesson = {
     "Describe familiar objects using simple Waray sentences.",
     "Use basic descriptive vocabulary in everyday communication.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "Ano nga ___ ini?",
-        hint: "What color is this?",
-        answer: "kolor",
-        wordBank: [
-          "Butang",
-          "Silya",
-          "kolor",
-          "Berde",
-        ],
+        sentence: "An bag __________.",
+        hint: "The bag is black.",
+        answer: "Itom",
+        wordBank: ["Itom","Busag","Pula","Asul","Dulaw","Berde"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "___ an langit.",
-        hint: "The sky is blue.",
-        answer: "Asul",
-        wordBank: [
-          "Lamisa",
-          "Asul",
-          "Puti",
-          "Rosas",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "___ an banwa.",
-        hint: "The grass is green.",
-        answer: "Berde",
-        wordBank: [
-          "Baro",
-          "Daan",
-          "Bola",
-          "Berde",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "___ an bulak.",
-        hint: "The flower is yellow.",
-        answer: "Dilaw",
-        wordBank: [
-          "Daan",
-          "Rosas",
-          "Libro",
-          "Dilaw",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Ano nga ___ ini?",
-        hint: "What shape is this?",
-        answer: "porma",
-        wordBank: [
-          "Bag-o",
-          "Kahel",
-          "porma",
-          "Silya",
-        ],
+        sentence: "__________ an libro.",
+        hint: "The book is small.",
+        answer: "Gutiay",
+        wordBank: ["Dako","Gutiay","Bag-o","Daan","Pula","Itom"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "nga",
-          "Ano",
-          "kolor",
-          "ini",
-        ],
-        answer: [
-          "Ano",
-          "nga",
-          "kolor",
-          "ini",
-        ],
-        display: "Ano nga kolor ini?",
-        meaning: "What color is this?",
-      },
-      {
-        id: "2",
-        words: [
-          "Asul",
-          "langit",
-          "an",
-        ],
-        answer: [
-          "Asul",
-          "an",
-          "langit",
-        ],
-        display: "Asul an langit.",
-        meaning: "The sky is blue.",
-      },
-      {
-        id: "3",
-        words: [
-          "Berde",
-          "banwa",
-          "an",
-        ],
-        answer: [
-          "Berde",
-          "an",
-          "banwa",
-        ],
-        display: "Berde an banwa.",
-        meaning: "The grass is green.",
-      },
-      {
-        id: "4",
-        words: [
-          "an",
-          "bulak",
-          "Dilaw",
-        ],
-        answer: [
-          "Dilaw",
-          "an",
-          "bulak",
-        ],
-        display: "Dilaw an bulak.",
-        meaning: "The flower is yellow.",
-      },
-      {
-        id: "5",
-        words: [
-          "nga",
-          "porma",
-          "ini",
-          "Ano",
-        ],
-        answer: [
-          "Ano",
-          "nga",
-          "porma",
-          "ini",
-        ],
-        display: "Ano nga porma ini?",
-        meaning: "What shape is this?",
+        words: ["pula","ini"],
+        answer: ["pula","ini"],
+        display: "Pula ini.",
+        meaning: "This is red.",
+        distractors: ["asul","an","bola"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson7.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_7",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
         text: "Ano nga kolor ini?",
-        respelling: "A-no nga ko-LOR I-ni?",
         meaning: "What color is this?",
-      },
-      {
-        id: "2",
-        text: "Berde an banwa.",
-        respelling: "BER-de an BAN-wa",
-        meaning: "The grass is green.",
-      },
-      {
-        id: "3",
-        text: "Kuwadrado ini.",
-        respelling: "kwa-dra-DO I-ni",
-        meaning: "This is a square.",
-      },
-      {
-        id: "4",
-        text: "Puti an akon baro.",
-        respelling: "PU-ti an A-kon BA-ro",
-        meaning: "My shirt is white.",
-      },
-      {
-        id: "5",
-        text: "Trayanggulo ini.",
-        respelling: "tra-yang-gu-lo i-ni",
-        meaning: "This is a triangle.",
-      },
-      {
-        id: "6",
-        text: "Puti an silya.",
-        respelling: "pu-ti an sil-ya",
-        meaning: "The chair is white.",
-      },
-      {
-        id: "7",
-        text: "Mga bola",
-        respelling: "ma-nga bo-la",
-        meaning: "Balls",
       },
     ],
   },

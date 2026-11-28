@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, fourth option, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson8.md.
 
 export const warayLesson8: StructuredLesson = {
   lessonId: "waray_8",
@@ -31,239 +34,35 @@ export const warayLesson8: StructuredLesson = {
     "Ask and answer basic questions about animals and nature.",
     "Use common nature-related vocabulary in everyday conversations.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the correct answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for dog?",
+        prompt: "What does \"Kanding\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Kuring",
-          },
-          {
-            key: "B",
-            text: "Aso",
-          },
-          {
-            key: "C",
-            text: "Baka",
-          },
-          {
-            key: "D",
-            text: "Leaf",
-          },
+          { key: "A", text: "Cow" },
+          { key: "B", text: "Goat" },
+          { key: "C", text: "Horse" },
+          { key: "D", text: "Carabao" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does tamsi mean?",
+        prompt: "What does \"Dahon\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Bird",
-          },
-          {
-            key: "B",
-            text: "Fish",
-          },
-          {
-            key: "C",
-            text: "Goat",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What is the Waray word for tree?",
-        options: [
-          {
-            key: "A",
-            text: "Bulak",
-          },
-          {
-            key: "B",
-            text: "Dahon",
-          },
-          {
-            key: "C",
-            text: "Kahoy",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
+          { key: "A", text: "Flower" },
+          { key: "B", text: "Root" },
+          { key: "C", text: "Leaf" },
+          { key: "D", text: "Seed" },
         ],
         answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What does ulan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Wind",
-          },
-          {
-            key: "B",
-            text: "Rain",
-          },
-          {
-            key: "C",
-            text: "Sun",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for mountain?",
-        options: [
-          {
-            key: "A",
-            text: "Bukid",
-          },
-          {
-            key: "B",
-            text: "Dagat",
-          },
-          {
-            key: "C",
-            text: "Salog",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "What does kanding mean?",
-        options: [
-          {
-            key: "A",
-            text: "Cow",
-          },
-          {
-            key: "B",
-            text: "Goat",
-          },
-          {
-            key: "C",
-            text: "Horse",
-          },
-          {
-            key: "D",
-            text: "Bulak",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "How do you say \"The bird is flying\"?",
-        options: [
-          {
-            key: "A",
-            text: "Naglupad an tamsi.",
-          },
-          {
-            key: "B",
-            text: "Dako an aso.",
-          },
-          {
-            key: "C",
-            text: "Gutiay an kuring.",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "What does dahon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Flower",
-          },
-          {
-            key: "B",
-            text: "Leaf",
-          },
-          {
-            key: "C",
-            text: "Root",
-          },
-          {
-            key: "D",
-            text: "Bukid",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "What is the Waray word for sea?",
-        options: [
-          {
-            key: "A",
-            text: "Langit",
-          },
-          {
-            key: "B",
-            text: "Dagat",
-          },
-          {
-            key: "C",
-            text: "Bukid",
-          },
-          {
-            key: "D",
-            text: "Kuring",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What does Nag-uuran mean?",
-        options: [
-          {
-            key: "A",
-            text: "It is raining.",
-          },
-          {
-            key: "B",
-            text: "It is windy.",
-          },
-          {
-            key: "C",
-            text: "It is sunny.",
-          },
-          {
-            key: "D",
-            text: "Leaf",
-          },
-        ],
-        answerKey: "A",
       },
     ],
   },
@@ -293,218 +92,77 @@ export const warayLesson8: StructuredLesson = {
       note: "You may choose a pet, farm animal, or wild animal.",
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson8.md.
   matchActivity: {
     title: "Match the Animals",
     instructions: "Match each English animal with its correct Waray equivalent.",
     pairs: [
-      {
-        id: "1",
-        term: "Dog",
-        answer: "Aso",
-      },
-      {
-        id: "2",
-        term: "Cat",
-        answer: "Kuring",
-      },
-      {
-        id: "3",
-        term: "Bird",
-        answer: "Tamsi",
-      },
-      {
-        id: "4",
-        term: "Cow",
-        answer: "Baka",
-      },
-      {
-        id: "5",
-        term: "Goat",
-        answer: "Kanding",
-      },
+      { id: "1", term: "Dog", answer: "Ayam" },
+      { id: "2", term: "Cat", answer: "Misay" },
+      { id: "3", term: "Bird", answer: "Tamsi" },
+      { id: "4", term: "Cow", answer: "Baka" },
+      { id: "5", term: "Goat", answer: "Kanding" },
     ],
+    distractors: ["Baboy","Kabayo","Karabaw"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Identify the Nature Vocabulary",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "Tree",
+        prompt: "What is the Waray word for wood?",
         options: [
-          {
-            key: "A",
-            text: "Kahoy",
-          },
-          {
-            key: "B",
-            text: "Bulak",
-          },
-          {
-            key: "C",
-            text: "Dahon",
-          },
+          { key: "A", text: "Kahoy" },
+          { key: "B", text: "Bukad" },
+          { key: "C", text: "Dahon" },
+          { key: "D", text: "Gamut" },
         ],
         answerKey: "A",
-        title: "Identify the Nature Vocabulary",
-        instructions: "Choose the correct Waray translation.",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
-        prompt: "Rain",
+        prompt: "What does \"Uran\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Hangin",
-          },
-          {
-            key: "B",
-            text: "Ulan",
-          },
-          {
-            key: "C",
-            text: "Dagat",
-          },
+          { key: "A", text: "Wind" },
+          { key: "B", text: "Rain" },
+          { key: "C", text: "Sun" },
+          { key: "D", text: "Sea" },
         ],
         answerKey: "B",
-        title: "Identify the Nature Vocabulary",
-        instructions: "Choose the correct Waray translation.",
       },
+      // From speaker questionnaire, item #4.
       {
         id: 3,
-        prompt: "Mountain",
+        prompt: "What is the Waray word for river?",
         options: [
-          {
-            key: "A",
-            text: "Salog",
-          },
-          {
-            key: "B",
-            text: "Langit",
-          },
-          {
-            key: "C",
-            text: "Bukid",
-          },
-        ],
-        answerKey: "C",
-        title: "Identify the Nature Vocabulary",
-        instructions: "Choose the correct Waray translation.",
-      },
-      {
-        id: 4,
-        prompt: "Flower",
-        options: [
-          {
-            key: "A",
-            text: "Bulak",
-          },
-          {
-            key: "B",
-            text: "Liso",
-          },
-          {
-            key: "C",
-            text: "Gamut",
-          },
+          { key: "A", text: "Salog" },
+          { key: "B", text: "Langit" },
+          { key: "C", text: "Bukid" },
+          { key: "D", text: "Dagat" },
         ],
         answerKey: "A",
-        title: "Identify the Nature Vocabulary",
-        instructions: "Choose the correct Waray translation.",
-      },
-      {
-        id: 5,
-        prompt: "Dako an ______. (The dog is big.)",
-        options: [
-          {
-            key: "A",
-            text: "aso",
-          },
-          {
-            key: "B",
-            text: "ulan",
-          },
-          {
-            key: "C",
-            text: "bulak",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "Berde an ______. (The leaf is green.)",
-        options: [
-          {
-            key: "A",
-            text: "dagat",
-          },
-          {
-            key: "B",
-            text: "dahon",
-          },
-          {
-            key: "C",
-            text: "bato",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 7,
-        prompt: "Nag-uuran. (It is ______.)",
-        options: [
-          {
-            key: "A",
-            text: "windy",
-          },
-          {
-            key: "B",
-            text: "raining",
-          },
-          {
-            key: "C",
-            text: "sunny",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Phrase Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Nature Explorer Badge",
-      description: "Awarded to learners who successfully identify common animals and elements of nature and use basic Waray expressions to describe their surroundings.",
-    },
+    badge: {"name":"Nature Explorer Badge","description":"Awarded to learners who successfully identify common animals and elements of nature and use basic Waray expressions to describe their surroundings."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -514,206 +172,62 @@ export const warayLesson8: StructuredLesson = {
     "Identify common natural elements such as the sun, rain, sea, and mountains.",
     "Use basic nature-related expressions in everyday conversations.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "Ano ini nga ___?",
-        hint: "What animal is this?",
-        answer: "hayop",
-        wordBank: [
-          "Makusog",
-          "hayop",
-          "Dagat",
-          "Kagurangan",
-        ],
+        sentence: "Dako an __________.",
+        hint: "The dog is big.",
+        answer: "ayam",
+        wordBank: ["ayam","uran","bukad","misay","kahoy","tamsi"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "May ___ ako.",
-        hint: "I have a cat.",
-        answer: "kuring",
-        wordBank: [
-          "Gamut",
-          "Hulmigas",
-          "Kabayo",
-          "kuring",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Naglupad an ___.",
-        hint: "The bird is flying.",
-        answer: "tamsi",
-        wordBank: [
-          "Pasayan",
-          "Baka",
-          "Tuna",
-          "tamsi",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Aada ha tubig an ___.",
-        hint: "The fish is in the water.",
-        answer: "isda",
-        wordBank: [
-          "Halas",
-          "Ihalas",
-          "isda",
-          "Malaksi",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Dako an ___.",
-        hint: "The dog is big.",
-        answer: "aso",
-        wordBank: [
-          "Bulan",
-          "Alimango",
-          "aso",
-          "Bitoon",
-        ],
+        sentence: "Berde an __________.",
+        hint: "The leaf is green.",
+        answer: "dahon",
+        wordBank: ["dagat","dahon","bato","bukid","langit","salog"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "ini",
-          "hayop",
-          "Ano",
-          "nga",
-        ],
-        answer: [
-          "Ano",
-          "ini",
-          "nga",
-          "hayop",
-        ],
-        display: "Ano ini nga hayop?",
-        meaning: "What animal is this?",
-      },
-      {
-        id: "2",
-        words: [
-          "ako",
-          "May",
-          "kuring",
-        ],
-        answer: [
-          "May",
-          "kuring",
-          "ako",
-        ],
-        display: "May kuring ako.",
-        meaning: "I have a cat.",
-      },
-      {
-        id: "3",
-        words: [
-          "tamsi",
-          "an",
-          "Naglupad",
-        ],
-        answer: [
-          "Naglupad",
-          "an",
-          "tamsi",
-        ],
-        display: "Naglupad an tamsi.",
+        words: ["nalupad","an","tamsi"],
+        answer: ["nalupad","an","tamsi"],
+        display: "Nalupad an tamsi.",
         meaning: "The bird is flying.",
-      },
-      {
-        id: "4",
-        words: [
-          "ha",
-          "isda",
-          "an",
-          "tubig",
-          "Aada",
-        ],
-        answer: [
-          "Aada",
-          "ha",
-          "tubig",
-          "an",
-          "isda",
-        ],
-        display: "Aada ha tubig an isda.",
-        meaning: "The fish is in the water.",
-      },
-      {
-        id: "5",
-        words: [
-          "an",
-          "Dako",
-          "aso",
-        ],
-        answer: [
-          "Dako",
-          "an",
-          "aso",
-        ],
-        display: "Dako an aso.",
-        meaning: "The dog is big.",
+        distractors: ["ayam","dako"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson8.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_8",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Ano ini nga hayop?",
-        respelling: "A-no I-ni nga HA-yop?",
-        meaning: "What animal is this?",
-      },
-      {
-        id: "2",
-        text: "Naglupad an tamsi.",
-        respelling: "nag-LU-pad an TAM-si",
-        meaning: "The bird is flying.",
-      },
-      {
-        id: "3",
-        text: "Naruruyag ako hin mga hayop.",
-        respelling: "na-ru-RU-yag A-ko hin ma-NGA HA-yop",
-        meaning: "I like animals.",
-      },
-      {
-        id: "4",
-        text: "Nasirang an adlaw.",
-        respelling: "na-SI-rang an AD-law",
-        meaning: "The sun is shining.",
-      },
-      {
-        id: "5",
-        text: "Nadalagan an aso.",
-        respelling: "na-da-la-gan an a-so",
-        meaning: "The dog is running.",
-      },
-      {
-        id: "6",
-        text: "May mga bulak ha hardin.",
-        respelling: "may ma-nga bu-lak ha har-din",
-        meaning: "There are flowers in the garden.",
-      },
-      {
-        id: "7",
-        text: "Dako an bukid.",
-        respelling: "da-ko an bu-kid",
-        meaning: "The mountain is big.",
+        text: "Nag-uuran.",
+        meaning: "It is raining.",
       },
     ],
   },

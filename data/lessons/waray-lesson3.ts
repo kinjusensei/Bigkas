@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: example, pronunciation, usage, pattern, arrange, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson3.md.
 
 export const warayLesson3: StructuredLesson = {
   lessonId: "waray_3",
@@ -47,237 +50,33 @@ export const warayLesson3: StructuredLesson = {
     "Use numbers when discussing prices and quantities.",
     "Participate in simple conversations involving numbers.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the best answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for \"One\"?",
+        prompt: "What is the Waray word for the number 6?",
         options: [
-          {
-            key: "A",
-            text: "Duha",
-          },
-          {
-            key: "B",
-            text: "Usa",
-          },
-          {
-            key: "C",
-            text: "Lima",
-          },
-          {
-            key: "D",
-            text: "Tulo",
-          },
+          { key: "A", text: "Pito" },
+          { key: "B", text: "Unom" },
+          { key: "C", text: "Lima" },
+          { key: "D", text: "Walo" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does \"Upat\" mean?",
+        prompt: "What is the correct Waray translation of 15?",
         options: [
-          {
-            key: "A",
-            text: "Three",
-          },
-          {
-            key: "B",
-            text: "Four",
-          },
-          {
-            key: "C",
-            text: "Five",
-          },
-          {
-            key: "D",
-            text: "Six",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "Which Waray number means \"Ten\"?",
-        options: [
-          {
-            key: "A",
-            text: "Napulo",
-          },
-          {
-            key: "B",
-            text: "Siyam",
-          },
-          {
-            key: "C",
-            text: "Walo",
-          },
-          {
-            key: "D",
-            text: "Pito",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "What does \"Kinse\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Twelve",
-          },
-          {
-            key: "B",
-            text: "Thirteen",
-          },
-          {
-            key: "C",
-            text: "Fifteen",
-          },
-          {
-            key: "D",
-            text: "Eighteen",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What is the English meaning of \"Baynte\"?",
-        options: [
-          {
-            key: "A",
-            text: "Ten",
-          },
-          {
-            key: "B",
-            text: "Twenty",
-          },
-          {
-            key: "C",
-            text: "Thirty",
-          },
-          {
-            key: "D",
-            text: "Forty",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "Which expression asks someone about their age?",
-        options: [
-          {
-            key: "A",
-            text: "Kumusta ka?",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "C",
-            text: "Pira na an imo edad?",
-          },
-          {
-            key: "D",
-            text: "Taga diin ka?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Damo\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Few",
-          },
-          {
-            key: "B",
-            text: "Many",
-          },
-          {
-            key: "C",
-            text: "Less",
-          },
-          {
-            key: "D",
-            text: "One",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "How do you say \"I am eighteen years old\" using the number form taught in this lesson?",
-        options: [
-          {
-            key: "A",
-            text: "Disiotso anyos ako.",
-          },
-          {
-            key: "B",
-            text: "Kinse anyos ako.",
-          },
-          {
-            key: "C",
-            text: "Baynte anyos ako.",
-          },
-          {
-            key: "D",
-            text: "Disisais anyos ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What does \"Pira ini?\" mean when asking about an item's price?",
-        options: [
-          {
-            key: "A",
-            text: "Where is this?",
-          },
-          {
-            key: "B",
-            text: "What is this?",
-          },
-          {
-            key: "C",
-            text: "How much is this?",
-          },
-          {
-            key: "D",
-            text: "Who owns this?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
-        prompt: "Which Waray number means \"Seven\"?",
-        options: [
-          {
-            key: "A",
-            text: "Walo",
-          },
-          {
-            key: "B",
-            text: "Unom",
-          },
-          {
-            key: "C",
-            text: "Pito",
-          },
-          {
-            key: "D",
-            text: "Siyam",
-          },
+          { key: "A", text: "Katorse" },
+          { key: "B", text: "Disisais" },
+          { key: "C", text: "Kinse" },
+          { key: "D", text: "Trese" },
         ],
         answerKey: "C",
       },
@@ -326,263 +125,100 @@ export const warayLesson3: StructuredLesson = {
       note: "Try answering each question in Waray using the numbers you learned.",
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson3.md.
   matchActivity: {
     title: "Number Matching",
-    instructions: "Match each number with its correct Waray equivalent.",
+    instructions: "Match each number with its correct Waray translation.",
     pairs: [
-      {
-        id: "1",
-        term: "Three",
-        answer: "Tulo",
-      },
-      {
-        id: "2",
-        term: "Five",
-        answer: "Lima",
-      },
-      {
-        id: "3",
-        term: "Seven",
-        answer: "Pito",
-      },
-      {
-        id: "4",
-        term: "Nine",
-        answer: "Siyam",
-      },
-      {
-        id: "5",
-        term: "Ten",
-        answer: "Napulo",
-      },
+      { id: "1", term: "Five", answer: "Lima" },
+      { id: "2", term: "Ten", answer: "Napulo" },
+      { id: "3", term: "Three", answer: "Tulo" },
+      { id: "4", term: "Eight", answer: "Walo" },
+      { id: "5", term: "Two", answer: "Duha" },
     ],
+    distractors: ["Siyam","Pito","Upat"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
-    instructions: "Choose the correct Waray number.",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "What is the Waray word for \"Two\"?",
+        prompt: "What is 12 in Waray?",
         options: [
-          {
-            key: "A",
-            text: "Usa",
-          },
-          {
-            key: "B",
-            text: "Duha",
-          },
-          {
-            key: "C",
-            text: "Tulo",
-          },
-          {
-            key: "D",
-            text: "Upat",
-          },
+          { key: "A", text: "Onse" },
+          { key: "B", text: "Dose" },
+          { key: "C", text: "Trese" },
+          { key: "D", text: "Katorse" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
-        prompt: "What does \"Unom\" mean?",
+        prompt: "What is 25 in Waray?",
         options: [
-          {
-            key: "A",
-            text: "Four",
-          },
-          {
-            key: "B",
-            text: "Five",
-          },
-          {
-            key: "C",
-            text: "Six",
-          },
-          {
-            key: "D",
-            text: "Seven",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which Waray word means \"Eight\"?",
-        options: [
-          {
-            key: "A",
-            text: "Walo",
-          },
-          {
-            key: "B",
-            text: "Siyam",
-          },
-          {
-            key: "C",
-            text: "Pito",
-          },
-          {
-            key: "D",
-            text: "Lima",
-          },
+          { key: "A", text: "Baynte singko" },
+          { key: "B", text: "Traynta" },
+          { key: "C", text: "Baynte" },
+          { key: "D", text: "Kinse" },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire, item #4.
       {
-        id: 4,
-        prompt: "What is the Waray form of \"Fifteen\" in the number list?",
+        id: 3,
+        prompt: "What is 100 in Waray?",
         options: [
-          {
-            key: "A",
-            text: "Trese",
-          },
-          {
-            key: "B",
-            text: "Katorse",
-          },
-          {
-            key: "C",
-            text: "Kinse",
-          },
-          {
-            key: "D",
-            text: "Dose",
-          },
+          { key: "A", text: "Usa ka yukot" },
+          { key: "B", text: "Usa ka gatos" },
+          { key: "C", text: "Napulo" },
+          { key: "D", text: "Singkwenta" },
         ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Baynte\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Ten",
-          },
-          {
-            key: "B",
-            text: "Fifteen",
-          },
-          {
-            key: "C",
-            text: "Twenty",
-          },
-          {
-            key: "D",
-            text: "Thirty",
-          },
-        ],
-        answerKey: "C",
+        answerKey: "B",
       },
     ],
   },
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete the sentences using the correct Waray number.",
+    instructions: "Complete the sentence using the correct Waray number from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "One is usa. Two is _____.",
-        answer: "Duha",
-        title: "Fill in the Blanks",
-        instructions: "Complete the sentences using the correct Waray number.",
-        wordBank: [
-          "Duha",
-          "Lima",
-          "Napulo",
-          "Siyam",
-          "Pito",
-        ],
+        sentence: "20 = __________",
+        answer: "Baynte",
+        wordBank: ["Lima","Baynte","Pito","Napulo","Siyam","Trese"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "Five is _____.",
-        answer: "Lima",
-        title: "Fill in the Blanks",
-        instructions: "Complete the sentences using the correct Waray number.",
-        wordBank: [
-          "Duha",
-          "Lima",
-          "Napulo",
-          "Siyam",
-          "Pito",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Ten is _____.",
-        answer: "Napulo",
-        title: "Fill in the Blanks",
-        instructions: "Complete the sentences using the correct Waray number.",
-        wordBank: [
-          "Duha",
-          "Lima",
-          "Napulo",
-          "Siyam",
-          "Pito",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Nine is _____.",
-        answer: "Siyam",
-        title: "Fill in the Blanks",
-        instructions: "Complete the sentences using the correct Waray number.",
-        wordBank: [
-          "Duha",
-          "Lima",
-          "Napulo",
-          "Siyam",
-          "Pito",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Seven is _____.",
-        answer: "Pito",
-        title: "Fill in the Blanks",
-        instructions: "Complete the sentences using the correct Waray number.",
-        wordBank: [
-          "Duha",
-          "Lima",
-          "Napulo",
-          "Siyam",
-          "Pito",
-        ],
+        sentence: "__________ anyos ako.",
+        hint: "18",
+        answer: "Disiotso",
+        wordBank: ["Kinse","Disiotso","Baynte","Disisais","Dose","Onse","Trese"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Number Vocabulary Practice + Useful Phrases Practice",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Waray Number Explorer Badge",
-      description: "Awarded after successfully completing Lesson 3.",
-    },
+    badge: {"name":"Waray Number Explorer Badge","description":"Awarded after successfully completing Lesson 3."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -602,141 +238,38 @@ export const warayLesson3: StructuredLesson = {
     "Express your age.",
     "Use numbers when discussing prices and everyday objects.",
   ],
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "imo",
-          "Pira",
-          "aada",
-          "an",
-        ],
-        answer: [
-          "Pira",
-          "an",
-          "imo",
-          "aada",
-        ],
-        display: "Pira an imo aada?",
-        meaning: "How many do you have?",
-      },
-      {
-        id: "2",
-        words: [
-          "an",
-          "tawo",
-          "Pira",
-        ],
-        answer: [
-          "Pira",
-          "an",
-          "tawo",
-        ],
-        display: "Pira an tawo?",
-        meaning: "How many people are there?",
-      },
-      {
-        id: "3",
-        words: [
-          "imo",
-          "an",
-          "na",
-          "Pira",
-          "edad",
-        ],
-        answer: [
-          "Pira",
-          "na",
-          "an",
-          "imo",
-          "edad",
-        ],
-        display: "Pira na an imo edad?",
-        meaning: "How old are you?",
-      },
-      {
-        id: "4",
-        words: [
-          "ako",
-          "anyos",
-          "Disiotso",
-        ],
-        answer: [
-          "Disiotso",
-          "anyos",
-          "ako",
-        ],
+        words: ["disiotso","anyos","ako"],
+        answer: ["disiotso","anyos","ako"],
         display: "Disiotso anyos ako.",
         meaning: "I am eighteen years old.",
-      },
-      {
-        id: "5",
-        words: [
-          "Baynte",
-          "ako",
-          "anyos",
-        ],
-        answer: [
-          "Baynte",
-          "anyos",
-          "ako",
-        ],
-        display: "Baynte anyos ako.",
-        meaning: "I am twenty years old.",
+        distractors: ["kinse","kamo"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson3.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_3",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Pira hira?",
-        respelling: "pi-ra hi-ra",
-        meaning: "How many are there?",
-      },
-      {
-        id: "2",
-        text: "Pira kamo?",
-        respelling: "pi-ra ka-mo",
-        meaning: "How many are you?",
-      },
-      {
-        id: "3",
-        text: "Disiotso anyos ako.",
-        respelling: "di-syot-so an-yos a-ko",
-        meaning: "I am eighteen years old.",
-        audioUrl: require("../../assets/audio/Lesson Waray/disiotso anyos ako.aac"),
-      },
-      {
-        id: "4",
-        text: "Usa nga libro",
-        respelling: "u-sa nga lib-ro",
-        meaning: "One book",
-      },
-      {
-        id: "5",
-        text: "Upat nga tawo",
-        respelling: "u-pat nga tah-woh",
-        meaning: "Four people",
-      },
-      {
-        id: "6",
-        text: "Napulo ka pesos.",
-        respelling: "na-pu-lo ka pe-sos",
-        meaning: "It costs ten pesos.",
-      },
-      {
-        id: "7",
-        text: "May-ada ako usa ka gatos nga pesos.",
-        respelling: "mah-yah-dah a-ko u-sa ka ga-tos nga pe-sos",
-        meaning: "I have one hundred pesos.",
+        text: "Usa, duha, tulo, upat, lima.",
+        meaning: "1, 2, 3, 4, 5",
       },
     ],
   },

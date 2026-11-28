@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pronunciation, pattern, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson1.md.
 
 export const warayLesson1: StructuredLesson = {
   lessonId: "waray_1",
@@ -51,237 +54,33 @@ export const warayLesson1: StructuredLesson = {
     "Participate in a short introductory conversation in Waray.",
     "Recognize and practice the pronunciation of basic Waray words and phrases.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the best answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray translation of \"Good morning\"?",
+        prompt: "What does \"Ano an imo ngaran?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Maupay nga gab-i",
-          },
-          {
-            key: "B",
-            text: "Maupay nga aga",
-          },
-          {
-            key: "C",
-            text: "Waray sapayan",
-          },
-          {
-            key: "D",
-            text: "Damo nga salamat",
-          },
+          { key: "A", text: "Where are you from?" },
+          { key: "B", text: "How old are you?" },
+          { key: "C", text: "What is your name?" },
+          { key: "D", text: "How are you?" },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does \"Kumusta ka?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "What is your name?",
-          },
-          {
-            key: "B",
-            text: "Where are you from?",
-          },
-          {
-            key: "C",
-            text: "How are you?",
-          },
-          {
-            key: "D",
-            text: "How old are you?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which expression means \"My name is Ana\"?",
-        options: [
-          {
-            key: "A",
-            text: "An imo ngaran hi Ana.",
-          },
-          {
-            key: "B",
-            text: "An akon ngaran hi Ana.",
-          },
-          {
-            key: "C",
-            text: "Taga Ana ako.",
-          },
-          {
-            key: "D",
-            text: "Kumusta hi Ana?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What is the correct response when someone asks \"Taga diin ka?\"",
-        options: [
-          {
-            key: "A",
-            text: "Maupay man.",
-          },
-          {
-            key: "B",
-            text: "Salamat.",
-          },
-          {
-            key: "C",
-            text: "Taga Samar ako.",
-          },
-          {
-            key: "D",
-            text: "An akon ngaran hi Juan.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Damo nga salamat\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Good afternoon.",
-          },
-          {
-            key: "B",
-            text: "Thank you very much.",
-          },
-          {
-            key: "C",
-            text: "You're welcome.",
-          },
-          {
-            key: "D",
-            text: "Goodbye.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "Which Waray word means \"I\" or \"me\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hira",
-          },
-          {
-            key: "B",
-            text: "Kamo",
-          },
-          {
-            key: "C",
-            text: "Ako",
-          },
-          {
-            key: "D",
-            text: "Hiya",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "What is the correct Waray expression for \"Good evening\"?",
-        options: [
-          {
-            key: "A",
-            text: "Maupay nga kulop",
-          },
-          {
-            key: "B",
-            text: "Maupay nga gab-i",
-          },
-          {
-            key: "C",
-            text: "Maupay nga aga",
-          },
-          {
-            key: "D",
-            text: "Salamat",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Which pronoun refers to \"they\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hira",
-          },
-          {
-            key: "B",
-            text: "Kami",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Ikaw",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What does \"Waray sapayan\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Thank you.",
-          },
-          {
-            key: "B",
-            text: "Please.",
-          },
-          {
-            key: "C",
-            text: "You're welcome.",
-          },
-          {
-            key: "D",
-            text: "I'm sorry.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
         prompt: "Which sentence correctly introduces someone named Pedro?",
         options: [
-          {
-            key: "A",
-            text: "Taga Pedro ako.",
-          },
-          {
-            key: "B",
-            text: "An akon ngaran hi Pedro.",
-          },
-          {
-            key: "C",
-            text: "Kumusta hi Pedro?",
-          },
-          {
-            key: "D",
-            text: "Maupay nga Pedro.",
-          },
+          { key: "A", text: "Taga Pedro ako." },
+          { key: "B", text: "An akon ngaran hi Pedro." },
+          { key: "C", text: "Kumusta hi Pedro?" },
+          { key: "D", text: "Maupay nga Pedro." },
         ],
         answerKey: "B",
       },
@@ -302,347 +101,118 @@ export const warayLesson1: StructuredLesson = {
       note: "Example:\nMaupay nga aga!\nAn akon ngaran hi Maria.\nTaga Samar ako.\nMaupay man ako.\nSalamat!",
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson1.md.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each English expression in Column A with its correct Waray translation in Column B.",
+    instructions: "Match each Waray expression with its English meaning.",
     pairs: [
-      {
-        id: "1",
-        term: "Good morning",
-        answer: "Maupay nga aga",
-      },
-      {
-        id: "2",
-        term: "Thank you",
-        answer: "Salamat",
-      },
-      {
-        id: "3",
-        term: "How are you?",
-        answer: "Kumusta ka?",
-      },
-      {
-        id: "4",
-        term: "Yes",
-        answer: "Oo",
-      },
-      {
-        id: "5",
-        term: "Goodbye",
-        answer: "Babay",
-      },
+      { id: "1", term: "Maupay nga kulop", answer: "Good afternoon" },
+      { id: "2", term: "Salamat", answer: "Thank you" },
+      { id: "3", term: "Kumusta ka?", answer: "How are you?" },
+      { id: "4", term: "Maupay nga gab-i", answer: "Good evening" },
+      { id: "5", term: "Makadi na ako", answer: "Goodbye" },
     ],
+    distractors: ["Good morning","You're welcome","I am fine","Where are you from?"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
     title: "Multiple Choice",
-    instructions: "Choose the correct answer for each question.",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
-        prompt: "How do you say \"Good evening\" in Waray?",
+        prompt: "What does \"Maupay man\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Maupay nga aga",
-          },
-          {
-            key: "B",
-            text: "Maupay nga gab-i",
-          },
-          {
-            key: "C",
-            text: "Salamat",
-          },
-          {
-            key: "D",
-            text: "Kumusta ka",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 2,
-        prompt: "What does \"Ano an imo ngaran?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Where are you from?",
-          },
-          {
-            key: "B",
-            text: "How are you?",
-          },
-          {
-            key: "C",
-            text: "What is your name?",
-          },
-          {
-            key: "D",
-            text: "How old are you?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 3,
-        prompt: "Which Waray word means \"Thank you\"?",
-        options: [
-          {
-            key: "A",
-            text: "Diri",
-          },
-          {
-            key: "B",
-            text: "Salamat",
-          },
-          {
-            key: "C",
-            text: "Ako",
-          },
-          {
-            key: "D",
-            text: "Diin",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "How do you say \"I am from Samar\"?",
-        options: [
-          {
-            key: "A",
-            text: "Taga Samar ako.",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ngaran?",
-          },
-          {
-            key: "C",
-            text: "Maupay man.",
-          },
-          {
-            key: "D",
-            text: "Kumusta ka?",
-          },
+          { key: "A", text: "I am fine." },
+          { key: "B", text: "Thank you." },
+          { key: "C", text: "Good evening." },
+          { key: "D", text: "You're welcome." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire, item #3.
       {
-        id: 5,
-        prompt: "Which pronoun means \"we, including the person being addressed\"?",
+        id: 2,
+        prompt: "What does \"Diri\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Kami",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Hiya",
-          },
+          { key: "A", text: "Yes" },
+          { key: "B", text: "No" },
+          { key: "C", text: "I" },
+          { key: "D", text: "You" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire, item #4.
+      {
+        id: 3,
+        prompt: "What does \"Taga diin ka?\" mean?",
+        options: [
+          { key: "A", text: "What is your name?" },
+          { key: "B", text: "How are you?" },
+          { key: "C", text: "Where are you from?" },
+          { key: "D", text: "How old are you?" },
         ],
         answerKey: "C",
       },
     ],
   },
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each Waray sentence using the correct word from the choices.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
       {
         id: "1",
-        sentence: "Ano an _____ ngaran?",
-        answer: "Imo",
-        title: "Fill in the Blanks",
-        instructions: "Complete each Waray sentence using the correct word from the choices.",
-        wordBank: [
-          "Akon",
-          "Imo",
-          "Oo",
-          "Salamat",
-          "Diin",
-        ],
+        sentence: "An akon __________ hi Maria.",
+        answer: "ngaran",
+        wordBank: ["ngaran","edad","imo","taga","salamat","diin"],
       },
+      // From speaker questionnaire, item #6.
       {
         id: "2",
-        sentence: "An _____ ngaran hi Maria.",
-        answer: "Akon",
-        title: "Fill in the Blanks",
-        instructions: "Complete each Waray sentence using the correct word from the choices.",
-        wordBank: [
-          "Akon",
-          "Imo",
-          "Oo",
-          "Salamat",
-          "Diin",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Taga _____ ka?",
-        answer: "Diin",
-        title: "Fill in the Blanks",
-        instructions: "Complete each Waray sentence using the correct word from the choices.",
-        wordBank: [
-          "Akon",
-          "Imo",
-          "Oo",
-          "Salamat",
-          "Diin",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "_____, maupay man ako.",
-        answer: "Oo",
-        title: "Fill in the Blanks",
-        instructions: "Complete each Waray sentence using the correct word from the choices.",
-        wordBank: [
-          "Akon",
-          "Imo",
-          "Oo",
-          "Salamat",
-          "Diin",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Damo nga _____.",
-        answer: "Salamat",
-        title: "Fill in the Blanks",
-        instructions: "Complete each Waray sentence using the correct word from the choices.",
-        wordBank: [
-          "Akon",
-          "Imo",
-          "Oo",
-          "Salamat",
-          "Diin",
-        ],
+        sentence: "Taga __________ ako.",
+        answer: "Samar",
+        wordBank: ["Samar","ngaran","maupay","akon","salamat","gab-i"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
-    title: "Sentence Arrangement",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    title: "Arrange the Words",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "Samar",
-          "ako",
-          "Taga",
-        ],
-        answer: [
-          "Taga",
-          "Samar",
-          "ako",
-        ],
-        display: "Taga Samar ako.",
-        meaning: "I am from Samar.",
-      },
-      {
-        id: "2",
-        words: [
-          "ngaran",
-          "imo",
-          "Ano",
-          "an",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "imo",
-          "ngaran",
-        ],
-        display: "Ano an imo ngaran?",
-        meaning: "What is your name?",
-      },
-      {
-        id: "3",
-        words: [
-          "hi",
-          "akon",
-          "Maria",
-          "ngaran",
-          "An",
-        ],
-        answer: [
-          "An",
-          "akon",
-          "ngaran",
-          "hi",
-          "Maria",
-        ],
+        words: ["an","akon","ngaran","hi","Maria"],
+        answer: ["an","akon","ngaran","hi","Maria"],
         display: "An akon ngaran hi Maria.",
-      },
-      {
-        id: "4",
-        words: [
-          "ka",
-          "Kumusta",
-        ],
-        answer: [
-          "Kumusta",
-          "ka",
-        ],
-        display: "Kumusta ka?",
-        meaning: "How are you?",
-      },
-      {
-        id: "5",
-        words: [
-          "aga",
-          "Maupay",
-          "nga",
-        ],
-        answer: [
-          "Maupay",
-          "nga",
-          "aga",
-        ],
-        display: "Maupay nga aga",
-        meaning: "Good morning",
+        meaning: "My name is Maria.",
+        distractors: ["imo"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Useful Phrases Practice",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Maupay nga Pakigkilala Badge",
-      description: "Awarded after successfully completing Lesson 1.",
-    },
+    badge: {"name":"Maupay nga Pakigkilala Badge","description":"Awarded after successfully completing Lesson 1."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -662,56 +232,19 @@ export const warayLesson1: StructuredLesson = {
     "Express gratitude and respond politely.",
     "They should also be able to recognize common introductory phrases and understand their meanings when used in everyday conversations.",
   ],
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson1.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_1",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "An akon ngaran hi Ana.",
-        respelling: "an a-kon nga-ran hi ah-nah",
-        meaning: "My name is Ana.",
-        audioUrl: require("../../assets/audio/Lesson Waray/an akon ngaran hi ana.aac"),
-      },
-      {
-        id: "2",
-        text: "Taga Pilipinas ako.",
-        respelling: "ta-ga pi-li-pi-nas a-ko",
-        meaning: "I am from the Philippines.",
-      },
-      {
-        id: "3",
-        text: "Ano an imo ngaran?",
-        respelling: "AH-noh ahn EE-moh NGAH-rahn",
-        meaning: "What is your name?",
-        audioUrl: require("../../assets/audio/Lesson Waray/ano an imo ngaran.aac"),
-      },
-      {
-        id: "4",
-        text: "Pira na an imo edad?",
-        respelling: "PEE-rah nah ahn EE-moh eh-DAHD",
-        meaning: "How old are you?",
-        audioUrl: require("../../assets/audio/Lesson Waray/pera na an imo edad.aac"),
-      },
-      {
-        id: "5",
-        text: "An akon ngaran hi Juan.",
-        respelling: "an a-kon nga-ran hi hoo-ahn",
-        meaning: "My name is Juan.",
-      },
-      {
-        id: "6",
-        text: "Oo, maupay man.",
-        respelling: "o-o ma-u-pay man",
-        meaning: "Yes, I am fine.",
-      },
-      {
-        id: "7",
-        text: "Taga Tacloban ako.",
-        respelling: "ta-ga tac-lo-ban a-ko",
-        meaning: "I am from Tacloban.",
+        text: "Maupay nga aga!",
+        meaning: "Good morning!",
       },
     ],
   },

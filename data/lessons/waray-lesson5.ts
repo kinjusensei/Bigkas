@@ -6,8 +6,11 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pronunciation, pattern, fill-in, arrange, fourth option, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Easy mode: the activities (matching, multiple choice, fill in the blanks,
+// arrange the words, speaking, assessment) are from the Waray speaker
+// questionnaire, Part 1 – Easy (docs/waray/Waray Questionnaire.pdf), copied
+// exactly; each is marked "// From speaker questionnaire, item #N". The
+// inferred drafts they replaced are in docs/easy-mode-removed/waray-lesson5.md.
 
 export const warayLesson5: StructuredLesson = {
   lessonId: "waray_5",
@@ -31,237 +34,33 @@ export const warayLesson5: StructuredLesson = {
     "Ask and answer basic questions about someone's family.",
     "Describe the size and relationships of their family.",
   ],
+  // Lesson Assessment (Easy mode: 2 questions, the speaker questionnaire's
+  // items #9–10).
   assessment: {
-    instructions: "Choose the correct answer. Each question is worth one point.",
+    instructions: "Choose the correct answer for each question.",
     passPercent: 70,
     questions: [
+      // From speaker questionnaire, item #9.
       {
         id: 1,
-        prompt: "What is the Waray word for father?",
+        prompt: "What does \"Pira an imo bugto?\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Tatay",
-          },
-          {
-            key: "B",
-            text: "Nanay",
-          },
-          {
-            key: "C",
-            text: "Lola",
-          },
-          {
-            key: "D",
-            text: "How many siblings do you have?",
-          },
+          { key: "A", text: "Who is your father?" },
+          { key: "B", text: "How many siblings do you have?" },
+          { key: "C", text: "Where is your family?" },
+          { key: "D", text: "Who is your grandmother?" },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire, item #10.
       {
         id: 2,
-        prompt: "What does bugto mean?",
+        prompt: "How do you say \"I love my family\" in Waray?",
         options: [
-          {
-            key: "A",
-            text: "Parent",
-          },
-          {
-            key: "B",
-            text: "Sibling",
-          },
-          {
-            key: "C",
-            text: "Cousin",
-          },
-          {
-            key: "D",
-            text: "Pira na an oras?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 3,
-        prompt: "What is the Waray word for younger sibling?",
-        options: [
-          {
-            key: "A",
-            text: "Magurang",
-          },
-          {
-            key: "B",
-            text: "Manghod",
-          },
-          {
-            key: "C",
-            text: "Apo",
-          },
-          {
-            key: "D",
-            text: "Tatay",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What does akon mean?",
-        options: [
-          {
-            key: "A",
-            text: "My",
-          },
-          {
-            key: "B",
-            text: "Your",
-          },
-          {
-            key: "C",
-            text: "Their",
-          },
-          {
-            key: "D",
-            text: "Tatay",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for grandmother?",
-        options: [
-          {
-            key: "A",
-            text: "Tiya",
-          },
-          {
-            key: "B",
-            text: "Lola",
-          },
-          {
-            key: "C",
-            text: "Tiyo",
-          },
-          {
-            key: "D",
-            text: "Cousin",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "How do you say \"This is my family\"?",
-        options: [
-          {
-            key: "A",
-            text: "Amo ini an akon pamilya.",
-          },
-          {
-            key: "B",
-            text: "Pira na an oras?",
-          },
-          {
-            key: "C",
-            text: "Ano nga adlaw yana?",
-          },
-          {
-            key: "D",
-            text: "Where is your family?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "What does Pira an imo bugto? mean?",
-        options: [
-          {
-            key: "A",
-            text: "Who is your father?",
-          },
-          {
-            key: "B",
-            text: "How many siblings do you have?",
-          },
-          {
-            key: "C",
-            text: "Where is your family?",
-          },
-          {
-            key: "D",
-            text: "Hinigugma ko an akon pamilya.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What does iya mean?",
-        options: [
-          {
-            key: "A",
-            text: "His / Her",
-          },
-          {
-            key: "B",
-            text: "My",
-          },
-          {
-            key: "C",
-            text: "Our",
-          },
-          {
-            key: "D",
-            text: "Apo",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What is the Waray word for home or house?",
-        options: [
-          {
-            key: "A",
-            text: "Balay",
-          },
-          {
-            key: "B",
-            text: "Bulan",
-          },
-          {
-            key: "C",
-            text: "Tuig",
-          },
-          {
-            key: "D",
-            text: "Lola",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "How do you say \"I love my family\"?",
-        options: [
-          {
-            key: "A",
-            text: "Hinigugma ko an akon pamilya.",
-          },
-          {
-            key: "B",
-            text: "Makadto ako buwas.",
-          },
-          {
-            key: "C",
-            text: "Pira na an oras?",
-          },
-          {
-            key: "D",
-            text: "Lola",
-          },
+          { key: "A", text: "Hinigugma ko an akon pamilya." },
+          { key: "B", text: "Makadto ako buwas." },
+          { key: "C", text: "Pira na an oras?" },
+          { key: "D", text: "Amo ini an akon balay." },
         ],
         answerKey: "A",
       },
@@ -294,218 +93,78 @@ export const warayLesson5: StructuredLesson = {
       note: "You may use your actual family information or create an imaginary family for this activity.",
     },
   ],
+  // Activity 1 (Easy mode: 5 pairs). From the speaker questionnaire (docs/waray/Waray Questionnaire.pdf), item #1: the pairs
+  // follow its answer key's letters; its unused Column B options are the
+  // distractors. The items replaced are in docs/easy-mode-removed/waray-lesson5.md.
   matchActivity: {
     title: "Match the Family Members",
-    instructions: "Match each English word with its correct Waray equivalent.",
+    instructions: "Match each English family member with its correct Waray equivalent.",
+    // Answers "Amay / Tatay" and "Iroy / Nanay" kept exactly as written.
     pairs: [
-      {
-        id: "1",
-        term: "Father",
-        answer: "Tatay",
-      },
-      {
-        id: "2",
-        term: "Mother",
-        answer: "Nanay",
-      },
-      {
-        id: "3",
-        term: "Brother",
-        answer: "Bugto nga lalaki",
-      },
-      {
-        id: "4",
-        term: "Grandmother",
-        answer: "Lola",
-      },
-      {
-        id: "5",
-        term: "Younger sibling",
-        answer: "Manghod",
-      },
+      { id: "1", term: "Father", answer: "Amay / Tatay" },
+      { id: "2", term: "Mother", answer: "Iroy / Nanay" },
+      { id: "3", term: "Brother", answer: "Bugto nga lalaki" },
+      { id: "4", term: "Grandmother", answer: "Lola" },
+      { id: "5", term: "Younger sibling", answer: "Manghod" },
     ],
+    distractors: ["Tiyo","Magurang","Patod","Pamilya"],
   },
+  // Multiple choice (Easy mode: 3 questions, the speaker questionnaire's
+  // items #2–4).
   choiceActivity: {
-    title: "Choose the Correct Answer",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire, item #2.
       {
         id: 1,
         prompt: "What is the Waray word for family?",
         options: [
-          {
-            key: "A",
-            text: "Balay",
-          },
-          {
-            key: "B",
-            text: "Pamilya",
-          },
-          {
-            key: "C",
-            text: "Bugto",
-          },
+          { key: "A", text: "Balay" },
+          { key: "B", text: "Pamilya" },
+          { key: "C", text: "Bugto" },
+          { key: "D", text: "Kapamilya" },
         ],
         answerKey: "B",
-        title: "Choose the Correct Answer",
-        instructions: "Select the correct Waray word.",
       },
+      // From speaker questionnaire, item #3.
       {
         id: 2,
-        prompt: "What does magurang mean?",
+        prompt: "What does \"Magurang\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Older sibling",
-          },
-          {
-            key: "B",
-            text: "Younger sibling",
-          },
-          {
-            key: "C",
-            text: "Grandfather",
-          },
+          { key: "A", text: "Younger sibling" },
+          { key: "B", text: "Older sibling" },
+          { key: "C", text: "Grandfather" },
+          { key: "D", text: "Cousin" },
         ],
-        answerKey: "A",
-        title: "Choose the Correct Answer",
-        instructions: "Select the correct Waray word.",
+        answerKey: "B",
       },
+      // From speaker questionnaire, item #4.
       {
         id: 3,
-        prompt: "What is the Waray word for grandmother?",
+        prompt: "What does \"Akon\" mean?",
         options: [
-          {
-            key: "A",
-            text: "Tiya",
-          },
-          {
-            key: "B",
-            text: "Lola",
-          },
-          {
-            key: "C",
-            text: "Nanay",
-          },
-        ],
-        answerKey: "B",
-        title: "Choose the Correct Answer",
-        instructions: "Select the correct Waray word.",
-      },
-      {
-        id: 4,
-        prompt: "What does akon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Your",
-          },
-          {
-            key: "B",
-            text: "Their",
-          },
-          {
-            key: "C",
-            text: "My",
-          },
+          { key: "A", text: "Your" },
+          { key: "B", text: "Their" },
+          { key: "C", text: "My" },
+          { key: "D", text: "His or her" },
         ],
         answerKey: "C",
-        title: "Choose the Correct Answer",
-        instructions: "Select the correct Waray word.",
-      },
-      {
-        id: 5,
-        prompt: "Amo ini an ______ tatay.",
-        options: [
-          {
-            key: "A",
-            text: "akon",
-          },
-          {
-            key: "B",
-            text: "imo",
-          },
-          {
-            key: "C",
-            text: "ira",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "May duha ako nga ______.",
-        options: [
-          {
-            key: "A",
-            text: "bulan",
-          },
-          {
-            key: "B",
-            text: "bugto",
-          },
-          {
-            key: "C",
-            text: "adlaw",
-          },
-        ],
-        answerKey: "B",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
-      },
-      {
-        id: 7,
-        prompt: "Hinigugma ko an akon ______.",
-        options: [
-          {
-            key: "A",
-            text: "pamilya",
-          },
-          {
-            key: "B",
-            text: "oras",
-          },
-          {
-            key: "C",
-            text: "semana",
-          },
-        ],
-        answerKey: "A",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word to complete each sentence.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Same XP as Kapampangan Easy (60).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Practice + Phrase Recognition",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Family Explorer Badge",
-      description: "Awarded to learners who successfully identify family members and use basic Waray expressions to describe family relationships.",
-    },
+    badge: {"name":"Family Explorer Badge","description":"Awarded to learners who successfully identify family members and use basic Waray expressions to describe family relationships."},
     completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
@@ -515,219 +174,66 @@ export const warayLesson5: StructuredLesson = {
     "Ask and answer simple questions about family members.",
     "Use possessive words such as akon, imo, and iya in basic sentences.",
   ],
+  // Fill in the blanks (Easy mode: 2 items, the speaker questionnaire's items
+  // #5–6). Each item's chips are its own choices from the questionnaire.
   fillInBlanks: {
     title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
+    instructions: "Complete the sentence using the correct word from the choices.",
     items: [
+      // From speaker questionnaire, item #5.
+      // Status: developer-added hint, to confirm (the questionnaire has none;
+      // without it another chip could also fit).
       {
         id: "1",
-        sentence: "Amo ini an akon ___.",
-        hint: "This is my family.",
-        answer: "pamilya",
-        wordBank: [
-          "pamilya",
-          "Tiya",
-          "Lola",
-          "Ira",
-        ],
+        sentence: "Amo ini an __________ amay.",
+        hint: "This is my father.",
+        answer: "akon",
+        wordBank: ["akon","imo","ira","iya","amon","aton"],
       },
+      // From speaker questionnaire, item #6.
+      // Status: developer-added hint, to confirm (the questionnaire has none;
+      // without it another chip could also fit).
       {
         id: "2",
-        sentence: "Amo ini an akon ___.",
-        hint: "This is my father.",
-        answer: "tatay",
-        wordBank: [
-          "Sobrino",
-          "Lolo",
-          "tatay",
-          "Manghod",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Amo ini an akon ___.",
-        hint: "This is my mother.",
-        answer: "nanay",
-        wordBank: [
-          "Akon",
-          "Kag-anak",
-          "nanay",
-          "Ig-agaw",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "May usa ako nga ___ nga lalaki.",
-        hint: "I have one brother.",
+        sentence: "May duha ako nga __________.",
+        hint: "I have two siblings.",
         answer: "bugto",
-        wordBank: [
-          "Ira",
-          "bugto",
-          "Anak",
-          "Asawa",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Pira an ___ bugto?",
-        hint: "How many siblings do you have?",
-        answer: "imo",
-        wordBank: [
-          "Tiyo",
-          "Nanay",
-          "Asawa",
-          "imo",
-        ],
+        wordBank: ["bulan","bugto","adlaw","pamilya","balay","tuig"],
       },
     ],
   },
+  // Arrange the Words (Easy mode: 1 item, the speaker questionnaire's item
+  // #7). The card shows the English ("Make this sentence in Waray: …").
+  // Tiles are lower-case except names and days; the questionnaire's extra
+  // words are the distractor tiles.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Arrange the words to form the correct Waray sentence.",
     items: [
+      // From speaker questionnaire, item #7.
       {
         id: "1",
-        words: [
-          "akon",
-          "pamilya",
-          "an",
-          "ini",
-          "Amo",
-        ],
-        answer: [
-          "Amo",
-          "ini",
-          "an",
-          "akon",
-          "pamilya",
-        ],
+        words: ["amo","ini","an","akon","pamilya"],
+        answer: ["amo","ini","an","akon","pamilya"],
         display: "Amo ini an akon pamilya.",
         meaning: "This is my family.",
-      },
-      {
-        id: "2",
-        words: [
-          "ini",
-          "akon",
-          "an",
-          "Amo",
-          "tatay",
-        ],
-        answer: [
-          "Amo",
-          "ini",
-          "an",
-          "akon",
-          "tatay",
-        ],
-        display: "Amo ini an akon tatay.",
-        meaning: "This is my father.",
-      },
-      {
-        id: "3",
-        words: [
-          "ini",
-          "an",
-          "Amo",
-          "nanay",
-          "akon",
-        ],
-        answer: [
-          "Amo",
-          "ini",
-          "an",
-          "akon",
-          "nanay",
-        ],
-        display: "Amo ini an akon nanay.",
-        meaning: "This is my mother.",
-      },
-      {
-        id: "4",
-        words: [
-          "bugto",
-          "Pira",
-          "an",
-          "imo",
-        ],
-        answer: [
-          "Pira",
-          "an",
-          "imo",
-          "bugto",
-        ],
-        display: "Pira an imo bugto?",
-        meaning: "How many siblings do you have?",
-      },
-      {
-        id: "5",
-        words: [
-          "Duha",
-          "akon",
-          "bugto",
-          "an",
-        ],
-        answer: [
-          "Duha",
-          "an",
-          "akon",
-          "bugto",
-        ],
-        display: "Duha an akon bugto.",
-        meaning: "I have two siblings.",
+        distractors: ["balay"],
       },
     ],
   },
+  // Speaking (Easy mode: 1 phrase, the speaker questionnaire's item #8).
+  // The phrases replaced are in docs/easy-mode-removed/waray-lesson5.md.
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_5",
     phrases: [
+      // From speaker questionnaire, item #8.
       {
         id: "1",
-        text: "Amo ini an akon pamilya.",
-        respelling: "A-mo I-ni an A-kon pa-MIL-ya",
-        meaning: "This is my family.",
-        audioUrl: require("../../assets/audio/Lesson Waray/amo ini an akon pamilya.aac"),
-      },
-      {
-        id: "2",
-        text: "May usa ako nga bugto nga lalaki.",
-        respelling: "May U-sa A-ko nga BUG-to nga la-LA-ki",
-        meaning: "I have one brother.",
-        audioUrl: require("../../assets/audio/Lesson Waray/may usa ako nga bugto nga lalaki.aac"),
-      },
-      {
-        id: "3",
-        text: "May bugto ka ba?",
-        respelling: "May BUG-to ka ba?",
-        meaning: "Do you have brothers or sisters?",
-      },
-      {
-        id: "4",
-        text: "Hinigugma ko an akon pamilya.",
-        respelling: "hi-ni-GUG-ma ko an A-kon pa-MIL-ya",
-        meaning: "I love my family.",
-        audioUrl: require("../../assets/audio/Lesson Waray/hinigugma ko an akon pamilya.aac"),
-      },
-      {
-        id: "5",
-        text: "May bugto ako nga lalaki.",
-        respelling: "may bug-to a-ko nga la-la-ki",
-        meaning: "I have a brother.",
-      },
-      {
-        id: "6",
-        text: "Nag-uukoy kami ha Samar.",
-        respelling: "nag-u-u-koy ka-mi ha sa-mar",
-        meaning: "We live in Samar.",
-      },
-      {
-        id: "7",
-        text: "Iya bugto",
-        respelling: "ee-yah bug-to",
-        meaning: "His/Her sibling",
+        text: "Amo ini an akon nanay.",
+        meaning: "This is my mother.",
       },
     ],
   },
