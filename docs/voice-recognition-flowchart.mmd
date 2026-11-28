@@ -1,0 +1,37 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"DejaVu Sans, Arial, sans-serif","fontSize":"15px","primaryColor":"#ECEAFA","primaryBorderColor":"#5B4FB0","primaryTextColor":"#1C1A2E","lineColor":"#3F2FA0","clusterBkg":"#F8F7FD","clusterBorder":"#CFCAF0"}, "flowchart":{"curve":"basis","nodeSpacing":40,"rankSpacing":46,"padding":14}}}%%
+flowchart TD
+  S([Start: learner taps the mic and speaks]):::term
+  A["<b>Phone speech recognition</b><br/>expo-speech-recognition · Filipino (fil-PH)<br/>live transcript + recording saved (WAV)"]:::phone
+  B["<b>Smart matching</b><br/>normalize → fold sound-alike letters<br/>→ Levenshtein distance · accepted variants<br/>→ every expected word, in order"]:::phone
+  C{"All expected<br/>words matched?"}:::dec
+  OK1([Correct ✓]):::ok
+  D{"Recording saved?<br/>(Android 13+)"}:::dec
+  E["<b>POST /transcribe</b> (HTTPS via ngrok)<br/>recording + lesson language<br/>access key checked (X-API-Key)"]:::server
+  G{"Server<br/>answered?"}:::dec
+  H["Load audio · 16 kHz mono"]:::server
+  I["<b>Sapin-sapin AI</b> · Whisper-small<br/>fine-tuned for the lesson language<br/>(Tagalog · Kapampangan · Waray)"]:::server
+  J["Log-Mel spectrogram (80 × 3000)<br/>→ Transformer encoder (12 layers)<br/>→ decoder (12 layers) · greedy decoding"]:::server
+  K["Transcript"]:::server
+  L["<b>Smart matching</b> on the transcript<br/>or similarity ≥ 0.8"]:::phone
+  M{"Matched?"}:::dec
+  OK2([Correct ✓ · checked by Sapin-sapin AI]):::ok
+  NO([Not matched<br/>Easy → Try again<br/>Intermediate / Hard → answer shown]):::bad
+  KEY["<b>Where each step runs</b><br/>purple = on the phone (app)<br/>blue = Bigkas server on the PC"]:::key
+
+  S --> A --> B --> C
+  C -- Yes --> OK1
+  C -- No --> D
+  D -- Yes --> E --> G
+  D -- "No: nothing to send" --> NO
+  G -- Yes --> H --> I --> J --> K --> L --> M
+  G -- "No: offline / timeout<br/>(keep the phone's result)" --> NO
+  M -- Yes --> OK2
+  M -- No --> NO
+
+  classDef term fill:#5B4FB0,stroke:#3F2FA0,color:#fff,font-weight:bold
+  classDef phone fill:#ECEAFA,stroke:#5B4FB0,color:#1C1A2E
+  classDef server fill:#E3F0FB,stroke:#2F6EA8,color:#11324F
+  classDef dec fill:#FFF6D6,stroke:#B7791F,color:#1C1A2E
+  classDef ok fill:#E3F5EA,stroke:#1F8A5B,color:#14633A,font-weight:bold
+  classDef bad fill:#FDECEC,stroke:#B3261E,color:#7A1A14
+  classDef key fill:#FFFFFF,stroke:#CFCAF0,color:#1C1A2E

@@ -1,0 +1,37 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"DejaVu Sans, Arial, sans-serif","fontSize":"15px","primaryColor":"#ECEAFA","primaryBorderColor":"#5B4FB0","primaryTextColor":"#1C1A2E","lineColor":"#3F2FA0","clusterBkg":"#F8F7FD","clusterBorder":"#CFCAF0"}, "flowchart":{"curve":"basis","nodeSpacing":40,"rankSpacing":46,"padding":14}}}%%
+flowchart TD
+  S([The student finishes speaking]):::term
+  A["Open the saved recording"]
+  B["Cut it into tiny pieces<br/>(about 1/16 of a second each)"]
+  C["Ignore pieces that are too quiet<br/>(silence or background noise)"]
+  F["For every loud piece, <b>YIN</b> measures<br/>how high or low the voice is (in Hz)"]
+  G["Keep only normal voice values<br/>(60 to 450 Hz)"]
+  I{"Enough good<br/>pieces?"}:::dec
+  U(["“I couldn't hear your voice clearly.<br/>Please try again.”"]):::bad
+  J["Remove strange jumps<br/>(readings suddenly much higher or lower)"]
+  L["Find the voice's middle value"]
+  LV{"How high is<br/>the voice?"}:::dec
+  LO["Low<br/>(140 Hz and below)"]
+  ME["Medium<br/>(141 to 220 Hz)"]
+  HI["High<br/>(above 220 Hz)"]
+  SH["Also check: does the voice<br/>go up, go down or stay level at the end?"]
+  N["Compare with how the phrase should sound<br/>(statements go down, questions go up)"]
+  O(["Show the pitch graph and a tip<br/>(this never changes the score)"]):::ok
+
+  S --> A --> B --> C --> F --> G --> I
+  I -- No --> U
+  I -- Yes --> J --> L --> LV
+  LV --> LO
+  LV --> ME
+  LV --> HI
+  L --> SH
+  LO --> N
+  ME --> N
+  HI --> N
+  SH --> N
+  N --> O
+
+  classDef term fill:#5B4FB0,stroke:#3F2FA0,color:#fff,font-weight:bold
+  classDef dec fill:#FFF6D6,stroke:#B7791F,color:#1C1A2E
+  classDef ok fill:#E3F5EA,stroke:#1F8A5B,color:#14633A,font-weight:bold
+  classDef bad fill:#FDECEC,stroke:#B3261E,color:#7A1A14

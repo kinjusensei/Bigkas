@@ -1,0 +1,54 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"DejaVu Sans, Arial, sans-serif","fontSize":"15px","primaryColor":"#ECEAFA","primaryBorderColor":"#5B4FB0","primaryTextColor":"#1C1A2E","lineColor":"#3F2FA0","clusterBkg":"#F8F7FD","clusterBorder":"#CFCAF0"}, "flowchart":{"curve":"basis","nodeSpacing":40,"rankSpacing":44,"padding":14}}}%%
+flowchart TD
+  S([Start: recording ends]):::term
+  A["Read the saved recording<br/>16-bit PCM WAV → mono samples (16 kHz)"]
+  B["Split into frames<br/>1,024 samples · 50% overlap"]
+  C["Energy (RMS) of every frame<br/>noise floor = median RMS × 0.5<br/>threshold = max(0.01, 3 × noise floor)"]
+  subgraph LOOP["For each frame"]
+    E{"Louder than<br/>the threshold?"}:::dec
+    F["<b>YIN algorithm</b><br/>estimates the fundamental frequency F0 (Hz)"]
+    G{"60 ≤ F0 ≤ 450 Hz?"}:::dec
+    H["Keep the pitch point"]
+    X["Skip the frame"]:::skip
+  end
+  I{"At least 5<br/>pitch points?"}:::dec
+  J["Remove outliers<br/>points more than 7 semitones from the median<br/>(octave jumps)"]
+  K{"At least 5<br/>stable points?"}:::dec
+  L["Median F0 of the stable points"]
+  subgraph RESULT["Classify"]
+    LV{"Pitch level"}:::dec
+    LO["Low<br/>60–140 Hz"]
+    ME["Medium<br/>141–220 Hz"]
+    HI["High<br/>221–450 Hz"]
+    SH["Pitch shape<br/>end vs middle (semitones)<br/>> +1.5 rise · < −1.5 fall · else level"]
+  end
+  N["Compare with the lesson's target tone<br/>and the guide shape (statement falls · question rises)"]
+  O([Feedback: pitch graph + comment · never scored]):::ok
+  U([Unknown: “I couldn't hear a stable pitch.<br/>Try again in a clear, steady voice.”]):::bad
+
+  S --> A --> B --> C --> E
+  E -- No --> X
+  E -- Yes --> F --> G
+  G -- No --> X
+  G -- Yes --> H
+  H --> I
+  X -.-> I
+  I -- No --> U
+  I -- Yes --> J --> K
+  K -- No --> U
+  K -- Yes --> L --> LV
+  LV -- "≤ 140 Hz" --> LO
+  LV -- "≤ 220 Hz" --> ME
+  LV -- "> 220 Hz" --> HI
+  L --> SH
+  LO --> N
+  ME --> N
+  HI --> N
+  SH --> N
+  N --> O
+
+  classDef term fill:#5B4FB0,stroke:#3F2FA0,color:#fff,font-weight:bold
+  classDef dec fill:#FFF6D6,stroke:#B7791F,color:#1C1A2E
+  classDef ok fill:#E3F5EA,stroke:#1F8A5B,color:#14633A,font-weight:bold
+  classDef bad fill:#FDECEC,stroke:#B3261E,color:#7A1A14
+  classDef skip fill:#F3F4F6,stroke:#9CA3AF,color:#4B5563

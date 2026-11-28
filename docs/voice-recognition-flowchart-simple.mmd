@@ -1,0 +1,35 @@
+%%{init: {"theme":"base","themeVariables":{"fontFamily":"DejaVu Sans, Arial, sans-serif","fontSize":"15px","primaryColor":"#ECEAFA","primaryBorderColor":"#5B4FB0","primaryTextColor":"#1C1A2E","lineColor":"#3F2FA0","clusterBkg":"#F8F7FD","clusterBorder":"#CFCAF0"}, "flowchart":{"curve":"basis","nodeSpacing":40,"rankSpacing":46,"padding":14}}}%%
+flowchart TD
+  S([The student says the word]):::term
+  A["The <b>phone listens</b><br/>and writes down what it heard<br/>(it also saves the recording)"]:::phone
+  B["The app <b>checks the words</b><br/>(small spelling differences are OK)"]:::phone
+  C{"Do the words<br/>match?"}:::dec
+  OK1([Correct!]):::ok
+  D{"Was the recording<br/>saved?"}:::dec
+  E["Send the recording to the<br/><b>Bigkas computer</b><br/>(secure connection)"]:::server
+  G{"Did the computer<br/>answer?"}:::dec
+  I["<b>Sapin-sapin AI</b> listens to the recording again<br/>(made for Tagalog, Kapampangan and Waray)"]:::server
+  K["It writes down what it heard"]:::server
+  L["The app <b>checks the words again</b>"]:::phone
+  M{"Do the words<br/>match now?"}:::dec
+  OK2([Correct!<br/>checked by Sapin-sapin AI]):::ok
+  NO([Not correct yet<br/>Easy: try again<br/>Intermediate and Hard: the right answer is shown]):::bad
+  KEY["<b>Colors</b><br/>purple = on the student's phone<br/>blue = on the Bigkas computer"]:::key
+
+  S --> A --> B --> C
+  C -- Yes --> OK1
+  C -- No --> D
+  D -- Yes --> E --> G
+  D -- No --> NO
+  G -- Yes --> I --> K --> L --> M
+  G -- "No: use the<br/>phone's answer" --> NO
+  M -- Yes --> OK2
+  M -- No --> NO
+
+  classDef term fill:#5B4FB0,stroke:#3F2FA0,color:#fff,font-weight:bold
+  classDef phone fill:#ECEAFA,stroke:#5B4FB0,color:#1C1A2E
+  classDef server fill:#E3F0FB,stroke:#2F6EA8,color:#11324F
+  classDef dec fill:#FFF6D6,stroke:#B7791F,color:#1C1A2E
+  classDef ok fill:#E3F5EA,stroke:#1F8A5B,color:#14633A,font-weight:bold
+  classDef bad fill:#FDECEC,stroke:#B3261E,color:#7A1A14
+  classDef key fill:#FFFFFF,stroke:#CFCAF0,color:#1C1A2E
