@@ -1,0 +1,692 @@
+[
+  {
+    "mode": "Easy",
+    "no": 1,
+    "type": "card",
+    "waray": "Liso",
+    "english": "Seed",
+    "choices": [
+      "One thousand",
+      "Seed",
+      "Point",
+      "Yellow"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Liso\" mean?",
+    "answer": "Seed"
+  },
+  {
+    "mode": "Easy",
+    "no": 2,
+    "type": "card",
+    "waray": "Pamati",
+    "english": "Listen",
+    "choices": [
+      "Listen",
+      "Three",
+      "Seventy",
+      "Where"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Pamati\" mean?",
+    "answer": "Listen"
+  },
+  {
+    "mode": "Easy",
+    "no": 3,
+    "type": "card",
+    "waray": "Katorse",
+    "english": "Fourteen",
+    "choices": [
+      "Fourteen",
+      "Together",
+      "Plant",
+      "Four"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Katorse\" mean?",
+    "answer": "Fourteen"
+  },
+  {
+    "mode": "Easy",
+    "no": 4,
+    "type": "card",
+    "waray": "Gutiay",
+    "english": "Small",
+    "choices": [
+      "Your",
+      "Small",
+      "Wild",
+      "Cousin"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Gutiay\" mean?",
+    "answer": "Small"
+  },
+  {
+    "mode": "Easy",
+    "no": 5,
+    "type": "speak",
+    "waray": "Tinuod?",
+    "english": "Really?",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Really?\" in Waray.",
+    "answer": "Tinuod?"
+  },
+  {
+    "mode": "Easy",
+    "no": 6,
+    "type": "fill",
+    "waray": "Maupay nga kulop",
+    "english": "Good afternoon",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Good afternoon\".",
+    "answer": "Maupay nga kulop"
+  },
+  {
+    "mode": "Easy",
+    "no": 7,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Bugto",
+        "english": "Sibling"
+      },
+      {
+        "waray": "Kanding",
+        "english": "Goat"
+      },
+      {
+        "waray": "Alibangbang",
+        "english": "Butterfly"
+      }
+    ],
+    "prompt": "Match Bugto, Kanding, Alibangbang to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Easy",
+    "no": 8,
+    "type": "fill",
+    "waray": "Buotan",
+    "english": "Kind",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Kind\".",
+    "answer": "Buotan"
+  },
+  {
+    "mode": "Easy",
+    "no": 9,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Hin-o",
+        "english": "Who"
+      },
+      {
+        "waray": "Semana",
+        "english": "Week"
+      },
+      {
+        "waray": "Tawo",
+        "english": "Person"
+      }
+    ],
+    "prompt": "Match Hin-o, Semana, Tawo to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Easy",
+    "no": 10,
+    "type": "fer",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": null,
+    "prompt": "Show a happy face to the camera.",
+    "answer": "happy"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 1,
+    "type": "card",
+    "waray": "Husto",
+    "english": "Correct",
+    "choices": [
+      "Correct",
+      "Peaceful",
+      "Lively",
+      "Brave"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Husto\" mean?",
+    "answer": "Correct"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 2,
+    "type": "card",
+    "waray": "Kada aga",
+    "english": "Every morning",
+    "choices": [
+      "Understand",
+      "Eat",
+      "Because",
+      "Every morning"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Kada aga\" mean?",
+    "answer": "Every morning"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 3,
+    "type": "card",
+    "waray": "Sayop",
+    "english": "Incorrect",
+    "choices": [
+      "Right",
+      "Beside",
+      "Incorrect",
+      "Need"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Sayop\" mean?",
+    "answer": "Incorrect"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 4,
+    "type": "card",
+    "waray": "May-ada",
+    "english": "Available",
+    "choices": [
+      "Church",
+      "Wide",
+      "Sleep",
+      "Available"
+    ],
+    "pairs": null,
+    "prompt": "What does \"May-ada\" mean?",
+    "answer": "Available"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 5,
+    "type": "card",
+    "waray": "Baton",
+    "english": "Answer",
+    "choices": [
+      "After",
+      "Lazy",
+      "Sell",
+      "Answer"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Baton\" mean?",
+    "answer": "Answer"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 6,
+    "type": "speak",
+    "waray": "Pag-amping",
+    "english": "Take care.",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Take care.\" in Waray.",
+    "answer": "Pag-amping"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 7,
+    "type": "speak",
+    "waray": "Alayon, igsaysay",
+    "english": "Please explain",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Please explain\" in Waray.",
+    "answer": "Alayon, igsaysay"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 8,
+    "type": "fill",
+    "waray": "Kasagaran",
+    "english": "Usually",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Usually\".",
+    "answer": "Kasagaran"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 9,
+    "type": "fill",
+    "waray": "Paonan-o",
+    "english": "How",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"How\".",
+    "answer": "Paonan-o"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 10,
+    "type": "fill",
+    "waray": "Rason",
+    "english": "Reason",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Reason\".",
+    "answer": "Rason"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 11,
+    "type": "fill",
+    "waray": "Halipot",
+    "english": "Short",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Short\".",
+    "answer": "Halipot"
+  },
+  {
+    "mode": "Intermediate",
+    "no": 12,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Matig-a",
+        "english": "Hard"
+      },
+      {
+        "waray": "Bulig",
+        "english": "Help"
+      },
+      {
+        "waray": "Kwarta",
+        "english": "Money"
+      }
+    ],
+    "prompt": "Match Matig-a, Bulig, Kwarta to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Intermediate",
+    "no": 13,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Samok",
+        "english": "Noisy"
+      },
+      {
+        "waray": "Baybayon",
+        "english": "Beach"
+      },
+      {
+        "waray": "Pahuway",
+        "english": "Rest"
+      }
+    ],
+    "prompt": "Match Samok, Baybayon, Pahuway to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Intermediate",
+    "no": 14,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Hatag",
+        "english": "Give"
+      },
+      {
+        "waray": "Mag-ampo",
+        "english": "Pray"
+      },
+      {
+        "waray": "Umuli",
+        "english": "Go home"
+      }
+    ],
+    "prompt": "Match Hatag, Mag-ampo, Umuli to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Intermediate",
+    "no": 15,
+    "type": "fer",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": null,
+    "prompt": "Show a shocked face to the camera.",
+    "answer": "shocked"
+  },
+  {
+    "mode": "Advanced",
+    "no": 1,
+    "type": "card",
+    "waray": "Nahipausa",
+    "english": "Surprised",
+    "choices": [
+      "Even if",
+      "Advantage",
+      "Helpful",
+      "Surprised"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Nahipausa\" mean?",
+    "answer": "Surprised"
+  },
+  {
+    "mode": "Advanced",
+    "no": 2,
+    "type": "card",
+    "waray": "Sugad hito",
+    "english": "Consequently",
+    "choices": [
+      "Important",
+      "However",
+      "Consequently",
+      "Afraid"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Sugad hito\" mean?",
+    "answer": "Consequently"
+  },
+  {
+    "mode": "Advanced",
+    "no": 3,
+    "type": "card",
+    "waray": "Sentensya",
+    "english": "Sentence",
+    "choices": [
+      "Difficult",
+      "Sentence",
+      "Tired",
+      "Choice"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Sentensya\" mean?",
+    "answer": "Sentence"
+  },
+  {
+    "mode": "Advanced",
+    "no": 4,
+    "type": "card",
+    "waray": "Berbo",
+    "english": "Verb",
+    "choices": [
+      "Verb",
+      "While",
+      "Enjoyable",
+      "Point of view"
+    ],
+    "pairs": null,
+    "prompt": "What does \"Berbo\" mean?",
+    "answer": "Verb"
+  },
+  {
+    "mode": "Advanced",
+    "no": 5,
+    "type": "speak",
+    "waray": "Nawara ako.",
+    "english": "I am lost.",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"I am lost.\" in Waray.",
+    "answer": "Nawara ako."
+  },
+  {
+    "mode": "Advanced",
+    "no": 6,
+    "type": "speak",
+    "waray": "Amo ba?",
+    "english": "Is that so?",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Is that so?\" in Waray.",
+    "answer": "Amo ba?"
+  },
+  {
+    "mode": "Advanced",
+    "no": 7,
+    "type": "speak",
+    "waray": "Magbinuligay kita.",
+    "english": "Let us work together.",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Let us work together.\" in Waray.",
+    "answer": "Magbinuligay kita."
+  },
+  {
+    "mode": "Advanced",
+    "no": 8,
+    "type": "speak",
+    "waray": "Pagpahayahay la.",
+    "english": "Make yourself comfortable.",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Say \"Make yourself comfortable.\" in Waray.",
+    "answer": "Pagpahayahay la."
+  },
+  {
+    "mode": "Advanced",
+    "no": 9,
+    "type": "fill",
+    "waray": "Pagbag-o",
+    "english": "Change",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Change\".",
+    "answer": "Pagbag-o"
+  },
+  {
+    "mode": "Advanced",
+    "no": 10,
+    "type": "fill",
+    "waray": "Aksyon",
+    "english": "Action",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Action\".",
+    "answer": "Aksyon"
+  },
+  {
+    "mode": "Advanced",
+    "no": 11,
+    "type": "fill",
+    "waray": "Karuyag ko",
+    "english": "I like",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"I like\".",
+    "answer": "Karuyag ko"
+  },
+  {
+    "mode": "Advanced",
+    "no": 12,
+    "type": "fill",
+    "waray": "Kinukulbaan",
+    "english": "Nervous",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"Nervous\".",
+    "answer": "Kinukulbaan"
+  },
+  {
+    "mode": "Advanced",
+    "no": 13,
+    "type": "fill",
+    "waray": "Siyahan",
+    "english": "First",
+    "choices": null,
+    "pairs": null,
+    "prompt": "Type the Waray word for \"First\".",
+    "answer": "Siyahan"
+  },
+  {
+    "mode": "Advanced",
+    "no": 14,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Mapasigarbohon",
+        "english": "Proud"
+      },
+      {
+        "waray": "Masayon",
+        "english": "Easy"
+      },
+      {
+        "waray": "Nahitabo",
+        "english": "Happened"
+      }
+    ],
+    "prompt": "Match Mapasigarbohon, Masayon, Nahitabo to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Advanced",
+    "no": 15,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Hinungdan",
+        "english": "Cause"
+      },
+      {
+        "waray": "Mapasalamaton",
+        "english": "Thankful"
+      },
+      {
+        "waray": "Katuyoan",
+        "english": "Purpose"
+      }
+    ],
+    "prompt": "Match Hinungdan, Mapasalamaton, Katuyoan to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Advanced",
+    "no": 16,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Makapainteres",
+        "english": "Interesting"
+      },
+      {
+        "waray": "Dugang pa",
+        "english": "In addition"
+      },
+      {
+        "waray": "Para ha akon",
+        "english": "In my opinion"
+      }
+    ],
+    "prompt": "Match Makapainteres, Dugang pa, Para ha akon to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Advanced",
+    "no": 17,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Nasasagmuyo",
+        "english": "Disappointed"
+      },
+      {
+        "waray": "Pulong nga-ugat",
+        "english": "Root word"
+      },
+      {
+        "waray": "Nasisina",
+        "english": "Angry"
+      }
+    ],
+    "prompt": "Match Nasasagmuyo, Pulong nga-ugat, Nasisina to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Advanced",
+    "no": 18,
+    "type": "matching",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": [
+      {
+        "waray": "Durante",
+        "english": "During"
+      },
+      {
+        "waray": "Nababababaraka",
+        "english": "Worried"
+      },
+      {
+        "waray": "Eksperyensya",
+        "english": "Experience"
+      }
+    ],
+    "prompt": "Match Durante, Nababababaraka, Eksperyensya to their English meanings.",
+    "answer": null
+  },
+  {
+    "mode": "Advanced",
+    "no": 19,
+    "type": "fer",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": null,
+    "prompt": "Show a sad face to the camera.",
+    "answer": "sad"
+  },
+  {
+    "mode": "Advanced",
+    "no": 20,
+    "type": "fer",
+    "waray": null,
+    "english": null,
+    "choices": null,
+    "pairs": null,
+    "prompt": "Show a neutral face to the camera.",
+    "answer": "neutral"
+  }
+]
