@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pronunciation, pattern, match, choice, fill-in, wrong options, pass mark, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson15.md.
 
 export const warayLesson15: StructuredLesson = {
   lessonId: "waray_15",
@@ -87,610 +93,216 @@ export const warayLesson15: StructuredLesson = {
       ],
     },
   ],
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the following words into meaningful Waray sentences.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "ako",
-          "Nagbabasa",
-          "hin libro",
-        ],
-        answer: [
-          "Nagbabasa",
-          "ako",
-          "hin libro",
-        ],
-        display: "Nagbabasa ako hin libro.",
-        meaning: "I am reading a book.",
+        words: ["nagbabasa","ako"],
+        answer: ["nagbabasa","ako"],
+        display: "Nagbabasa ako.",
+        meaning: "I am reading.",
+        situation: "Your little brother wants you to play outside, but you're in the middle of a storybook. Tell him what you're doing.",
+        distractors: ["nagluluto","hiya","nag-aaram"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "hiya",
-          "nagluluto",
-          "Diri",
-        ],
-        answer: [
-          "Diri",
-          "hiya",
-          "nagluluto",
-        ],
-        display: "Diri hiya nagluluto.",
-        meaning: "She is not cooking.",
+        words: ["diri","ako","gutom"],
+        answer: ["diri","ako","gutom"],
+        display: "Diri ako gutom.",
+        meaning: "I am not hungry.",
+        situation: "Your grandmother offers you a second plate of food, but you've just eaten. Politely tell her you don't need any more.",
+        distractors: ["malipayon","hiya","nagbabasa"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Fix: spare tile "diin" replaced by "nagbabasa" (from #3/#7), because "Diin an imo libro?" is also a valid answer (L12's note: Hain and Diin both ask about location).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "an imo libro",
-          "Hain",
-        ],
-        answer: [
-          "Hain",
-          "an imo libro",
-        ],
+        words: ["hain","an","imo","libro"],
+        answer: ["hain","an","imo","libro"],
         display: "Hain an imo libro?",
         meaning: "Where is your book?",
-      },
-      {
-        id: "4",
-        words: [
-          "ha eskwelahan",
-          "Nag-aadal",
-          "kami",
-        ],
-        answer: [
-          "Nag-aadal",
-          "kami",
-          "ha eskwelahan",
-        ],
-        display: "Nag-aadal kami ha eskwelahan.",
-      },
-      {
-        id: "5",
-        words: [
-          "buwas",
-          "Makadto",
-          "hira",
-        ],
-        answer: [
-          "Makadto",
-          "hira",
-          "buwas",
-        ],
-        display: "Makadto hira buwas.",
+        situation: "Class is about to start, and your seatmate's desk is empty. Ask your seatmate where they put their book.",
+        distractors: ["balay","akon","nagbabasa"],
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "sentences",
-        label: "Sentence Parts Identification + Negative Sentence Practice + Question Formation",
-        xp: 30,
-      },
-      {
-        section: "vocabulary",
-        label: "Word Arrangement and Translation",
-        xp: 15,
-      },
-      {
-        section: "conversation",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Sentence Builder Badge",
-      description: "Awarded after successfully completing Lesson 15.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Sentence Builder Badge","description":"Awarded after successfully completing Lesson 15."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Words",
-    instructions: "Match the Waray expression with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "istorya",
-        answer: "a story",
-      },
-      {
-        id: "2",
-        term: "surat",
-        answer: "a letter",
-      },
-      {
-        id: "3",
-        term: "nag-aadal",
-        answer: "is studying",
-      },
-      {
-        id: "4",
-        term: "Pira",
-        answer: "How many / How much",
-      },
-      {
-        id: "5",
-        term: "maestra",
-        answer: "is a teacher",
-      },
+      { id: "1", term: "Nagbabasa", answer: "Is reading" },
+      { id: "2", term: "Malipayon", answer: "Happy" },
+      { id: "3", term: "Dako", answer: "Big" },
+      { id: "4", term: "Hin libro", answer: "A book" },
+      { id: "5", term: "An balay", answer: "The house" },
     ],
+    // From speaker questionnaire (Part 2): its extra options.
+    distractors: ["Hungry","Beautiful","Food"],
   },
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Choose the Correct Meaning",
-    instructions: "Choose the correct English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "What does “O” mean?",
+        prompt: "Which part of a sentence identifies the person or thing being discussed?",
         options: [
-          {
-            key: "A",
-            text: "And",
-          },
-          {
-            key: "B",
-            text: "is a teacher",
-          },
-          {
-            key: "C",
-            text: "a story",
-          },
-          {
-            key: "D",
-            text: "Or",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 2,
-        prompt: "What does “Paonan-o” mean?",
-        options: [
-          {
-            key: "A",
-            text: "How",
-          },
-          {
-            key: "B",
-            text: "The student",
-          },
-          {
-            key: "C",
-            text: "a story",
-          },
-          {
-            key: "D",
-            text: "Who",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What does “Ako” mean?",
-        options: [
-          {
-            key: "A",
-            text: "When",
-          },
-          {
-            key: "B",
-            text: "I",
-          },
-          {
-            key: "C",
-            text: "Why",
-          },
-          {
-            key: "D",
-            text: "How many / How much",
-          },
+          { key: "A", text: "Predicate" },
+          { key: "B", text: "Subject" },
+          { key: "C", text: "Object" },
+          { key: "D", text: "Connecting word" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
-        id: 4,
-        prompt: "What does “Ngan” mean?",
+        id: 2,
+        prompt: "What does “Nagbabasa ako hin libro” mean?",
         options: [
-          {
-            key: "A",
-            text: "How many / How much",
-          },
-          {
-            key: "B",
-            text: "Who",
-          },
-          {
-            key: "C",
-            text: "And",
-          },
-          {
-            key: "D",
-            text: "is reading",
-          },
+          { key: "A", text: "I am writing a letter." },
+          { key: "B", text: "I am reading a book." },
+          { key: "C", text: "I am studying at school." },
+          { key: "D", text: "I am cooking food." },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #4.
+      {
+        id: 3,
+        prompt: "Which Waray word is commonly used to make a sentence negative?",
+        options: [
+          { key: "A", text: "Ngan" },
+          { key: "B", text: "Kay" },
+          { key: "C", text: "Diri" },
+          { key: "D", text: "Pero" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #5.
+      {
+        id: 4,
+        prompt: "Which word is commonly used to form yes-or-no questions?",
+        options: [
+          { key: "A", text: "Ba" },
+          { key: "B", text: "Ngan" },
+          { key: "C", text: "Kay" },
+          { key: "D", text: "Salit" },
+        ],
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Part 2), item #6.
       {
         id: 5,
-        prompt: "What does “maestra” mean?",
+        prompt: "What does “Gutom ka ba?” mean?",
         options: [
-          {
-            key: "A",
-            text: "water",
-          },
-          {
-            key: "B",
-            text: "food",
-          },
-          {
-            key: "C",
-            text: "I",
-          },
-          {
-            key: "D",
-            text: "is a teacher",
-          },
+          { key: "A", text: "Are you happy?" },
+          { key: "B", text: "Are you studying?" },
+          { key: "C", text: "Are you hungry?" },
+          { key: "D", text: "Are you cooking?" },
         ],
-        answerKey: "D",
+        answerKey: "C",
       },
     ],
   },
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
-    items: [
-      {
-        id: "1",
-        sentence: "Nagbabasa ako ___ nagsusurat.",
-        hint: "I am reading and writing.",
-        answer: "ngan",
-        wordBank: [
-          "tubig",
-          "Paonan-o",
-          "malipayon",
-          "ngan",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Karuyag ko kumaon, ___ waray pa pagkaon.",
-        hint: "I want to eat, but there is no food yet.",
-        answer: "pero",
-        wordBank: [
-          "pagkaon",
-          "nagbabasa",
-          "nag-aadal",
-          "pero",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "___ may panahon ako, magbabasa ako.",
-        hint: "If I have time, I will read.",
-        answer: "Kon",
-        wordBank: [
-          "maestra",
-          "Ano",
-          "Kon",
-          "nagbabasa",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Nag-aadal ___ yana.",
-        hint: "I am studying now.",
-        answer: "ako",
-        wordBank: [
-          "ako",
-          "maestra",
-          "Hin-o",
-          "tubig",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Nagtrabaho ___ kahapon.",
-        hint: "He/She worked yesterday.",
-        answer: "hiya",
-        wordBank: [
-          "hiya",
-          "Paonan-o",
-          "surat",
-          "istorya",
-        ],
-      },
-    ],
-  },
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What Waray word is commonly used to make a sentence negative?",
+        prompt: "What does “Diri ako nagbabasa” mean?",
         options: [
-          {
-            key: "A",
-            text: "Ba",
-          },
-          {
-            key: "B",
-            text: "Ngan",
-          },
-          {
-            key: "C",
-            text: "Kay",
-          },
-          {
-            key: "D",
-            text: "Diri",
-          },
+          { key: "A", text: "I am reading." },
+          { key: "B", text: "I am not reading." },
+          { key: "C", text: "I am not writing." },
+          { key: "D", text: "I am studying." },
         ],
-        answerKey: "D",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "What particle is commonly used in yes-or-no questions?",
+        prompt: "Which Waray word means “and” when connecting ideas?",
         options: [
-          {
-            key: "A",
-            text: "Ba",
-          },
-          {
-            key: "B",
-            text: "Diri",
-          },
-          {
-            key: "C",
-            text: "Kay",
-          },
-          {
-            key: "D",
-            text: "Ngan",
-          },
+          { key: "A", text: "Pero" },
+          { key: "B", text: "Kay" },
+          { key: "C", text: "Ngan" },
+          { key: "D", text: "Kon" },
         ],
-        answerKey: "A",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "Translate: “I am reading a book.”",
+        prompt: "What does “Karuyag ko kumaon, pero waray pa pagkaon” mean?",
         options: [
-          {
-            key: "A",
-            text: "Diri ako nagbabasa.",
-          },
-          {
-            key: "B",
-            text: "Nagbabasa ako hin libro.",
-          },
-          {
-            key: "C",
-            text: "Hain an imo libro?",
-          },
-          {
-            key: "D",
-            text: "Malipayon ako.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "Translate: “She is not cooking.”",
-        options: [
-          {
-            key: "A",
-            text: "Nagluluto hiya.",
-          },
-          {
-            key: "B",
-            text: "Diri ako nagbabasa.",
-          },
-          {
-            key: "C",
-            text: "Diri hiya nagluluto.",
-          },
-          {
-            key: "D",
-            text: "Gutom hiya.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What does Ngan mean?",
-        options: [
-          {
-            key: "A",
-            text: "Or",
-          },
-          {
-            key: "B",
-            text: "Because",
-          },
-          {
-            key: "C",
-            text: "But",
-          },
-          {
-            key: "D",
-            text: "And",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 6,
-        prompt: "Translate: “Where is your book?”",
-        options: [
-          {
-            key: "A",
-            text: "Hain an imo libro?",
-          },
-          {
-            key: "B",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "C",
-            text: "Nagbabasa ako hin libro.",
-          },
-          {
-            key: "D",
-            text: "Gutom ka ba?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "Which Waray expression means “because”?",
-        options: [
-          {
-            key: "A",
-            text: "Ngan",
-          },
-          {
-            key: "B",
-            text: "Kay / Tungod kay",
-          },
-          {
-            key: "C",
-            text: "Ba",
-          },
-          {
-            key: "D",
-            text: "Diri",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Translate: “We are studying at school.”",
-        options: [
-          {
-            key: "A",
-            text: "Nag-aadal hiya ha eskwelahan.",
-          },
-          {
-            key: "B",
-            text: "Nagbabasa ako hin libro.",
-          },
-          {
-            key: "C",
-            text: "Nag-aadal kami ha eskwelahan.",
-          },
-          {
-            key: "D",
-            text: "Makadto kami buwas.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "What does Gutom ka ba? mean?",
-        options: [
-          {
-            key: "A",
-            text: "Where is your book?",
-          },
-          {
-            key: "B",
-            text: "I am not hungry.",
-          },
-          {
-            key: "C",
-            text: "He/She is hungry.",
-          },
-          {
-            key: "D",
-            text: "Are you hungry?",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 10,
-        prompt: "Translate: “They are going tomorrow.”",
-        options: [
-          {
-            key: "A",
-            text: "Makadto hira buwas.",
-          },
-          {
-            key: "B",
-            text: "Makadto kami buwas.",
-          },
-          {
-            key: "C",
-            text: "Sige, magkita kita buwas.",
-          },
-          {
-            key: "D",
-            text: "Makadto ako ha imo balay buwas.",
-          },
+          { key: "A", text: "I want to eat, but there is no food yet." },
+          { key: "B", text: "I am eating because there is food." },
+          { key: "C", text: "I do not want to eat because I am full." },
+          { key: "D", text: "I am cooking food for my family." },
         ],
         answerKey: "A",
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_15",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Ask someone, “Are you studying?” in Waray.
       {
         id: "1",
-        text: "Nagbabasa ako ngan nagsusurat.",
-        respelling: "nag-ba-ba-sa a-ko ngan nag-su-su-rat",
-        meaning: "I am reading and writing.",
+        text: "Nag-aaram ka ba?",
+        meaning: "Are you studying?",
       },
+      // From speaker questionnaire (Part 2), item #11: Say “I am happy because my family is with me” in Waray.
       {
         id: "2",
-        text: "Makadto kami buwas.",
-        respelling: "ma-kad-to ka-mi bu-was",
-        meaning: "We will go tomorrow.",
+        text: "Nalilipay ako kay upod ko an akon pamilya.",
+        meaning: "I am happy because my family is with me",
       },
+      // From speaker questionnaire (Part 2), item #12: Ask someone, “What are you doing?” in Waray.
       {
         id: "3",
-        text: "Malipayon ako.",
-        respelling: "mah-lee-pah-yohn a-ko",
-        meaning: "I am happy.",
-      },
-      {
-        id: "4",
-        text: "Maestra hiya.",
-        respelling: "mah-es-trah hee-yah",
-        meaning: "He/She is a teacher.",
-      },
-      {
-        id: "5",
-        text: "Nagkadto kami ha merkado kahapon.",
-        respelling: "nag-kad-to ka-mi ha mehr-kah-doh ka-ha-pon",
-        meaning: "We went to the market yesterday.",
-      },
-      {
-        id: "6",
-        text: "Diri hira nag-uuyag.",
-        respelling: "di-ri hi-ra nag-u-u-yag",
-        meaning: "They are not playing.",
-      },
-      {
-        id: "7",
-        text: "Karuyag mo ba kumaon?",
-        respelling: "ka-ru-yag mo ba? ku-ma-on",
-        meaning: "Do you want to eat?",
+        text: "Ano an imo ginbubuhat?",
+        meaning: "What are you doing?",
       },
     ],
   },
@@ -703,342 +315,15 @@ export const warayLesson15: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson15.md.
   vocabulary: [
-    {
-      term: "Ngan",
-      meaning: "And",
-      pronunciation: "Ngan",
-      usage: "A common connecting word.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagbabasa ako ngan nagsusurat.",
-          translation: "I am reading and writing.",
-        },
-      ],
-    },
-    {
-      term: "Pero",
-      meaning: "But",
-      pronunciation: "Pe-ro",
-      usage: "A common connecting word.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko kumaon, pero waray pa pagkaon.",
-          translation: "I want to eat, but there is no food yet.",
-        },
-      ],
-    },
-    {
-      term: "Kay / Tungod kay",
-      meaning: "Because",
-      pronunciation: "Kay / Tung-od kay",
-      usage: "A common connecting word.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nag-aadal ka ba para ha eksam?",
-          translation: "Are you studying for the exam?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, kay may eksam kami buwas.",
-          translation: "Yes, because we have an exam tomorrow.",
-        },
-      ],
-    },
-    {
-      term: "Kon",
-      meaning: "If",
-      pronunciation: "Kon",
-      usage: "A common connecting word.",
-      example: [
-        {
-          speaker: "",
-          text: "Kon may panahon ako, magbabasa ako.",
-          translation: "If I have time, I will read.",
-        },
-      ],
-    },
-    {
-      term: "O",
-      meaning: "Or",
-      pronunciation: "O",
-      usage: "A common connecting word.",
-    },
-    {
-      term: "Gihapon",
-      meaning: "Also",
-      pronunciation: "Gi-ha-pon",
-      usage: "A common connecting word.",
-    },
-    {
-      term: "Upod / Kaupod",
-      meaning: "With",
-      pronunciation: "U-pod / Ka-u-pod",
-      usage: "A common connecting word.",
-      example: [
-        {
-          speaker: "A",
-          text: "Makadto kita buwas ha aga.",
-          translation: "We will go tomorrow morning.",
-        },
-        {
-          speaker: "B",
-          text: "Sige, upod ta an iba naton nga sangkay.",
-          translation: "Okay, let's bring our other friends.",
-        },
-      ],
-    },
-    {
-      term: "Ako",
-      meaning: "I",
-      pronunciation: "A-ko",
-      usage: "From the language note \"Subject\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat?",
-          translation: "What are you doing?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/ako.aac"),
-    },
-    {
-      term: "Hiya",
-      meaning: "He / She",
-      pronunciation: "HEE-yah",
-      usage: "From the language note \"Subject\".",
-      example: [
-        {
-          speaker: "",
-          text: "Nagtrabaho hiya kahapon.",
-          translation: "He/She worked yesterday.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/hiya.aac"),
-    },
-    {
-      term: "An bata",
-      meaning: "The child",
-      pronunciation: "an bah-tah",
-      usage: "From the language note \"Subject\".",
-    },
-    {
-      term: "An maestra",
-      meaning: "The teacher",
-      pronunciation: "an mah-es-trah",
-      usage: "From the language note \"Subject\".",
-    },
-    {
-      term: "An estudyante",
-      meaning: "The student",
-      pronunciation: "an es-too-dyahn-teh",
-      usage: "From the language note \"Subject\".",
-    },
-    {
-      term: "nagbabasa",
-      meaning: "is reading",
-      pronunciation: "nag-ba-ba-sa",
-      usage: "From the language note \"Predicate\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ka ba para ha eksam?",
-          translation: "Are you studying for the exam?",
-        },
-      ],
-    },
-    {
-      term: "nagluluto",
-      meaning: "is cooking",
-      pronunciation: "nahg-loo-loo-toh",
-      usage: "From the language note \"Predicate\".",
-      example: [
-        {
-          speaker: "",
-          text: "Nagluluto hiya.",
-          translation: "He/She is cooking. / She is cooking.",
-        },
-      ],
-    },
-    {
-      term: "nag-aadal",
-      meaning: "is studying",
-      pronunciation: "nahg-ah-ah-dahl",
-      usage: "From the language note \"Predicate\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ka ba para ha eksam?",
-          translation: "Are you studying for the exam?",
-        },
-      ],
-    },
-    {
-      term: "malipayon",
-      meaning: "is happy",
-      pronunciation: "mah-lee-pah-YOHN",
-      usage: "From the language note \"Predicate\".",
-      example: [
-        {
-          speaker: "",
-          text: "Malipayon ako.",
-          translation: "I am happy.",
-        },
-      ],
-    },
-    {
-      term: "maestra",
-      meaning: "is a teacher",
-      pronunciation: "mah-es-trah",
-      usage: "From the language note \"Predicate\".",
-      example: [
-        {
-          speaker: "",
-          text: "Maestra hiya.",
-          translation: "He/She is a teacher.",
-        },
-      ],
-    },
-    {
-      term: "hin libro",
-      meaning: "a book",
-      pronunciation: "hin lib-ro",
-      usage: "From the language note \"Object\".",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat?",
-          translation: "What are you doing?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-      ],
-    },
-    {
-      term: "pagkaon",
-      meaning: "food",
-      pronunciation: "pag-ka-ON",
-      usage: "From the language note \"Object\".",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko kumaon, pero waray pa pagkaon.",
-          translation: "I want to eat, but there is no food yet.",
-        },
-      ],
-    },
-    {
-      term: "tubig",
-      meaning: "water",
-      pronunciation: "TU-big",
-      usage: "From the language note \"Object\".",
-    },
-    {
-      term: "surat",
-      meaning: "a letter",
-      pronunciation: "su-rat",
-      usage: "From the language note \"Object\".",
-    },
-    {
-      term: "istorya",
-      meaning: "a story",
-      pronunciation: "Is-tor-ya",
-      usage: "From the language note \"Object\".",
-    },
-    {
-      term: "Ano",
-      meaning: "What",
-      pronunciation: "a-no",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano an imo karuyag?",
-        },
-      ],
-    },
-    {
-      term: "Hin-o",
-      meaning: "Who",
-      pronunciation: "HIN-oh",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "Hin-o hiya?",
-        },
-      ],
-    },
-    {
-      term: "San-o",
-      meaning: "When",
-      pronunciation: "SAHN-oh",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "San-o ka mauli?",
-        },
-      ],
-    },
-    {
-      term: "Kay ano",
-      meaning: "Why",
-      pronunciation: "KAI AH-noh",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "Kay ano nga nalilipay ka?",
-        },
-      ],
-    },
-    {
-      term: "Paonan-o",
-      meaning: "How",
-      pronunciation: "pah-oh-NAHN-oh",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "Paonan-o ini pagbuhaton?",
-        },
-      ],
-    },
-    {
-      term: "Pira",
-      meaning: "How many / How much",
-      pronunciation: "pi-ra",
-      usage: "From this lesson's word list: information questions.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira ini?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Nagbabasa", meaning: "Is reading" },
+    { term: "Malipayon", meaning: "Happy" },
+    { term: "Dako", meaning: "Big" },
+    { term: "Hin libro", meaning: "A book" },
+    { term: "An balay", meaning: "The house" },
   ],
   greetings: [
     {

@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, fill-in, arrange, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson12.md.
 
 export const warayLesson12: StructuredLesson = {
   lessonId: "waray_12",
@@ -33,239 +39,47 @@ export const warayLesson12: StructuredLesson = {
     "Describe the relative location of people, objects, and places.",
     "Participate in short conversations involving directions and destinations.",
   ],
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
-    passPercent: 70,
+    instructions: "Choose the correct answer for each question.",
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What does \"Hain an merkado?\" mean?",
+        prompt: "What does “Diretso la” mean?",
         options: [
-          {
-            key: "A",
-            text: "Where is the market?",
-          },
-          {
-            key: "B",
-            text: "Where is the school?",
-          },
-          {
-            key: "C",
-            text: "Who owns the market?",
-          },
-          {
-            key: "D",
-            text: "How much is the market?",
-          },
+          { key: "A", text: "Turn left." },
+          { key: "B", text: "Go straight." },
+          { key: "C", text: "Stop." },
+          { key: "D", text: "Turn right." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "Which Waray word means \"near\"?",
+        prompt: "What does “Aada ha luyo han balay” mean?",
         options: [
-          {
-            key: "A",
-            text: "Hirayo",
-          },
-          {
-            key: "B",
-            text: "Hirani",
-          },
-          {
-            key: "C",
-            text: "Luyo",
-          },
-          {
-            key: "D",
-            text: "Gawas",
-          },
+          { key: "A", text: "In front of the house." },
+          { key: "B", text: "Beside the house." },
+          { key: "C", text: "Behind the house." },
+          { key: "D", text: "Inside the house." },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "What does \"Liko ha tuo\" mean?",
+        prompt: "Which Waray expression means “Please show me the way”?",
         options: [
-          {
-            key: "A",
-            text: "Turn left.",
-          },
-          {
-            key: "B",
-            text: "Go straight.",
-          },
-          {
-            key: "C",
-            text: "Turn right.",
-          },
-          {
-            key: "D",
-            text: "Cross the road.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "Which expression means \"behind\"?",
-        options: [
-          {
-            key: "A",
-            text: "Atubangan",
-          },
-          {
-            key: "B",
-            text: "Sapit",
-          },
-          {
-            key: "C",
-            text: "Luyo",
-          },
-          {
-            key: "D",
-            text: "Ibabaw",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Diretso la\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Just go straight.",
-          },
-          {
-            key: "B",
-            text: "Turn left.",
-          },
-          {
-            key: "C",
-            text: "Stop here.",
-          },
-          {
-            key: "D",
-            text: "Go outside.",
-          },
+          { key: "A", text: "Alayon, pakita ha akon an dalan." },
+          { key: "B", text: "Salamat ha paghatag hin direksyon." },
+          { key: "C", text: "Ginbibiling ko an ospital." },
+          { key: "D", text: "Hirayo ba ito tikang dinhi?" },
         ],
         answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "Which Waray expression means \"Is it far from here?\"",
-        options: [
-          {
-            key: "A",
-            text: "Hirayo ba ito tikang dinhi?",
-          },
-          {
-            key: "B",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "C",
-            text: "Paonan-o ka?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Sapit\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Above",
-          },
-          {
-            key: "B",
-            text: "Beside",
-          },
-          {
-            key: "C",
-            text: "Below",
-          },
-          {
-            key: "D",
-            text: "Across",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "Which expression means \"Please show me the way\"?",
-        options: [
-          {
-            key: "A",
-            text: "Alayon, pakita ha akon an dalan.",
-          },
-          {
-            key: "B",
-            text: "Hulat anay.",
-          },
-          {
-            key: "C",
-            text: "Mangaon na kita.",
-          },
-          {
-            key: "D",
-            text: "Diri ako maaram.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What does \"Hirayo an ospital\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "The hospital is nearby.",
-          },
-          {
-            key: "B",
-            text: "The hospital is behind the house.",
-          },
-          {
-            key: "C",
-            text: "The hospital is far.",
-          },
-          {
-            key: "D",
-            text: "The hospital is beside the market.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
-        prompt: "Which expression means \"Turn left\"?",
-        options: [
-          {
-            key: "A",
-            text: "Liko ha tuo.",
-          },
-          {
-            key: "B",
-            text: "Liko ha wala.",
-          },
-          {
-            key: "C",
-            text: "Diretso la.",
-          },
-          {
-            key: "D",
-            text: "Tabok ha dalan.",
-          },
-        ],
-        answerKey: "B",
       },
     ],
   },
@@ -295,342 +109,104 @@ export const warayLesson12: StructuredLesson = {
       ],
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Location Words",
-    instructions: "Match each Waray word with its English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Hirani",
-        answer: "Near",
-      },
-      {
-        id: "2",
-        term: "Hirayo",
-        answer: "Far",
-      },
-      {
-        id: "3",
-        term: "Luyo",
-        answer: "Behind",
-      },
-      {
-        id: "4",
-        term: "Tuo",
-        answer: "Right",
-      },
-      {
-        id: "5",
-        term: "Wala",
-        answer: "Left",
-      },
+      { id: "1", term: "Hirani", answer: "Near" },
+      { id: "2", term: "Hirayo", answer: "Far" },
+      { id: "3", term: "Luyo", answer: "Behind" },
+      { id: "4", term: "Tuo", answer: "Right" },
+      { id: "5", term: "Wala", answer: "Left" },
     ],
+    // From speaker questionnaire (Part 2): its extra options.
+    distractors: ["Outside","Straight ahead","Beside"],
   },
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Complete the Directions",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "______ la. (Go straight.)",
+        prompt: "What does “Hain an eskwelahan?” mean?",
         options: [
-          {
-            key: "A",
-            text: "Diretso",
-          },
-          {
-            key: "B",
-            text: "tuo",
-          },
-          {
-            key: "C",
-            text: "wala",
-          },
-          {
-            key: "D",
-            text: "luyo",
-          },
-          {
-            key: "E",
-            text: "Hirayo",
-          },
+          { key: "A", text: "Where is the market?" },
+          { key: "B", text: "Where is the school?" },
+          { key: "C", text: "Where is the hospital?" },
+          { key: "D", text: "Where is the church?" },
         ],
-        answerKey: "A",
-        title: "Complete the Directions",
-        instructions: "Choose the correct Waray expression to complete each sentence.",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
         id: 2,
-        prompt: "Liko ha ______. (Turn right.)",
+        prompt: "Which Waray expression means “Turn right”?",
         options: [
-          {
-            key: "A",
-            text: "Diretso",
-          },
-          {
-            key: "B",
-            text: "tuo",
-          },
-          {
-            key: "C",
-            text: "wala",
-          },
-          {
-            key: "D",
-            text: "luyo",
-          },
-          {
-            key: "E",
-            text: "Hirayo",
-          },
+          { key: "A", text: "Liko ha wala." },
+          { key: "B", text: "Diretso la." },
+          { key: "C", text: "Liko ha tuo." },
+          { key: "D", text: "Tabok ha dalan." },
         ],
-        answerKey: "B",
-        title: "Complete the Directions",
-        instructions: "Choose the correct Waray expression to complete each sentence.",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #4.
       {
         id: 3,
-        prompt: "Liko ha ______. (Turn left.)",
+        prompt: "What does “Hirani” mean?",
         options: [
-          {
-            key: "A",
-            text: "Diretso",
-          },
-          {
-            key: "B",
-            text: "tuo",
-          },
-          {
-            key: "C",
-            text: "wala",
-          },
-          {
-            key: "D",
-            text: "luyo",
-          },
-          {
-            key: "E",
-            text: "Hirayo",
-          },
+          { key: "A", text: "Far" },
+          { key: "B", text: "Behind" },
+          { key: "C", text: "Near" },
+          { key: "D", text: "Across" },
         ],
         answerKey: "C",
-        title: "Complete the Directions",
-        instructions: "Choose the correct Waray expression to complete each sentence.",
       },
+      // From speaker questionnaire (Part 2), item #5.
       {
         id: 4,
-        prompt: "Aada an tindahan ha ______ han balay. (The store is behind the house.)",
+        prompt: "Which expression means “Go straight ahead”?",
         options: [
-          {
-            key: "A",
-            text: "Diretso",
-          },
-          {
-            key: "B",
-            text: "tuo",
-          },
-          {
-            key: "C",
-            text: "wala",
-          },
-          {
-            key: "D",
-            text: "luyo",
-          },
-          {
-            key: "E",
-            text: "Hirayo",
-          },
-        ],
-        answerKey: "D",
-        title: "Complete the Directions",
-        instructions: "Choose the correct Waray expression to complete each sentence.",
-      },
-      {
-        id: 5,
-        prompt: "______ ba ito tikang dinhi? (Is it far from here?)",
-        options: [
-          {
-            key: "A",
-            text: "Diretso",
-          },
-          {
-            key: "B",
-            text: "tuo",
-          },
-          {
-            key: "C",
-            text: "wala",
-          },
-          {
-            key: "D",
-            text: "luyo",
-          },
-          {
-            key: "E",
-            text: "Hirayo",
-          },
-        ],
-        answerKey: "E",
-        title: "Complete the Directions",
-        instructions: "Choose the correct Waray expression to complete each sentence.",
-      },
-      {
-        id: 6,
-        prompt: "Diretso la.",
-        options: [
-          {
-            key: "A",
-            text: "Turn left.",
-          },
-          {
-            key: "B",
-            text: "Go straight.",
-          },
-          {
-            key: "C",
-            text: "Stop.",
-          },
-          {
-            key: "D",
-            text: "Turn right.",
-          },
-        ],
-        answerKey: "B",
-        title: "Follow the Directions",
-        instructions: "Read each direction and identify the correct action.",
-      },
-      {
-        id: 7,
-        prompt: "Liko ha tuo.",
-        options: [
-          {
-            key: "A",
-            text: "Turn right.",
-          },
-          {
-            key: "B",
-            text: "Turn left.",
-          },
-          {
-            key: "C",
-            text: "Go straight.",
-          },
-          {
-            key: "D",
-            text: "Go back.",
-          },
+          { key: "A", text: "Diretso la." },
+          { key: "B", text: "Liko ha tuo." },
+          { key: "C", text: "Liko ha wala." },
+          { key: "D", text: "Undang anay." },
         ],
         answerKey: "A",
-        title: "Follow the Directions",
-        instructions: "Read each direction and identify the correct action.",
       },
+      // From speaker questionnaire (Part 2), item #6.
       {
-        id: 8,
-        prompt: "Liko ha wala.",
+        id: 5,
+        prompt: "What does “Aada ito ha sapit han singbahan” mean?",
         options: [
-          {
-            key: "A",
-            text: "Stop.",
-          },
-          {
-            key: "B",
-            text: "Turn right.",
-          },
-          {
-            key: "C",
-            text: "Turn left.",
-          },
-          {
-            key: "D",
-            text: "Cross the road.",
-          },
-        ],
-        answerKey: "C",
-        title: "Follow the Directions",
-        instructions: "Read each direction and identify the correct action.",
-      },
-      {
-        id: 9,
-        prompt: "Aada ha luyo han balay.",
-        options: [
-          {
-            key: "A",
-            text: "In front of the house.",
-          },
-          {
-            key: "B",
-            text: "Beside the house.",
-          },
-          {
-            key: "C",
-            text: "Behind the house.",
-          },
-          {
-            key: "D",
-            text: "Inside the house.",
-          },
-        ],
-        answerKey: "C",
-        title: "Follow the Directions",
-        instructions: "Read each direction and identify the correct action.",
-      },
-      {
-        id: 10,
-        prompt: "Hirani la ito.",
-        options: [
-          {
-            key: "A",
-            text: "It is far.",
-          },
-          {
-            key: "B",
-            text: "It is nearby.",
-          },
-          {
-            key: "C",
-            text: "It is behind.",
-          },
-          {
-            key: "D",
-            text: "It is outside.",
-          },
+          { key: "A", text: "It is behind the church." },
+          { key: "B", text: "It is beside the church." },
+          { key: "C", text: "It is inside the church." },
+          { key: "D", text: "It is in front of the church." },
         ],
         answerKey: "B",
-        title: "Follow the Directions",
-        instructions: "Read each direction and identify the correct action.",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Useful Phrases",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Direction Navigator Badge",
-      description: "Awarded after successfully completing the lesson assessment with at least 70%.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Direction Navigator Badge","description":"Awarded after successfully completing the lesson assessment with at least 70%."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Identify familiar places and establishments in Waray.",
@@ -644,206 +220,74 @@ export const warayLesson12: StructuredLesson = {
     "Complete the practice activities.",
     "Obtain at least 70% in the lesson assessment.",
   ],
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
-    items: [
-      {
-        id: "1",
-        sentence: "Hain an ___?",
-        hint: "Where is the school?",
-        answer: "eskwelahan",
-        wordBank: [
-          "Hirani",
-          "Direksyon",
-          "eskwelahan",
-          "Gawas",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Hain an ___?",
-        hint: "Where is the market?",
-        answer: "merkado",
-        wordBank: [
-          "merkado",
-          "Dinhi",
-          "Kadto",
-          "Tulay",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Paonan-o ako makadto ___?",
-        hint: "How can I get there?",
-        answer: "didto",
-        wordBank: [
-          "didto",
-          "Atubangan",
-          "Hirani",
-          "Sulod",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "___ ba ito tikang dinhi?",
-        hint: "Is it far from here?",
-        answer: "Hirayo",
-        wordBank: [
-          "Ibabaw",
-          "Sulod",
-          "Parke",
-          "Hirayo",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "___ ba ito?",
-        hint: "Is it near?",
-        answer: "Hirani",
-        wordBank: [
-          "Sulod",
-          "Kadto",
-          "Tulay",
-          "Hirani",
-        ],
-      },
-    ],
-  },
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "eskwelahan",
-          "an",
-          "Hain",
-        ],
-        answer: [
-          "Hain",
-          "an",
-          "eskwelahan",
-        ],
-        display: "Hain an eskwelahan?",
-        meaning: "Where is the school?",
+        words: ["liko","ha","tuo"],
+        answer: ["liko","ha","tuo"],
+        display: "Liko ha tuo.",
+        meaning: "Turn right.",
+        situation: "You're giving a driver directions, and the street you need is on the right-hand side. Tell them which way to go at the corner.",
+        distractors: ["wala","diretso","balay"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "an",
-          "Hain",
-          "merkado",
-        ],
-        answer: [
-          "Hain",
-          "an",
-          "merkado",
-        ],
-        display: "Hain an merkado?",
-        meaning: "Where is the market?",
+        words: ["an","tindahan","aada","ha","luyo","han","balay"],
+        answer: ["an","tindahan","aada","ha","luyo","han","balay"],
+        display: "An tindahan aada ha luyo han balay.",
+        meaning: "The store is behind the house.",
+        situation: "A neighbor asks where the little shop is. It's at the back of your home. Tell them where to find it.",
+        distractors: ["sapit"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "makadto",
-          "ako",
-          "Paonan-o",
-          "didto",
-        ],
-        answer: [
-          "Paonan-o",
-          "ako",
-          "makadto",
-          "didto",
-        ],
-        display: "Paonan-o ako makadto didto?",
-        meaning: "How can I get there?",
-      },
-      {
-        id: "4",
-        words: [
-          "ba",
-          "dinhi",
-          "ito",
-          "Hirayo",
-          "tikang",
-        ],
-        answer: [
-          "Hirayo",
-          "ba",
-          "ito",
-          "tikang",
-          "dinhi",
-        ],
-        display: "Hirayo ba ito tikang dinhi?",
-        meaning: "Is it far from here?",
-      },
-      {
-        id: "5",
-        words: [
-          "Hirani",
-          "ito",
-          "ba",
-        ],
-        answer: [
-          "Hirani",
-          "ba",
-          "ito",
-        ],
-        display: "Hirani ba ito?",
-        meaning: "Is it near?",
+        words: ["makadto","ako","ha","merkado"],
+        answer: ["makadto","ako","ha","merkado"],
+        display: "Makadto ako ha merkado.",
+        meaning: "I am going to the market.",
+        situation: "A friend sees you carrying an empty basket and asks where you're headed. Say you're on your way to buy food.",
+        distractors: ["ospital","hirani"],
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_12",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Someone asks you, “Hain an merkado?” Answer by saying that the market is near the church.
+      // Status: developer-written meaning from the prompt (the market is near the church), to confirm.
       {
         id: "1",
-        text: "Hain an eskwelahan?",
-        respelling: "HAH-in ahn es-kweh-LAH-hahn",
-        meaning: "Where is the school?",
+        text: "Aada ito hirani ha singbahan.",
+        meaning: "It is near the church.",
       },
+      // From speaker questionnaire (Part 2), item #11: Give the Waray instruction for “Turn left.”
       {
         id: "2",
-        text: "Hirani ba ito?",
-        respelling: "hee-RAH-nee bah EE-toh",
-        meaning: "Is it near?",
+        text: "Liko ha wala.",
+        meaning: "Turn left.",
       },
+      // From speaker questionnaire (Part 2), item #12: Someone asks, “Hirayo ba ito tikang dinhi?” Respond that the place is just nearby.
+      // Status: developer-written meaning from the prompt (the place is just nearby), to confirm.
       {
         id: "3",
-        text: "Aada ito ha sapit han singbahan.",
-        respelling: "ah-AH-dah EE-toh hah SAH-peet hahn sing-BAH-hahn",
-        meaning: "It is beside the church.",
-      },
-      {
-        id: "4",
-        text: "Ginbibiling ko an ospital.",
-        respelling: "gin-bee-BEE-ling koh ahn ohs-pee-TAHL",
-        meaning: "I am looking for the hospital.",
-      },
-      {
-        id: "5",
-        text: "Aada an tindahan ha sapit han merkado.",
-        respelling: "a-a-da an tin-dah-hahn ha sah-peet han mehr-kah-doh",
-        meaning: "The store is beside the market.",
-      },
-      {
-        id: "6",
-        text: "Kadto ha atubangan han eskwelahan.",
-        respelling: "kad-to ha ah-too-bah-ngahn han es-kweh-lah-hahn",
-        meaning: "Go to the front of the school.",
-      },
-      {
-        id: "7",
-        text: "Diri ito hirayo tikang dinhi.",
-        respelling: "di-ri i-to hee-rah-yoh tee-kahng deen-hee",
-        meaning: "It is not far from here.",
+        text: "Diri, hirani la ito.",
+        meaning: "No, it is just nearby.",
       },
     ],
   },
@@ -856,533 +300,15 @@ export const warayLesson12: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson12.md.
   vocabulary: [
-    {
-      term: "Balay",
-      meaning: "House",
-      pronunciation: "BAH-lai",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Diri man. Diri ito hirayo.",
-          translation: "Not really. It is not far.",
-        },
-        {
-          speaker: "B",
-          text: "May tindahan ba hirani ha iyo balay?",
-          translation: "Is there a store near your house?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/balay.aac"),
-    },
-    {
-      term: "Eskwelahan",
-      meaning: "School",
-      pronunciation: "es-kweh-LAH-hahn",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "",
-          text: "Hain an eskwelahan?",
-          translation: "Where is the school?",
-        },
-      ],
-    },
-    {
-      term: "Singbahan",
-      meaning: "Church",
-      pronunciation: "sing-BAH-hahn",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pasayloa ako. Hain an merkado?",
-          translation: "Excuse me. Where is the market?",
-        },
-        {
-          speaker: "B",
-          text: "Aada ito hirani ha singbahan.",
-          translation: "It is near the church.",
-        },
-      ],
-    },
-    {
-      term: "Merkado",
-      meaning: "Market",
-      pronunciation: "mehr-KAH-doh",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Diri, makakadto ka didto pinaagi hin paglakat.",
-          translation: "No, you can get there by walking.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an akon bubuhaton kon makaabot ako ha merkado?",
-          translation: "What should I do when I reach the market?",
-        },
-      ],
-    },
-    {
-      term: "Ospital",
-      meaning: "Hospital",
-      pronunciation: "ohs-pee-TAHL",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Alayon, hain an ospital?",
-          translation: "Please, where is the hospital?",
-        },
-        {
-          speaker: "B",
-          text: "Aada ito ha sapit han botika.",
-          translation: "It is beside the pharmacy.",
-        },
-      ],
-    },
-    {
-      term: "Botika",
-      meaning: "Pharmacy",
-      pronunciation: "boh-TEE-kah",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Aada ito ha sapit han botika.",
-          translation: "It is beside the pharmacy.",
-        },
-        {
-          speaker: "B",
-          text: "Hirayo ba ito?",
-          translation: "Is it far?",
-        },
-      ],
-    },
-    {
-      term: "Restawran",
-      meaning: "Restaurant",
-      pronunciation: "res-tahw-RAHN",
-      usage: "A common place.",
-    },
-    {
-      term: "Tindahan",
-      meaning: "Store",
-      pronunciation: "tin-DAH-hahn",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "May tindahan ba hirani ha iyo balay?",
-          translation: "Is there a store near your house?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, aada an tindahan ha sapit han amon balay.",
-          translation: "Yes, the store is beside our house.",
-        },
-      ],
-    },
-    {
-      term: "Parke",
-      meaning: "Park",
-      pronunciation: "PAHR-keh",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "",
-          text: "Aada an eskwelahan ha atubangan han parke.",
-          translation: "The school is in front of the park.",
-        },
-      ],
-    },
-    {
-      term: "Opisina",
-      meaning: "Office",
-      pronunciation: "oh-pee-SEE-nah",
-      usage: "A common place.",
-    },
-    {
-      term: "Terminal",
-      meaning: "Bus terminal",
-      pronunciation: "tehr-mee-NAHL",
-      usage: "A common place.",
-    },
-    {
-      term: "Dalan",
-      meaning: "Road",
-      pronunciation: "DAH-lahn",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "",
-          text: "Alayon, pakita ha akon an dalan.",
-          translation: "Please show me the way.",
-        },
-      ],
-    },
-    {
-      term: "Tulay",
-      meaning: "Bridge",
-      pronunciation: "TOO-lai",
-      usage: "A common place.",
-    },
-    {
-      term: "Baybayon",
-      meaning: "Beach",
-      pronunciation: "bai-bah-YOHN",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Diin kamo naukoy?",
-          translation: "Where do you live?",
-        },
-        {
-          speaker: "B",
-          text: "Nauukoy kami hirani ha baybayon.",
-          translation: "We live near the beach.",
-        },
-      ],
-    },
-    {
-      term: "Sentro han bungto",
-      meaning: "Town center",
-      pronunciation: "SEN-troh hahn BOONG-toh",
-      usage: "A common place.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nauukoy kami hirani ha baybayon.",
-          translation: "We live near the beach.",
-        },
-        {
-          speaker: "B",
-          text: "Hirayo ba ito tikang ha sentro han bungto?",
-          translation: "Is it far from the town center?",
-        },
-      ],
-    },
-    {
-      term: "Hirani",
-      meaning: "Near",
-      pronunciation: "hee-RAH-nee",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Aada ito hirani ha singbahan.",
-          translation: "It is near the church.",
-        },
-        {
-          speaker: "B",
-          text: "Paonan-o ako makadto didto?",
-          translation: "How can I get there?",
-        },
-      ],
-    },
-    {
-      term: "Hirayo",
-      meaning: "Far",
-      pronunciation: "hee-RAH-yoh",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Diretso la, katapos liko ha wala.",
-          translation: "Just go straight, then turn left.",
-        },
-        {
-          speaker: "B",
-          text: "Hirayo ba ito tikang dinhi?",
-          translation: "Is it far from here?",
-        },
-      ],
-    },
-    {
-      term: "Atubangan",
-      meaning: "In front",
-      pronunciation: "ah-too-BAH-ngahn",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "",
-          text: "Aada ito ha atubangan han eskwelahan.",
-          translation: "It is in front of the school.",
-        },
-      ],
-    },
-    {
-      term: "Luyo",
-      meaning: "Behind",
-      pronunciation: "LOO-yoh",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "",
-          text: "An tindahan aada ha luyo han balay.",
-          translation: "The store is behind the house.",
-        },
-      ],
-    },
-    {
-      term: "Sapit",
-      meaning: "Beside",
-      pronunciation: "SAH-peet",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, aada an tindahan ha sapit han amon balay.",
-          translation: "Yes, the store is beside our house.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay ngay-an an iyo lokasyon.",
-          translation: "Your location is nice, then.",
-        },
-      ],
-    },
-    {
-      term: "Sulod",
-      meaning: "Inside",
-      pronunciation: "SOO-lod",
-      usage: "From this lesson's word list: location and position words.",
-    },
-    {
-      term: "Gawas",
-      meaning: "Outside",
-      pronunciation: "GAH-wahs",
-      usage: "From this lesson's word list: location and position words.",
-    },
-    {
-      term: "Ibabaw",
-      meaning: "Above",
-      pronunciation: "ee-BAH-bahw",
-      usage: "From this lesson's word list: location and position words.",
-    },
-    {
-      term: "Ilarom",
-      meaning: "Below",
-      pronunciation: "ee-LAH-rom",
-      usage: "From this lesson's word list: location and position words.",
-    },
-    {
-      term: "Butnga",
-      meaning: "Between",
-      pronunciation: "boot-NGAH",
-      usage: "From this lesson's word list: location and position words.",
-    },
-    {
-      term: "Tabok",
-      meaning: "Across",
-      pronunciation: "tah-BOHK",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "",
-          text: "Tabok ha dalan.",
-          translation: "Cross the road.",
-        },
-      ],
-    },
-    {
-      term: "Tuo",
-      meaning: "Right",
-      pronunciation: "TOO-oh",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an akon bubuhaton kon makaabot ako ha merkado?",
-          translation: "What should I do when I reach the market?",
-        },
-        {
-          speaker: "B",
-          text: "Liko ha tuo. Makikita mo an ospital.",
-          translation: "Turn right. You will see the hospital.",
-        },
-      ],
-    },
-    {
-      term: "Wala",
-      meaning: "Left",
-      pronunciation: "WAH-lah",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Paonan-o ako makadto didto?",
-          translation: "How can I get there?",
-        },
-        {
-          speaker: "B",
-          text: "Diretso la, katapos liko ha wala.",
-          translation: "Just go straight, then turn left.",
-        },
-      ],
-    },
-    {
-      term: "Diretso",
-      meaning: "Straight ahead",
-      pronunciation: "dee-REHT-soh",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Paonan-o ako makadto didto?",
-          translation: "How can I get there?",
-        },
-        {
-          speaker: "B",
-          text: "Diretso la, katapos liko ha wala.",
-          translation: "Just go straight, then turn left.",
-        },
-      ],
-    },
-    {
-      term: "Dinhi",
-      meaning: "Here",
-      pronunciation: "DEEN-hee",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Hirayo ba ito tikang dinhi?",
-          translation: "Is it far from here?",
-        },
-        {
-          speaker: "B",
-          text: "Diri, hirani la ito.",
-          translation: "No, it is just nearby.",
-        },
-      ],
-    },
-    {
-      term: "Didto",
-      meaning: "There",
-      pronunciation: "DEED-toh",
-      usage: "From this lesson's word list: location and position words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Hirayo ba ito?",
-          translation: "Is it far?",
-        },
-        {
-          speaker: "B",
-          text: "Diri, makakadto ka didto pinaagi hin paglakat.",
-          translation: "No, you can get there by walking.",
-        },
-      ],
-    },
-    {
-      term: "Kadto",
-      meaning: "Go",
-      pronunciation: "KAHD-toh",
-      usage: "From this lesson's word list: direction and movement words.",
-      example: [
-        {
-          speaker: "",
-          text: "Kadto ha atubangan han eskwelahan.",
-          translation: "Go to the front of the school.",
-        },
-      ],
-    },
-    {
-      term: "Kadi",
-      meaning: "Come",
-      pronunciation: "kah-DEE",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Liko",
-      meaning: "Turn",
-      pronunciation: "lee-KOH",
-      usage: "From this lesson's word list: direction and movement words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Liko ha tuo. Makikita mo an ospital.",
-          translation: "Turn right. You will see the hospital.",
-        },
-        {
-          speaker: "B",
-          text: "Salamat ha imo bulig.",
-          translation: "Thank you for your help.",
-        },
-      ],
-    },
-    {
-      term: "Lakat",
-      meaning: "Walk",
-      pronunciation: "lah-KAHT",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Tabok",
-      meaning: "Cross",
-      pronunciation: "tah-BOHK",
-      usage: "From this lesson's word list: direction and movement words.",
-      example: [
-        {
-          speaker: "",
-          text: "Tabok ha dalan.",
-          translation: "Cross the road.",
-        },
-      ],
-    },
-    {
-      term: "Sunod",
-      meaning: "Follow",
-      pronunciation: "SOO-nod",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Undang",
-      meaning: "Stop",
-      pronunciation: "oon-DAHNG",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Padayon",
-      meaning: "Continue",
-      pronunciation: "pah-DAH-yohn",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Sulod",
-      meaning: "Enter",
-      pronunciation: "SOO-lod",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Gawas",
-      meaning: "Exit / Go out",
-      pronunciation: "GAH-wahs",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Destinasyon",
-      meaning: "Destination",
-      pronunciation: "des-tee-nah-SYOHN",
-      usage: "From this lesson's word list: direction and movement words.",
-    },
-    {
-      term: "Direksyon",
-      meaning: "Direction",
-      pronunciation: "dee-rehk-SYOHN",
-      usage: "From this lesson's word list: direction and movement words.",
-      example: [
-        {
-          speaker: "",
-          text: "Salamat ha paghatag hin direksyon.",
-          translation: "Thank you for the directions.",
-        },
-      ],
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Hirani", meaning: "Near" },
+    { term: "Hirayo", meaning: "Far" },
+    { term: "Luyo", meaning: "Behind" },
+    { term: "Tuo", meaning: "Right" },
+    { term: "Wala", meaning: "Left" },
   ],
   greetings: [
     {

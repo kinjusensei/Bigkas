@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pattern, fill-in, arrange, speaking phrase, target pitch and mood, respelling, example situation, unit, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson18.md.
 
 export const warayLesson18: StructuredLesson = {
   lessonId: "waray_18",
@@ -40,237 +46,45 @@ export const warayLesson18: StructuredLesson = {
     "Use polite expressions when communicating with sellers.",
     "Participate in a simple shopping conversation in Waray.",
   ],
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What does \"Pira ini?\" mean?",
+        prompt: "What is the Waray word for “seller”?",
         options: [
-          {
-            key: "A",
-            text: "Where is this?",
-          },
-          {
-            key: "B",
-            text: "How much is this?",
-          },
-          {
-            key: "C",
-            text: "What is this?",
-          },
-          {
-            key: "D",
-            text: "Who owns this?",
-          },
+          { key: "A", text: "Parapamalit" },
+          { key: "B", text: "Parabaligya" },
+          { key: "C", text: "Kustomer" },
+          { key: "D", text: "Kautangan" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "What is the Waray word for \"market\"?",
+        prompt: "Which expression asks whether a seller has a bigger item?",
         options: [
-          {
-            key: "A",
-            text: "Merkado",
-          },
-          {
-            key: "B",
-            text: "Presyo",
-          },
-          {
-            key: "C",
-            text: "Tindahan",
-          },
-          {
-            key: "D",
-            text: "Sukli",
-          },
+          { key: "A", text: "May mas gutiay pa hini?" },
+          { key: "B", text: "May iba pa kamo nga kolor?" },
+          { key: "C", text: "May mas dako pa hini?" },
+          { key: "D", text: "Pira ini nga butang?" },
         ],
-        answerKey: "A",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "What does \"Barato ini\" mean?",
+        prompt: "What does “Iyo na an sukli” mean?",
         options: [
-          {
-            key: "A",
-            text: "This is expensive.",
-          },
-          {
-            key: "B",
-            text: "This is new.",
-          },
-          {
-            key: "C",
-            text: "This is inexpensive.",
-          },
-          {
-            key: "D",
-            text: "This is big.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "Which expression means \"I want to buy this\"?",
-        options: [
-          {
-            key: "A",
-            text: "Mahal ini.",
-          },
-          {
-            key: "B",
-            text: "Karuyag ko paliton ini.",
-          },
-          {
-            key: "C",
-            text: "Pira ini?",
-          },
-          {
-            key: "D",
-            text: "May iba pa kamo?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for \"change\" in a payment transaction?",
-        options: [
-          {
-            key: "A",
-            text: "Bayad",
-          },
-          {
-            key: "B",
-            text: "Kwarta",
-          },
-          {
-            key: "C",
-            text: "Presyo",
-          },
-          {
-            key: "D",
-            text: "Sukli",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 6,
-        prompt: "Which expression asks whether a seller has other colors?",
-        options: [
-          {
-            key: "A",
-            text: "May iba pa kamo nga kolor?",
-          },
-          {
-            key: "B",
-            text: "Pira ini?",
-          },
-          {
-            key: "C",
-            text: "Mahal ba ini?",
-          },
-          {
-            key: "D",
-            text: "Karuyag mo ba ini?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Duha an akon paliton\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I have two items.",
-          },
-          {
-            key: "B",
-            text: "I will buy two.",
-          },
-          {
-            key: "C",
-            text: "I want another one.",
-          },
-          {
-            key: "D",
-            text: "I paid two pesos.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What is the meaning of \"Mahal ini\"?",
-        options: [
-          {
-            key: "A",
-            text: "This is inexpensive.",
-          },
-          {
-            key: "B",
-            text: "This is small.",
-          },
-          {
-            key: "C",
-            text: "This is expensive.",
-          },
-          {
-            key: "D",
-            text: "This is new.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "Which word means \"price\"?",
-        options: [
-          {
-            key: "A",
-            text: "Presyo",
-          },
-          {
-            key: "B",
-            text: "Sukli",
-          },
-          {
-            key: "C",
-            text: "Supot",
-          },
-          {
-            key: "D",
-            text: "Bayad",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Which expression is appropriate when telling a seller that you want a particular item?",
-        options: [
-          {
-            key: "A",
-            text: "Diri ako maaram.",
-          },
-          {
-            key: "B",
-            text: "Karuyag ko ini.",
-          },
-          {
-            key: "C",
-            text: "Hain an eskwelahan?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
+          { key: "A", text: "Here is your payment." },
+          { key: "B", text: "Keep the change." },
+          { key: "C", text: "I want to buy this." },
+          { key: "D", text: "Please give me the receipt." },
         ],
         answerKey: "B",
       },
@@ -304,213 +118,104 @@ export const warayLesson18: StructuredLesson = {
       note: "Challenge: Complete the conversation using Waray without reading the sample dialogues.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each Waray word with its correct English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Merkado",
-        answer: "Market",
-      },
-      {
-        id: "2",
-        term: "Sukli",
-        answer: "Change",
-      },
-      {
-        id: "3",
-        term: "Barato",
-        answer: "Inexpensive",
-      },
-      {
-        id: "4",
-        term: "Mahal",
-        answer: "Expensive",
-      },
-      {
-        id: "5",
-        term: "Presyo",
-        answer: "Price",
-      },
+      { id: "1", term: "Merkado", answer: "Market" },
+      { id: "2", term: "Sukli", answer: "Change" },
+      { id: "3", term: "Barato", answer: "Inexpensive" },
+      { id: "4", term: "Mahal", answer: "Expensive" },
+      { id: "5", term: "Presyo", answer: "Price" },
     ],
+    // Fix: the questionnaire's extras (Kwarta, Resibo, Bayad) are Waray but the answers are English, so they are replaced by three wrong English options from this lesson's own multiple choice, as written there: "This is new." and "This is big." (#4), "Please give me the receipt." (#15).
+    distractors: ["This is new.","This is big.","Please give me the receipt."],
   },
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Complete the Shopping Expressions",
-    instructions: "Fill in the blanks using the correct Waray word from the choices.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "______ ini? (How much is this?)",
+        prompt: "What does “Pira ini?” mean?",
         options: [
-          {
-            key: "A",
-            text: "pira",
-          },
-          {
-            key: "B",
-            text: "karuyag",
-          },
-          {
-            key: "C",
-            text: "mahal",
-          },
-          {
-            key: "D",
-            text: "barato",
-          },
-          {
-            key: "E",
-            text: "paliton",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "______ ko ini. (I want this.)",
-        options: [
-          {
-            key: "A",
-            text: "pira",
-          },
-          {
-            key: "B",
-            text: "karuyag",
-          },
-          {
-            key: "C",
-            text: "mahal",
-          },
-          {
-            key: "D",
-            text: "barato",
-          },
-          {
-            key: "E",
-            text: "paliton",
-          },
+          { key: "A", text: "Where is this?" },
+          { key: "B", text: "How much is this?" },
+          { key: "C", text: "What is this?" },
+          { key: "D", text: "Who owns this?" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
-        id: 3,
-        prompt: "______ ini. (This is expensive.)",
+        id: 2,
+        prompt: "Which Waray word means “change” in a payment transaction?",
         options: [
-          {
-            key: "A",
-            text: "pira",
-          },
-          {
-            key: "B",
-            text: "karuyag",
-          },
-          {
-            key: "C",
-            text: "mahal",
-          },
-          {
-            key: "D",
-            text: "barato",
-          },
-          {
-            key: "E",
-            text: "paliton",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "______ ini. (This is inexpensive.)",
-        options: [
-          {
-            key: "A",
-            text: "pira",
-          },
-          {
-            key: "B",
-            text: "karuyag",
-          },
-          {
-            key: "C",
-            text: "mahal",
-          },
-          {
-            key: "D",
-            text: "barato",
-          },
-          {
-            key: "E",
-            text: "paliton",
-          },
+          { key: "A", text: "Bayad" },
+          { key: "B", text: "Kwarta" },
+          { key: "C", text: "Presyo" },
+          { key: "D", text: "Sukli" },
         ],
         answerKey: "D",
       },
+      // From speaker questionnaire (Part 2), item #4.
+      {
+        id: 3,
+        prompt: "What does “Barato ini” mean?",
+        options: [
+          { key: "A", text: "This is expensive." },
+          { key: "B", text: "This is new." },
+          { key: "C", text: "This is inexpensive." },
+          { key: "D", text: "This is big." },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 2), item #5.
+      {
+        id: 4,
+        prompt: "Which expression means “Do you have other colors?”",
+        options: [
+          { key: "A", text: "May iba pa kamo nga kolor?" },
+          { key: "B", text: "Pira ini?" },
+          { key: "C", text: "Mahal ba ini?" },
+          { key: "D", text: "Karuyag mo ba ini?" },
+        ],
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Part 2), item #6.
       {
         id: 5,
-        prompt: "Karuyag ko ______ ini. (I want to buy this.)",
+        prompt: "What does “Duha an akon paliton” mean?",
         options: [
-          {
-            key: "A",
-            text: "pira",
-          },
-          {
-            key: "B",
-            text: "karuyag",
-          },
-          {
-            key: "C",
-            text: "mahal",
-          },
-          {
-            key: "D",
-            text: "barato",
-          },
-          {
-            key: "E",
-            text: "paliton",
-          },
+          { key: "A", text: "I have two items." },
+          { key: "B", text: "I will buy two." },
+          { key: "C", text: "I want another one." },
+          { key: "D", text: "I paid two pesos." },
         ],
-        answerKey: "E",
+        answerKey: "B",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "vocabulary",
-        label: "Shopping Expressions",
-        xp: 10,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Smart Shopper Badge",
-      description: "Awarded after successfully completing Lesson 18.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Smart Shopper Badge","description":"Awarded after successfully completing Lesson 18."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Before proceeding to the next lesson, learners should be able to:",
@@ -522,209 +227,72 @@ export const warayLesson18: StructuredLesson = {
     "Participate in a simple shopping conversation.",
     "Achieve at least 70% in the lesson assessment.",
   ],
-  fillInBlanks: {
-    title: "Fill in the Blanks",
-    instructions: "Complete each sentence using the appropriate Waray word.",
-    items: [
-      {
-        id: "1",
-        sentence: "___ ini nga butang?",
-        hint: "How much is this item?",
-        answer: "Pira",
-        wordBank: [
-          "Pira",
-          "Supot",
-          "Parabaligya",
-          "Kwarta",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Pira an ___ hini?",
-        hint: "What is the price of this?",
-        answer: "presyo",
-        wordBank: [
-          "presyo",
-          "Pares",
-          "Sabon",
-          "Dako",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Karuyag ko paliton ___.",
-        hint: "I want to buy this.",
-        answer: "ini",
-        wordBank: [
-          "Daan",
-          "ini",
-          "Dako",
-          "Pamamalit",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "___ ko ini.",
-        hint: "I want this one. / I want this. / I want this. / I want this.",
-        answer: "Karuyag",
-        wordBank: [
-          "Utanon",
-          "Hatag",
-          "Karuyag",
-          "Bugas",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "___ iba pa kamo?",
-        hint: "Do you have another one?",
-        answer: "May",
-        wordBank: [
-          "Bag-o",
-          "Kan-on",
-          "Prutas",
-          "May",
-        ],
-      },
-    ],
-  },
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "butang",
-          "Pira",
-          "nga",
-          "ini",
-        ],
-        answer: [
-          "Pira",
-          "ini",
-          "nga",
-          "butang",
-        ],
-        display: "Pira ini nga butang?",
-        meaning: "How much is this item?",
-      },
-      {
-        id: "2",
-        words: [
-          "presyo",
-          "hini",
-          "an",
-          "Pira",
-        ],
-        answer: [
-          "Pira",
-          "an",
-          "presyo",
-          "hini",
-        ],
-        display: "Pira an presyo hini?",
-        meaning: "What is the price of this?",
-      },
-      {
-        id: "3",
-        words: [
-          "ko",
-          "paliton",
-          "Karuyag",
-          "ini",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "paliton",
-          "ini",
-        ],
+        words: ["karuyag","ko","paliton","ini"],
+        answer: ["karuyag","ko","paliton","ini"],
         display: "Karuyag ko paliton ini.",
         meaning: "I want to buy this.",
+        situation: "At the market, you find a shirt you really like. Tell the seller you'd like to purchase it.",
+        distractors: ["mahal"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
-        id: "4",
-        words: [
-          "ko",
-          "Karuyag",
-          "ini",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "ini",
-        ],
-        display: "Karuyag ko ini.",
-        meaning: "I want this.",
+        id: "2",
+        words: ["mahal","ini"],
+        answer: ["mahal","ini"],
+        display: "Mahal ini.",
+        meaning: "This is expensive.",
+        situation: "The seller tells you the price of a pair of shoes, and it's far more than you expected. Tell the seller what you think of the price.",
+        distractors: ["barato","ito"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Status: developer-written situation, to confirm.
       {
-        id: "5",
-        words: [
-          "May",
-          "iba",
-          "kamo",
-          "pa",
-        ],
-        answer: [
-          "May",
-          "iba",
-          "pa",
-          "kamo",
-        ],
-        display: "May iba pa kamo?",
-        meaning: "Do you have another one?",
+        id: "3",
+        words: ["duha","an","akon","paliton"],
+        answer: ["duha","an","akon","paliton"],
+        display: "Duha an akon paliton.",
+        meaning: "I will buy two.",
+        situation: "The seller asks how many mangoes you'd like. You need one for yourself and one for your brother. Tell the seller how many you'll take.",
+        distractors: ["usa","ini"],
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_18",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Say: “How much is this item?”
       {
         id: "1",
-        text: "Pira ini?",
-        respelling: "PEE-rah EE-nee",
-        meaning: "How much is this?",
-        audioUrl: require("../../assets/audio/Lesson Waray/pira ini.aac"),
+        text: "Pira ini nga butang?",
+        meaning: "How much is this item?",
       },
+      // From speaker questionnaire (Part 2), item #11: Say: “I want the blue one.”
       {
         id: "2",
-        text: "May iba pa kamo?",
-        respelling: "may ee-bah pah ka-mo",
-        meaning: "Do you have another one?",
+        text: "Karuyag ko an asul.",
+        meaning: "I want the blue one.",
       },
+      // From speaker questionnaire (Part 2), item #12: Say: “Here is my payment.”
       {
         id: "3",
-        text: "Barato ini.",
-        respelling: "ba-ra-to i-ni",
-        meaning: "This is inexpensive.",
-      },
-      {
-        id: "4",
         text: "Ini an akon bayad.",
-        respelling: "i-ni an a-kon ba-yad",
-        meaning: "Here is the payment. / This is my payment.",
-      },
-      {
-        id: "5",
-        text: "Pira an presyo hini nga sapatos?",
-        respelling: "pi-ra an prehs-yoh hee-nee nga sa-pa-tos",
-        meaning: "How much are these shoes?",
-      },
-      {
-        id: "6",
-        text: "Karuyag ko hin pula.",
-        respelling: "ka-ru-yag ko hin pu-la",
-        meaning: "I want a red one.",
-      },
-      {
-        id: "7",
-        text: "Bag-o ini.",
-        respelling: "ba-go i-ni",
-        meaning: "This is new.",
+        meaning: "Here is my payment.",
       },
     ],
   },
@@ -738,524 +306,15 @@ export const warayLesson18: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson18.md.
   vocabulary: [
-    {
-      term: "Pamamalit",
-      meaning: "Shopping",
-      pronunciation: "pa-ma-ma-lit",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Merkado",
-      meaning: "Market",
-      pronunciation: "mer-ka-do",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Tindahan",
-      meaning: "Store / Shop",
-      pronunciation: "tin-da-han",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Parabaligya",
-      meaning: "Seller",
-      pronunciation: "pa-ra-ba-lig-ya",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Parapamalit",
-      meaning: "Buyer",
-      pronunciation: "pa-ra-pa-ma-lit",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Produkto / Butang",
-      meaning: "Product / Item",
-      pronunciation: "pro-duk-to / bu-tang",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira ini nga butang?",
-          translation: "How much is this item?",
-        },
-      ],
-    },
-    {
-      term: "Kwarta",
-      meaning: "Money",
-      pronunciation: "kwar-ta",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Presyo",
-      meaning: "Price",
-      pronunciation: "pres-yo",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira an presyo hini?",
-          translation: "What is the price of this?",
-        },
-      ],
-    },
-    {
-      term: "Bayad",
-      meaning: "Payment",
-      pronunciation: "ba-yad",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-      example: [
-        {
-          speaker: "A",
-          text: "Sige.",
-          translation: "All right.",
-        },
-        {
-          speaker: "B",
-          text: "Ini an akon bayad.",
-          translation: "Here is my payment.",
-        },
-      ],
-    },
-    {
-      term: "Sukli",
-      meaning: "Change (money)",
-      pronunciation: "suk-li",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-      example: [
-        {
-          speaker: "",
-          text: "Iyo na an sukli.",
-          translation: "Keep the change.",
-        },
-      ],
-    },
-    {
-      term: "Resibo",
-      meaning: "Receipt",
-      pronunciation: "re-si-bo",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Supot",
-      meaning: "Shopping bag",
-      pronunciation: "su-pot",
-      usage: "From this lesson's word list: shopping and store vocabulary.",
-    },
-    {
-      term: "Bado / Baro",
-      meaning: "Clothes",
-      pronunciation: "ba-do / ba-ro",
-      usage: "From this lesson's word list: products and goods.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga. Ano an imo kinahanglan?",
-          translation: "Good morning. What do you need?",
-        },
-        {
-          speaker: "B",
-          text: "Pira ini nga bado?",
-          translation: "How much is this shirt?",
-        },
-      ],
-    },
-    {
-      term: "T-shirt / Baro",
-      meaning: "Shirt",
-      pronunciation: "ti-shert / ba-ro",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Pantalon",
-      meaning: "Pants",
-      pronunciation: "pan-ta-lon",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Sapatos",
-      meaning: "Shoes",
-      pronunciation: "sa-pa-tos",
-      usage: "From this lesson's word list: products and goods.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira an presyo hini nga sapatos?",
-          translation: "How much are these shoes?",
-        },
-      ],
-    },
-    {
-      term: "Tsinelas",
-      meaning: "Slippers",
-      pronunciation: "tsi-ne-las",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Bag",
-      meaning: "Bag",
-      pronunciation: "bag",
-      usage: "From this lesson's word list: products and goods.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pira ini nga bag?",
-          translation: "How much is this bag?",
-        },
-        {
-          speaker: "B",
-          text: "Tulo ka gatos pesos.",
-          translation: "Three hundred pesos.",
-        },
-      ],
-    },
-    {
-      term: "Libro",
-      meaning: "Book",
-      pronunciation: "lib-ro",
-      usage: "From this lesson's word list: products and goods.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira ini nga libro?",
-          translation: "How much is this book?",
-        },
-      ],
-    },
-    {
-      term: "Bugas",
-      meaning: "Rice",
-      pronunciation: "bu-gas",
-      usage: "From this lesson's word list: products and goods.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira an usa ka kilo nga bugas?",
-          translation: "How much is one kilo of rice?",
-        },
-      ],
-    },
-    {
-      term: "Kan-on",
-      meaning: "Cooked rice",
-      pronunciation: "kan-on",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Isda",
-      meaning: "Fish",
-      pronunciation: "is-da",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Utanon",
-      meaning: "Vegetables",
-      pronunciation: "u-ta-non",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Prutas",
-      meaning: "Fruits",
-      pronunciation: "pru-tas",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Sabon",
-      meaning: "Soap",
-      pronunciation: "sa-bon",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Tubig",
-      meaning: "Water",
-      pronunciation: "tu-big",
-      usage: "From this lesson's word list: products and goods.",
-    },
-    {
-      term: "Barato",
-      meaning: "Cheap / Inexpensive",
-      pronunciation: "ba-ra-to",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Duha ka gatos ngan singkwenta pesos.",
-          translation: "Two hundred and fifty pesos.",
-        },
-        {
-          speaker: "B",
-          text: "Mas barato ito.",
-          translation: "That one is less expensive.",
-        },
-      ],
-    },
-    {
-      term: "Mahal",
-      meaning: "Expensive",
-      pronunciation: "ma-hal",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "",
-          text: "Mahal ini.",
-          translation: "This is expensive.",
-        },
-      ],
-    },
-    {
-      term: "Bag-o",
-      meaning: "New",
-      pronunciation: "ba-go",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko hin bag-o nga sapatos.",
-          translation: "I want new shoes.",
-        },
-      ],
-    },
-    {
-      term: "Daan",
-      meaning: "Old",
-      pronunciation: "da-an",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "",
-          text: "Daan ito.",
-          translation: "That is old.",
-        },
-      ],
-    },
-    {
-      term: "Dako",
-      meaning: "Big",
-      pronunciation: "da-ko",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Mas barato ito.",
-          translation: "That one is less expensive.",
-        },
-        {
-          speaker: "B",
-          text: "Oo, pero mas dako ini.",
-          translation: "Yes, but this one is bigger.",
-        },
-      ],
-    },
-    {
-      term: "Gutiay",
-      meaning: "Small",
-      pronunciation: "gu-ti-ay",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "",
-          text: "May mas gutiay pa hini?",
-          translation: "Do you have a smaller one? / Is there a smaller one?",
-        },
-      ],
-    },
-    {
-      term: "Hilaba",
-      meaning: "Long",
-      pronunciation: "hi-la-ba",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-    },
-    {
-      term: "Halipot",
-      meaning: "Short",
-      pronunciation: "ha-li-pot",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-    },
-    {
-      term: "Damo",
-      meaning: "Many / Much",
-      pronunciation: "da-mo",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      audioUrl: require("../../assets/audio/Lesson Waray/damo.aac"),
-    },
-    {
-      term: "Pipira",
-      meaning: "Few / A little",
-      pronunciation: "pi-pi-ra",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      audioUrl: require("../../assets/audio/Lesson Waray/pipira.aac"),
-    },
-    {
-      term: "Usa ka piraso",
-      meaning: "One piece",
-      pronunciation: "u-sa ka pi-ra-so",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-    },
-    {
-      term: "Usa ka kilo",
-      meaning: "One kilo",
-      pronunciation: "u-sa ka ki-lo",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga. Ano an imo papaliton?",
-          translation: "Good morning. What would you like to buy?",
-        },
-        {
-          speaker: "B",
-          text: "Pira an usa ka kilo nga mangga?",
-          translation: "How much is one kilo of mangoes?",
-        },
-      ],
-    },
-    {
-      term: "Kalahati nga kilo",
-      meaning: "Half kilo",
-      pronunciation: "ka-la-ha-ti nga ki-lo",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-    },
-    {
-      term: "Pares",
-      meaning: "Pair",
-      pronunciation: "pa-res",
-      usage: "From this lesson's word list: price, quantity, and product descriptions.",
-    },
-    {
-      term: "Pira?",
-      meaning: "How much?",
-      pronunciation: "pi-ra",
-      usage: "From this lesson's word list: useful shopping words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pira ini nga bado?",
-          translation: "How much is this shirt?",
-        },
-        {
-          speaker: "B",
-          text: "Dos syentos pesos ini.",
-          translation: "This is two hundred pesos.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
-    },
-    {
-      term: "Ini",
-      meaning: "This",
-      pronunciation: "i-ni",
-      usage: "From this lesson's word list: useful shopping words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Dos syentos pesos ini.",
-          translation: "This is two hundred pesos.",
-        },
-        {
-          speaker: "B",
-          text: "May iba pa kamo nga kolor?",
-          translation: "Do you have other colors?",
-        },
-      ],
-    },
-    {
-      term: "Ito",
-      meaning: "That",
-      pronunciation: "i-to",
-      usage: "From this lesson's word list: useful shopping words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Tulo ka gatos pesos.",
-          translation: "Three hundred pesos.",
-        },
-        {
-          speaker: "B",
-          text: "Pira man ito?",
-          translation: "How much is that one?",
-        },
-      ],
-    },
-    {
-      term: "Dinhi",
-      meaning: "Here",
-      pronunciation: "din-hi",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "Didto",
-      meaning: "There",
-      pronunciation: "did-to",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "Karuyag",
-      meaning: "Want",
-      pronunciation: "ka-ru-yag",
-      usage: "From this lesson's word list: useful shopping words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, may asul ngan pula pa kami.",
-          translation: "Yes, we still have blue and red.",
-        },
-        {
-          speaker: "B",
-          text: "Karuyag ko an asul.",
-          translation: "I want the blue one.",
-        },
-      ],
-    },
-    {
-      term: "Palit",
-      meaning: "Buy",
-      pronunciation: "pa-lit",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "Baligya",
-      meaning: "Sell",
-      pronunciation: "ba-lig-ya",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "Pagpili",
-      meaning: "Choose",
-      pronunciation: "pag-pi-li",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "Hatag",
-      meaning: "Give",
-      pronunciation: "ha-tag",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
-    {
-      term: "May",
-      meaning: "Have / There is",
-      pronunciation: "may",
-      usage: "From this lesson's word list: useful shopping words.",
-      example: [
-        {
-          speaker: "A",
-          text: "May iba pa kamo nga kolor?",
-          translation: "Do you have other colors?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, may asul ngan pula pa kami.",
-          translation: "Yes, we still have blue and red.",
-        },
-      ],
-    },
-    {
-      term: "Waray",
-      meaning: "No / None",
-      pronunciation: "wa-ray",
-      usage: "From this lesson's word list: useful shopping words.",
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Merkado", meaning: "Market" },
+    { term: "Sukli", meaning: "Change" },
+    { term: "Barato", meaning: "Inexpensive" },
+    { term: "Mahal", meaning: "Expensive" },
+    { term: "Presyo", meaning: "Price" },
   ],
   greetings: [
     {

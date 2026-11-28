@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, match, arrange, wrong options, pass mark, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson16.md.
 
 export const warayLesson16: StructuredLesson = {
   lessonId: "waray_16",
@@ -87,670 +93,218 @@ export const warayLesson16: StructuredLesson = {
       ],
     },
   ],
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Identify the Connecting Word",
-    instructions: "Identify the Waray connecting word in each sentence and give its English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "Nagbabasa ako ngan nagsusurat.",
+        prompt: "What does the Waray word “Ngan” mean?",
         options: [
-          {
-            key: "A",
-            text: "ngan (And)",
-          },
-          {
-            key: "B",
-            text: "pero (But)",
-          },
-          {
-            key: "C",
-            text: "kay (Because)",
-          },
-          {
-            key: "D",
-            text: "Kon (If)",
-          },
-          {
-            key: "E",
-            text: "Bisan kon (Although / Even though)",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "Karuyag ko kumadto, pero waray ako panahon.",
-        options: [
-          {
-            key: "A",
-            text: "ngan (And)",
-          },
-          {
-            key: "B",
-            text: "pero (But)",
-          },
-          {
-            key: "C",
-            text: "kay (Because)",
-          },
-          {
-            key: "D",
-            text: "Kon (If)",
-          },
-          {
-            key: "E",
-            text: "Bisan kon (Although / Even though)",
-          },
+          { key: "A", text: "But" },
+          { key: "B", text: "And" },
+          { key: "C", text: "Because" },
+          { key: "D", text: "Or" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
-        id: 3,
-        prompt: "Nag-aadal hiya kay may eksam hira.",
+        id: 2,
+        prompt: "Which Waray word is used to express contrast, similar to “but”?",
         options: [
-          {
-            key: "A",
-            text: "ngan (And)",
-          },
-          {
-            key: "B",
-            text: "pero (But)",
-          },
-          {
-            key: "C",
-            text: "kay (Because)",
-          },
-          {
-            key: "D",
-            text: "Kon (If)",
-          },
-          {
-            key: "E",
-            text: "Bisan kon (Although / Even though)",
-          },
+          { key: "A", text: "Kay" },
+          { key: "B", text: "Kon" },
+          { key: "C", text: "Pero" },
+          { key: "D", text: "Ngan" },
         ],
         answerKey: "C",
       },
-      {
-        id: 4,
-        prompt: "Kon umuran, magpapabilin kami ha balay.",
-        options: [
-          {
-            key: "A",
-            text: "ngan (And)",
-          },
-          {
-            key: "B",
-            text: "pero (But)",
-          },
-          {
-            key: "C",
-            text: "kay (Because)",
-          },
-          {
-            key: "D",
-            text: "Kon (If)",
-          },
-          {
-            key: "E",
-            text: "Bisan kon (Although / Even though)",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
-        prompt: "Bisan kon kapoy ako, magpapadayon ako.",
-        options: [
-          {
-            key: "A",
-            text: "ngan (And)",
-          },
-          {
-            key: "B",
-            text: "pero (But)",
-          },
-          {
-            key: "C",
-            text: "kay (Because)",
-          },
-          {
-            key: "D",
-            text: "Kon (If)",
-          },
-          {
-            key: "E",
-            text: "Bisan kon (Although / Even though)",
-          },
-        ],
-        answerKey: "E",
-      },
-    ],
-  },
-  fillInBlanks: {
-    title: "Complete the Sentences",
-    instructions: "Choose an appropriate connecting word to complete each sentence.",
-    items: [
-      {
-        id: "1",
-        sentence: "Nagluluto ako _____ gutom kami.",
-        answer: "kay",
-        title: "Complete the Sentences",
-        instructions: "Choose an appropriate connecting word to complete each sentence.",
-        wordBank: [
-          "kay",
-          "pero",
-          "Kon",
-          "ngan",
-          "Bisan kon",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Karuyag ko kumadto, _____ uran yana.",
-        answer: "pero",
-        title: "Complete the Sentences",
-        instructions: "Choose an appropriate connecting word to complete each sentence.",
-        wordBank: [
-          "kay",
-          "pero",
-          "Kon",
-          "ngan",
-          "Bisan kon",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "_____ may panahon ako, mabisita ako ha imo.",
-        answer: "Kon",
-        title: "Complete the Sentences",
-        instructions: "Choose an appropriate connecting word to complete each sentence.",
-        wordBank: [
-          "kay",
-          "pero",
-          "Kon",
-          "ngan",
-          "Bisan kon",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Nagbabasa hiya _____ nagsusurat.",
-        answer: "ngan",
-        title: "Complete the Sentences",
-        instructions: "Choose an appropriate connecting word to complete each sentence.",
-        wordBank: [
-          "kay",
-          "pero",
-          "Kon",
-          "ngan",
-          "Bisan kon",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "_____ kapoy hiya, nagtatrabaho hiya gihapon.",
-        answer: "Bisan kon",
-        title: "Complete the Sentences",
-        instructions: "Choose an appropriate connecting word to complete each sentence.",
-        wordBank: [
-          "kay",
-          "pero",
-          "Kon",
-          "ngan",
-          "Bisan kon",
-        ],
-      },
-    ],
-  },
-  answerKeysInferred: true,
-  rewards: {
-    items: [
-      {
-        section: "vocabulary",
-        label: "Connecting Word Identification",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Sentence Combination + Sentence Completion + Sentence Expansion and Translation",
-        xp: 35,
-      },
-      {
-        section: "conversation",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
-    ],
-    total: 60,
-    badge: {
-      name: "Complex Sentence Builder Badge",
-      description: "Awarded after successfully completing Lesson 16.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
-  },
-  matchActivity: {
-    title: "Match the Words",
-    instructions: "Match the Waray expression with its English meaning.",
-    pairs: [
-      {
-        id: "1",
-        term: "Gihapon",
-        answer: "Also",
-      },
-      {
-        id: "2",
-        term: "Bisan kon",
-        answer: "Although / Even though",
-      },
-      {
-        id: "3",
-        term: "Tungod kay",
-        answer: "Because of / Due to",
-      },
-      {
-        id: "4",
-        term: "Kon",
-        answer: "If",
-      },
-      {
-        id: "5",
-        term: "Pero",
-        answer: "But",
-      },
-    ],
-  },
-  arrangeWords: {
-    title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
-    items: [
-      {
-        id: "1",
-        words: [
-          "ako",
-          "nagsusurat",
-          "Nagbabasa",
-          "ngan",
-        ],
-        answer: [
-          "Nagbabasa",
-          "ako",
-          "ngan",
-          "nagsusurat",
-        ],
-        display: "Nagbabasa ako ngan nagsusurat.",
-        meaning: "I am reading and writing.",
-      },
-      {
-        id: "2",
-        words: [
-          "pa",
-          "ko",
-          "Karuyag",
-          "pagkaon",
-          "pero",
-          "waray",
-          "kumaon",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "kumaon",
-          "pero",
-          "waray",
-          "pa",
-          "pagkaon",
-        ],
-        display: "Karuyag ko kumaon, pero waray pa pagkaon.",
-        meaning: "I want to eat, but there is no food yet.",
-      },
-      {
-        id: "3",
-        words: [
-          "kay",
-          "Nag-aadal",
-          "hira",
-          "eksam",
-          "may",
-          "hiya",
-        ],
-        answer: [
-          "Nag-aadal",
-          "hiya",
-          "kay",
-          "may",
-          "eksam",
-          "hira",
-        ],
-        display: "Nag-aadal hiya kay may eksam hira.",
-        meaning: "He/She is studying because they have an exam.",
-      },
-      {
-        id: "4",
-        words: [
-          "makadto",
-          "uran",
-          "kami",
-          "kon",
-          "Bisan",
-        ],
-        answer: [
-          "Bisan",
-          "kon",
-          "uran",
-          "makadto",
-          "kami",
-        ],
-        display: "Bisan kon uran, makadto kami.",
-        meaning: "Even if it rains, we will go.",
-      },
-      {
-        id: "5",
-        words: [
-          "kay",
-          "eksam",
-          "may",
-          "ako",
-          "Nag-aadal",
-          "kami",
-        ],
-        answer: [
-          "Nag-aadal",
-          "ako",
-          "kay",
-          "may",
-          "eksam",
-          "kami",
-        ],
-        display: "Nag-aadal ako kay may eksam kami.",
-        meaning: "I am studying because we have an exam.",
-      },
-    ],
-  },
-  assessment: {
-    instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
-    questions: [
-      {
-        id: 1,
-        prompt: "What does ngan mean?",
-        options: [
-          {
-            key: "A",
-            text: "And",
-          },
-          {
-            key: "B",
-            text: "Or",
-          },
-          {
-            key: "C",
-            text: "But",
-          },
-          {
-            key: "D",
-            text: "Because",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "Which Waray word is commonly used to express contrast?",
-        options: [
-          {
-            key: "A",
-            text: "Ngan",
-          },
-          {
-            key: "B",
-            text: "Pero",
-          },
-          {
-            key: "C",
-            text: "Kay",
-          },
-          {
-            key: "D",
-            text: "Kon",
-          },
-        ],
-        answerKey: "B",
-      },
+      // From speaker questionnaire (Part 2), item #4.
       {
         id: 3,
-        prompt: "What does kay express when connecting two ideas?",
+        prompt: "What does “Kon” mean in a conditional sentence?",
         options: [
-          {
-            key: "A",
-            text: "A contrast",
-          },
-          {
-            key: "B",
-            text: "A condition",
-          },
-          {
-            key: "C",
-            text: "A reason or explanation",
-          },
-          {
-            key: "D",
-            text: "A choice",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "What does kon mean in a conditional sentence?",
-        options: [
-          {
-            key: "A",
-            text: "But",
-          },
-          {
-            key: "B",
-            text: "And",
-          },
-          {
-            key: "C",
-            text: "Or",
-          },
-          {
-            key: "D",
-            text: "If",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 5,
-        prompt: "Translate: “I want to go, but I have no time.”",
-        options: [
-          {
-            key: "A",
-            text: "Karuyag ko kumadto, pero waray ako panahon.",
-          },
-          {
-            key: "B",
-            text: "Kon umuran, magpapabilin kami ha balay.",
-          },
-          {
-            key: "C",
-            text: "Nag-aadal ako kay may eksam kami.",
-          },
-          {
-            key: "D",
-            text: "Bisan kon uran, makadto ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "Translate: “If it rains, we will stay at home.”",
-        options: [
-          {
-            key: "A",
-            text: "Karuyag ko kumadto, pero waray ako panahon.",
-          },
-          {
-            key: "B",
-            text: "Kon umuran, magpapabilin kami ha balay.",
-          },
-          {
-            key: "C",
-            text: "Nag-aadal ako kay may eksam kami.",
-          },
-          {
-            key: "D",
-            text: "Bisan kon uran, makadto ako.",
-          },
+          { key: "A", text: "Because" },
+          { key: "B", text: "If" },
+          { key: "C", text: "Although" },
+          { key: "D", text: "Also" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #5.
       {
-        id: 7,
+        id: 4,
         prompt: "Which expression means “even if” or “although”?",
         options: [
-          {
-            key: "A",
-            text: "Pero",
-          },
-          {
-            key: "B",
-            text: "Ngan",
-          },
-          {
-            key: "C",
-            text: "Bisan kon",
-          },
-          {
-            key: "D",
-            text: "Kay",
-          },
+          { key: "A", text: "Tungod kay" },
+          { key: "B", text: "Bisan kon" },
+          { key: "C", text: "Kay ano" },
+          { key: "D", text: "Pero" },
         ],
-        answerKey: "C",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #6.
       {
-        id: 8,
-        prompt: "Translate: “I am studying because we have an exam.”",
+        id: 5,
+        prompt: "What does the sentence “Nag-aaram ako kay may eksam kami buwas” mean?",
         options: [
-          {
-            key: "A",
-            text: "Karuyag ko kumadto, pero waray ako panahon.",
-          },
-          {
-            key: "B",
-            text: "Kon umuran, magpapabilin kami ha balay.",
-          },
-          {
-            key: "C",
-            text: "Bisan kon uran, makadto kami.",
-          },
-          {
-            key: "D",
-            text: "Nag-aadal ako kay may eksam kami.",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 9,
-        prompt: "What does o mean?",
-        options: [
-          {
-            key: "A",
-            text: "Or",
-          },
-          {
-            key: "B",
-            text: "And",
-          },
-          {
-            key: "C",
-            text: "But",
-          },
-          {
-            key: "D",
-            text: "Because",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Why are connecting words useful when constructing longer sentences?",
-        options: [
-          {
-            key: "A",
-            text: "They make every sentence shorter.",
-          },
-          {
-            key: "B",
-            text: "They connect related ideas and make sentences more complete and meaningful.",
-          },
-          {
-            key: "C",
-            text: "They replace all the verbs.",
-          },
-          {
-            key: "D",
-            text: "They are used only in questions.",
-          },
+          { key: "A", text: "I am studying, but we have an exam tomorrow." },
+          { key: "B", text: "I am studying because we have an exam tomorrow." },
+          { key: "C", text: "I will study if we have an exam tomorrow." },
+          { key: "D", text: "We are studying and taking an exam tomorrow." },
         ],
         answerKey: "B",
       },
     ],
   },
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
+  rewards: {
+    items: [
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
+    ],
+    total: 60,
+    badge: {"name":"Complex Sentence Builder Badge","description":"Awarded after successfully completing Lesson 16."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+  },
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
+  matchActivity: {
+    title: "Match the Words",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
+    pairs: [
+      { id: "1", term: "Ngan", answer: "And" },
+      { id: "2", term: "Pero", answer: "But" },
+      { id: "3", term: "Kay", answer: "Because" },
+      { id: "4", term: "Kon", answer: "If" },
+      { id: "5", term: "Bisan kon", answer: "Although / Even if" },
+    ],
+    // From speaker questionnaire (Part 2): its extra options.
+    distractors: ["Or","Also","Due to"],
+  },
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
+  arrangeWords: {
+    title: "Arrange the Words",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
+    items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "1",
+        words: ["nagbabasa","ako","ngan","nagsusurat"],
+        answer: ["nagbabasa","ako","ngan","nagsusurat"],
+        display: "Nagbabasa ako ngan nagsusurat.",
+        meaning: "I am reading and writing.",
+        situation: "Your friend sees a book and a notebook open on your desk and asks what you're doing. Say you're doing both at once.",
+        distractors: ["pero"],
+      },
+      // From speaker questionnaire (Part 2), item #8.
+      // Fix: the questionnaire gives no spare tiles; added "nagsusurat" and "nagbabasa" (from #7), which can't take the place of an answer word.
+      // Status: developer-written situation, to confirm.
+      {
+        id: "2",
+        words: ["karuyag","ko","kumadto","pero","waray","ako","panahon"],
+        answer: ["karuyag","ko","kumadto","pero","waray","ako","panahon"],
+        display: "Karuyag ko kumadto, pero waray ako panahon.",
+        meaning: "I want to go, but I have no time.",
+        situation: "Friends invite you to the beach this weekend. You'd like to join them, but your schedule is full. Explain this to them.",
+        distractors: ["nagsusurat","nagbabasa"],
+      },
+      // From speaker questionnaire (Part 2), item #9.
+      // Fix: the questionnaire gives no spare tiles; added "panahon" (#8) and "eksam" (#6).
+      // Fix: the two-word tile "ha balay" is split into "ha" and "balay".
+      // Status: developer-written situation, to confirm.
+      {
+        id: "3",
+        words: ["kon","umuran","magpapabilin","kami","ha","balay"],
+        answer: ["kon","umuran","magpapabilin","kami","ha","balay"],
+        display: "Kon umuran, magpapabilin kami ha balay.",
+        meaning: "If it rains, we will stay at home.",
+        situation: "Your family is planning a picnic, but dark clouds are gathering. Tell your cousin what your family will do if the weather turns wet.",
+        distractors: ["panahon","eksam"],
+      },
+    ],
+  },
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
+  assessment: {
+    instructions: "Choose the correct answer for each question.",
+    passPercent: 66,
+    questions: [
+      // From speaker questionnaire (Part 2), item #13.
+      {
+        id: 1,
+        prompt: "What does “Tungod kay” express?",
+        options: [
+          { key: "A", text: "A reason or cause" },
+          { key: "B", text: "An alternative choice" },
+          { key: "C", text: "A contrasting idea" },
+          { key: "D", text: "A sequence of events" },
+        ],
+        answerKey: "A",
+      },
+      // From speaker questionnaire (Part 2), item #14.
+      {
+        id: 2,
+        prompt: "Which Waray sentence means “If I have time, I will read”?",
+        options: [
+          { key: "A", text: "Bisan kon may panahon ako, magbabasa ako." },
+          { key: "B", text: "Kon may panahon ako, magbabasa ako." },
+          { key: "C", text: "Kay may panahon ako, magbabasa ako." },
+          { key: "D", text: "Pero may panahon ako, magbabasa ako." },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #15.
+      {
+        id: 3,
+        prompt: "Why are connecting words useful when constructing longer sentences?",
+        options: [
+          { key: "A", text: "They replace all verbs in a sentence." },
+          { key: "B", text: "They make every sentence a question." },
+          { key: "C", text: "They connect related ideas and make sentences more complete." },
+          { key: "D", text: "They remove the need for subjects and objects." },
+        ],
+        answerKey: "C",
+      },
+    ],
+  },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_16",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Say: “I am studying because we have an exam tomorrow.”
       {
         id: "1",
-        text: "Nagbabasa ako ngan nagsusurat.",
-        respelling: "nag-ba-ba-sa a-ko ngan nag-su-su-rat",
-        meaning: "I am reading and writing.",
+        text: "Nag-aaram ako kay may eksam kami buwas.",
+        meaning: "I am studying because we have an exam tomorrow.",
       },
+      // From speaker questionnaire (Part 2), item #11: Say: “I want to go, but I have no time.”
       {
         id: "2",
-        text: "Kapoy ako, pero magtatrabaho ako gihapon.",
-        respelling: "ka-poy a-ko pe-ro mag-tat-ra-ba-ho a-ko gee-hah-pohn",
-        meaning: "I am tired, but I will still work.",
+        text: "Karuyag ko kumadto, pero waray ako panahon.",
+        meaning: "I want to go, but I have no time.",
       },
+      // From speaker questionnaire (Part 2), item #12: Say: “Even if it rains, I will go.”
       {
         id: "3",
-        text: "Kay ano nga nag-aadal ka?",
-        respelling: "kai a-no nga nahg-ah-ah-dahl ka",
-        meaning: "Why are you studying?",
-      },
-      {
-        id: "4",
-        text: "Gutiay an balay, pero komportable.",
-        respelling: "gu-ti-ay an ba-lay pe-ro kom-por-tab-le",
-        meaning: "The house is small, but it is comfortable.",
-      },
-      {
-        id: "5",
-        text: "Nag-aadal ako, pero kapoy ako.",
-        respelling: "nahg-ah-ah-dahl a-ko pe-ro ka-poy a-ko",
-        meaning: "I am studying, but I am tired.",
-      },
-      {
-        id: "6",
         text: "Bisan kon uran, makadto ako.",
-        respelling: "bi-san kon u-ran ma-kad-to a-ko",
         meaning: "Even if it rains, I will go.",
-      },
-      {
-        id: "7",
-        text: "Nagkadto kami ha merkado kakulop.",
-        respelling: "nag-kad-to ka-mi ha mehr-kah-doh ka-ku-lop",
-        meaning: "We went to the market yesterday afternoon.",
       },
     ],
   },
@@ -763,136 +317,15 @@ export const warayLesson16: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson16.md.
   vocabulary: [
-    {
-      term: "Ngan",
-      meaning: "And",
-      pronunciation: "Ngan",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagbabasa ako ngan nagsusurat.",
-          translation: "I am reading and writing.",
-        },
-      ],
-    },
-    {
-      term: "Pero",
-      meaning: "But",
-      pronunciation: "Pe-ro",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kapoy ka na ba?",
-          translation: "Are you tired already?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, pero kinahanglan ko magpadayon.",
-          translation: "Yes, but I need to continue.",
-        },
-      ],
-    },
-    {
-      term: "O",
-      meaning: "Or",
-      pronunciation: "O",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag mo ba hin tubig o juice?",
-          translation: "Do you want water or juice?",
-        },
-      ],
-    },
-    {
-      term: "Kay",
-      meaning: "Because",
-      pronunciation: "Kay",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kay ano nga nag-aadal ka yana?",
-          translation: "Why are you studying now?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ako kay may eksam kami buwas.",
-          translation: "I am studying because we have an exam tomorrow.",
-        },
-      ],
-    },
-    {
-      term: "Tungod kay",
-      meaning: "Because of / Due to",
-      pronunciation: "Tung-od kay",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "",
-          text: "Waray kami kumadto tungod kay nag-uran.",
-          translation: "We did not go because it rained.",
-        },
-      ],
-    },
-    {
-      term: "Kon",
-      meaning: "If",
-      pronunciation: "Kon",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, pero kinahanglan ko magpadayon.",
-          translation: "Yes, but I need to continue.",
-        },
-        {
-          speaker: "B",
-          text: "Kon karuyag mo, mahimo kita mag-aram upod.",
-          translation: "If you want, we can study together.",
-        },
-      ],
-    },
-    {
-      term: "Bisan kon",
-      meaning: "Although / Even though",
-      pronunciation: "Bi-san kon",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kon diri umuran, makadto kita.",
-          translation: "If it does not rain, we will go.",
-        },
-        {
-          speaker: "B",
-          text: "Sige. Bisan kon diri kita makadto ha baybayon, mahimo kita mag-istorya ha balay.",
-          translation: "Okay. Even if we do not go to the beach, we can talk at home.",
-        },
-      ],
-    },
-    {
-      term: "Gihapon",
-      meaning: "Also",
-      pronunciation: "Gi-ha-pon",
-      usage: "From this lesson's word list: basic connectors.",
-      example: [
-        {
-          speaker: "A",
-          text: "Sige. Bisan kon diri kita makadto ha baybayon, mahimo kita mag-istorya ha balay.",
-          translation: "Okay. Even if we do not go to the beach, we can talk at home.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay gihapon ito.",
-          translation: "That is still good.",
-        },
-      ],
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Ngan", meaning: "And" },
+    { term: "Pero", meaning: "But" },
+    { term: "Kay", meaning: "Because" },
+    { term: "Kon", meaning: "If" },
+    { term: "Bisan kon", meaning: "Although / Even if" },
   ],
   greetings: [
     {

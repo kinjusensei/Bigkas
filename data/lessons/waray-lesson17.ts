@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, choice, arrange, wrong options, pass mark, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson17.md.
 
 export const warayLesson17: StructuredLesson = {
   lessonId: "waray_17",
@@ -81,158 +87,37 @@ export const warayLesson17: StructuredLesson = {
       note: "Use the vocabulary and phrases from the lesson to create your own dialogue.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each English word with its corresponding Waray equivalent.",
+    instructions: "Match each English word with its correct Waray equivalent.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Cooked rice",
-        answer: "Kan-on",
-      },
-      {
-        id: "2",
-        term: "Fish",
-        answer: "Isda",
-      },
-      {
-        id: "3",
-        term: "Water",
-        answer: "Tubig",
-      },
-      {
-        id: "4",
-        term: "Restaurant",
-        answer: "Restawran",
-      },
-      {
-        id: "5",
-        term: "Menu",
-        answer: "Menu",
-      },
-      {
-        id: "6",
-        term: "Chicken",
-        answer: "Manok",
-      },
-      {
-        id: "7",
-        term: "Bill",
-        answer: "Bayranan",
-      },
-      {
-        id: "8",
-        term: "Bread",
-        answer: "Tinapay",
-      },
+      { id: "1", term: "Cooked rice", answer: "Kan-on" },
+      { id: "2", term: "Fish", answer: "Isda" },
+      { id: "3", term: "Water", answer: "Tubig" },
+      { id: "4", term: "Restaurant", answer: "Restawrant" },
+      { id: "5", term: "Bill", answer: "Bayranan" },
     ],
+    // Fix: the English extra "Menu" is left out (the answers are Waray); Manok and Bugas stay.
+    distractors: ["Manok","Bugas"],
   },
-  fillInBlanks: {
-    title: "Complete the Order",
-    instructions: "Complete each expression using the appropriate Waray word.",
-    items: [
-      {
-        id: "1",
-        sentence: "Karuyag ko hin ______.",
-        hint: "water",
-        answer: "tubig",
-        title: "Complete the Order",
-        instructions: "Complete each expression using the appropriate Waray word.",
-        wordBank: [
-          "tubig",
-          "isda",
-          "serving",
-          "Amo",
-          "bayranan",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "May ______ ba kamo?",
-        hint: "fish",
-        answer: "isda",
-        title: "Complete the Order",
-        instructions: "Complete each expression using the appropriate Waray word.",
-        wordBank: [
-          "tubig",
-          "isda",
-          "serving",
-          "Amo",
-          "bayranan",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Pira an usa nga ______?",
-        hint: "serving",
-        answer: "serving",
-        title: "Complete the Order",
-        instructions: "Complete each expression using the appropriate Waray word.",
-        wordBank: [
-          "tubig",
-          "isda",
-          "serving",
-          "Amo",
-          "bayranan",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "______ la ito.",
-        hint: "That is all.",
-        answer: "Amo",
-        title: "Complete the Order",
-        instructions: "Complete each expression using the appropriate Waray word.",
-        wordBank: [
-          "tubig",
-          "isda",
-          "serving",
-          "Amo",
-          "bayranan",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Mahimo ba ako mangaro han ______?",
-        hint: "bill",
-        answer: "bayranan",
-        title: "Complete the Order",
-        instructions: "Complete each expression using the appropriate Waray word.",
-        wordBank: [
-          "tubig",
-          "isda",
-          "serving",
-          "Amo",
-          "bayranan",
-        ],
-      },
-    ],
-  },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Complete the Order + Translation Activity",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Restaurant Role-Play + Lesson Assessment",
-        xp: 30,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Restaurant Communicator Badge",
-      description: "Awarded after successfully completing Lesson 17.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Restaurant Communicator Badge","description":"Awarded after successfully completing Lesson 17."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Recognize common food and restaurant vocabulary.",
@@ -242,499 +127,186 @@ export const warayLesson17: StructuredLesson = {
     "Make polite requests and communicate with restaurant staff.",
     "Participate in basic restaurant conversations.",
   ],
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Choose the Correct Meaning",
-    instructions: "Choose the correct English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "What does “Mangga” mean?",
+        prompt: "What does “Pira ini?” mean when ordering food or buying something?",
         options: [
-          {
-            key: "A",
-            text: "Eatery",
-          },
-          {
-            key: "B",
-            text: "Mango",
-          },
-          {
-            key: "C",
-            text: "I'm sorry",
-          },
-          {
-            key: "D",
-            text: "Beef",
-          },
+          { key: "A", text: "What is this?" },
+          { key: "B", text: "How much is this?" },
+          { key: "C", text: "Where is this?" },
+          { key: "D", text: "Who ordered this?" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
         id: 2,
-        prompt: "What does “Gutiay” mean?",
+        prompt: "Which Waray expression means “I would like fish”?",
         options: [
-          {
-            key: "A",
-            text: "Fried chicken",
-          },
-          {
-            key: "B",
-            text: "Restaurant",
-          },
-          {
-            key: "C",
-            text: "A little",
-          },
-          {
-            key: "D",
-            text: "Soft drink",
-          },
+          { key: "A", text: "Karuyag ko hin manok." },
+          { key: "B", text: "Karuyag ko hin kan-on." },
+          { key: "C", text: "Karuyag ko hin isda." },
+          { key: "D", text: "Karuyag ko hin tubig." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #4.
       {
         id: 3,
-        prompt: "What does “Dyus” mean?",
+        prompt: "A server asks, “Ano an iyo iinumon?” What is the server asking?",
         options: [
-          {
-            key: "A",
-            text: "Coffee",
-          },
-          {
-            key: "B",
-            text: "Eatery",
-          },
-          {
-            key: "C",
-            text: "Table",
-          },
-          {
-            key: "D",
-            text: "Juice",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 4,
-        prompt: "What does “Usa” mean?",
-        options: [
-          {
-            key: "A",
-            text: "One",
-          },
-          {
-            key: "B",
-            text: "Bread",
-          },
-          {
-            key: "C",
-            text: "Please",
-          },
-          {
-            key: "D",
-            text: "Coffee",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What does “Tsaa” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Vegetables",
-          },
-          {
-            key: "B",
-            text: "Tea",
-          },
-          {
-            key: "C",
-            text: "Fish",
-          },
-          {
-            key: "D",
-            text: "Noodles",
-          },
+          { key: "A", text: "What would you like to eat?" },
+          { key: "B", text: "What would you like to drink?" },
+          { key: "C", text: "How much is your food?" },
+          { key: "D", text: "Would you like the bill?" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #5.
+      {
+        id: 4,
+        prompt: "What does “Busog na ako” mean?",
+        options: [
+          { key: "A", text: "I am hungry." },
+          { key: "B", text: "I am thirsty." },
+          { key: "C", text: "I am already full." },
+          { key: "D", text: "I am still eating." },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 2), item #6.
+      {
+        id: 5,
+        prompt: "Which expression would you use to politely request the bill?",
+        options: [
+          { key: "A", text: "Mahimo ba ako mangaro han bayranan?" },
+          { key: "B", text: "May isda ba kamo?" },
+          { key: "C", text: "Karuyag ko hin tubig." },
+          { key: "D", text: "Ano an iyo pagkaon?" },
+        ],
+        answerKey: "A",
+      },
     ],
   },
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Fix: the questionnaire gives no spare tiles; added "busog" (#5) and "iinumon" (#4).
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "iyo",
-          "Ano",
-          "pagkaon",
-          "an",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "iyo",
-          "pagkaon",
-        ],
-        display: "Ano an iyo pagkaon?",
-        meaning: "What food do you have?",
+        words: ["karuyag","ko","hin","kan-on","ngan","isda"],
+        answer: ["karuyag","ko","hin","kan-on","ngan","isda"],
+        display: "Karuyag ko hin kan-on ngan isda.",
+        meaning: "I would like rice and fish.",
+        situation: "At a small eatery, the server asks what you'd like to order. Ask for rice with a serving of fish.",
+        distractors: ["busog","iinumon"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "yana",
-          "aada",
-          "Ano",
-          "an",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "aada",
-          "yana",
-        ],
-        display: "Ano an aada yana?",
-        meaning: "What is available today?",
+        words: ["tubig","la","alayon"],
+        answer: ["tubig","la","alayon"],
+        display: "Tubig la, alayon.",
+        meaning: "Just water, please.",
+        situation: "The server asks if you'd like juice or soda with your meal. You only want something plain to drink. Answer politely.",
+        distractors: ["manok","ito"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Fix: the questionnaire gives no spare tiles; added "ngan" (#7) and "busog" (#5).
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "kamo",
-          "isda",
-          "ba",
-          "May",
-        ],
-        answer: [
-          "May",
-          "isda",
-          "ba",
-          "kamo",
-        ],
-        display: "May isda ba kamo?",
-        meaning: "Do you have fish?",
-      },
-      {
-        id: "4",
-        words: [
-          "kamo",
-          "ba",
-          "manok",
-          "May",
-        ],
-        answer: [
-          "May",
-          "manok",
-          "ba",
-          "kamo",
-        ],
-        display: "May manok ba kamo?",
-        meaning: "Do you have chicken?",
-      },
-      {
-        id: "5",
-        words: [
-          "ini",
-          "ba",
-          "Aada",
-        ],
-        answer: [
-          "Aada",
-          "ba",
-          "ini",
-        ],
-        display: "Aada ba ini?",
-        meaning: "Is this available?",
+        words: ["mahimo","ba","ako","mangaro","han","bayranan"],
+        answer: ["mahimo","ba","ako","mangaro","han","bayranan"],
+        display: "Mahimo ba ako mangaro han bayranan?",
+        meaning: "May I have the bill?",
+        situation: "You've finished eating at a restaurant and are ready to pay. Politely ask the server for what you owe.",
+        distractors: ["ngan","busog"],
       },
     ],
   },
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What is the Waray word for cooked rice?",
+        prompt: "What is the Waray word for “uncooked rice”?",
         options: [
-          {
-            key: "A",
-            text: "Bugas",
-          },
-          {
-            key: "B",
-            text: "Kan-on",
-          },
-          {
-            key: "C",
-            text: "Isda",
-          },
-          {
-            key: "D",
-            text: "Tubig",
-          },
+          { key: "A", text: "Kan-on" },
+          { key: "B", text: "Bugas" },
+          { key: "C", text: "Tinapay" },
+          { key: "D", text: "Sabaw" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "What does Pira ini? mean?",
+        prompt: "What does “Amo la ito” mean?",
         options: [
-          {
-            key: "A",
-            text: "Do you have fish?",
-          },
-          {
-            key: "B",
-            text: "That is all.",
-          },
-          {
-            key: "C",
-            text: "How much is this?",
-          },
-          {
-            key: "D",
-            text: "I am full.",
-          },
+          { key: "A", text: "That is all." },
+          { key: "B", text: "I want more." },
+          { key: "C", text: "Please wait." },
+          { key: "D", text: "I am already full." },
         ],
-        answerKey: "C",
+        answerKey: "A",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "Translate: \"I would like fish.\"",
+        prompt: "Which expression means “Do you have fish?”",
         options: [
-          {
-            key: "A",
-            text: "Karuyag ko hin manok.",
-          },
-          {
-            key: "B",
-            text: "Karuyag ko hin kan-on.",
-          },
-          {
-            key: "C",
-            text: "Karuyag ko hin tubig.",
-          },
-          {
-            key: "D",
-            text: "Karuyag ko hin isda.",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 4,
-        prompt: "What does Tubig la, alayon mean?",
-        options: [
-          {
-            key: "A",
-            text: "Just water, please.",
-          },
-          {
-            key: "B",
-            text: "No ice, please.",
-          },
-          {
-            key: "C",
-            text: "Without sugar, please.",
-          },
-          {
-            key: "D",
-            text: "One serving, please.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What is the Waray word for restaurant?",
-        options: [
-          {
-            key: "A",
-            text: "Merkado",
-          },
-          {
-            key: "B",
-            text: "Restawran",
-          },
-          {
-            key: "C",
-            text: "Tindahan",
-          },
-          {
-            key: "D",
-            text: "Lamisa",
-          },
+          { key: "A", text: "May manok ba kamo?" },
+          { key: "B", text: "May isda ba kamo?" },
+          { key: "C", text: "Ano an iyo pagkaon?" },
+          { key: "D", text: "Pira an pagkaon?" },
         ],
         answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "Translate: \"The food is delicious.\"",
-        options: [
-          {
-            key: "A",
-            text: "Mainit an pagkaon.",
-          },
-          {
-            key: "B",
-            text: "Matugnaw an pagkaon.",
-          },
-          {
-            key: "C",
-            text: "Lami an pagkaon.",
-          },
-          {
-            key: "D",
-            text: "Busog na ako.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 7,
-        prompt: "What does Busog na ako mean?",
-        options: [
-          {
-            key: "A",
-            text: "That is all.",
-          },
-          {
-            key: "B",
-            text: "The food is hot.",
-          },
-          {
-            key: "C",
-            text: "Just water, please.",
-          },
-          {
-            key: "D",
-            text: "I am already full.",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 8,
-        prompt: "How would you politely ask for the bill using the expression introduced in this lesson?",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo ba ako mangaro han bayranan?",
-          },
-          {
-            key: "B",
-            text: "Pira an pagkaon?",
-          },
-          {
-            key: "C",
-            text: "Amo la ito.",
-          },
-          {
-            key: "D",
-            text: "Tubig la, alayon.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What does May isda ba kamo? mean?",
-        options: [
-          {
-            key: "A",
-            text: "I would like fish.",
-          },
-          {
-            key: "B",
-            text: "Do you have fish?",
-          },
-          {
-            key: "C",
-            text: "What food do you have?",
-          },
-          {
-            key: "D",
-            text: "What do you recommend?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What does Amo la ito mean?",
-        options: [
-          {
-            key: "A",
-            text: "I am full.",
-          },
-          {
-            key: "B",
-            text: "Just water, please.",
-          },
-          {
-            key: "C",
-            text: "That's all.",
-          },
-          {
-            key: "D",
-            text: "The food is delicious.",
-          },
-        ],
-        answerKey: "C",
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_17",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Say: “What food do you have today?”
       {
         id: "1",
-        text: "Ano an iyo pagkaon?",
-        respelling: "A-no an i-yo pag-ka-on",
-        meaning: "What food do you have?",
+        text: "Ano an iyo pagkaon yana?",
+        meaning: "What food do you have today?",
       },
+      // From speaker questionnaire (Part 2), item #11: Say: “I would like chicken.”
       {
         id: "2",
-        text: "Ano an iyo mairerekomendar?",
-        respelling: "A-no an i-yo ma-i-re-re-ko-men-dar",
-        meaning: "What do you recommend?",
+        text: "Karuyag ko hin manok.",
+        meaning: "I would like chicken.",
       },
+      // From speaker questionnaire (Part 2), item #12: Say: “Thank you very much.”
       {
         id: "3",
-        text: "Duha nga serving, alayon.",
-        respelling: "Du-ha nga ser-ving, a-la-yon",
-        meaning: "Two servings, please.",
-      },
-      {
-        id: "4",
-        text: "Dugangi pa an kan-on, alayon.",
-        respelling: "Du-gan-gi pa an kan-on, a-la-yon",
-        meaning: "More rice, please.",
-      },
-      {
-        id: "5",
-        text: "Pira an usa nga serving?",
-        respelling: "Pi-ra an u-sa nga ser-ving",
-        meaning: "How much is one serving?",
-      },
-      {
-        id: "6",
-        text: "May iba pa ba nga pagkaon?",
-        respelling: "may ee-bah pah ba? nga pag-ka-on",
-        meaning: "Is there any other food?",
-      },
-      {
-        id: "7",
-        text: "Matugnaw an pagkaon.",
-        respelling: "ma-tug-naw an pag-ka-on",
-        meaning: "The food is cold.",
+        text: "Damo nga salamat.",
+        meaning: "Thank you very much.",
+        audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
       },
     ],
   },
@@ -747,494 +319,15 @@ export const warayLesson17: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson17.md.
   vocabulary: [
-    {
-      term: "Restawran",
-      meaning: "Restaurant",
-      pronunciation: "Res-taw-ran",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Kan-anan",
-      meaning: "Eatery",
-      pronunciation: "Ka-na-nan",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Baroto han pagkaon / puwesto han pagkaon (descriptive)",
-      meaning: "Food stall",
-      pronunciation: "Pu-wes-to han pag-ka-on",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Merkado",
-      meaning: "Market",
-      pronunciation: "Mer-ka-do",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Tindahan",
-      meaning: "Store",
-      pronunciation: "Tin-da-han",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Kustomer",
-      meaning: "Customer",
-      pronunciation: "Kus-to-mer",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Serbidora / serbidor",
-      meaning: "Server / Waiter",
-      pronunciation: "Ser-bi-do-ra / ser-bi-dor",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Paraluto",
-      meaning: "Cook",
-      pronunciation: "Pa-ra-lu-to",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Menu",
-      meaning: "Menu",
-      pronunciation: "Me-nu",
-      usage: "From this lesson's word list: places and people.",
-      example: [
-        {
-          speaker: "A",
-          text: "Alayon, mahimo ba ako mangaro han menu?",
-          translation: "Excuse me, may I have the menu?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, ini an menu.",
-          translation: "Yes, here is the menu.",
-        },
-      ],
-    },
-    {
-      term: "Lamisa",
-      meaning: "Table",
-      pronunciation: "La-mi-sa",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Silya",
-      meaning: "Chair",
-      pronunciation: "Sil-ya",
-      usage: "From this lesson's word list: places and people.",
-    },
-    {
-      term: "Bayranan",
-      meaning: "Bill",
-      pronunciation: "Bay-ra-nan",
-      usage: "From this lesson's word list: places and people.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, lami gud.",
-          translation: "Yes, it really is delicious.",
-        },
-        {
-          speaker: "B",
-          text: "Alayon, mahimo ba kami mangaro han bayranan?",
-          translation: "Excuse us, may we have the bill?",
-        },
-      ],
-    },
-    {
-      term: "Kan-on",
-      meaning: "Cooked rice",
-      pronunciation: "Kan-on",
-      usage: "A common food item.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay nga aga. Ano an iyo karuyag?",
-          translation: "Good morning. What would you like?",
-        },
-        {
-          speaker: "B",
-          text: "Karuyag ko hin kan-on ngan isda.",
-          translation: "I would like rice and fish.",
-        },
-      ],
-    },
-    {
-      term: "Bugas",
-      meaning: "Uncooked rice",
-      pronunciation: "Bu-gas",
-      usage: "A common food item.",
-    },
-    {
-      term: "Isda",
-      meaning: "Fish",
-      pronunciation: "Is-da",
-      usage: "A common food item.",
-      example: [
-        {
-          speaker: "A",
-          text: "Karuyag ko hin kan-on ngan isda.",
-          translation: "I would like rice and fish.",
-        },
-        {
-          speaker: "B",
-          text: "May ada kami sinugbang isda yana.",
-          translation: "We have grilled fish today.",
-        },
-      ],
-    },
-    {
-      term: "Manok",
-      meaning: "Chicken",
-      pronunciation: "Ma-nok",
-      usage: "A common food item.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, ini an menu.",
-          translation: "Yes, here is the menu.",
-        },
-        {
-          speaker: "B",
-          text: "May manok ba kamo?",
-          translation: "Do you have chicken?",
-        },
-      ],
-    },
-    {
-      term: "Baboy",
-      meaning: "Pork",
-      pronunciation: "Ba-boy",
-      usage: "A common food item.",
-    },
-    {
-      term: "Karne han baka",
-      meaning: "Beef",
-      pronunciation: "Kar-ne han ba-ka",
-      usage: "A common food item.",
-    },
-    {
-      term: "Itlog",
-      meaning: "Egg",
-      pronunciation: "It-log",
-      usage: "A common food item.",
-    },
-    {
-      term: "Utanon",
-      meaning: "Vegetables",
-      pronunciation: "U-ta-non",
-      usage: "A common food item.",
-    },
-    {
-      term: "Sabaw",
-      meaning: "Soup",
-      pronunciation: "Sa-baw",
-      usage: "A common food item.",
-    },
-    {
-      term: "Tinapay",
-      meaning: "Bread",
-      pronunciation: "Ti-na-pay",
-      usage: "A common food item.",
-    },
-    {
-      term: "Pancit",
-      meaning: "Noodles",
-      pronunciation: "Pan-sit",
-      usage: "A common food item.",
-    },
-    {
-      term: "Piniritong isda",
-      meaning: "Fried fish",
-      pronunciation: "Pi-ni-ri-tong is-da",
-      usage: "A common food item.",
-    },
-    {
-      term: "Piniritong manok",
-      meaning: "Fried chicken",
-      pronunciation: "Pi-ni-ri-tong ma-nok",
-      usage: "A common food item.",
-      example: [
-        {
-          speaker: "A",
-          text: "May manok ba kamo?",
-          translation: "Do you have chicken?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, may piniritong manok kami.",
-          translation: "Yes, we have fried chicken.",
-        },
-      ],
-    },
-    {
-      term: "Sinugbang isda",
-      meaning: "Grilled fish",
-      pronunciation: "Si-nug-bang is-da",
-      usage: "A common food item.",
-      example: [
-        {
-          speaker: "A",
-          text: "May ada kami sinugbang isda yana.",
-          translation: "We have grilled fish today.",
-        },
-        {
-          speaker: "B",
-          text: "Sige, usa nga serving, alayon.",
-          translation: "Okay, one serving, please.",
-        },
-      ],
-    },
-    {
-      term: "Tubig",
-      meaning: "Water",
-      pronunciation: "Tu-big",
-      usage: "From this lesson's word list: drinks and desserts.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an iyo iinumon?",
-          translation: "What would you like to drink?",
-        },
-        {
-          speaker: "B",
-          text: "Tubig la, alayon.",
-          translation: "Just water, please.",
-        },
-      ],
-    },
-    {
-      term: "Gatas",
-      meaning: "Milk",
-      pronunciation: "Ga-tas",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Kape",
-      meaning: "Coffee",
-      pronunciation: "Ka-pe",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Tsaa",
-      meaning: "Tea",
-      pronunciation: "Tsaa",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Dyus",
-      meaning: "Juice",
-      pronunciation: "Dyus",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Tubig han lubi",
-      meaning: "Coconut water",
-      pronunciation: "Tu-big han lu-bi",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Softdrinks",
-      meaning: "Soft drink",
-      pronunciation: "Soft-drinks",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Yelo",
-      meaning: "Ice",
-      pronunciation: "Ye-lo",
-      usage: "From this lesson's word list: drinks and desserts.",
-      example: [
-        {
-          speaker: "",
-          text: "Waray yelo, alayon.",
-          translation: "No ice, please.",
-        },
-      ],
-    },
-    {
-      term: "Asukar",
-      meaning: "Sugar",
-      pronunciation: "A-su-kar",
-      usage: "From this lesson's word list: drinks and desserts.",
-      example: [
-        {
-          speaker: "",
-          text: "Waray asukar, alayon.",
-          translation: "Without sugar, please.",
-        },
-      ],
-    },
-    {
-      term: "Panghimagas",
-      meaning: "Dessert",
-      pronunciation: "Pang-hi-ma-gas",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Saging",
-      meaning: "Banana",
-      pronunciation: "Sa-ging",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Mangga",
-      meaning: "Mango",
-      pronunciation: "Mang-ga",
-      usage: "From this lesson's word list: drinks and desserts.",
-    },
-    {
-      term: "Usa",
-      meaning: "One",
-      pronunciation: "U-sa",
-      usage: "From this lesson's word list: asking about quantities.",
-      example: [
-        {
-          speaker: "A",
-          text: "Sige, usa nga serving, alayon.",
-          translation: "Okay, one serving, please.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an iyo iinumon?",
-          translation: "What would you like to drink?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/usa.aac"),
-    },
-    {
-      term: "Duha",
-      meaning: "Two",
-      pronunciation: "Du-ha",
-      usage: "From this lesson's word list: asking about quantities.",
-      example: [
-        {
-          speaker: "",
-          text: "Duha nga serving, alayon.",
-          translation: "Two servings, please.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/duha.aac"),
-    },
-    {
-      term: "Tulo",
-      meaning: "Three",
-      pronunciation: "Tu-lo",
-      usage: "From this lesson's word list: asking about quantities.",
-      audioUrl: require("../../assets/audio/Lesson Waray/tulo.aac"),
-    },
-    {
-      term: "Gutiay",
-      meaning: "A little",
-      pronunciation: "Gu-ti-ay",
-      usage: "From this lesson's word list: asking about quantities.",
-      example: [
-        {
-          speaker: "",
-          text: "Gutiay la nga asin, alayon.",
-          translation: "Less salt, please.",
-        },
-      ],
-    },
-    {
-      term: "Damo",
-      meaning: "A lot / Many",
-      pronunciation: "Da-mo",
-      usage: "From this lesson's word list: asking about quantities.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, makadiyot la.",
-          translation: "Yes, just a moment.",
-        },
-        {
-          speaker: "B",
-          text: "Damo nga salamat.",
-          translation: "Thank you very much.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/damo.aac"),
-    },
-    {
-      term: "Dugang",
-      meaning: "More",
-      pronunciation: "Du-gang",
-      usage: "From this lesson's word list: asking about quantities.",
-      audioUrl: require("../../assets/audio/Lesson Waray/dugang.aac"),
-    },
-    {
-      term: "Igo",
-      meaning: "Enough",
-      pronunciation: "I-go",
-      usage: "From this lesson's word list: asking about quantities.",
-    },
-    {
-      term: "Alayon",
-      meaning: "Please",
-      pronunciation: "A-la-yon",
-      usage: "A common expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Tubig la, alayon.",
-          translation: "Just water, please.",
-        },
-        {
-          speaker: "B",
-          text: "Sige.",
-          translation: "Okay.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/alayon.aac"),
-    },
-    {
-      term: "Salamat",
-      meaning: "Thank you",
-      pronunciation: "Sa-la-mat",
-      usage: "A common expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Damo nga salamat.",
-          translation: "Thank you very much.",
-        },
-        {
-          speaker: "B",
-          text: "Waray sapayan.",
-          translation: "You're welcome.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
-    },
-    {
-      term: "Waray sapayan",
-      meaning: "You're welcome",
-      pronunciation: "Wa-ray sa-pa-yan",
-      usage: "A common expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Damo nga salamat.",
-          translation: "Thank you very much.",
-        },
-        {
-          speaker: "B",
-          text: "Waray sapayan.",
-          translation: "You're welcome.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/waray sapayan.aac"),
-    },
-    {
-      term: "Pasayloa ako",
-      meaning: "I'm sorry",
-      pronunciation: "Pa-say-lo-a a-ko",
-      usage: "A common expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/pasayloa ako.aac"),
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Kan-on", meaning: "Cooked rice" },
+    { term: "Isda", meaning: "Fish" },
+    { term: "Tubig", meaning: "Water" },
+    { term: "Restawrant", meaning: "Restaurant" },
+    { term: "Bayranan", meaning: "Bill" },
   ],
   greetings: [
     {

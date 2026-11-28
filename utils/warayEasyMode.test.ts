@@ -400,12 +400,14 @@ describe("Easy mode: Waray Lessons 1–10", async () => {
     assert.deepEqual(HELD, { 4: { fill: 1 } });
   });
 
-  test("Lesson 10 #10 leaves out Mauyatom pending the speaker check", () => {
+  // Option C was left out at first (Mauyatom might mean "friendly"); Part 2
+  // (L20 #2) gives Mauyatom = hardworking, so it is back as a wrong option.
+  test("Lesson 10 #10 has all four options, with Mauyatom as a wrong one", () => {
     const lesson = lessons.find((l) => l.n === 10)!.lesson;
     const q = lesson.assessment!.questions[1];
-    assert.deepEqual(q.options.map((o) => o.key), ["A", "B", "D"]);
+    assert.deepEqual(q.options.map((o) => o.key), ["A", "B", "C", "D"]);
+    assert.equal(q.options.find((o) => o.key === "C")?.text, "Mauyatom hiya.");
     assert.equal(correctText(q), "Makisangkayon hiya.");
-    assert.ok(!q.options.some((o) => /mauyatom/i.test(o.text)));
   });
 
   test("no two lessons share a question prompt", () => {

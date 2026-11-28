@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pronunciation, pattern, arrange, wrong options, pass mark, speaking phrase, respelling, target pitch and mood, example situation, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson14.md.
 
 export const warayLesson14: StructuredLesson = {
   lessonId: "waray_14",
@@ -57,335 +63,104 @@ export const warayLesson14: StructuredLesson = {
       items: [],
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Verbs",
-    instructions: "Match each English verb with its corresponding Waray word.",
+    instructions: "Match each English pronoun or verb with its correct Waray equivalent.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Read",
-        answer: "Magbasa",
-      },
-      {
-        id: "2",
-        term: "Cook",
-        answer: "Magluto",
-      },
-      {
-        id: "3",
-        term: "Write",
-        answer: "Magsurat",
-      },
-      {
-        id: "4",
-        term: "Sleep",
-        answer: "Maturog",
-      },
-      {
-        id: "5",
-        term: "Study",
-        answer: "Mag-adal",
-      },
+      { id: "1", term: "I", answer: "Ako" },
+      { id: "2", term: "They", answer: "Hira" },
+      { id: "3", term: "We (including the listener)", answer: "Kita" },
+      { id: "4", term: "You (plural)", answer: "Kamo" },
+      { id: "5", term: "He / She", answer: "Hiya" },
     ],
+    // Fix: the questionnaire lists "Kamo" twice (options E and G); the extra G is left out because E is the answer for "You (plural)".
+    distractors: ["Kami","Ikaw"],
   },
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Pronoun Identification",
-    instructions: "Choose the correct Waray pronoun based on the English description.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "I",
+        prompt: "Which Waray pronoun refers to “we,” including the person being spoken to?",
         options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 2,
-        prompt: "They",
-        options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
+          { key: "A", text: "Kami" },
+          { key: "B", text: "Kita" },
+          { key: "C", text: "Hira" },
+          { key: "D", text: "Kamo" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
-        id: 3,
-        prompt: "We, including the listener",
+        id: 2,
+        prompt: "What is the difference between “Kami” and “Kita”?",
         options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
+          { key: "A", text: "Kami refers to one person, while Kita refers to many people." },
+          { key: "B", text: "Kami includes the listener, while Kita excludes the listener." },
+          { key: "C", text: "Kami excludes the listener, while Kita includes the listener." },
+          { key: "D", text: "Kami and Kita have exactly the same meaning." },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #4.
+      {
+        id: 3,
+        prompt: "What does “Magbasa” mean?",
+        options: [
+          { key: "A", text: "To cook" },
+          { key: "B", text: "To read" },
+          { key: "C", text: "To write" },
+          { key: "D", text: "To sleep" },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #5.
       {
         id: 4,
-        prompt: "You, plural",
+        prompt: "Which Waray word means “to write”?",
         options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
+          { key: "A", text: "Mag-aram" },
+          { key: "B", text: "Magluto" },
+          { key: "C", text: "Magsurat" },
+          { key: "D", text: "Maturog" },
         ],
-        answerKey: "D",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #6.
       {
         id: 5,
-        prompt: "He/She",
+        prompt: "What does “Nagbabasa hira” mean?",
         options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
+          { key: "A", text: "I am reading." },
+          { key: "B", text: "He or she is reading." },
+          { key: "C", text: "They are reading." },
+          { key: "D", text: "We are reading." },
         ],
-        answerKey: "E",
-      },
-      {
-        id: 6,
-        prompt: "We, excluding the listener",
-        options: [
-          {
-            key: "A",
-            text: "Ako",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Kamo",
-          },
-          {
-            key: "E",
-            text: "Hiya",
-          },
-          {
-            key: "F",
-            text: "Kami",
-          },
-        ],
-        answerKey: "F",
+        answerKey: "C",
       },
     ],
   },
-  fillInBlanks: {
-    title: "Complete the Sentences",
-    instructions: "Select the appropriate pronoun to complete each sentence.",
-    items: [
-      {
-        id: "1",
-        sentence: "Nagbabasa _____ .",
-        hint: "I",
-        answer: "ako",
-        title: "Complete the Sentences",
-        instructions: "Select the appropriate pronoun to complete each sentence.",
-        wordBank: [
-          "ako",
-          "hiya",
-          "hira",
-          "ka",
-          "kita",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Nagluluto _____ .",
-        hint: "He/She",
-        answer: "hiya",
-        title: "Complete the Sentences",
-        instructions: "Select the appropriate pronoun to complete each sentence.",
-        wordBank: [
-          "ako",
-          "hiya",
-          "hira",
-          "ka",
-          "kita",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "Nagtatrabaho _____ .",
-        hint: "They",
-        answer: "hira",
-        title: "Complete the Sentences",
-        instructions: "Select the appropriate pronoun to complete each sentence.",
-        wordBank: [
-          "ako",
-          "hiya",
-          "hira",
-          "ka",
-          "kita",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Nag-aadal _____ .",
-        hint: "You, singular",
-        answer: "ka",
-        title: "Complete the Sentences",
-        instructions: "Select the appropriate pronoun to complete each sentence.",
-        wordBank: [
-          "ako",
-          "hiya",
-          "hira",
-          "ka",
-          "kita",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Nag-uuyag _____ .",
-        hint: "We, including the listener",
-        answer: "kita",
-        title: "Complete the Sentences",
-        instructions: "Select the appropriate pronoun to complete each sentence.",
-        wordBank: [
-          "ako",
-          "hiya",
-          "hira",
-          "ka",
-          "kita",
-        ],
-      },
-    ],
-  },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "sentences",
-        label: "Pronoun Identification + Sentence Completion + Translation Activity",
-        xp: 35,
-      },
-      {
-        section: "match",
-        label: "Verb Matching",
-        xp: 10,
-      },
-      {
-        section: "conversation",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Pronoun and Verb Explorer Badge",
-      description: "Awarded after successfully completing Lesson 14.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Pronoun and Verb Explorer Badge","description":"Awarded after successfully completing Lesson 14."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Recognize and use common personal pronouns in Waray.",
@@ -394,370 +169,116 @@ export const warayLesson14: StructuredLesson = {
     "Construct basic sentences about their daily activities.",
     "Participate in short conversations using familiar action words.",
   ],
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "ako",
-          "Diri",
-          "nagbabasa",
-        ],
-        answer: [
-          "Diri",
-          "ako",
-          "nagbabasa",
-        ],
-        display: "Diri ako nagbabasa.",
-        meaning: "I am not reading.",
+        words: ["nag-aaram","ako"],
+        answer: ["nag-aaram","ako"],
+        display: "Nag-aaram ako.",
+        meaning: "I am studying.",
+        situation: "A classmate messages you to play a game online, but you have an exam tomorrow. Tell them what you're doing right now.",
+        distractors: ["hiya","magbasa","hira"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "hiya",
-          "Diri",
-          "nagluluto",
-        ],
-        answer: [
-          "Diri",
-          "hiya",
-          "nagluluto",
-        ],
-        display: "Diri hiya nagluluto.",
-        meaning: "He/She is not cooking.",
+        words: ["nagluluto","hiya"],
+        answer: ["nagluluto","hiya"],
+        display: "Nagluluto hiya.",
+        meaning: "He or she is cooking.",
+        situation: "Someone calls asking for your older sister. She's in the kitchen preparing dinner. Explain what she's doing.",
+        distractors: ["ako","mag-aram","hira"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "Diri",
-          "nag-uuyag",
-          "kami",
-        ],
-        answer: [
-          "Diri",
-          "kami",
-          "nag-uuyag",
-        ],
-        display: "Diri kami nag-uuyag.",
-        meaning: "We are not playing.",
-      },
-      {
-        id: "4",
-        words: [
-          "Karuyag",
-          "kumaon",
-          "ko",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "kumaon",
-        ],
-        display: "Karuyag ko kumaon.",
-        meaning: "I want to eat.",
-      },
-      {
-        id: "5",
-        words: [
-          "magbasa",
-          "ko",
-          "Karuyag",
-        ],
-        answer: [
-          "Karuyag",
-          "ko",
-          "magbasa",
-        ],
-        display: "Karuyag ko magbasa.",
-        meaning: "I want to read.",
+        words: ["diri","ako","nagbabasa"],
+        answer: ["diri","ako","nagbabasa"],
+        display: "Diri ako nagbabasa.",
+        meaning: "I am not reading.",
+        situation: "Your father sees a book open on your lap and asks if you're enjoying it. You were only looking at the pictures. Tell him so.",
+        distractors: ["hiya","nagluluto","hira"],
       },
     ],
   },
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What is the Waray word for “I”?",
-        options: [
-          {
-            key: "A",
-            text: "Ikaw",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Ako",
-          },
-          {
-            key: "D",
-            text: "Kami",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 2,
-        prompt: "Which pronoun refers to “we,” including the person being spoken to?",
-        options: [
-          {
-            key: "A",
-            text: "Kami",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Ako",
-          },
-          {
-            key: "D",
-            text: "Kita",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 3,
-        prompt: "What is the Waray word for “they”?",
-        options: [
-          {
-            key: "A",
-            text: "Hira",
-          },
-          {
-            key: "B",
-            text: "Hiya",
-          },
-          {
-            key: "C",
-            text: "Kita",
-          },
-          {
-            key: "D",
-            text: "Ako",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "What does magbasa mean?",
-        options: [
-          {
-            key: "A",
-            text: "Write",
-          },
-          {
-            key: "B",
-            text: "Read",
-          },
-          {
-            key: "C",
-            text: "Cook",
-          },
-          {
-            key: "D",
-            text: "Study",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 5,
-        prompt: "What does magsurat mean?",
-        options: [
-          {
-            key: "A",
-            text: "Read",
-          },
-          {
-            key: "B",
-            text: "Cook",
-          },
-          {
-            key: "C",
-            text: "Write",
-          },
-          {
-            key: "D",
-            text: "Study",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 6,
-        prompt: "Translate: “I am studying.”",
-        options: [
-          {
-            key: "A",
-            text: "Nagbabasa ako.",
-          },
-          {
-            key: "B",
-            text: "Nagsusurat ako.",
-          },
-          {
-            key: "C",
-            text: "Nagluluto hiya.",
-          },
-          {
-            key: "D",
-            text: "Nag-aadal ako.",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 7,
-        prompt: "Translate: “He/She is cooking.”",
-        options: [
-          {
-            key: "A",
-            text: "Nagluluto hiya.",
-          },
-          {
-            key: "B",
-            text: "Nagbabasa hiya.",
-          },
-          {
-            key: "C",
-            text: "Nagsusurat hiya.",
-          },
-          {
-            key: "D",
-            text: "Nag-aadal ako.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 8,
-        prompt: "What does Diri ako nagbabasa mean?",
-        options: [
-          {
-            key: "A",
-            text: "I am reading.",
-          },
-          {
-            key: "B",
-            text: "I am not reading.",
-          },
-          {
-            key: "C",
-            text: "He/She is not cooking.",
-          },
-          {
-            key: "D",
-            text: "We are not playing.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 9,
-        prompt: "What does Karuyag ko kumaon mean?",
-        options: [
-          {
-            key: "A",
-            text: "I want to read.",
-          },
-          {
-            key: "B",
-            text: "He/She wants to study.",
-          },
-          {
-            key: "C",
-            text: "I want to eat.",
-          },
-          {
-            key: "D",
-            text: "I am not reading.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 10,
         prompt: "Which pronoun refers to “we,” excluding the listener?",
         options: [
-          {
-            key: "A",
-            text: "Kita",
-          },
-          {
-            key: "B",
-            text: "Hira",
-          },
-          {
-            key: "C",
-            text: "Ikaw",
-          },
-          {
-            key: "D",
-            text: "Kami",
-          },
+          { key: "A", text: "Kita" },
+          { key: "B", text: "Kamo" },
+          { key: "C", text: "Kami" },
+          { key: "D", text: "Hira" },
         ],
-        answerKey: "D",
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 2), item #14.
+      {
+        id: 2,
+        prompt: "What does “Diri hiya nagluluto” mean?",
+        options: [
+          { key: "A", text: "He or she is cooking." },
+          { key: "B", text: "He or she is not cooking." },
+          { key: "C", text: "They are not cooking." },
+          { key: "D", text: "I am not cooking." },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #15.
+      {
+        id: 3,
+        prompt: "Which sentence means “You are working”?",
+        options: [
+          { key: "A", text: "Nagtatrabaho hira." },
+          { key: "B", text: "Nagtatrabaho ako." },
+          { key: "C", text: "Nagtatrabaho kamo." },
+          { key: "D", text: "Nagtatrabaho hiya." },
+        ],
+        answerKey: "C",
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_14",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Say “We are eating together” in Waray. Remember that the sentence includes the person you are speaking to.
       {
         id: "1",
-        text: "Nagbabasa ka.",
-        respelling: "nag-ba-ba-sa ka",
-        meaning: "You are reading.",
+        text: "Nangaon kita.",
+        meaning: "We are eating together",
       },
+      // From speaker questionnaire (Part 2), item #11: Say “They are working” in Waray.
       {
         id: "2",
-        text: "Nagsusurat hiya.",
-        respelling: "nag-su-su-rat hee-yah",
-        meaning: "He/She is writing.",
+        text: "Nagtatrabaho hira.",
+        meaning: "They are working",
       },
+      // From speaker questionnaire (Part 2), item #12: Tell someone, “I want to eat.”
       {
         id: "3",
-        text: "Nagtatrabaho kamo.",
-        respelling: "nag-tra-tra-ba-ho ka-mo",
-        meaning: "You are working.",
-      },
-      {
-        id: "4",
-        text: "Nag-uuyag hira.",
-        respelling: "nag-u-u-yag hi-ra",
-        meaning: "They are playing.",
-      },
-      {
-        id: "5",
-        text: "Diri hiya nagluluto.",
-        respelling: "di-ri hee-yah nahg-loo-loo-toh",
-        meaning: "He/She is not cooking.",
-      },
-      {
-        id: "6",
-        text: "Diri kami nag-uuyag.",
-        respelling: "di-ri ka-mi nag-u-u-yag",
-        meaning: "We are not playing.",
-      },
-      {
-        id: "7",
-        text: "Karuyag ko magbasa.",
-        respelling: "ka-ru-yag ko mahg-bah-sah",
-        meaning: "I want to read.",
+        text: "Karuyag ko kumaon.",
+        meaning: "I want to eat.",
       },
     ],
   },
@@ -770,544 +291,15 @@ export const warayLesson14: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson14.md.
   vocabulary: [
-    {
-      term: "Ako",
-      meaning: "I",
-      pronunciation: "A-ko",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat?",
-          translation: "What are you doing?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ako.",
-          translation: "I am studying.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/ako.aac"),
-    },
-    {
-      term: "Ikaw / Ka",
-      meaning: "You (singular)",
-      pronunciation: "I-kaw / Ka",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagluluto ka ba?",
-          translation: "Are you cooking?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, nagluluto ako.",
-          translation: "Yes, I am cooking.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/ikaw.aac"),
-    },
-    {
-      term: "Hiya",
-      meaning: "He / She",
-      pronunciation: "Hi-ya",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagsusurat hiya.",
-          translation: "He/She is writing.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/hiya.aac"),
-    },
-    {
-      term: "Kami",
-      meaning: "We (excluding the listener)",
-      pronunciation: "Ka-mi",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagluluto kami.",
-          translation: "We are cooking.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kami.aac"),
-    },
-    {
-      term: "Kita",
-      meaning: "We (including the listener)",
-      pronunciation: "Ki-ta",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, karuyag ko.",
-          translation: "Yes, I want to.",
-        },
-        {
-          speaker: "B",
-          text: "Magbasa kita ha librarya.",
-          translation: "Let's read at the library.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kita.aac"),
-    },
-    {
-      term: "Kamo",
-      meaning: "You (plural)",
-      pronunciation: "Ka-mo",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagtatrabaho kamo.",
-          translation: "You are working.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kamo.aac"),
-    },
-    {
-      term: "Hira",
-      meaning: "They",
-      pronunciation: "Hi-ra",
-      usage: "From this lesson's word list: basic personal pronouns.",
-      example: [
-        {
-          speaker: "",
-          text: "Nag-uuyag hira.",
-          translation: "They are playing.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/hira.aac"),
-    },
-    {
-      term: "Ini",
-      meaning: "This",
-      pronunciation: "I-ni",
-      usage: "From this lesson's word list: demonstrative pronouns.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, nagluluto ako.",
-          translation: "Yes, I am cooking.",
-        },
-        {
-          speaker: "B",
-          text: "Para kan kanay ini?",
-          translation: "Who is this for?",
-        },
-      ],
-    },
-    {
-      term: "Ito",
-      meaning: "That",
-      pronunciation: "I-to",
-      usage: "From this lesson's word list: demonstrative pronouns.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-        {
-          speaker: "B",
-          text: "Maupay ito.",
-          translation: "That's good.",
-        },
-      ],
-    },
-    {
-      term: "Ini nga mga",
-      meaning: "These",
-      pronunciation: "I-ni nga ma-nga",
-      usage: "From this lesson's word list: demonstrative pronouns.",
-    },
-    {
-      term: "Ito nga mga",
-      meaning: "Those",
-      pronunciation: "I-to nga ma-nga",
-      usage: "From this lesson's word list: demonstrative pronouns.",
-    },
-    {
-      term: "Akon",
-      meaning: "My / Mine",
-      pronunciation: "A-kon",
-      usage: "From this lesson's word list: possessive forms.",
-      audioUrl: require("../../assets/audio/Lesson Waray/akon.aac"),
-    },
-    {
-      term: "Imo",
-      meaning: "Your / Yours",
-      pronunciation: "I-mo",
-      usage: "From this lesson's word list: possessive forms.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nag-aadal ako.",
-          translation: "I am studying.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an imo gin-aadal?",
-          translation: "What are you studying?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/imo.aac"),
-    },
-    {
-      term: "Iya",
-      meaning: "His / Hers",
-      pronunciation: "I-ya",
-      usage: "From this lesson's word list: possessive forms.",
-      audioUrl: require("../../assets/audio/Lesson Waray/iya.aac"),
-    },
-    {
-      term: "Amon",
-      meaning: "Our (excluding listener)",
-      pronunciation: "A-mon",
-      usage: "From this lesson's word list: possessive forms.",
-      example: [
-        {
-          speaker: "A",
-          text: "Para kan kanay ini?",
-          translation: "Who is this for?",
-        },
-        {
-          speaker: "B",
-          text: "Para ha amon pamilya.",
-          translation: "For our family.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/amon.aac"),
-    },
-    {
-      term: "Aton",
-      meaning: "Our (including listener)",
-      pronunciation: "A-ton",
-      usage: "From this lesson's word list: possessive forms.",
-      audioUrl: require("../../assets/audio/Lesson Waray/aton.aac"),
-    },
-    {
-      term: "Ira",
-      meaning: "Their / Theirs",
-      pronunciation: "I-ra",
-      usage: "From this lesson's word list: possessive forms.",
-      audioUrl: require("../../assets/audio/Lesson Waray/ira.aac"),
-    },
-    {
-      term: "Akon ini.",
-      meaning: "This is mine.",
-      pronunciation: "a-kon i-ni",
-      usage: "From this lesson's word list: possessive forms.",
-    },
-    {
-      term: "Imo ito.",
-      meaning: "That is yours.",
-      pronunciation: "i-mo i-to",
-      usage: "From this lesson's word list: possessive forms.",
-    },
-    {
-      term: "Iya an libro.",
-      meaning: "The book is his/hers.",
-      pronunciation: "ee-yah an lib-ro",
-      usage: "From this lesson's word list: possessive forms.",
-    },
-    {
-      term: "Kumaon",
-      meaning: "Eat",
-      pronunciation: "Ku-ma-on",
-      usage: "From this lesson's word list: everyday actions.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag ko kumaon.",
-          translation: "I want to eat.",
-        },
-      ],
-    },
-    {
-      term: "Uminom",
-      meaning: "Drink",
-      pronunciation: "U-mi-nom",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Magbasa",
-      meaning: "Read",
-      pronunciation: "Mag-ba-sa",
-      usage: "From this lesson's word list: everyday actions.",
-      example: [
-        {
-          speaker: "A",
-          text: "Karuyag mo ba magbasa?",
-          translation: "Do you want to read?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, karuyag ko.",
-          translation: "Yes, I want to.",
-        },
-      ],
-    },
-    {
-      term: "Magsurat",
-      meaning: "Write",
-      pronunciation: "Mag-su-rat",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Mag-adal",
-      meaning: "Study",
-      pronunciation: "Mag-a-dal",
-      usage: "From this lesson's word list: everyday actions.",
-      example: [
-        {
-          speaker: "",
-          text: "Karuyag niya mag-adal.",
-          translation: "He/She wants to study.",
-        },
-      ],
-    },
-    {
-      term: "Magluto",
-      meaning: "Cook",
-      pronunciation: "Mag-lu-to",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Magtrabaho",
-      meaning: "Work",
-      pronunciation: "Mag-tra-ba-ho",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Maglimpyo",
-      meaning: "Clean",
-      pronunciation: "Mag-lim-pyo",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Maglakat",
-      meaning: "Walk",
-      pronunciation: "Mag-la-kat",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Mag-uyag",
-      meaning: "Play",
-      pronunciation: "Mag-u-yag",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Maturog",
-      meaning: "Sleep",
-      pronunciation: "Ma-tu-rog",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Pahuway",
-      meaning: "Rest",
-      pronunciation: "Pa-hu-way",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Umuli",
-      meaning: "Return home",
-      pronunciation: "U-mu-li",
-      usage: "From this lesson's word list: everyday actions.",
-    },
-    {
-      term: "Bulig",
-      meaning: "Help",
-      pronunciation: "Bu-lig",
-      usage: "From this lesson's word list: everyday actions.",
-      audioUrl: require("../../assets/audio/Lesson Waray/bulig.aac"),
-    },
-    {
-      term: "Maaram",
-      meaning: "Know",
-      pronunciation: "Ma-a-ram",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Sabot",
-      meaning: "Understand",
-      pronunciation: "Sa-bot",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Karuyag",
-      meaning: "Want",
-      pronunciation: "Ka-ru-yag",
-      usage: "A common descriptive and activity word.",
-      example: [
-        {
-          speaker: "A",
-          text: "Karuyag mo ba magbasa?",
-          translation: "Do you want to read?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, karuyag ko.",
-          translation: "Yes, I want to.",
-        },
-      ],
-    },
-    {
-      term: "Hinigugma / Hinigugmaon (context-dependent)",
-      meaning: "Like / Love",
-      pronunciation: "Hi-ni-gug-ma",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Kinahanglan",
-      meaning: "Need",
-      pronunciation: "Ki-nang-ha-lan",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Magyakan",
-      meaning: "Speak / Talk",
-      pronunciation: "Mag-ya-kan",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Pamati",
-      meaning: "Listen",
-      pronunciation: "Pa-ma-ti",
-      usage: "A common descriptive and activity word.",
-    },
-    {
-      term: "Kita",
-      meaning: "Watch / Look",
-      pronunciation: "Ki-ta",
-      usage: "A common descriptive and activity word.",
-      example: [
-        {
-          speaker: "A",
-          text: "Magbasa kita ha librarya.",
-          translation: "Let's read at the library.",
-        },
-        {
-          speaker: "B",
-          text: "Sige, maupod ako.",
-          translation: "Okay, I'll come along.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kita.aac"),
-    },
-    {
-      term: "Nag-aadal ako.",
-      meaning: "I am studying.",
-      pronunciation: "Nag-a-a-dal a-ko",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat?",
-          translation: "What are you doing?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ako.",
-          translation: "I am studying.",
-        },
-      ],
-    },
-    {
-      term: "Nagbabasa ako.",
-      meaning: "I am reading.",
-      pronunciation: "Nag-ba-ba-sa a-ko",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo gin-aadal?",
-          translation: "What are you studying?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-      ],
-    },
-    {
-      term: "Nagsusurat ako.",
-      meaning: "I am writing.",
-      pronunciation: "Nag-su-su-rat a-ko",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-    },
-    {
-      term: "Nagluluto hiya.",
-      meaning: "He/She is cooking.",
-      pronunciation: "Nag-lu-lu-to hi-ya",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-    },
-    {
-      term: "Nangaon kita.",
-      meaning: "We are eating.",
-      pronunciation: "Nang-a-on ki-ta",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-    },
-    {
-      term: "Nagtatrabaho hira.",
-      meaning: "They are working.",
-      pronunciation: "Nag-tra-tra-ba-ho hi-ra",
-      usage: "From this lesson's word list: verb forms in everyday sentences.",
-    },
-    {
-      term: "Nagbabasa",
-      meaning: "reading",
-      pronunciation: "nag-ba-ba-sa",
-      usage: "From this lesson's word list: observe the sentence.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo gin-aadal?",
-          translation: "What are you studying?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-      ],
-    },
-    {
-      term: "Hin libro",
-      meaning: "a book",
-      pronunciation: "hin lib-ro",
-      usage: "From this lesson's word list: observe the sentence.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo gin-aadal?",
-          translation: "What are you studying?",
-        },
-        {
-          speaker: "B",
-          text: "Nagbabasa ako hin libro.",
-          translation: "I am reading a book.",
-        },
-      ],
-    },
-    {
-      term: "Nagbabasa hiya.",
-      meaning: "He/She is reading.",
-      pronunciation: "nag-ba-ba-sa hee-yah",
-      usage: "From this lesson's word list: change the subject.",
-    },
-    {
-      term: "Nagbabasa hira.",
-      meaning: "They are reading.",
-      pronunciation: "nag-ba-ba-sa hi-ra",
-      usage: "From this lesson's word list: change the subject.",
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Ako", meaning: "I" },
+    { term: "Hira", meaning: "They" },
+    { term: "Kita", meaning: "We (including the listener)" },
+    { term: "Kamo", meaning: "You (plural)" },
+    { term: "Hiya", meaning: "He / She" },
   ],
   greetings: [
     {

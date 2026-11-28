@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: usage, example, pattern, choice, arrange, speaking phrase, respelling, target pitch and mood, example situation, unit, pronunciation tip, badge description, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson19.md.
 
 export const warayLesson19: StructuredLesson = {
   lessonId: "waray_19",
@@ -41,237 +47,45 @@ export const warayLesson19: StructuredLesson = {
     "Express how frequently they perform certain activities.",
     "Participate in conversations about everyday routines.",
   ],
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
     instructions: "Choose the correct answer for each question.",
-    passPercent: 70,
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What does \"Pahuway\" mean?",
+        prompt: "What does “Pahuway” mean?",
         options: [
-          {
-            key: "A",
-            text: "To eat",
-          },
-          {
-            key: "B",
-            text: "To rest",
-          },
-          {
-            key: "C",
-            text: "To study",
-          },
-          {
-            key: "D",
-            text: "To walk",
-          },
+          { key: "A", text: "To eat" },
+          { key: "B", text: "To rest" },
+          { key: "C", text: "To study" },
+          { key: "D", text: "To walk" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "What is the Waray word for \"morning\"?",
+        prompt: "Which expression means “What do you do at night?”",
         options: [
-          {
-            key: "A",
-            text: "Gab-i",
-          },
-          {
-            key: "B",
-            text: "Kulop",
-          },
-          {
-            key: "C",
-            text: "Aga",
-          },
-          {
-            key: "D",
-            text: "Buwas",
-          },
+          { key: "A", text: "Ano an imo ginbubuhat ha aga?" },
+          { key: "B", text: "Pira ka oras ka nag-aaram?" },
+          { key: "C", text: "Ano an imo ginbubuhat ha gab-i?" },
+          { key: "D", text: "Ano an imo ginbubuhat kada adlaw?" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "Which word means \"sometimes\"?",
+        prompt: "What does “Usahay nagdudula ako” mean?",
         options: [
-          {
-            key: "A",
-            text: "Pirme",
-          },
-          {
-            key: "B",
-            text: "Usahay",
-          },
-          {
-            key: "C",
-            text: "Kada adlaw",
-          },
-          {
-            key: "D",
-            text: "Yana",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 4,
-        prompt: "What does \"Nagbabasa ako\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I am writing.",
-          },
-          {
-            key: "B",
-            text: "I am cooking.",
-          },
-          {
-            key: "C",
-            text: "I am reading.",
-          },
-          {
-            key: "D",
-            text: "I am sleeping.",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 5,
-        prompt: "Which expression means \"every day\"?",
-        options: [
-          {
-            key: "A",
-            text: "Kada adlaw",
-          },
-          {
-            key: "B",
-            text: "Ha gab-i",
-          },
-          {
-            key: "C",
-            text: "Ha urhi",
-          },
-          {
-            key: "D",
-            text: "Kahapon",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 6,
-        prompt: "What does \"Magtatrabaho ako buwas\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "I worked yesterday.",
-          },
-          {
-            key: "B",
-            text: "I will work tomorrow.",
-          },
-          {
-            key: "C",
-            text: "I am studying today.",
-          },
-          {
-            key: "D",
-            text: "I am resting now.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "Which expression asks \"What do you do every day?\"",
-        options: [
-          {
-            key: "A",
-            text: "Pira ini?",
-          },
-          {
-            key: "B",
-            text: "Ano an imo ginbubuhat kada adlaw?",
-          },
-          {
-            key: "C",
-            text: "Hain an imo balay?",
-          },
-          {
-            key: "D",
-            text: "Ano an imo ngaran?",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 8,
-        prompt: "What does \"Pirme\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Never",
-          },
-          {
-            key: "B",
-            text: "Rarely",
-          },
-          {
-            key: "C",
-            text: "Always",
-          },
-          {
-            key: "D",
-            text: "Tomorrow",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 9,
-        prompt: "Which Waray word means \"to cook\"?",
-        options: [
-          {
-            key: "A",
-            text: "Magbasa",
-          },
-          {
-            key: "B",
-            text: "Magluto",
-          },
-          {
-            key: "C",
-            text: "Maglakat",
-          },
-          {
-            key: "D",
-            text: "Magsurat",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 10,
-        prompt: "What is the English meaning of \"Nag-aadal ako ha gab-i\"?",
-        options: [
-          {
-            key: "A",
-            text: "I study in the morning.",
-          },
-          {
-            key: "B",
-            text: "I study at night.",
-          },
-          {
-            key: "C",
-            text: "I work in the afternoon.",
-          },
-          {
-            key: "D",
-            text: "I sleep at night.",
-          },
+          { key: "A", text: "I always play." },
+          { key: "B", text: "I sometimes play." },
+          { key: "C", text: "I never play." },
+          { key: "D", text: "I rarely study." },
         ],
         answerKey: "B",
       },
@@ -321,143 +135,37 @@ export const warayLesson19: StructuredLesson = {
       note: "Focus on clear pronunciation and complete sentences.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Vocabulary Matching",
-    instructions: "Match each Waray word with its correct English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Mata",
-        answer: "To wake up",
-      },
-      {
-        id: "2",
-        term: "Magluto",
-        answer: "To cook",
-      },
-      {
-        id: "3",
-        term: "Pahuway",
-        answer: "To rest",
-      },
-      {
-        id: "4",
-        term: "Mag-adal",
-        answer: "To study",
-      },
-      {
-        id: "5",
-        term: "Maglakat",
-        answer: "To walk",
-      },
+      { id: "1", term: "Mata", answer: "To wake up" },
+      { id: "2", term: "Magluto", answer: "To cook" },
+      { id: "3", term: "Pahuway", answer: "To rest" },
+      { id: "4", term: "Mag-aram", answer: "To study" },
+      { id: "5", term: "Maglakat", answer: "To walk" },
     ],
+    // From speaker questionnaire (Part 2): its extra options.
+    distractors: ["To sleep","To eat","To write"],
   },
-  fillInBlanks: {
-    title: "Complete the Sentences",
-    instructions: "Choose the correct word from the word bank to complete each sentence.",
-    items: [
-      {
-        id: "1",
-        sentence: "Nag-aadal ako ha ______.",
-        answer: "aga",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word from the word bank to complete each sentence.",
-        wordBank: [
-          "aga",
-          "gab-i",
-          "usahay",
-          "pirme",
-          "buwas",
-        ],
-      },
-      {
-        id: "2",
-        sentence: "Natuturog ako ha ______.",
-        answer: "gab-i",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word from the word bank to complete each sentence.",
-        wordBank: [
-          "aga",
-          "gab-i",
-          "usahay",
-          "pirme",
-          "buwas",
-        ],
-      },
-      {
-        id: "3",
-        sentence: "______ ako nagbabasa hin libro, pero diri kada adlaw.",
-        answer: "usahay",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word from the word bank to complete each sentence.",
-        wordBank: [
-          "aga",
-          "gab-i",
-          "usahay",
-          "pirme",
-          "buwas",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "______ ako nabulig ha akon pamilya.",
-        answer: "pirme",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word from the word bank to complete each sentence.",
-        wordBank: [
-          "aga",
-          "gab-i",
-          "usahay",
-          "pirme",
-          "buwas",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Magtatrabaho ako ______.",
-        answer: "buwas",
-        title: "Complete the Sentences",
-        instructions: "Choose the correct word from the word bank to complete each sentence.",
-        wordBank: [
-          "aga",
-          "gab-i",
-          "usahay",
-          "pirme",
-          "buwas",
-        ],
-      },
-    ],
-  },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "match",
-        label: "Vocabulary Matching",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Complete the Sentences + Practice Activities",
-        xp: 25,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversation",
-        xp: 10,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Daily Routine Master Badge",
-      description: "Awarded after successfully completing Lesson 19.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Daily Routine Master Badge","description":"Awarded after successfully completing Lesson 19."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Before proceeding to the next lesson, learners should be able to:",
@@ -469,267 +177,140 @@ export const warayLesson19: StructuredLesson = {
     "Participate in a conversation about everyday activities.",
     "Achieve at least 70% in the lesson assessment.",
   ],
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Choose the Correct Meaning",
-    instructions: "Choose the correct English meaning.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
         prompt: "What does “Kada adlaw” mean?",
         options: [
-          {
-            key: "A",
-            text: "Work",
-          },
-          {
-            key: "B",
-            text: "Now",
-          },
-          {
-            key: "C",
-            text: "Early",
-          },
-          {
-            key: "D",
-            text: "Every day",
-          },
-        ],
-        answerKey: "D",
-      },
-      {
-        id: 2,
-        prompt: "What does “Sayo” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Early",
-          },
-          {
-            key: "B",
-            text: "Water",
-          },
-          {
-            key: "C",
-            text: "Kitchen",
-          },
-          {
-            key: "D",
-            text: "Food",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 3,
-        prompt: "What does “Aga” mean?",
-        options: [
-          {
-            key: "A",
-            text: "Not yet",
-          },
-          {
-            key: "B",
-            text: "Morning",
-          },
-          {
-            key: "C",
-            text: "Study",
-          },
-          {
-            key: "D",
-            text: "Early",
-          },
+          { key: "A", text: "Every morning" },
+          { key: "B", text: "Every day" },
+          { key: "C", text: "Every night" },
+          { key: "D", text: "Yesterday" },
         ],
         answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
-        id: 4,
-        prompt: "What does “Gab-i” mean?",
+        id: 2,
+        prompt: "Which Waray word means “sometimes”?",
         options: [
-          {
-            key: "A",
-            text: "Not yet",
-          },
-          {
-            key: "B",
-            text: "Kitchen",
-          },
-          {
-            key: "C",
-            text: "Night",
-          },
-          {
-            key: "D",
-            text: "Sometimes",
-          },
+          { key: "A", text: "Pirme" },
+          { key: "B", text: "Kasagaran" },
+          { key: "C", text: "Usahay" },
+          { key: "D", text: "Diri gud" },
         ],
         answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #4.
+      {
+        id: 3,
+        prompt: "What does “Nagbabasa ako” mean?",
+        options: [
+          { key: "A", text: "I am writing." },
+          { key: "B", text: "I am cooking." },
+          { key: "C", text: "I am reading." },
+          { key: "D", text: "I am sleeping." },
+        ],
+        answerKey: "C",
+      },
+      // From speaker questionnaire (Part 2), item #5.
+      {
+        id: 4,
+        prompt: "Which expression means “I will work tomorrow”?",
+        options: [
+          { key: "A", text: "Nagtatrabaho ako kakulop." },
+          { key: "B", text: "Magtatrabaho ako buwas." },
+          { key: "C", text: "Nag-aaram ako yana." },
+          { key: "D", text: "Napahuway ako ha kulop." },
+        ],
+        answerKey: "B",
+      },
+      // From speaker questionnaire (Part 2), item #6.
       {
         id: 5,
-        prompt: "What does “Libro” mean?",
+        prompt: "What does “Pirme ako nagbabasa” mean?",
         options: [
-          {
-            key: "A",
-            text: "Clean",
-          },
-          {
-            key: "B",
-            text: "Study",
-          },
-          {
-            key: "C",
-            text: "Bag",
-          },
-          {
-            key: "D",
-            text: "Book",
-          },
+          { key: "A", text: "I rarely read." },
+          { key: "B", text: "I sometimes read." },
+          { key: "C", text: "I always read." },
+          { key: "D", text: "I never read." },
         ],
-        answerKey: "D",
+        answerKey: "C",
       },
     ],
   },
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "kada",
-          "imo",
-          "adlaw",
-          "ginbubuhat",
-          "Ano",
-          "an",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "imo",
-          "ginbubuhat",
-          "kada",
-          "adlaw",
-        ],
-        display: "Ano an imo ginbubuhat kada adlaw?",
-        meaning: "What do you do every day?",
+        words: ["nag-aaram","ako","kada","adlaw"],
+        answer: ["nag-aaram","ako","kada","adlaw"],
+        display: "Nag-aaram ako kada adlaw.",
+        meaning: "I study every day.",
+        situation: "A new classmate asks how often you review your lessons. Tell them it's something you do daily.",
+        distractors: ["buwas"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Fix: added the tile "hin", which the answer needs and the questionnaire's tiles leave out.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "nabuhat",
-          "ka",
-          "San-o",
-        ],
-        answer: [
-          "San-o",
-          "ka",
-          "nabuhat",
-        ],
-        display: "San-o ka nabuhat?",
-        meaning: "When do you wake up?",
+        words: ["nagbabasa","ako","hin","libro","ha","gab-i"],
+        answer: ["nagbabasa","ako","hin","libro","ha","gab-i"],
+        display: "Nagbabasa ako hin libro ha gab-i.",
+        meaning: "I read a book at night.",
+        situation: "Your friend asks what you usually do before going to sleep. Say that you spend your evenings with a book.",
+        distractors: ["aga"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "hin",
-          "Nabuhat",
-          "ako",
-          "sayo",
-        ],
-        answer: [
-          "Nabuhat",
-          "ako",
-          "hin",
-          "sayo",
-        ],
-        display: "Nabuhat ako hin sayo.",
-        meaning: "I wake up early.",
-      },
-      {
-        id: "4",
-        words: [
-          "pamahaw",
-          "Nangungumaon",
-          "ako",
-          "hin",
-        ],
-        answer: [
-          "Nangungumaon",
-          "ako",
-          "hin",
-          "pamahaw",
-        ],
-        display: "Nangungumaon ako hin pamahaw.",
-        meaning: "I eat breakfast.",
-      },
-      {
-        id: "5",
-        words: [
-          "eskwelahan",
-          "ako",
-          "Makanhi",
-          "ha",
-        ],
-        answer: [
-          "Makanhi",
-          "ako",
-          "ha",
-          "eskwelahan",
-        ],
-        display: "Makanhi ako ha eskwelahan.",
-        meaning: "I go to school.",
+        words: ["nabulig","ako","ha","akon","pamilya"],
+        answer: ["nabulig","ako","ha","akon","pamilya"],
+        display: "Nabulig ako ha akon pamilya.",
+        meaning: "I help my family.",
+        situation: "A neighbor asks what you do at home on weekends. Say that you lend a hand to your parents and siblings.",
+        distractors: ["balay"],
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_19",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Say: “What do you do every day?”
       {
         id: "1",
         text: "Ano an imo ginbubuhat kada adlaw?",
-        respelling: "a-no an i-mo gin-boo-boo-haht ka-da ad-law",
         meaning: "What do you do every day?",
       },
+      // From speaker questionnaire (Part 2), item #11: Say: “I rest in the afternoon.”
       {
         id: "2",
-        text: "Nagbabasa ako hin libro.",
-        respelling: "nag-ba-ba-sa a-ko hin lib-ro",
-        meaning: "I read a book.",
-      },
-      {
-        id: "3",
         text: "Napahuway ako ha kulop.",
-        respelling: "na-pa-hu-way a-ko ha ku-lop",
         meaning: "I rest in the afternoon.",
       },
+      // From speaker questionnaire (Part 2), item #12: Say: “I sometimes exercise in the morning.”
       {
-        id: "4",
-        text: "Nag-aadal ako.",
-        respelling: "nahg-ah-AH-dahl AH-koh",
-        meaning: "I am studying.",
-      },
-      {
-        id: "5",
-        text: "Nag-aadal ako ha aga.",
-        respelling: "nahg-ah-ah-dahl a-ko ha a-ga",
-        meaning: "I study in the morning.",
-      },
-      {
-        id: "6",
-        text: "Ha gab-i",
-        respelling: "ha gab-i",
-        meaning: "In the evening",
-      },
-      {
-        id: "7",
-        text: "Diri gud ako nag-aabyan.",
-        respelling: "di-ri gud a-ko nag-a-ab-yan",
-        meaning: "I never skip.",
+        id: "3",
+        text: "Usahay nag-eehersisyo ako ha aga.",
+        meaning: "I sometimes exercise in the morning.",
       },
     ],
   },
@@ -743,661 +324,15 @@ export const warayLesson19: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson19.md.
   vocabulary: [
-    {
-      term: "Mata",
-      meaning: "Wake up",
-      pronunciation: "ma-ta",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Bumuhát",
-      meaning: "Get up",
-      pronunciation: "bu-mu-hat",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Katurog",
-      meaning: "Sleep",
-      pronunciation: "ka-tu-rog",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Kumaon",
-      meaning: "Eat",
-      pronunciation: "ku-ma-on",
-      usage: "A common daily activity.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat katapos han klase?",
-          translation: "What do you do after class?",
-        },
-        {
-          speaker: "B",
-          text: "Umuli ako ngan kumaon.",
-          translation: "I go home and eat.",
-        },
-      ],
-    },
-    {
-      term: "Uminom",
-      meaning: "Drink",
-      pronunciation: "u-mi-nom",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Magluto",
-      meaning: "Cook",
-      pronunciation: "mag-lu-to",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Mag-adal",
-      meaning: "Study",
-      pronunciation: "mag-a-dal",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Magbasa",
-      meaning: "Read",
-      pronunciation: "mag-ba-sa",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Magsurat",
-      meaning: "Write",
-      pronunciation: "mag-su-rat",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Magtrabaho",
-      meaning: "Work",
-      pronunciation: "mag-tra-ba-ho",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Maglimpyo",
-      meaning: "Clean",
-      pronunciation: "mag-lim-pyo",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Maglakat",
-      meaning: "Walk",
-      pronunciation: "mag-la-kat",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Mag-uyag",
-      meaning: "Play",
-      pronunciation: "mag-u-yag",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Pahuway",
-      meaning: "Rest",
-      pronunciation: "pa-hu-way",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Maligo",
-      meaning: "Take a bath",
-      pronunciation: "ma-li-go",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Maglaba",
-      meaning: "Wash clothes",
-      pronunciation: "mag-la-ba",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Manghugas hin pinggan",
-      meaning: "Wash dishes",
-      pronunciation: "mang-hu-gas hin ping-gan",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Umuli",
-      meaning: "Go home",
-      pronunciation: "u-mu-li",
-      usage: "A common daily activity.",
-      example: [
-        {
-          speaker: "A",
-          text: "Umuli ako ngan kumaon.",
-          translation: "I go home and eat.",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadal ka pa ba ha gab-i?",
-          translation: "Do you still study at night?",
-        },
-      ],
-    },
-    {
-      term: "Mag-ehersisyo",
-      meaning: "Exercise",
-      pronunciation: "mag-e-her-sis-yo",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Mag-ampo",
-      meaning: "Pray",
-      pronunciation: "mag-am-po",
-      usage: "A common daily activity.",
-    },
-    {
-      term: "Aga",
-      meaning: "Morning",
-      pronunciation: "a-ga",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay man. Ikaw?",
-          translation: "It is good. How about you?",
-        },
-        {
-          speaker: "B",
-          text: "Maupay man. Ano an imo ginbubuhat kada aga?",
-          translation: "Good as well. What do you do every morning?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/aga.aac"),
-    },
-    {
-      term: "Kulop",
-      meaning: "Afternoon",
-      pronunciation: "ku-lop",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Napahuway ako ha kulop.",
-          translation: "I rest in the afternoon.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kulop.aac"),
-    },
-    {
-      term: "Gab-i",
-      meaning: "Evening",
-      pronunciation: "gab-i",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nag-aadal ka pa ba ha gab-i?",
-          translation: "Do you still study at night?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, usahay nagbabasa ako han akon mga leksyon.",
-          translation: "Yes, sometimes I read my lessons.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/gab-i.aac"),
-    },
-    {
-      term: "Gab-i",
-      meaning: "Night",
-      pronunciation: "gab-i",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay ito para ha imo lawas.",
-          translation: "That is good for your body.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an imo ginbubuhat ha gab-i?",
-          translation: "What do you do at night?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/gab-i.aac"),
-    },
-    {
-      term: "Yana",
-      meaning: "Today",
-      pronunciation: "ya-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Waray ako panahon yana.",
-          translation: "I do not have time today.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
-    },
-    {
-      term: "Buwas",
-      meaning: "Tomorrow",
-      pronunciation: "bu-was",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano man an imo ginbubuhat antes maturog?",
-          translation: "What do you do before sleeping?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aandam ako han akon mga gamit para buwas.",
-          translation: "I prepare my things for tomorrow.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
-    },
-    {
-      term: "Kahapon",
-      meaning: "Yesterday",
-      pronunciation: "ka-ha-pon",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagluto kami kahapon.",
-          translation: "We cooked yesterday.",
-        },
-      ],
-    },
-    {
-      term: "Sayo",
-      meaning: "Early",
-      pronunciation: "sa-yo",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay man. Ano an imo ginbubuhat kada aga?",
-          translation: "Good as well. What do you do every morning?",
-        },
-        {
-          speaker: "B",
-          text: "Nabuhat ako hin sayo ngan nag-aandam para ha eskwelahan.",
-          translation: "I wake up early and prepare for school.",
-        },
-      ],
-    },
-    {
-      term: "Urhi",
-      meaning: "Late",
-      pronunciation: "ur-hi",
-      usage: "A time expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/urhi.aac"),
-    },
-    {
-      term: "Kada adlaw",
-      meaning: "Every day",
-      pronunciation: "ka-da ad-law",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano an imo ginbubuhat kada adlaw?",
-          translation: "What do you do every day?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
-    },
-    {
-      term: "Kada aga",
-      meaning: "Every morning",
-      pronunciation: "ka-da a-ga",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay man. Ikaw?",
-          translation: "It is good. How about you?",
-        },
-        {
-          speaker: "B",
-          text: "Maupay man. Ano an imo ginbubuhat kada aga?",
-          translation: "Good as well. What do you do every morning?",
-        },
-      ],
-    },
-    {
-      term: "Kada gab-i",
-      meaning: "Every night",
-      pronunciation: "ka-da gab-i",
-      usage: "A time expression.",
-    },
-    {
-      term: "Antes",
-      meaning: "Before",
-      pronunciation: "an-tes",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, usahay nagbabasa ako han akon mga leksyon.",
-          translation: "Yes, sometimes I read my lessons.",
-        },
-        {
-          speaker: "B",
-          text: "Ano man an imo ginbubuhat antes maturog?",
-          translation: "What do you do before sleeping?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/antes.aac"),
-    },
-    {
-      term: "Katapos",
-      meaning: "After",
-      pronunciation: "ka-ta-pos",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nag-aandam ako para ha eskwelahan.",
-          translation: "I prepare for school.",
-        },
-        {
-          speaker: "B",
-          text: "Ano an imo ginbubuhat katapos han klase?",
-          translation: "What do you do after class?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/katapos.aac"),
-    },
-    {
-      term: "Ha urhi",
-      meaning: "Later",
-      pronunciation: "ha ur-hi",
-      usage: "A time expression.",
-    },
-    {
-      term: "Yana",
-      meaning: "Now",
-      pronunciation: "ya-na",
-      usage: "A time expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Waray ako panahon yana.",
-          translation: "I do not have time today.",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
-    },
-    {
-      term: "Pirme",
-      meaning: "Always",
-      pronunciation: "pir-me",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nagdudula ka ba hin mga uyag?",
-          translation: "Do you play games?",
-        },
-        {
-          speaker: "B",
-          text: "Oo, pero diri pirme.",
-          translation: "Yes, but not always.",
-        },
-      ],
-    },
-    {
-      term: "Kasagaran",
-      meaning: "Usually",
-      pronunciation: "ka-sa-ga-ran",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "",
-          text: "Kasagaran nag-aadal hiya ha gab-i.",
-          translation: "He/She usually studies at night.",
-        },
-      ],
-    },
-    {
-      term: "Agsob",
-      meaning: "Often",
-      pronunciation: "ag-sob",
-      usage: "From this lesson's word list: frequency and routine words.",
-    },
-    {
-      term: "Usahay",
-      meaning: "Sometimes",
-      pronunciation: "u-sa-hay",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat kon waray ka klase?",
-          translation: "What do you do when you have no classes?",
-        },
-        {
-          speaker: "B",
-          text: "Usahay nagbabasa ako hin libro.",
-          translation: "Sometimes I read books.",
-        },
-      ],
-    },
-    {
-      term: "Talagsa",
-      meaning: "Rarely",
-      pronunciation: "ta-lag-sa",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "",
-          text: "Talagsa la ako nagkikita hin salida.",
-          translation: "I rarely watch movies.",
-        },
-      ],
-    },
-    {
-      term: "Diri gud",
-      meaning: "Never",
-      pronunciation: "di-ri gud",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "",
-          text: "Diri gud ako nag-aabyan.",
-          translation: "I never skip.",
-        },
-      ],
-    },
-    {
-      term: "Utro",
-      meaning: "Again",
-      pronunciation: "ut-ro",
-      usage: "From this lesson's word list: frequency and routine words.",
-    },
-    {
-      term: "Na",
-      meaning: "Already",
-      pronunciation: "na",
-      usage: "From this lesson's word list: frequency and routine words.",
-    },
-    {
-      term: "Waray pa",
-      meaning: "Not yet",
-      pronunciation: "wa-ray pa",
-      usage: "From this lesson's word list: frequency and routine words.",
-    },
-    {
-      term: "Kada",
-      meaning: "Every",
-      pronunciation: "ka-da",
-      usage: "From this lesson's word list: frequency and routine words.",
-      example: [
-        {
-          speaker: "A",
-          text: "Maupay man. Ikaw?",
-          translation: "It is good. How about you?",
-        },
-        {
-          speaker: "B",
-          text: "Maupay man. Ano an imo ginbubuhat kada aga?",
-          translation: "Good as well. What do you do every morning?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada.aac"),
-    },
-    {
-      term: "Panalagsa",
-      meaning: "Sometimes / Occasionally",
-      pronunciation: "pa-na-lag-sa",
-      usage: "From this lesson's word list: frequency and routine words.",
-    },
-    {
-      term: "Balay",
-      meaning: "House / Home",
-      pronunciation: "ba-lay",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nabuhat ako hin sayo ngan nag-aandam para ha eskwelahan.",
-          translation: "I wake up early and prepare for school.",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aadál ka ba ha balay?",
-          translation: "Do you study at home?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/balay.aac"),
-    },
-    {
-      term: "Eskwelahan",
-      meaning: "School",
-      pronunciation: "es-kwe-la-han",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano an imo ginbubuhat ha aga?",
-          translation: "What do you do in the morning?",
-        },
-        {
-          speaker: "B",
-          text: "Nag-aandam ako para ha eskwelahan.",
-          translation: "I prepare for school.",
-        },
-      ],
-    },
-    {
-      term: "Trabaho",
-      meaning: "Workplace",
-      pronunciation: "tra-ba-ho",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "",
-          text: "Makanhi ako ha trabaho.",
-          translation: "I go to work.",
-        },
-      ],
-    },
-    {
-      term: "Sulod-klase",
-      meaning: "Classroom",
-      pronunciation: "su-lod kla-se",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Kusina",
-      meaning: "Kitchen",
-      pronunciation: "ku-si-na",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Kwarto",
-      meaning: "Bedroom",
-      pronunciation: "kwar-to",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Banyo",
-      meaning: "Bathroom",
-      pronunciation: "ban-yo",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Libro",
-      meaning: "Book",
-      pronunciation: "lib-ro",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "A",
-          text: "Nag-aadál ka ba ha balay?",
-          translation: "Do you study at home?",
-        },
-        {
-          speaker: "B",
-          text: "Oo. Nagbabasa ako hin mga libro.",
-          translation: "Yes. I read books.",
-        },
-      ],
-    },
-    {
-      term: "Kwaderno",
-      meaning: "Notebook",
-      pronunciation: "kwa-der-no",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagsusurat ako ha akon kwaderno.",
-          translation: "I write in my notebook.",
-        },
-      ],
-    },
-    {
-      term: "Pagkaon",
-      meaning: "Food",
-      pronunciation: "pag-ka-on",
-      usage: "From this lesson's word list: everyday places and objects.",
-      example: [
-        {
-          speaker: "",
-          text: "Nagluluto ako hin pagkaon.",
-          translation: "I cook food.",
-        },
-      ],
-    },
-    {
-      term: "Tubig",
-      meaning: "Water",
-      pronunciation: "tu-big",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Bado / Baro",
-      meaning: "Clothes",
-      pronunciation: "ba-do / ba-ro",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Hiligdaan",
-      meaning: "Bed",
-      pronunciation: "hi-lig-da-an",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Selpon",
-      meaning: "Phone",
-      pronunciation: "sel-pon",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
-    {
-      term: "Bag",
-      meaning: "Bag",
-      pronunciation: "bag",
-      usage: "From this lesson's word list: everyday places and objects.",
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Mata", meaning: "To wake up" },
+    { term: "Magluto", meaning: "To cook" },
+    { term: "Pahuway", meaning: "To rest" },
+    { term: "Mag-aram", meaning: "To study" },
+    { term: "Maglakat", meaning: "To walk" },
   ],
   greetings: [
     {

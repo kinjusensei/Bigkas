@@ -55,16 +55,18 @@ export const warayLesson10: StructuredLesson = {
         answerKey: "C",
       },
       // From speaker questionnaire, item #10.
-      // Status: option removed pending speaker check — C "Mauyatom hiya." left
-      // out (Mauyatom may also mean "friendly"). Status: to confirm by a Waray
-      // speaker — the questionnaire's Implementation Note asks for
-      // "Makisangkayon" to be checked.
+      // Option C "Mauyatom hiya." restored: the questionnaire's Part 2 (L20 #2)
+      // gives "Mauyatom / Maduruto" as "hardworking", so it is a valid wrong
+      // option here. Status: to confirm by a Waray speaker — the
+      // questionnaire's Implementation Note asks for "Makisangkayon" to be
+      // checked.
       {
         id: 2,
         prompt: "Which sentence means “She is friendly”?",
         options: [
           { key: "A", text: "Buotan hiya." },
           { key: "B", text: "Makisangkayon hiya." },
+          { key: "C", text: "Mauyatom hiya." },
           { key: "D", text: "Malipayon hiya." },
         ],
         answerKey: "B",

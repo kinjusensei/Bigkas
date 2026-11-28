@@ -6,8 +6,14 @@ import { StructuredLesson } from "../../types/structuredLesson";
 // answer key or a screen are in extraActivities.
 // Fields not given by the plan are INFERRED from this lesson's own content and
 // listed in docs/waray-inferred-keys.md: situation, usage, example, pattern, arrange, speaking phrase, target pitch and mood, respelling, example situation, pronunciation tip, completion requirement.
-// The practice answers are INFERRED drafts, not from the PDF. See
-// docs/waray-draft-answer-keys.md for each answer and how it was found.
+// Intermediate mode (15 items; pass mark 66%): the vocabulary, matching,
+// multiple choice, arrange the words, speaking and assessment are from the
+// Waray speaker questionnaire, Part 2 · Intermediate
+// (docs/waray/waray-intermediate-questionnaire.txt), copied exactly except for the
+// mechanical fixes noted on each item; each is marked "// From speaker
+// questionnaire (Part 2), item #N". The arrange situations are
+// developer-written, to confirm. The inferred drafts they replaced are in
+// docs/intermediate-mode-removed/waray-lesson13.md.
 
 export const warayLesson13: StructuredLesson = {
   lessonId: "waray_13",
@@ -33,239 +39,47 @@ export const warayLesson13: StructuredLesson = {
     "Provide relevant answers to information-seeking questions.",
     "Participate in conversations involving inquiries and explanations.",
   ],
+  // Lesson assessment (3 questions: #13, #14, #15). Pass mark 66%
+  // (2 of 3 correct).
   assessment: {
-    instructions: "Choose the best answer for each question.",
-    passPercent: 70,
+    instructions: "Choose the correct answer for each question.",
+    passPercent: 66,
     questions: [
+      // From speaker questionnaire (Part 2), item #13.
       {
         id: 1,
-        prompt: "What does \"May pakiana ako\" mean?",
+        prompt: "Which Waray word means “answer”?",
         options: [
-          {
-            key: "A",
-            text: "I have an answer.",
-          },
-          {
-            key: "B",
-            text: "I have a question.",
-          },
-          {
-            key: "C",
-            text: "I need directions.",
-          },
-          {
-            key: "D",
-            text: "I am going home.",
-          },
+          { key: "A", text: "Baton" },
+          { key: "B", text: "Pakiana" },
+          { key: "C", text: "Rason" },
+          { key: "D", text: "Presyo" },
         ],
-        answerKey: "B",
+        answerKey: "A",
       },
+      // From speaker questionnaire (Part 2), item #14.
       {
         id: 2,
-        prompt: "Which Waray word means \"answer\"?",
+        prompt: "Where can you use the expression “Alayon, hinay-hinay la an pagyakan”?",
         options: [
-          {
-            key: "A",
-            text: "Baton",
-          },
-          {
-            key: "B",
-            text: "Pakiana",
-          },
-          {
-            key: "C",
-            text: "Rason",
-          },
-          {
-            key: "D",
-            text: "Presyo",
-          },
+          { key: "A", text: "When asking someone to speak slowly." },
+          { key: "B", text: "When asking someone to go straight." },
+          { key: "C", text: "When inviting someone to eat." },
+          { key: "D", text: "When asking someone to leave." },
         ],
         answerKey: "A",
       },
+      // From speaker questionnaire (Part 2), item #15.
       {
         id: 3,
-        prompt: "What does \"Ano an kahulogan hini?\" mean?",
+        prompt: "What does “Salamat ha pagsaysay” mean?",
         options: [
-          {
-            key: "A",
-            text: "Where is this?",
-          },
-          {
-            key: "B",
-            text: "Who owns this?",
-          },
-          {
-            key: "C",
-            text: "What does this mean?",
-          },
-          {
-            key: "D",
-            text: "How much is this?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 4,
-        prompt: "Which expression asks someone to repeat what they said?",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba utrahon ito?",
-          },
-          {
-            key: "B",
-            text: "Pira ini?",
-          },
-          {
-            key: "C",
-            text: "Hain an balay?",
-          },
-          {
-            key: "D",
-            text: "San-o ka makadto?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "What does \"Kay\" mean in the examples presented?",
-        options: [
-          {
-            key: "A",
-            text: "But",
-          },
-          {
-            key: "B",
-            text: "Because",
-          },
-          {
-            key: "C",
-            text: "Where",
-          },
-          {
-            key: "D",
-            text: "When",
-          },
+          { key: "A", text: "Thank you for the information." },
+          { key: "B", text: "Thank you for the explanation." },
+          { key: "C", text: "You are welcome." },
+          { key: "D", text: "I understand now." },
         ],
         answerKey: "B",
-      },
-      {
-        id: 6,
-        prompt: "Which expression means \"I don't understand\"?",
-        options: [
-          {
-            key: "A",
-            text: "Nasasabtan ko na.",
-          },
-          {
-            key: "B",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "C",
-            text: "Maaram ako.",
-          },
-          {
-            key: "D",
-            text: "Husto ito.",
-          },
-        ],
-        answerKey: "B",
-      },
-      {
-        id: 7,
-        prompt: "What does \"Pira an bayad?\" mean?",
-        options: [
-          {
-            key: "A",
-            text: "Who will pay?",
-          },
-          {
-            key: "B",
-            text: "Where can I pay?",
-          },
-          {
-            key: "C",
-            text: "How much is the payment?",
-          },
-          {
-            key: "D",
-            text: "When will you pay?",
-          },
-        ],
-        answerKey: "C",
-      },
-      {
-        id: 8,
-        prompt: "Which Waray word means \"information\"?",
-        options: [
-          {
-            key: "A",
-            text: "Impormasyon",
-          },
-          {
-            key: "B",
-            text: "Pananglitan",
-          },
-          {
-            key: "C",
-            text: "Baton",
-          },
-          {
-            key: "D",
-            text: "Detalye",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 9,
-        prompt: "What should you say if you want someone to explain an instruction?",
-        options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba ini igsaysay?",
-          },
-          {
-            key: "B",
-            text: "Mangaon na kita.",
-          },
-          {
-            key: "C",
-            text: "Pag-amping.",
-          },
-          {
-            key: "D",
-            text: "Diretso la.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 10,
-        prompt: "Which expression means \"Thank you for the explanation\"?",
-        options: [
-          {
-            key: "A",
-            text: "Salamat ha pagsaysay.",
-          },
-          {
-            key: "B",
-            text: "Waray sapayan.",
-          },
-          {
-            key: "C",
-            text: "Hulat anay.",
-          },
-          {
-            key: "D",
-            text: "Kitaay kita buwas.",
-          },
-        ],
-        answerKey: "A",
       },
     ],
   },
@@ -296,269 +110,104 @@ export const warayLesson13: StructuredLesson = {
       note: "Write at least eight exchanges between the speakers.",
     },
   ],
+  // Matching (5 pairs): from the speaker questionnaire (Part 2), item #1;
+  // its extra options are the distractors.
   matchActivity: {
     title: "Match the Vocabulary",
-    instructions: "Match each Waray word with its correct English meaning.",
+    instructions: "Match each Waray word or expression with its correct English meaning.",
+    // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      {
-        id: "1",
-        term: "Pakiana",
-        answer: "Question",
-      },
-      {
-        id: "2",
-        term: "Baton",
-        answer: "Answer",
-      },
-      {
-        id: "3",
-        term: "Kahulogan",
-        answer: "Meaning",
-      },
-      {
-        id: "4",
-        term: "Presyo",
-        answer: "Price",
-      },
-      {
-        id: "5",
-        term: "Pagsaysay",
-        answer: "Explanation",
-      },
+      { id: "1", term: "Pakiana", answer: "Question" },
+      { id: "2", term: "Baton", answer: "Answer" },
+      { id: "3", term: "Kahulogan", answer: "Meaning" },
+      { id: "4", term: "Presyo", answer: "Price" },
+      { id: "5", term: "Pagsaysay", answer: "Explanation" },
     ],
+    // From speaker questionnaire (Part 2): its extra options.
+    distractors: ["Reason","Information","Schedule"],
   },
+  // Multiple choice (5 questions: #2–6).
   choiceActivity: {
-    title: "Choose the Appropriate Response",
-    instructions: "Select the best response for each situation.",
+    title: "Multiple Choice",
+    instructions: "Choose the correct answer.",
     questions: [
+      // From speaker questionnaire (Part 2), item #2.
       {
         id: 1,
-        prompt: "Someone asks you, \"San-o an programa?\"",
+        prompt: "What does “May pakiana ako” mean?",
         options: [
-          {
-            key: "A",
-            text: "Buwas ha alas-nuwebe han aga.",
-          },
-          {
-            key: "B",
-            text: "Hirani la ito.",
-          },
-          {
-            key: "C",
-            text: "Sangkay ko hiya.",
-          },
-          {
-            key: "D",
-            text: "Diri ako maaram magluto.",
-          },
+          { key: "A", text: "I have an answer." },
+          { key: "B", text: "I have a question." },
+          { key: "C", text: "I need directions." },
+          { key: "D", text: "I am going home." },
         ],
-        answerKey: "A",
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #3.
       {
         id: 2,
-        prompt: "You do not understand what someone said. What should you say?",
+        prompt: "Which Waray expression means “What does this mean?”",
         options: [
-          {
-            key: "A",
-            text: "Mangaon na kita.",
-          },
-          {
-            key: "B",
-            text: "Diri ko nasasabtan.",
-          },
-          {
-            key: "C",
-            text: "Pag-amping.",
-          },
-          {
-            key: "D",
-            text: "Taga Samar ako.",
-          },
+          { key: "A", text: "Hain an balay?" },
+          { key: "B", text: "Pira ini?" },
+          { key: "C", text: "Ano an kahulogan hini?" },
+          { key: "D", text: "San-o ka makadto?" },
         ],
-        answerKey: "B",
+        answerKey: "C",
       },
+      // From speaker questionnaire (Part 2), item #4.
       {
         id: 3,
-        prompt: "You want someone to explain an unfamiliar instruction.",
+        prompt: "What does “Mahimo mo ba utrahon ito?” mean?",
         options: [
-          {
-            key: "A",
-            text: "Mahimo mo ba ini igsaysay?",
-          },
-          {
-            key: "B",
-            text: "Pira na an imo edad?",
-          },
-          {
-            key: "C",
-            text: "Hain an merkado?",
-          },
-          {
-            key: "D",
-            text: "Kumusta ka?",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 4,
-        prompt: "Someone gives you useful information. What should you say?",
-        options: [
-          {
-            key: "A",
-            text: "Salamat ha impormasyon.",
-          },
-          {
-            key: "B",
-            text: "Liko ha tuo.",
-          },
-          {
-            key: "C",
-            text: "Waray pa.",
-          },
-          {
-            key: "D",
-            text: "Hulat anay.",
-          },
-        ],
-        answerKey: "A",
-      },
-      {
-        id: 5,
-        prompt: "You want to ask how much something costs.",
-        options: [
-          {
-            key: "A",
-            text: "Hin-o ini?",
-          },
-          {
-            key: "B",
-            text: "Pira an bayad?",
-          },
-          {
-            key: "C",
-            text: "San-o ito?",
-          },
-          {
-            key: "D",
-            text: "Diin ka naukoy?",
-          },
+          { key: "A", text: "Can you explain this?" },
+          { key: "B", text: "Can you repeat that?" },
+          { key: "C", text: "Can you help me?" },
+          { key: "D", text: "Can you give me information?" },
         ],
         answerKey: "B",
       },
-    ],
-  },
-  fillInBlanks: {
-    title: "Complete the Expressions",
-    instructions: "Choose the correct word to complete each sentence.",
-    items: [
+      // From speaker questionnaire (Part 2), item #5.
       {
-        id: "1",
-        sentence: "May ______ ako.",
-        hint: "I have a question.",
-        answer: "pakiana",
-        title: "Complete the Expressions",
-        instructions: "Choose the correct word to complete each sentence.",
-        wordBank: [
-          "pakiana",
-          "kahulogan",
-          "tagan",
-          "nasasabtan",
-          "pagsaysay",
+        id: 4,
+        prompt: "Which Waray word means “because”?",
+        options: [
+          { key: "A", text: "Pero" },
+          { key: "B", text: "Kay" },
+          { key: "C", text: "Salit" },
+          { key: "D", text: "Ngan" },
         ],
+        answerKey: "B",
       },
+      // From speaker questionnaire (Part 2), item #6.
       {
-        id: "2",
-        sentence: "Ano an ______ hini?",
-        hint: "What is the meaning of this?",
-        answer: "kahulogan",
-        title: "Complete the Expressions",
-        instructions: "Choose the correct word to complete each sentence.",
-        wordBank: [
-          "pakiana",
-          "kahulogan",
-          "tagan",
-          "nasasabtan",
-          "pagsaysay",
+        id: 5,
+        prompt: "What does “Diri ko nasasabtan” mean?",
+        options: [
+          { key: "A", text: "I understand now." },
+          { key: "B", text: "I know the answer." },
+          { key: "C", text: "I don't understand." },
+          { key: "D", text: "I need more information." },
         ],
-      },
-      {
-        id: "3",
-        sentence: "Mahimo mo ba ako ______ hin impormasyon?",
-        hint: "Can you give me information?",
-        answer: "tagan",
-        title: "Complete the Expressions",
-        instructions: "Choose the correct word to complete each sentence.",
-        wordBank: [
-          "pakiana",
-          "kahulogan",
-          "tagan",
-          "nasasabtan",
-          "pagsaysay",
-        ],
-      },
-      {
-        id: "4",
-        sentence: "Diri ko ______.",
-        hint: "I don't understand.",
-        answer: "nasasabtan",
-        title: "Complete the Expressions",
-        instructions: "Choose the correct word to complete each sentence.",
-        wordBank: [
-          "pakiana",
-          "kahulogan",
-          "tagan",
-          "nasasabtan",
-          "pagsaysay",
-        ],
-      },
-      {
-        id: "5",
-        sentence: "Salamat ha imo ______.",
-        hint: "Thank you for your explanation.",
-        answer: "pagsaysay",
-        title: "Complete the Expressions",
-        instructions: "Choose the correct word to complete each sentence.",
-        wordBank: [
-          "pakiana",
-          "kahulogan",
-          "tagan",
-          "nasasabtan",
-          "pagsaysay",
-        ],
+        answerKey: "C",
       },
     ],
   },
-  answerKeysInferred: true,
+  // Every step earns XP; total 60 (same rows as Waray Easy and Tagalog
+  // Intermediate, which also keep their guided conversations).
   rewards: {
     items: [
-      {
-        section: "vocabulary",
-        label: "Vocabulary Review + Useful Phrases",
-        xp: 20,
-      },
-      {
-        section: "conversation",
-        label: "Guided Conversations",
-        xp: 10,
-      },
-      {
-        section: "sentences",
-        label: "Practice Activities",
-        xp: 15,
-      },
-      {
-        section: "assessment",
-        label: "Lesson Assessment",
-        xp: 15,
-      },
+      { section: "vocabulary", label: "Complete vocabulary learning", xp: 10 },
+      { section: "conversation", label: "Finish guided conversation", xp: 10 },
+      { section: "match", label: "Complete matching activity", xp: 5 },
+      { section: "sentences", label: "Complete sentence exercises", xp: 10 },
+      { section: "speaking", label: "Complete speaking practice", xp: 10 },
+      { section: "assessment", label: "Pass lesson assessment", xp: 15 },
     ],
     total: 60,
-    badge: {
-      name: "Information Seeker Badge",
-      description: "Awarded after successfully completing the lesson assessment with at least 70%.",
-    },
-    completionRequirement: "Obtain at least 70% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
+    badge: {"name":"Information Seeker Badge","description":"Awarded after successfully completing the lesson assessment with at least 70%."},
+    // Pass mark changed from 70% to 66% for Intermediate mode.
+    completionRequirement: "Obtain at least 66% in the lesson assessment. Learners may repeat the activities and assessment if they do not meet the requirement.",
   },
   expectedOutcomes: [
     "Ask for general and specific information.",
@@ -572,150 +221,74 @@ export const warayLesson13: StructuredLesson = {
     "Complete all practice activities.",
     "Obtain at least 70% in the lesson assessment.",
   ],
+  // Arrange the Words (#7, #8, #9). The card shows the situation ("What
+  // would you say?"); the English meaning shows after the check. Tiles are
+  // lower-case; spare tiles are the questionnaire's extra words.
   arrangeWords: {
     title: "Arrange the Words",
-    instructions: "Arrange the words to form a correct Waray sentence.",
+    instructions: "Read the situation, then arrange the words to form what you would say.",
     items: [
+      // From speaker questionnaire (Part 2), item #7.
+      // Fix: the questionnaire lists "ako" twice; the second copy (a spare tile equal to an answer word) is left out.
+      // Status: developer-written situation, to confirm.
       {
         id: "1",
-        words: [
-          "ako",
-          "pakiana",
-          "May",
-        ],
-        answer: [
-          "May",
-          "pakiana",
-          "ako",
-        ],
+        words: ["may","pakiana","ako"],
+        answer: ["may","pakiana","ako"],
         display: "May pakiana ako.",
         meaning: "I have a question.",
+        situation: "Your teacher has just finished explaining the lesson, and one part is still unclear to you. Let the teacher know you want to ask something.",
+        distractors: ["baton","impormasyon"],
       },
+      // From speaker questionnaire (Part 2), item #8.
+      // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: [
-          "ba",
-          "Pwede",
-          "ako",
-          "magpakiana",
-        ],
-        answer: [
-          "Pwede",
-          "ba",
-          "ako",
-          "magpakiana",
-        ],
-        display: "Pwede ba ako magpakiana?",
-        meaning: "May I ask something?",
+        words: ["ano","an","rason"],
+        answer: ["ano","an","rason"],
+        display: "Ano an rason?",
+        meaning: "What is the reason?",
+        situation: "Your class trip has been cancelled, and nobody has said why. Ask your teacher about it.",
+        distractors: ["kahulogan","hini","pira"],
       },
+      // From speaker questionnaire (Part 2), item #9.
+      // Status: developer-written situation, to confirm.
       {
         id: "3",
-        words: [
-          "Mahimo",
-          "mo",
-          "hin",
-          "impormasyon",
-          "ba",
-          "ako",
-          "tagan",
-        ],
-        answer: [
-          "Mahimo",
-          "mo",
-          "ba",
-          "ako",
-          "tagan",
-          "hin",
-          "impormasyon",
-        ],
-        display: "Mahimo mo ba ako tagan hin impormasyon?",
-        meaning: "Can you give me information?",
-      },
-      {
-        id: "4",
-        words: [
-          "Ano",
-          "kahulogan",
-          "hini",
-          "an",
-        ],
-        answer: [
-          "Ano",
-          "an",
-          "kahulogan",
-          "hini",
-        ],
-        display: "Ano an kahulogan hini?",
-        meaning: "What does this mean?",
-      },
-      {
-        id: "5",
-        words: [
-          "ini",
-          "igsaysay",
-          "ba",
-          "Mahimo",
-          "mo",
-        ],
-        answer: [
-          "Mahimo",
-          "mo",
-          "ba",
-          "ini",
-          "igsaysay",
-        ],
-        display: "Mahimo mo ba ini igsaysay?",
-        meaning: "Can you explain this?",
+        words: ["nasasabtan","ko","na","yana"],
+        answer: ["nasasabtan","ko","na","yana"],
+        display: "Nasasabtan ko na yana.",
+        meaning: "I understand now.",
+        situation: "Your friend explains a math problem a second time, and at last it makes sense. Tell your friend it's clear to you now.",
+        distractors: ["diri","pakiana"],
       },
     ],
   },
+  // Speaking (3 phrases: #10, #11, #12).
   speaking: {
     title: "Speaking Practice",
     instructions: "Read the following sentences aloud.",
     note: "Learners should listen to the model pronunciation before recording their own voice.",
     practiceLessonId: "waray_13",
     phrases: [
+      // From speaker questionnaire (Part 2), item #10: Ask someone politely, “Can you explain this?”
       {
         id: "1",
-        text: "May pakiana ako.",
-        respelling: "MAI pah-kee-AH-nah AH-koh",
-        meaning: "I have a question.",
+        text: "Mahimo mo ba ini igsaysay?",
+        meaning: "Can you explain this?",
       },
+      // From speaker questionnaire (Part 2), item #11: You did not understand what someone said. Tell them, “I don't understand.”
       {
         id: "2",
-        text: "Ano an kahulogan hini?",
-        respelling: "AH-noh ahn kah-hoo-LOH-gahn HEE-nee",
-        meaning: "What does this mean?",
+        text: "Diri ko nasasabtan.",
+        meaning: "I don't understand.",
+        audioUrl: require("../../assets/audio/Lesson Waray/diri ko nasasabtan.aac"),
       },
+      // From speaker questionnaire (Part 2), item #12: Ask someone, “How much is the payment?”
       {
         id: "3",
-        text: "Alayon, hinay-hinay la an pagyakan.",
-        respelling: "ah-LAH-yohn HEE-nai HEE-nai lah ahn pahg-YAH-kahn",
-        meaning: "Please speak slowly.",
-      },
-      {
-        id: "4",
-        text: "Diin ako makakakuha hin dugang nga impormasyon?",
-        respelling: "DEE-in AH-koh mah-kah-koo-HAH heen doo-GAHNG ngah im-por-mah-SYOHN",
-        meaning: "Where can I get more information?",
-      },
-      {
-        id: "5",
-        text: "Ano ini?",
-        respelling: "a-no i-ni",
-        meaning: "What is this?",
-      },
-      {
-        id: "6",
         text: "Pira an bayad?",
-        respelling: "pi-ra an ba-yad",
         meaning: "How much is the payment?",
-      },
-      {
-        id: "7",
-        text: "Ano an karuyag mo sidngon?",
-        respelling: "a-no an ka-ru-yag mo sing-on",
-        meaning: "What do you mean?",
       },
     ],
   },
@@ -728,493 +301,15 @@ export const warayLesson13: StructuredLesson = {
   vocabularyIntro: "Learn the following words and expressions before proceeding to the activities.",
   pronunciationTip: "Read each syllable clearly. Avoid rushing through longer expressions.",
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
+  // Vocabulary: only the matching pairs below (Intermediate mode). The
+  // earlier list is in docs/intermediate-mode-removed/waray-lesson13.md.
   vocabulary: [
-    {
-      term: "Impormasyon",
-      meaning: "Information",
-      pronunciation: "im-por-mah-SYOHN",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "Oo, pagdara hin notebook ngan bolpen.",
-          translation: "Yes, bring a notebook and a pen.",
-        },
-        {
-          speaker: "B",
-          text: "Salamat ha impormasyon!",
-          translation: "Thank you for the information!",
-        },
-      ],
-    },
-    {
-      term: "Detalye",
-      meaning: "Detail",
-      pronunciation: "deh-TAHL-yeh",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "",
-          text: "Kinahanglan ko hin dugang nga detalye.",
-          translation: "I need more details.",
-        },
-      ],
-    },
-    {
-      term: "Pakiana",
-      meaning: "Question",
-      pronunciation: "pah-kee-AH-nah",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "May pakiana ako mahitungod han programa.",
-          translation: "I have a question about the program.",
-        },
-        {
-          speaker: "B",
-          text: "Ano ito nga pakiana?",
-          translation: "What is your question?",
-        },
-      ],
-    },
-    {
-      term: "Baton",
-      meaning: "Answer",
-      pronunciation: "BAH-tohn",
-      usage: "From this lesson's word list: information and details.",
-    },
-    {
-      term: "Pagsaysay",
-      meaning: "Explanation",
-      pronunciation: "pahg-sah-SAI",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "Waray, libre la an pagsulod.",
-          translation: "No, admission is free.",
-        },
-        {
-          speaker: "B",
-          text: "Salamat ha imo pagsaysay.",
-          translation: "Thank you for explaining.",
-        },
-      ],
-    },
-    {
-      term: "Rason",
-      meaning: "Reason",
-      pronunciation: "rah-SOHN",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano an rason?",
-          translation: "What is the reason?",
-        },
-      ],
-    },
-    {
-      term: "Kahulogan",
-      meaning: "Meaning",
-      pronunciation: "kah-hoo-LOH-gahn",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano an kahulogan hini?",
-          translation: "What does this mean?",
-        },
-      ],
-    },
-    {
-      term: "Pananglitan",
-      meaning: "Example",
-      pronunciation: "pah-nahng-LEE-tahn",
-      usage: "From this lesson's word list: information and details.",
-    },
-    {
-      term: "Instruksyon",
-      meaning: "Instruction",
-      pronunciation: "in-strook-SYOHN",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pasayloa ako, diri ko nasasabtan an instruksyon.",
-          translation: "Excuse me, I don't understand the instruction.",
-        },
-        {
-          speaker: "B",
-          text: "Hain nga bahin an diri mo nasasabtan?",
-          translation: "Which part don't you understand?",
-        },
-      ],
-    },
-    {
-      term: "Anunsyo",
-      meaning: "Announcement",
-      pronunciation: "ah-NOON-syoh",
-      usage: "From this lesson's word list: information and details.",
-    },
-    {
-      term: "Iskedyul",
-      meaning: "Schedule",
-      pronunciation: "is-keh-DYOOL",
-      usage: "From this lesson's word list: information and details.",
-      audioUrl: require("../../assets/audio/Lesson Waray/iskedyul.aac"),
-    },
-    {
-      term: "Kinahanglanon",
-      meaning: "Requirement",
-      pronunciation: "kee-nahng-LAHN-on",
-      usage: "From this lesson's word list: information and details.",
-    },
-    {
-      term: "Presyo",
-      meaning: "Price",
-      pronunciation: "PREHS-yoh",
-      usage: "From this lesson's word list: information and details.",
-    },
-    {
-      term: "Petsa",
-      meaning: "Date",
-      pronunciation: "PEHT-sah",
-      usage: "From this lesson's word list: information and details.",
-      example: [
-        {
-          speaker: "",
-          text: "San-o an petsa han programa?",
-          translation: "When is the date of the program?",
-        },
-      ],
-    },
-    {
-      term: "Oras",
-      meaning: "Time",
-      pronunciation: "OH-rahs",
-      usage: "From this lesson's word list: information and details.",
-      audioUrl: require("../../assets/audio/Lesson Waray/oras.aac"),
-    },
-    {
-      term: "Ano",
-      meaning: "What",
-      pronunciation: "AH-noh",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ano ito nga pakiana?",
-          translation: "What is your question?",
-        },
-        {
-          speaker: "B",
-          text: "San-o an programa?",
-          translation: "When is the program?",
-        },
-      ],
-    },
-    {
-      term: "Hin-o",
-      meaning: "Who",
-      pronunciation: "HIN-oh",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Hin-o an magtututdo han klase?",
-          translation: "Who will teach the class?",
-        },
-      ],
-    },
-    {
-      term: "Diin",
-      meaning: "Where",
-      pronunciation: "DEE-in",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Buwas ha alas-nuwebe han aga.",
-          translation: "Tomorrow at nine in the morning.",
-        },
-        {
-          speaker: "B",
-          text: "Diin ini paghihimoon?",
-          translation: "Where will it be held?",
-        },
-      ],
-    },
-    {
-      term: "San-o",
-      meaning: "When",
-      pronunciation: "SAHN-oh",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "San-o an programa?",
-          translation: "When is the program?",
-        },
-        {
-          speaker: "B",
-          text: "Buwas ha alas-nuwebe han aga.",
-          translation: "Tomorrow at nine in the morning.",
-        },
-      ],
-    },
-    {
-      term: "Kay ano",
-      meaning: "Why",
-      pronunciation: "KAI AH-noh",
-      usage: "A question and clarification expression.",
-    },
-    {
-      term: "Paonan-o",
-      meaning: "How",
-      pronunciation: "pah-oh-NAHN-oh",
-      usage: "A question and clarification expression.",
-    },
-    {
-      term: "Hain",
-      meaning: "Which",
-      pronunciation: "HAH-in",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Hain nga bahin an diri mo nasasabtan?",
-          translation: "Which part don't you understand?",
-        },
-        {
-          speaker: "B",
-          text: "Ini nga bahin. Mahimo mo ba igsaysay?",
-          translation: "This part. Can you explain it?",
-        },
-      ],
-    },
-    {
-      term: "Pira",
-      meaning: "How many / How much",
-      pronunciation: "PEE-rah",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Pira an bayad?",
-          translation: "How much is the payment?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
-    },
-    {
-      term: "Ano nga klase",
-      meaning: "What kind",
-      pronunciation: "AH-noh ngah KLAH-seh",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "",
-          text: "Ano nga klase hin dokumento an kinahanglan?",
-          translation: "What kind of document is needed?",
-        },
-      ],
-    },
-    {
-      term: "Para hin ano",
-      meaning: "What for",
-      pronunciation: "PAH-rah heen AH-noh",
-      usage: "A question and clarification expression.",
-    },
-    {
-      term: "Ano an kahulogan hini?",
-      meaning: "What does it mean?",
-      pronunciation: "AH-noh ahn kah-hoo-LOH-gahn HEE-nee",
-      usage: "A question and clarification expression.",
-    },
-    {
-      term: "Mahimo mo ba igsaysay?",
-      meaning: "Can you explain?",
-      pronunciation: "mah-HEE-moh moh bah ig-sah-SAI",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Ini nga bahin. Mahimo mo ba igsaysay?",
-          translation: "This part. Can you explain it?",
-        },
-        {
-          speaker: "B",
-          text: "Kinahanglan mo anay basahon an mga pakiana, katapos batonon ito.",
-          translation: "You need to read the questions first, then answer them.",
-        },
-      ],
-    },
-    {
-      term: "Mahimo mo ba utrahon?",
-      meaning: "Can you repeat?",
-      pronunciation: "mah-HEE-moh moh bah oo-trah-HOHN",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Kinahanglan mo anay basahon an mga pakiana, katapos batonon ito.",
-          translation: "You need to read the questions first, then answer them.",
-        },
-        {
-          speaker: "B",
-          text: "Mahimo mo ba utrahon an kataposan nga bahin?",
-          translation: "Can you repeat the last part?",
-        },
-      ],
-    },
-    {
-      term: "Diri ko nasasabtan",
-      meaning: "I don't understand",
-      pronunciation: "DEE-ree koh nah-sah-SAHB-tahn",
-      usage: "A question and clarification expression.",
-      example: [
-        {
-          speaker: "A",
-          text: "Pasayloa ako, diri ko nasasabtan an instruksyon.",
-          translation: "Excuse me, I don't understand the instruction.",
-        },
-        {
-          speaker: "B",
-          text: "Hain nga bahin an diri mo nasasabtan?",
-          translation: "Which part don't you understand?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/diri ko nasasabtan.aac"),
-    },
-    {
-      term: "Alayon, igsaysay",
-      meaning: "Please explain",
-      pronunciation: "ah-LAH-yohn ig-sah-SAI",
-      usage: "A question and clarification expression.",
-    },
-    {
-      term: "Kay",
-      meaning: "Because",
-      pronunciation: "KAI",
-      usage: "From this lesson's word list: useful response words.",
-      example: [
-        {
-          speaker: "",
-          text: "Kay may klase ako.",
-          translation: "Because I have a class.",
-        },
-      ],
-    },
-    {
-      term: "Salit",
-      meaning: "Therefore / So",
-      pronunciation: "sah-LEET",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "Gihapon",
-      meaning: "Also",
-      pronunciation: "gee-HAH-pohn",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "La",
-      meaning: "Only",
-      pronunciation: "lah",
-      usage: "From this lesson's word list: useful response words.",
-      example: [
-        {
-          speaker: "A",
-          text: "May bayad ba an pagsulod?",
-          translation: "Is there an entrance fee?",
-        },
-        {
-          speaker: "B",
-          text: "Waray, libre la an pagsulod.",
-          translation: "No, admission is free.",
-        },
-      ],
-    },
-    {
-      term: "Bangin",
-      meaning: "Maybe",
-      pronunciation: "bah-NGEEN",
-      usage: "From this lesson's word list: useful response words.",
-      audioUrl: require("../../assets/audio/Lesson Waray/bangin.aac"),
-    },
-    {
-      term: "Sigurado",
-      meaning: "Certainly",
-      pronunciation: "see-goo-RAH-doh",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "Husto",
-      meaning: "Correct",
-      pronunciation: "HOOS-toh",
-      usage: "From this lesson's word list: useful response words.",
-      audioUrl: require("../../assets/audio/Lesson Waray/husto.aac"),
-    },
-    {
-      term: "Sayop",
-      meaning: "Incorrect",
-      pronunciation: "SAH-yop",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "Igo",
-      meaning: "Enough",
-      pronunciation: "EE-goh",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "Dugang",
-      meaning: "More",
-      pronunciation: "doo-GAHNG",
-      usage: "From this lesson's word list: useful response words.",
-      example: [
-        {
-          speaker: "",
-          text: "Diin ako makakakuha hin dugang nga impormasyon?",
-          translation: "Where can I get more information?",
-        },
-      ],
-      audioUrl: require("../../assets/audio/Lesson Waray/dugang.aac"),
-    },
-    {
-      term: "Kulang",
-      meaning: "Less",
-      pronunciation: "KOO-lahng",
-      usage: "From this lesson's word list: useful response words.",
-      audioUrl: require("../../assets/audio/Lesson Waray/kulang.aac"),
-    },
-    {
-      term: "Pariho",
-      meaning: "Same",
-      pronunciation: "pah-REE-hoh",
-      usage: "From this lesson's word list: useful response words.",
-    },
-    {
-      term: "Iba",
-      meaning: "Different",
-      pronunciation: "EE-bah",
-      usage: "From this lesson's word list: useful response words.",
-      example: [
-        {
-          speaker: "",
-          text: "May iba pa ba ako nga kinahanglan hibaroan?",
-          translation: "Is there anything else I need to know?",
-        },
-      ],
-    },
-    {
-      term: "May-ada",
-      meaning: "Available",
-      pronunciation: "mah-yah-DAH",
-      usage: "From this lesson's word list: useful response words.",
-    },
+    // From speaker questionnaire (Part 2), item #1.
+    { term: "Pakiana", meaning: "Question" },
+    { term: "Baton", meaning: "Answer" },
+    { term: "Kahulogan", meaning: "Meaning" },
+    { term: "Presyo", meaning: "Price" },
+    { term: "Pagsaysay", meaning: "Explanation" },
   ],
   greetings: [
     {
