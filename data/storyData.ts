@@ -1,14 +1,14 @@
 // =========================================================
 // STORY CONTENT — "Whispers" (31 chapters)
 // =========================================================
-import { TIERS } from "../utils/lessonTiers";
-import { isStoryComingSoon, storyTierIndex } from "../utils/storyLevels";
-import { tagalogTermsByChapter } from "./Whispers_Tagalo_Terms_Chapters_2-31";
+import { TIERS } from "../utils/lessonTiers.ts";
+import { isStoryComingSoon, storyTierIndex } from "../utils/storyLevels.ts";
+import { tagalogTermsByChapter } from "./Whispers_Tagalo_Terms_Chapters_2-31.ts";
 import {
   DESHAWN_STORY_ID,
   DESHAWN_STORY_TITLE,
   deshawnChapters,
-} from "./stories/deshawn";
+} from "./stories/deshawn.ts";
 import {
   OLD_HOUSE_DIALECTS,
   OLD_HOUSE_KAPAMPANGAN_TITLE,
@@ -17,9 +17,9 @@ import {
   OLD_HOUSE_TAGALOG_TITLE,
   OLD_HOUSE_WARAY_TITLE,
   oldHouseChapters,
-} from "./stories/oldHouse";
-import { kapampanganVocabularyByChapter } from "./story-practice/kapampangan";
-import { tagalogStoryPracticeChapters } from "./story-practice/tagalog";
+} from "./stories/oldHouse.ts";
+import { kapampanganVocabularyByChapter } from "./story-practice/kapampangan.ts";
+import { tagalogStoryPracticeChapters } from "./story-practice/tagalog.ts";
 
 // English prose is written ONCE and shared by all three dialects.
 // Only the per-dialect bits live in `byDialect`:

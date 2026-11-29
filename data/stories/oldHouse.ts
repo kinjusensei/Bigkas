@@ -2,13 +2,13 @@ import {
   OLD_HOUSE_DIALECTS,
   type OldHouseDialect,
   oldHousePractice,
-} from "../story-practice/oldHouse";
+} from "../story-practice/oldHouse.ts";
 import type {
   DialectTermAnnotation,
   SharedChapter,
   StoryDialect,
 } from "../storyData";
-import { findPracticeHighlights } from "../../utils/storyPractice";
+import { findPracticeHighlights } from "../../utils/storyPractice.ts";
 import {
   englishSentences,
   kapampanganSentences,
@@ -16,8 +16,8 @@ import {
   OLD_HOUSE_STORY_TITLE,
   OLD_HOUSE_TAGALOG_TITLE,
   tagalogSentences,
-} from "./oldHouseText";
-import { OLD_HOUSE_WARAY } from "./oldHouseWaray";
+} from "./oldHouseText.ts";
+import { OLD_HOUSE_WARAY } from "./oldHouseWaray.ts";
 
 // "The Secret Behind the Old House" — Intermediate story. The text is in
 // oldHouseText.ts (Waray: oldHouseWaray.ts) and the chapter practice in
