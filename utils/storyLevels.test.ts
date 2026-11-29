@@ -25,7 +25,7 @@ import { OLD_HOUSE_DIALECTS } from "../data/story-practice/oldHouse.ts";
 
 const levelName = (storyId: string) => TIERS[storyTierIndex(storyId)].name;
 
-// Open/locked for Easy, Intermediate and Hard, using the real Lessons rule.
+// Open/locked for Easy, Intermediate and Advanced, using the real Lessons rule.
 function openLevels(language: TierLanguage, completed: string[]) {
   const isComplete = (lessonId: string) => completed.includes(lessonId);
   return [0, 1, 2].map((tierIndex) =>
@@ -119,12 +119,12 @@ describe("a story with no Waray text yet", () => {
     assert.equal(storyLevelContent(1, 0), "stories");
   });
 
-  test("without the switch, Waray Hard opens from lessons alone", () => {
+  test("without the switch, Waray Advanced opens from lessons alone", () => {
     assert.equal(isStoryLevelOpen("waray", 2, () => true, []), true);
     assert.equal(isStoryLevelOpen("waray", 2, () => false, []), false);
   });
 
-  // The lesson rule asks only about lessons, so no story can hold Hard back.
+  // The lesson rule asks only about lessons, so no story can hold Advanced back.
   test("the level rule asks about lessons, never story chapters", () => {
     const asked: string[] = [];
     const passed = [...easy("waray"), ...intermediate("waray")];
@@ -137,7 +137,7 @@ describe("a story with no Waray text yet", () => {
     for (const lessonId of asked) assert.match(lessonId, /^waray_\d+$/);
   });
 
-  test("the server rule matches: Waray is gated too, Hard checks lessons only", () => {
+  test("the server rule matches: Waray is gated too, Advanced checks lessons only", () => {
     const sql = readFileSync("sql/story_levels.sql", "utf8");
     assert.match(sql, /if v_tier = 0 then\s+return new;/);
     assert.doesNotMatch(sql, /v_language = 'waray'/);
@@ -235,7 +235,7 @@ describe("default level", () => {
     assert.equal(highestOpenLevel(states(true, true, true)), 2);
   });
 
-  test("a started Hard story counts as open", () => {
+  test("a started Advanced story counts as open", () => {
     assert.equal(highestOpenLevel(states(true, false, true)), 2);
   });
 

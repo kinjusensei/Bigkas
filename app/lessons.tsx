@@ -38,7 +38,7 @@ import AppScreen from "./components/AppScreen";
 // LESSON BOARD — the one Lessons screen (Lessons tab, LessonGate's
 // locked redirect and "Go to lessons" all land here). Lessons come from
 // data/practiceData.ts, grouped in levels of 10 (utils/lessonTiers.ts):
-// Easy 1–10, Intermediate 11–20, Hard 21–30. A lesson without content
+// Easy 1–10, Intermediate 11–20, Advanced 21–30. A lesson without content
 // shows as "Coming soon".
 //
 // UNLOCK RULE (utils/lessonTiers.ts, via useStoryProgress): Easy is open;

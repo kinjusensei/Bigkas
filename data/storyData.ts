@@ -2691,7 +2691,7 @@ export type Story = {
   title: string;
   // Shown as a badge on the Story and Chapters screens.
   level: string;
-  // 0 Easy, 1 Intermediate, 2 Hard (utils/storyLevels.ts).
+  // 0 Easy, 1 Intermediate, 2 Advanced (utils/storyLevels.ts).
   tierIndex: number;
   chapters: StoryChapter[];
 };
@@ -2783,14 +2783,15 @@ export function findStoryForLesson(
 // =========================================================
 // NOTE ON lessonIds
 // =========================================================
-// Every chapter's unprefixed lessonId must exist in data/practiceData.ts,
-// because Story stores its own progress as story_<lessonId> while practice
-// content and requiredCorrect still come from the shared practice data.
+// A chapter's lessonId is only a progress key. Story saves progress as
+// story_<lessonId> (story_tagalog_1, story_waray_deshawn_3, ...), and its
+// questions and pass mark come from data/story-practice/, not from the board
+// lessons in data/practiceData.ts. Whispers' ids reuse board names such as
+// tagalog_31 only as labels, so they need no matching board lesson.
 //
-// 31 chapters x 3 dialects = 93 lesson entries for full coverage.
-// Until those exist, chapters beyond the lessons you've actually
-// authored stay locked (no progress row -> not complete), so nothing
-// breaks — they're just not reachable yet.
+// Board lessons matter only for opening a level: Intermediate stories open
+// once <language>_1–10 are complete, Advanced once _11–20 are
+// (utils/storyLevels.ts).
 
 // =========================================================
 // NOTE ON TRANSLATIONS
@@ -2799,9 +2800,10 @@ export function findStoryForLesson(
 //   body[3]         -> the English paragraph
 //   translations[3] -> its dialect translation
 //
-// A shorter array is fine — missing entries render as English only.
-// An empty string "" is also fine, same result. This lets you translate
-// a chapter a few paragraphs at a time without breaking the screen.
+// The screen copes with a shorter array or an empty string "" (those
+// paragraphs render as English only), but data/storyAlignment.test.ts
+// requires exactly one non-empty line per paragraph. Chapters not there yet
+// are listed in its KNOWN_MISALIGNED; take a chapter off once it lines up.
 //
 // Scale check: 31 chapters x ~15 paragraphs x 3 dialects is roughly
 // 1,400 paragraph translations. These need a fluent speaker per

@@ -42,7 +42,7 @@ describe("lesson tiers", () => {
     assert.equal(currentTierIndex("tagalog", done), 0);
   });
 
-  test("(b) all 10 Easy done: Intermediate opens, Hard stays locked", () => {
+  test("(b) all 10 Easy done: Intermediate opens, Advanced stays locked", () => {
     const done = progress(range("tagalog", 1, 10));
     assert.equal(isTierUnlocked("tagalog", 1, done), true);
     assert.equal(isTierUnlocked("tagalog", 2, done), false);
@@ -52,7 +52,7 @@ describe("lesson tiers", () => {
     assert.equal(currentTierIndex("tagalog", done), 1);
   });
 
-  test("(c) Easy and Intermediate done: Hard opens", () => {
+  test("(c) Easy and Intermediate done: Advanced opens", () => {
     const done = progress(range("tagalog", 1, 20));
     assert.equal(isTierUnlocked("tagalog", 2, done), true);
     assert.equal(isTieredLessonUnlocked("tagalog_21", done), true);
@@ -99,7 +99,7 @@ describe("retry rules", () => {
     assert.deepEqual(retryRulesForLessonNumber(20), intermediate);
   });
 
-  test("Hard (21–30): no Try again, restart the lesson after a failure", () => {
+  test("Advanced (21–30): no Try again, restart the lesson after a failure", () => {
     assert.deepEqual(retryRulesForLessonNumber(21), hard);
     assert.deepEqual(retryRulesForLessonNumber(30), hard);
   });

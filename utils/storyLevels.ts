@@ -1,9 +1,9 @@
 // Story levels. Each story belongs to one level, using the same levels as
-// Lessons (utils/lessonTiers.ts): 0 Easy, 1 Intermediate, 2 Hard.
+// Lessons (utils/lessonTiers.ts): 0 Easy, 1 Intermediate, 2 Advanced.
 //
 // Rules:
 // - Easy stories are always open.
-// - Intermediate and Hard open with the same result the Lessons screen
+// - Intermediate and Advanced open with the same result the Lessons screen
 //   uses for that level in that language. It's passed in as
 //   isLessonTierOpen, so the rule itself lives only in lessonTiers.ts.
 // - A learner who already saved a practice attempt in a story keeps it.

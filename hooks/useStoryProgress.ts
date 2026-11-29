@@ -222,7 +222,7 @@ export function useStoryProgress(chapters: StoryChapter[] = []) {
   };
 
   // Dialect lessons (tagalog_N, kapampangan_N, waray_N) by level
-  // (utils/lessonTiers.ts): Easy is open; Intermediate/Hard open once
+  // (utils/lessonTiers.ts): Easy is open; Intermediate/Advanced open once
   // every lesson of the level before is complete in that language; inside
   // a level lesson N+1 opens once lesson N is complete. Other ids (e.g.
   // story lessons) aren't on the board and are never locked here.
@@ -230,7 +230,7 @@ export function useStoryProgress(chapters: StoryChapter[] = []) {
     REVIEW_MODE || isTieredLessonUnlocked(lessonId, isLessonComplete);
 
   // Whether a whole level is open for a language (0 Easy, 1 Intermediate,
-  // 2 Hard).
+  // 2 Advanced).
   const isTierOpen = (language: TierLanguage, tierIndex: number): boolean =>
     REVIEW_MODE || isTierUnlocked(language, tierIndex, isLessonComplete);
 

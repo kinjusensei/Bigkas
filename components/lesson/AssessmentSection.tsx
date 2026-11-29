@@ -49,7 +49,7 @@ type Props = {
   // mark is shown.
   practice?: boolean;
   // After a failed attempt: replay straight away (Easy, Intermediate) or
-  // restart the lesson from the beginning first (Hard).
+  // restart the lesson from the beginning first (Advanced).
   onFailure?: "replay" | "restart-lesson";
 };
 

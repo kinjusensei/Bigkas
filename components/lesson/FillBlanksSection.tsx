@@ -63,7 +63,7 @@ type Props = {
   state: FillBlanksState;
   onSelect: (word: string) => void;
   // Easy lets a wrong answer be changed and checked again; Intermediate and
-  // Hard lock it and show the right answer (utils/lessonTiers.ts).
+  // Advanced lock it and show the right answer (utils/lessonTiers.ts).
   retry?: boolean;
 };
 

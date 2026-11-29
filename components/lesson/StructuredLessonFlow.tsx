@@ -279,7 +279,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
     useState<ArrangeState>(() => initialArrangeState(lesson.arrangeWords));
   const [fillDone, setFillDone] = useState(false);
   const [arrangeDone, setArrangeDone] = useState(false);
-  // Intermediate/Hard: a wrong sentence can't be retried, so the sentence
+  // Intermediate/Advanced: a wrong sentence can't be retried, so the sentence
   // exercises are finished without their XP.
   const [sentenceMistake, setSentenceMistake] = useState(false);
   const speaking = useSpeakingSession(lesson.dialect);
@@ -316,7 +316,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
   const step = steps[stepIndex] ?? "overview";
   // Easy: Try again inside the lesson, replay a failed assessment.
   // Intermediate: no Try again inside the lesson, replay a failed assessment.
-  // Hard: no Try again; a failed assessment restarts the whole lesson.
+  // Advanced: no Try again; a failed assessment restarts the whole lesson.
   const retryRules = retryRulesForLessonNumber(lesson.lessonNumber);
 
   // XP already given on an earlier visit plus what this run earned.
@@ -373,7 +373,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
     goToStep(0);
   };
 
-  // Hard, after a failed assessment: back to the very first part with every
+  // Advanced, after a failed assessment: back to the very first part with every
   // activity reset, so the learner reviews everything before playing again.
   const restartLesson = () => {
     setChoiceState(initialAssessmentState);
@@ -1021,7 +1021,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
               onPress: finishAssessment,
             };
           } else if (retryRules.onFailure === "restart-lesson") {
-            // Hard: no replay; start the lesson again from the beginning.
+            // Advanced: no replay; start the lesson again from the beginning.
             previous = undefined;
             primary = { label: "Restart lesson", onPress: restartLesson };
           } else {

@@ -419,7 +419,7 @@ export default function HomeScreen() {
   }
 
   // Home path for a language: the highest open level (Easy → Intermediate
-  // → Hard), shown as the 5-lesson half that holds the next lesson to do.
+  // → Advanced), shown as the 5-lesson half that holds the next lesson to do.
   function pathFor(languageName: string) {
     const language = languageName.toLowerCase() as TierLanguage;
     const tierIndex = currentTierIndex(language, isLessonComplete);
@@ -885,7 +885,7 @@ export default function HomeScreen() {
                             // otherwise the reading → pretest → practice
                             // flow.
                             const lessonId = level.lessonId;
-                            // Not written yet (e.g. Hard): show the level
+                            // Not written yet (e.g. Advanced): show the level
                             // on the Lessons screen instead.
                             if (!level.hasContent) {
                               router.push({

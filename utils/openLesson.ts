@@ -30,7 +30,7 @@ export function openLesson(
   if (!unlocked && !UNLOCK_ALL_LESSONS) {
     const lessonNumber = Number(lessonId.split("_")[1]) || 1;
     const tierIndex = tierIndexForNumber(lessonNumber);
-    // First lesson of Intermediate/Hard: the whole level is what's locked.
+    // First lesson of Intermediate/Advanced: the whole level is what's locked.
     if (tierIndex > 0 && (lessonNumber - 1) % LESSONS_PER_TIER === 0) {
       Alert.alert(
         `${TIERS[tierIndex]?.name ?? "This level"} is locked`,

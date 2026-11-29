@@ -1,7 +1,7 @@
 -- Lesson levels (tiers): server-side gate. Run once in the Supabase SQL
 -- editor, after lesson_completions.sql. Safe to run again.
 --
--- Easy = lessons 1–10, Intermediate = 11–20, Hard = 21–30, per language
+-- Easy = lessons 1–10, Intermediate = 11–20, Advanced = 21–30, per language
 -- (tagalog_N, kapampangan_N, waray_N). A level is open only when all 10
 -- lessons of the level before are passed in the same language. Same rule
 -- as utils/lessonTiers.ts in the app.
@@ -57,7 +57,7 @@ begin
   end if;
   v_language := v_match[1];
   v_number   := v_match[2]::integer;
-  v_tier     := (v_number - 1) / 10; -- 0 Easy, 1 Intermediate, 2 Hard
+  v_tier     := (v_number - 1) / 10; -- 0 Easy, 1 Intermediate, 2 Advanced
   if v_tier <= 0 then
     return true;
   end if;

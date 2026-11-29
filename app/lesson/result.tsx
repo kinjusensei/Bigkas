@@ -161,7 +161,7 @@ export default function ResultScreen() {
 
   const performance = getPerformance(accuracyValue);
 
-  // After a lost game: Easy and Intermediate replay it right away; Hard
+  // After a lost game: Easy and Intermediate replay it right away; Advanced
   // sends the learner back to the start of the lesson to review first
   // (utils/lessonTiers.ts retry rules).
   const practiceLessonId = typeof lessonId === "string" ? lessonId : undefined;

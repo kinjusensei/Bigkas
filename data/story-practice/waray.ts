@@ -4,7 +4,7 @@ import type { StoryPracticeChapter, StoryPracticeQuestion } from "./types";
 // Tagalog chapters (data/story-practice/tagalog.ts). Generated from Part 3 of
 // docs/Bigkas-missing-questionnaires-draft.md. Every word appears in its chapter
 // of docs/Whisper Waray Translation.pdf. DRAFT: a Waray speaker should review the
-// English meanings before the Waray Hard story level is unlocked.
+// English meanings before the Waray Advanced story level is unlocked.
 // The mic is optional and Show It is never scored.
 
 const chapter01Questions: StoryPracticeQuestion[] = [

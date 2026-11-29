@@ -52,9 +52,10 @@ export const kapampanganVocabularyByChapter: Record<number, DialectTermAnnotatio
 // chapters (data/story-practice/tagalog.ts). Generated from Part 2 of
 // docs/Bigkas-missing-questionnaires-draft.md. Every word appears in its chapter
 // of docs/Whispers Kapampangan.pdf. DRAFT: a Kapampangan speaker should review
-// the English meanings. Chapters 23-25 use the same source text (the PDF repeats
-// it), so their words need updating once the correct translation is available.
-// The mic is optional and Show It is never scored.
+// the English meanings. (Chapters 23-25 once shared one repeated source text;
+// each now has its own text and words.) The chapter text itself is not yet one
+// line per English paragraph: see KNOWN_MISALIGNED in data/storyAlignment.test.ts.
+// The mic is optional and Show It always counts (countsAsCompleted).
 
 const chapter01Questions: StoryPracticeQuestion[] = [
   {

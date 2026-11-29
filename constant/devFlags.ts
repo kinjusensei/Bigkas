@@ -2,7 +2,7 @@
 //
 // Review mode, for checking the content inside every lesson, chapter and level.
 // While it's on, in a development build:
-// - Every lesson, story chapter and level (Easy / Intermediate / Hard) opens,
+// - Every lesson, story chapter and level (Easy / Intermediate / Advanced) opens,
 //   whatever the saved progress says. The lock rules themselves are unchanged
 //   and only bypassed (hooks/useStoryProgress.ts is the main place).
 // - Playing saves nothing: no progress, scores, XP, streaks or leaderboard

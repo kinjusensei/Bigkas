@@ -18,7 +18,7 @@ type Props = {
   onSelect: (tierIndex: number) => void;
 };
 
-// Easy / Intermediate / Hard cards. Selecting a locked level only shows
+// Easy / Intermediate / Advanced cards. Selecting a locked level only shows
 // its locked panel; it never opens a lesson.
 export default function LevelSelector({ selected, states, onSelect }: Props) {
   return (

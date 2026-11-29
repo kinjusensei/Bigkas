@@ -5,7 +5,7 @@
 -- lesson_progress:
 -- - Deshawn (Easy) is always open.
 -- - Old House (Intermediate) needs all 10 Easy lessons passed.
--- - Whispers (Hard) needs all 10 Intermediate lessons passed.
+-- - Whispers (Advanced) needs all 10 Intermediate lessons passed.
 -- - A learner with a saved attempt in that story and language keeps it.
 --
 -- Story text ships inside the app, so reading can't be blocked here. What is

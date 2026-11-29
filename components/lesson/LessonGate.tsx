@@ -39,7 +39,7 @@ export default function LessonGate({ lessonId, children }: Props) {
   // lesson has opened it stays open, so its place isn't lost.
   const openedRef = useRef<string | null>(null);
 
-  // A lesson in a locked level (Intermediate/Hard) goes back to the
+  // A lesson in a locked level (Intermediate/Advanced) goes back to the
   // Lessons screen with that level's locked panel instead.
   const parsed = lessonId ? parseLessonId(lessonId) : null;
   const tierIndex = parsed ? tierIndexForNumber(parsed.number) : 0;
