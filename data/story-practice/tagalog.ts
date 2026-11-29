@@ -66,6 +66,7 @@ const chapter01Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "pighati". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -130,6 +131,7 @@ const chapter02Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "padlock". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -465,6 +467,7 @@ const chapter07Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "hagdan". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -597,6 +600,7 @@ const chapter09Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "bakod". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -729,6 +733,7 @@ const chapter11Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "talaan". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -793,6 +798,7 @@ const chapter12Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "apoy". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -857,6 +863,7 @@ const chapter13Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "plasa". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -921,6 +928,7 @@ const chapter14Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "dugo". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -985,6 +993,7 @@ const chapter15Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "libingan". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -1049,6 +1058,7 @@ const chapter16Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "sumpa". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -1181,6 +1191,7 @@ const chapter18Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "silid". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -1245,6 +1256,7 @@ const chapter19Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "aksidente". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
@@ -1309,6 +1321,7 @@ const chapter20Questions: StoryPracticeQuestion[] = [
     type: "expression",
     prompt:
       'Show the facial expression associated with "rekord". The detected expression is recorded for review.',
+    countsAsCompleted: true,
   },
 ];
 
