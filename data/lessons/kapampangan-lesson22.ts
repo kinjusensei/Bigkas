@@ -24,11 +24,11 @@ export const kapampanganLesson22: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Bunga niti", meaning: "As a result" },
-    { term: "Inya pin", meaning: "Therefore" },
-    { term: "King madaling salita", meaning: "In other words" },
-    { term: "Bilang pamaglinaw", meaning: "By way of clarification" },
-    { term: "Dagdag pa keni", meaning: "In addition" },
+    { term: "Bunga niti", meaning: "As a result", audioUrl: require("../../assets/audio/kapampangan/bunga niti.m4a") },
+    { term: "Inya pin", meaning: "Therefore", audioUrl: require("../../assets/audio/kapampangan/inya pin.m4a") },
+    { term: "King madaling salita", meaning: "In other words", audioUrl: require("../../assets/audio/kapampangan/king madaling salita.m4a") },
+    { term: "Bilang pamaglinaw", meaning: "By way of clarification", audioUrl: require("../../assets/audio/kapampangan/bilang pamaglinaw.m4a") },
+    { term: "Dagdag pa keni", meaning: "In addition", audioUrl: require("../../assets/audio/kapampangan/dagdag pa keni.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

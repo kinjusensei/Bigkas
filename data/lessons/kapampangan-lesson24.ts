@@ -25,7 +25,7 @@ export const kapampanganLesson24: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
     { term: "King kabila ning", meaning: "Despite" },
-    { term: "Inya pin", meaning: "Therefore / As a result" },
+    { term: "Inya pin", meaning: "Therefore / As a result", audioUrl: require("../../assets/audio/kapampangan/inya pin.m4a") },
     { term: "Kabang", meaning: "Whereas / While" },
     { term: "Agyang", meaning: "Even though" },
     { term: "Maging… o…", meaning: "Whether… or" },

@@ -25,11 +25,11 @@ export const kapampanganLesson15: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Maganaka", meaning: "Kind" },
-    { term: "Biasa", meaning: "Intelligent" },
-    { term: "Mabagal", meaning: "Slow" },
-    { term: "Tahimik", meaning: "Quiet" },
-    { term: "Marinat", meaning: "Dirty" },
+    { term: "Maganaka", meaning: "Kind", audioUrl: require("../../assets/audio/kapampangan/Maganaka.m4a") },
+    { term: "Biasa", meaning: "Intelligent", audioUrl: require("../../assets/audio/kapampangan/Biasa.m4a") },
+    { term: "Mabagal", meaning: "Slow", audioUrl: require("../../assets/audio/kapampangan/Mabagal.m4a") },
+    { term: "Tahimik", meaning: "Quiet", audioUrl: require("../../assets/audio/kapampangan/Tahimik.m4a") },
+    { term: "Marinat", meaning: "Dirty", audioUrl: require("../../assets/audio/kapampangan/Marinat.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

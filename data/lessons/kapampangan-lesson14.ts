@@ -29,12 +29,12 @@ export const kapampanganLesson14: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Yaku", meaning: "I" },
-    { term: "Iya", meaning: "He / She" },
-    { term: "Ikayu", meaning: "You (plural or respectful singular)" },
-    { term: "Ila", meaning: "They" },
+    { term: "Yaku", meaning: "I", audioUrl: require("../../assets/audio/kapampangan/yaku.m4a") },
+    { term: "Iya", meaning: "He / She", audioUrl: require("../../assets/audio/kapampangan/iya.m4a") },
+    { term: "Ikayu", meaning: "You (plural or respectful singular)", audioUrl: require("../../assets/audio/kapampangan/ikayu.m4a") },
+    { term: "Ila", meaning: "They", audioUrl: require("../../assets/audio/kapampangan/Ila.m4a") },
     // Speaker-confirmed (speaker: Itamu = tayo).
-    { term: "Itamu", meaning: "We, including the listener" },
+    { term: "Itamu", meaning: "We, including the listener", audioUrl: require("../../assets/audio/kapampangan/itamu.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

@@ -28,11 +28,11 @@ export const kapampanganLesson13: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Nukarin", meaning: "Where" },
-    { term: "Kapilan", meaning: "When" },
-    { term: "Makananu", meaning: "How" },
-    { term: "Isanu", meaning: "Which" },
-    { term: "Nuanti", meaning: "To what extent / How long" },
+    { term: "Nukarin", meaning: "Where", audioUrl: require("../../assets/audio/kapampangan/Nokarin.m4a") },
+    { term: "Kapilan", meaning: "When", audioUrl: require("../../assets/audio/kapampangan/Kapilan.m4a") },
+    { term: "Makananu", meaning: "How", audioUrl: require("../../assets/audio/kapampangan/Makananu.m4a") },
+    { term: "Isanu", meaning: "Which", audioUrl: require("../../assets/audio/kapampangan/Isanu.m4a") },
+    { term: "Nuanti", meaning: "To what extent / How long", audioUrl: require("../../assets/audio/kapampangan/nuanti.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

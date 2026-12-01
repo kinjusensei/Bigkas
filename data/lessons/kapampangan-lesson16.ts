@@ -25,11 +25,11 @@ export const kapampanganLesson16: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "nung", meaning: "if/whether" },
-    { term: "kaybat", meaning: "after" },
-    { term: "king tawli", meaning: "finally/in the end" },
-    { term: "alimbawa", meaning: "for example" },
-    { term: "imbes na", meaning: "instead" },
+    { term: "nung", meaning: "if/whether", audioUrl: require("../../assets/audio/kapampangan/nung.m4a") },
+    { term: "kaybat", meaning: "after", audioUrl: require("../../assets/audio/kapampangan/kaybat.m4a") },
+    { term: "king tawli", meaning: "finally/in the end", audioUrl: require("../../assets/audio/kapampangan/king tawli.m4a") },
+    { term: "alimbawa", meaning: "for example", audioUrl: require("../../assets/audio/kapampangan/alimbawa.m4a") },
+    { term: "imbes na", meaning: "instead", audioUrl: require("../../assets/audio/kapampangan/imbes na.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

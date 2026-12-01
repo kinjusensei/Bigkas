@@ -25,11 +25,11 @@ export const kapampanganLesson11: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Siyempre", meaning: "Of course" },
+    { term: "Siyempre", meaning: "Of course", audioUrl: require("../../assets/audio/kapampangan/syrempri.m4a") },
     { term: "Sayang naman", meaning: "That’s unfortunate" },
     { term: "Misan-misan", meaning: "Sometimes" },
-    { term: "Maralas", meaning: "Usually" },
-    { term: "King tutuki na mu", meaning: "Maybe next time" },
+    { term: "Maralas", meaning: "Usually", audioUrl: require("../../assets/audio/kapampangan/Maralas.m4a") },
+    { term: "King tutuki na mu", meaning: "Maybe next time", audioUrl: require("../../assets/audio/kapampangan/King tutuki namu.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

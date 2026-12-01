@@ -58,6 +58,16 @@ sentence still reads correctly.
 
 Which spelling should Lesson 13 use?
 
+The recording is named "Nokarin.m4a" and is connected to "Nukarin" in L9
+and L13.
+
+### "marupuk" vs "Marupok"
+
+- L20 (word list and matching, "Fragile"): the app writes "Marupok".
+- The recording is named "marupuk.m4a" and is connected to "Marupok".
+
+Which spelling is right?
+
 ## Advanced (Lessons 21–30)
 
 The full question list is docs/advanced-mode-kapampangan-questions.md.

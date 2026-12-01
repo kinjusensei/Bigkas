@@ -108,7 +108,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Inang", "Mother", "I-nang"],
       ["Tatang", "Father / Dad", "TA-tang"],
       ["Ama", "Father", "A-ma"],
-      ["Magulang", "Parent", "ma-GU-lang"],
+      ["Pengari", "Parent", "pe-nga-ri", require("../../assets/audio/kapampangan/Pengari.m4a")],
       ["Ding magulang", "Parents", "ding ma-GU-lang"],
       ["Anak", "Child / Son / Daughter", "A-nak"],
       ["Anak a lalaki", "Son", "A-nak a la-LA-ki"],

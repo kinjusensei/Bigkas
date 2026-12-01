@@ -25,11 +25,11 @@ export const kapampanganLesson20: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Matibe", meaning: "Durable" },
-    { term: "Tahimik", meaning: "Quiet" },
-    { term: "Malwalas", meaning: "Spacious" },
-    { term: "Matulung", meaning: "Helpful" },
-    { term: "Marupok", meaning: "Fragile" },
+    { term: "Matibe", meaning: "Durable", audioUrl: require("../../assets/audio/kapampangan/matibe.m4a") },
+    { term: "Tahimik", meaning: "Quiet", audioUrl: require("../../assets/audio/kapampangan/Tahimik.m4a") },
+    { term: "Malwalas", meaning: "Spacious", audioUrl: require("../../assets/audio/kapampangan/malwalas.m4a") },
+    { term: "Matulung", meaning: "Helpful", audioUrl: require("../../assets/audio/kapampangan/matulung.m4a") },
+    { term: "Marupok", meaning: "Fragile", audioUrl: require("../../assets/audio/kapampangan/marupuk.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

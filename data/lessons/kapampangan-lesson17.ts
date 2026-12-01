@@ -28,12 +28,12 @@ export const kapampanganLesson17: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Resibu", meaning: "Receipt" },
-    { term: "Bayaran", meaning: "Bill" },
-    { term: "Tinidor", meaning: "Fork" },
-    { term: "Luklukan", meaning: "Chair" },
+    { term: "Resibu", meaning: "Receipt", audioUrl: require("../../assets/audio/kapampangan/resibu.m4a") },
+    { term: "Bayaran", meaning: "Bill", audioUrl: require("../../assets/audio/kapampangan/bayaran.m4a") },
+    { term: "Tinidor", meaning: "Fork", audioUrl: require("../../assets/audio/kapampangan/tinidor.m4a") },
+    { term: "Luklukan", meaning: "Chair", audioUrl: require("../../assets/audio/kapampangan/luklukan.m4a") },
     // Speaker-confirmed (Bowl = silyo).
-    { term: "Silyo", meaning: "Bowl" },
+    { term: "Silyo", meaning: "Bowl", audioUrl: require("../../assets/audio/kapampangan/silyo.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

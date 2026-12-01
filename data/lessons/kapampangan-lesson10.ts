@@ -102,15 +102,15 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "A. People and Relationships",
     items: words([
       ["Tau", "Person", "ta-u"],
-      ["Abe / Kaibigan", "Friend", "a-be"],
+      ["Kaluguran", "Friend", "ka-lu-gu-ran", require("../../assets/audio/kapampangan/Kaluguran.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Kaklase"
-      ["Kaklasi", "Classmate", "kak-la-se"],
+      ["Kaklasi", "Classmate", "kak-la-se", require("../../assets/audio/kapampangan/Kaklasi.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Maestra"
       ["Maestru / Mestra", "Teacher", "ma-es-tru"],
       ["Estudyante", "Student", "es-tu-dyan-te"],
       ["Kamag-anak", "Relative", "ka-mag-a-nak"],
       ["Pamilya", "Family", "pa-mil-ya"],
-      ["Magulang", "Parent", "ma-gu-lang"],
+      ["Pengari", "Parent", "pe-nga-ri", require("../../assets/audio/kapampangan/Pengari.m4a")],
       ["Ima", "Mother", "i-ma", require("../../assets/audio/kapampangan/Ima.m4a")],
       ["Tatang", "Father", "ta-tang"],
       ["Kapatad", "Sibling", "ka-pa-tad"],
@@ -123,7 +123,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Apung babai", "Grandmother", "a-pung ba-ba-i", require("../../assets/audio/kapampangan/Apung babai.m4a")],
       ["Asawa", "Spouse", "a-sa-wa"],
       ["Anak", "Child / Son / Daughter", "a-nak"],
-      ["Kapitbale / Kapit-bale", "Neighbor", "ka-pit-ba-le"],
+      ["Kasiping bale", "Neighbor", "ka-si-ping ba-le", require("../../assets/audio/kapampangan/Kasiping bale.m4a")],
     ]),
   },
   {
@@ -142,14 +142,14 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Hilig", "Interest / Hobby", "hi-lig"],
       // Spelling aligned to speaker (Nov 24); was "Paburitu"
       ["Paboritu", "Favorite", "pa-bu-ri-tu"],
-      ["Abe / Kaibigan", "Friend", "a-be"],
+      ["Kaluguran", "Friend", "ka-lu-gu-ran", require("../../assets/audio/kapampangan/Kaluguran.m4a")],
     ]),
   },
   {
     title: "C. Pronouns and Expressions",
     items: words([
       ["Ya", "He / She", "ya"],
-      ["Ila", "They", "i-la"],
+      ["Ila", "They", "i-la", require("../../assets/audio/kapampangan/Ila.m4a")],
       ["Na", "His / Her", "na"],
       ["Da", "Their / Theirs", "da"],
       ["Keya", "His / Hers (to him/her)", "ke-ya"],
@@ -166,7 +166,7 @@ const expressionGroups: LessonExpressionGroup[] = [
     items: words([
       ["Mayap / Mabait", "Kind", "ma-yap"],
       ["Masaya", "Cheerful", "ma-sa-ya"],
-      ["Tahimik", "Quiet", "ta-hi-mik"],
+      ["Tahimik", "Quiet", "ta-hi-mik", require("../../assets/audio/kapampangan/Tahimik.m4a")],
       ["Palakaibigan", "Friendly", "pa-la-ka-i-bi-gan"],
       ["Masipag", "Hardworking", "ma-si-pag"],
       ["Matulungin", "Helpful", "ma-tu-lu-ngin"],

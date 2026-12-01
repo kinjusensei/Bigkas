@@ -29,11 +29,11 @@ export const kapampanganLesson19: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Maglinis", meaning: "To clean" },
-    { term: "Mag-aral", meaning: "To study" },
-    { term: "Matudtud", meaning: "To sleep" },
-    { term: "Mandilu", meaning: "To take a bath" },
-    { term: "Maglutu", meaning: "To cook" },
+    { term: "Maglinis", meaning: "To clean", audioUrl: require("../../assets/audio/kapampangan/maglinis.m4a") },
+    { term: "Mag-aral", meaning: "To study", audioUrl: require("../../assets/audio/kapampangan/magaral.m4a") },
+    { term: "Matudtud", meaning: "To sleep", audioUrl: require("../../assets/audio/kapampangan/matudtud.m4a") },
+    { term: "Mandilu", meaning: "To take a bath", audioUrl: require("../../assets/audio/kapampangan/mandilu.m4a") },
+    { term: "Maglutu", meaning: "To cook", audioUrl: require("../../assets/audio/kapampangan/maglutu.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

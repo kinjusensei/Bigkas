@@ -206,7 +206,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Sangkap", "Ingredient"],
       ["Plato", "Plate"],
       ["Kutsara", "Spoon"],
-      ["Tinidor", "Fork"],
+      ["Tinidor", "Fork", undefined, require("../../assets/audio/kapampangan/tinidor.m4a")],
       ["Kutsilyo", "Knife"],
       ["Baso", "Drinking glass"],
       ["Mangkuk", "Bowl"],

@@ -25,11 +25,11 @@ export const kapampanganLesson18: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Pirasu", meaning: "Piece" },
-    { term: "Resibu", meaning: "Receipt" },
-    { term: "Timbang", meaning: "Weight" },
-    { term: "Bayad", meaning: "Payment" },
-    { term: "Sukad", meaning: "Size or measurement" },
+    { term: "Pirasu", meaning: "Piece", audioUrl: require("../../assets/audio/kapampangan/pirasu.m4a") },
+    { term: "Resibu", meaning: "Receipt", audioUrl: require("../../assets/audio/kapampangan/resibu.m4a") },
+    { term: "Timbang", meaning: "Weight", audioUrl: require("../../assets/audio/kapampangan/timbang.m4a") },
+    { term: "Bayad", meaning: "Payment", audioUrl: require("../../assets/audio/kapampangan/bayad.m4a") },
+    { term: "Sukad", meaning: "Size or measurement", audioUrl: require("../../assets/audio/kapampangan/sukad.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

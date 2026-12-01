@@ -186,6 +186,7 @@ const vocabulary: LessonVocabularyItem[] = [
       { speaker: "A", text: "Malagu ya ing kaibigan mu!" },
       { speaker: "B", text: "Sinu ya ing kaibigan a kayabe mu?" },
     ],
+    audioUrl: require("../../assets/audio/kapampangan/Kaluguran.m4a"),
   },
   {
     term: "Mayap",

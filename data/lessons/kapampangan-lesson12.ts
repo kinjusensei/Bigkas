@@ -28,11 +28,11 @@ export const kapampanganLesson12: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan words before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Kaili", meaning: "Left" },
-    { term: "Tulid", meaning: "Straight" },
-    { term: "Arapan", meaning: "Front" },
-    { term: "Pangulu", meaning: "North" },
-    { term: "Mauli", meaning: "South" },
+    { term: "Kaili", meaning: "Left", audioUrl: require("../../assets/audio/kapampangan/Kaili.m4a") },
+    { term: "Tulid", meaning: "Straight", audioUrl: require("../../assets/audio/kapampangan/tulid.m4a") },
+    { term: "Arapan", meaning: "Front", audioUrl: require("../../assets/audio/kapampangan/Arapan.m4a") },
+    { term: "Pangulu", meaning: "North", audioUrl: require("../../assets/audio/kapampangan/Pangulu.m4a") },
+    { term: "Mauli", meaning: "South", audioUrl: require("../../assets/audio/kapampangan/Mauli.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

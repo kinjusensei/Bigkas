@@ -24,9 +24,9 @@ export const kapampanganLesson23: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Makatwiran ya ing kekang paliwanag.", meaning: "Your explanation is reasonable." },
-    { term: "Akakit ke ing kekang sangkan.", meaning: "I see your reason." },
-    { term: "Atin kung buring idagdag.", meaning: "I would like to add something." },
+    { term: "Makatwiran ya ing kekang paliwanag.", meaning: "Your explanation is reasonable.", audioUrl: require("../../assets/audio/kapampangan/makatwiran ya ing kekang paliwanag.m4a") },
+    { term: "Akakit ke ing kekang sangkan.", meaning: "I see your reason.", audioUrl: require("../../assets/audio/kapampangan/akakit ke ing kekang sangkan.m4a") },
+    { term: "Atin kung buring idagdag.", meaning: "I would like to add something.", audioUrl: require("../../assets/audio/kapampangan/atin kung buring idagdag.m4a") },
     { term: "Malyari ya muring lawan ini king aliwang paralan.", meaning: "This can also be viewed another way." },
     { term: "Ikokonsidera ke ing kekang opinyun.", meaning: "I am considering your opinion." },
   ],

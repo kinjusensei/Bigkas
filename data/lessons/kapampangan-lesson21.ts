@@ -24,11 +24,11 @@ export const kapampanganLesson21: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "King isip ku", meaning: "In my opinion" },
-    { term: "Migaganaka ku", meaning: "I am worried" },
-    { term: "Para kanaku", meaning: "For me / In my view" },
-    { term: "E ku sang-ayun", meaning: "I disagree" },
-    { term: "Makanyan man", meaning: "Nevertheless" },
+    { term: "King isip ku", meaning: "In my opinion", audioUrl: require("../../assets/audio/kapampangan/king isip ku.m4a") },
+    { term: "Migaganaka ku", meaning: "I am worried", audioUrl: require("../../assets/audio/kapampangan/migaganaka ku.m4a") },
+    { term: "Para kanaku", meaning: "For me / In my view", audioUrl: require("../../assets/audio/kapampangan/para kanaku.m4a") },
+    { term: "E ku sang-ayun", meaning: "I disagree", audioUrl: require("../../assets/audio/kapampangan/Eku sang ayun.m4a") },
+    { term: "Makanyan man", meaning: "Nevertheless", audioUrl: require("../../assets/audio/kapampangan/makanyan man.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

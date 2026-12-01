@@ -90,12 +90,12 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "A. Common Question Words",
     items: words([
-      ["Nanu", "What", "na-nu"],
-      ["Sinu", "Who", "si-nu"],
+      ["Nanu", "What", "na-nu", require("../../assets/audio/kapampangan/Nanu.m4a")],
+      ["Ninu", "Who", "ni-nu", require("../../assets/audio/kapampangan/Ninu.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Nokarin"
-      ["Nukarin", "Where", "nu-ka-rin"],
-      ["Kapilan", "When", "ka-pi-lan"],
-      ["Obat", "Why", "o-bat"],
+      ["Nukarin", "Where", "nu-ka-rin", require("../../assets/audio/kapampangan/Nokarin.m4a")],
+      ["Kapilan", "When", "ka-pi-lan", require("../../assets/audio/kapampangan/Kapilan.m4a")],
+      ["Obat", "Why", "o-bat", require("../../assets/audio/kapampangan/Obat.m4a")],
       ["Kananu / Makananu", "How", "ka-na-nu"],
       ["Nu / Ninu", "Which", "nu"],
       ["Pilan", "How many", "pi-lan"],
@@ -120,7 +120,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Oras", "Time / Hour", "o-ras"],
       ["Dahilan", "Reason", "da-hi-lan"],
       ["Paraan", "Method / Way", "pa-ra-an"],
-      ["Abe / Kaibigan", "Friend", "a-be"],
+      ["Kaluguran", "Friend", "ka-lu-gu-ran", require("../../assets/audio/kapampangan/Kaluguran.m4a")],
       ["Eskwelahan", "School", "es-kwe-la-han"],
       ["Trabahu", "Work / Job", "tra-ba-hu"],
     ]),
