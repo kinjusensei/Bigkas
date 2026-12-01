@@ -67,14 +67,14 @@ const greetings: LessonGreeting[] = [
     audioUrl: require("../../assets/audio/kapampangan/kumusta.m4a"),
   },
   {
-    term: "Paalam",
+    term: "Mako naku",
     meaning: "Goodbye",
     usage: "Used when leaving or ending a conversation.",
     example: [
       { speaker: "A", text: "Paalam! Mikit tapa bukas." },
       { speaker: "B", text: "Sige! Mag-ingat ka!" },
     ],
-    audioUrl: require("../../assets/audio/kapampangan/Paalam.m4a"),
+    audioUrl: require("../../assets/audio/kapampangan/Mako naku.m4a"),
   },
 ];
 
@@ -121,11 +121,11 @@ const vocabulary: LessonVocabularyItem[] = [
     audioUrl: require("../../assets/audio/kapampangan/Mayap a bengi.m4a"),
   },
   {
-    term: "Paalam",
+    term: "Mako naku",
     meaning: "Goodbye",
     pronunciation: "a-di-yos",
-    ...fromGreeting("Paalam"),
-    audioUrl: require("../../assets/audio/kapampangan/Paalam.m4a"),
+    ...fromGreeting("Mako naku"),
+    audioUrl: require("../../assets/audio/kapampangan/Mako naku.m4a"),
   },
   {
     term: "Salamat",

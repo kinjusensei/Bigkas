@@ -111,16 +111,16 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Kamag-anak", "Relative", "ka-mag-a-nak"],
       ["Pamilya", "Family", "pa-mil-ya"],
       ["Magulang", "Parent", "ma-gu-lang"],
-      ["Ima", "Mother", "i-ma"],
+      ["Ima", "Mother", "i-ma", require("../../assets/audio/kapampangan/Ima.m4a")],
       ["Tatang", "Father", "ta-tang"],
       ["Kapatad", "Sibling", "ka-pa-tad"],
       ["Ate", "Older sister", "a-te"],
       // Spelling aligned to speaker (Nov 24); was "Kuya"
-      ["Koya", "Older brother", "ku-ya"],
-      ["Bunsu", "Youngest sibling / Child", "bun-su"],
-      ["Pinsan", "Cousin", "pin-san"],
+      ["Koya", "Older brother", "ku-ya", require("../../assets/audio/kapampangan/Koya.m4a")],
+      ["Bunsu", "Youngest sibling / Child", "bun-su", require("../../assets/audio/kapampangan/Bunsu.m4a")],
+      ["Pinsan", "Cousin", "pin-san", require("../../assets/audio/kapampangan/Pinsan.m4a")],
       ["Apung lalaki", "Grandfather", "a-pung la-la-ki"],
-      ["Apung babai", "Grandmother", "a-pung ba-ba-i"],
+      ["Apung babai", "Grandmother", "a-pung ba-ba-i", require("../../assets/audio/kapampangan/Apung babai.m4a")],
       ["Asawa", "Spouse", "a-sa-wa"],
       ["Anak", "Child / Son / Daughter", "a-nak"],
       ["Kapitbale / Kapit-bale", "Neighbor", "ka-pit-ba-le"],
@@ -129,7 +129,7 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "B. Personal Information",
     items: words([
-      ["Lagyu", "Name", "lag-yu"],
+      ["Lagyu", "Name", "lag-yu", require("../../assets/audio/kapampangan/Lagyu.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Banua"
       ["Edad / Banwa", "Age", "e-dad"],
       ["Tiranan", "Residence / Address", "ti-ra-nan"],

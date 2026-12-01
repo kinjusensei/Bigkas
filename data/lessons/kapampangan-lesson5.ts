@@ -104,7 +104,7 @@ const expressionGroups: LessonExpressionGroup[] = [
     ],
     items: words([
       ["Pamilya", "Family", "pa-MIL-ya"],
-      ["Ima", "Mother / Mom", "I-ma"],
+      ["Ima", "Mother / Mom", "I-ma", require("../../assets/audio/kapampangan/Ima.m4a")],
       ["Inang", "Mother", "I-nang"],
       ["Tatang", "Father / Dad", "TA-tang"],
       ["Ama", "Father", "A-ma"],
@@ -116,8 +116,8 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Kapatad", "Sibling / Brother / Sister", "ka-PA-tad"],
       ["Ate", "Older sister", "A-te"],
       // Spelling aligned to speaker (Nov 24); was "Kuya"
-      ["Koya", "Older brother", "KU-ya"],
-      ["Bunsu", "Youngest child / Sibling", "BUN-su"],
+      ["Koya", "Older brother", "KU-ya", require("../../assets/audio/kapampangan/Koya.m4a")],
+      ["Bunsu", "Youngest child / Sibling", "BUN-su", require("../../assets/audio/kapampangan/Bunsu.m4a")],
       ["Asawa", "Spouse", "a-SA-wa"],
       ["Asawang lalaki", "Husband", "a-SA-wang la-LA-ki"],
       ["Asawang babai", "Wife", "a-SA-wang ba-BA-i"],
@@ -127,11 +127,11 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "B. Extended Family Members",
     items: words([
       ["Apung lalaki", "Grandfather", "A-pung la-LA-ki"],
-      ["Apung babai", "Grandmother", "A-pung ba-BA-i"],
+      ["Apung babai", "Grandmother", "A-pung ba-BA-i", require("../../assets/audio/kapampangan/Apung babai.m4a")],
       ["Apu", "Grandchild", "A-pu"],
       ["Tiyu / Tito", "Uncle", "TI-yu / TI-to"],
       ["Tiya / Tita", "Aunt", "TI-ya / TI-ta"],
-      ["Pinsan", "Cousin", "PIN-san"],
+      ["Pinsan", "Cousin", "PIN-san", require("../../assets/audio/kapampangan/Pinsan.m4a")],
       ["Pamangkin", "Niece / Nephew", "pa-MANG-kin"],
       ["Pamangkin a lalaki", "Nephew", "pa-MANG-kin a la-LA-ki"],
       ["Pamangkin a babai", "Niece", "pa-MANG-kin a ba-BA-i"],
@@ -152,7 +152,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       // Spelling aligned to speaker (Nov 24); was "Panganay"
       ["Pangane", "Eldest child"],
       ["Gitnang anak", "Middle child"],
-      ["Bunsu", "Youngest child"],
+      ["Bunsu", "Youngest child", undefined, require("../../assets/audio/kapampangan/Bunsu.m4a")],
       ["Nag-iisang anak", "Only child"],
       ["Bahagi ning pamilya", "Part of the family"],
       ["Kayabe king pamilya", "Included in the family"],

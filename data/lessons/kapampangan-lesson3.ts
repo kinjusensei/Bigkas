@@ -1,5 +1,6 @@
 import {
   LessonAssessmentQuestion,
+  LessonAudioSource,
   LessonExpressionGroup,
   LessonSpeaking,
   StructuredLesson
@@ -80,12 +81,18 @@ export const kapampanganLesson3Details = {
 };
 
 const numbers = (
-  rows: [number: string, kapampangan: string, pronunciation?: string][],
+  rows: [
+    number: string,
+    kapampangan: string,
+    pronunciation?: string,
+    audioUrl?: LessonAudioSource,
+  ][],
 ) =>
-  rows.map(([number, kapampangan, pronunciation]) => ({
+  rows.map(([number, kapampangan, pronunciation, audioUrl]) => ({
     term: kapampangan,
     meaning: number,
     pronunciation,
+    audioUrl,
   }));
 
 // III. Vocabulary: Basic Numbers
@@ -94,15 +101,15 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "A. Numbers 1–10",
     items: numbers([
       ["1", "Metung", "me-tung"],
-      ["2", "Adwa", "ad-wa"],
+      ["2", "Adwa", "ad-wa", require("../../assets/audio/kapampangan/Adwa.m4a")],
       ["3", "Atlu", "at-lu"],
       ["4", "Apat", "a-pat"],
-      ["5", "Lima", "li-ma"],
+      ["5", "Lima", "li-ma", require("../../assets/audio/kapampangan/Lima.m4a")],
       ["6", "Anam", "a-nam"],
       ["7", "Pitu", "pi-tu"],
-      ["8", "Walu", "wa-lu"],
+      ["8", "Walu", "wa-lu", require("../../assets/audio/kapampangan/Walu.m4a")],
       ["9", "Siyam", "si-yam"],
-      ["10", "Apulu", "a-pu-lu"],
+      ["10", "Apulu", "a-pu-lu", require("../../assets/audio/kapampangan/Apulu.m4a")],
     ]),
   },
   {

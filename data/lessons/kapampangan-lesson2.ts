@@ -61,9 +61,9 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "A. Expressions of Gratitude",
     items: [
-      { term: "Salamat.", meaning: "Thank you." },
+      { term: "Salamat.", meaning: "Thank you.", audioUrl: require("../../assets/audio/kapampangan/Salamat.aac") },
       { term: "Dakal a salamat.", meaning: "Thank you very much." },
-      { term: "Alang nanuman.", meaning: "You're welcome." },
+      { term: "Alang nanuman.", meaning: "You're welcome.", audioUrl: require("../../assets/audio/kapampangan/Alang nanu man.m4a") },
       { term: "Salamat king saup mu.", meaning: "Thank you for your help." },
       { term: "Salamat pu.", meaning: "Thank you. (Respectful)" },
     ],
@@ -82,7 +82,7 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "B. Expressions of Apology",
     items: [
-      { term: "Pasensya na.", meaning: "I'm sorry." },
+      { term: "Pasensya na.", meaning: "I'm sorry.", audioUrl: require("../../assets/audio/kapampangan/Pasensya na.m4a") },
       { term: "Patawad.", meaning: "My apologies." },
       { term: "Patawaran mu ku.", meaning: "Forgive me." },
       { term: "E ku misadya.", meaning: "I didn't mean to." },
@@ -102,11 +102,12 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "C. Expressions of Agreement and Disagreement",
     items: [
-      { term: "Wa.", meaning: "Yes." },
-      { term: "Alì.", meaning: "No." },
+      { term: "Wa.", meaning: "Yes.", audioUrl: require("../../assets/audio/kapampangan/Wa.m4a") },
+      { term: "Alì.", meaning: "No.", audioUrl: require("../../assets/audio/kapampangan/Ali.m4a") },
       { term: "Sige.", meaning: "Okay / Sure." },
       { term: "Tutu ka.", meaning: "You're right." },
       { term: "Mayasa ku.", meaning: "I agree." },
+      { term: "Makyabe ku.", meaning: "I agree.", audioUrl: require("../../assets/audio/kapampangan/Makyabe ku.m4a") },
       { term: "E ku mayasa.", meaning: "I disagree." },
       { term: "Siguru.", meaning: "Maybe." },
       // Spelling aligned to speaker (Nov 24); was "Mapalyari"
@@ -161,7 +162,7 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "E. Expressions Used in Everyday Conversations",
     items: [
       { term: "Antabayan mu.", meaning: "Just a moment." },
-      { term: "E ku balu.", meaning: "I don't know." },
+      { term: "E ku balu.", meaning: "I don't know.", audioUrl: require("../../assets/audio/kapampangan/E ku balu.m4a") },
       // Spelling aligned to speaker (Nov 24); was "Intindian"
       { term: "Aintindian ku.", meaning: "I understand." },
       // Spelling aligned to speaker (Nov 24); was "intindian"
@@ -170,7 +171,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       { term: "Talaga?", meaning: "Really?" },
       { term: "Mag-ingat ka.", meaning: "Take care." },
       { term: "Ayos la.", meaning: "It's okay." },
-      { term: "Alang problema.", meaning: "No problem." },
+      { term: "Alang problema.", meaning: "No problem.", audioUrl: require("../../assets/audio/kapampangan/Alang problema.m4a") },
       { term: "Sige, mamaya na la.", meaning: "Okay, maybe later." },
     ],
   },

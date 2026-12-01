@@ -97,10 +97,10 @@ const expressionGroups: LessonExpressionGroup[] = [
       "Some color names have different everyday and formal or literary uses.",
     ],
     items: words([
-      ["Pula", "Red", "PU-la"],
-      ["Asul", "Blue", "A-sul"],
+      ["Malutu", "Red", "ma-lu-tu", require("../../assets/audio/kapampangan/Malutu.m4a")],
+      ["Asul", "Blue", "A-sul", require("../../assets/audio/kapampangan/Asul.m4a")],
       ["Bughaw", "Blue", "BUG-haw"],
-      ["Dilaw", "Yellow", "di-LAW"],
+      ["Dilu", "Yellow", "di-LU", require("../../assets/audio/kapampangan/Dilu.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Berde"
       ["Berdi", "Green", "BER-de"],
       ["Luntian", "Green", "lun-TI-an"],
@@ -135,12 +135,12 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "C. Basic Shapes",
     items: words([
-      ["Bilog", "Circle / Round", "BI-log"],
+      ["Mabilug", "Circle / Round", "ma-BI-lug", require("../../assets/audio/kapampangan/Mabilug.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Kuwadrado"
       ["Kwadradu", "Square", "ku-wa-DRA-do"],
       ["Parihaba", "Rectangle", "pa-ri-HA-ba"],
       // Spelling aligned to speaker (Nov 24); was "Tatsulok"
-      ["Tatsuluk", "Triangle", "tat-SU-lok"],
+      ["Tatsuluk", "Triangle", "tat-SU-lok", require("../../assets/audio/kapampangan/Tatsuluk.m4a")],
       ["Oval", "Oval", "O-val"],
       ["Diyamante", "Diamond", "di-ya-MAN-te"],
       ["Bituin", "Star", "bi-TU-in"],

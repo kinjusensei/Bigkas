@@ -135,13 +135,13 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "B. Common Food Items",
     items: words([
-      ["Nasi", "Cooked rice", "NA-si"],
+      ["Nasi", "Cooked rice", "NA-si", require("../../assets/audio/kapampangan/Nasi.m4a")],
       ["Pale", "Uncooked rice (palay)", "PA-le"],
-      ["Tinapay", "Bread", "ti-NA-pay"],
+      ["Tinape", "Bread", "ti-NA-pe", require("../../assets/audio/kapampangan/Tinape.m4a")],
       ["Pitlog", "Egg", "PIT-log"],
       ["Karne", "Meat", "KAR-ne"],
       ["Babi", "Pork / Pig", "BA-bi"],
-      ["Manuk", "Chicken", "MA-nuk"],
+      ["Manuk", "Chicken", "MA-nuk", require("../../assets/audio/kapampangan/Manuk.m4a")],
       ["Baka", "Beef / Cow", "BA-ka"],
       ["Sdâ", "Fish", "sda"],
       // Spelling aligned to speaker (Nov 24); was "Gulay"
@@ -157,7 +157,7 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "C. Fruits and Vegetables",
     items: words([
-      ["Saging", "Banana"],
+      ["Saging", "Banana", undefined, require("../../assets/audio/kapampangan/Saging.m4a")],
       ["Mangga", "Mango"],
       ["Mansanas", "Apple"],
       ["Pakwan", "Watermelon"],

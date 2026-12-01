@@ -57,17 +57,17 @@ const expressionGroups: LessonExpressionGroup[] = [
     ],
     items: words([
       // Spelling aligned to speaker (Nov 24); was "Lunes"
-      ["Lunis", "Monday", "LU-nes"],
+      ["Lunis", "Monday", "LU-nes", require("../../assets/audio/kapampangan/Lunis.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Martes"
       ["Martis", "Tuesday", "MAR-tes"],
       // Spelling aligned to speaker (Nov 24); was "Miyerkules"
-      ["Myerkulis", "Wednesday", "mi-YER-ku-les"],
+      ["Myerkulis", "Wednesday", "mi-YER-ku-les", require("../../assets/audio/kapampangan/Myerkulis.m4a")],
       // Spelling aligned to speaker (Nov 24); was "Huebes"
       ["Webis", "Thursday", "hu-E-bes"],
       // Spelling aligned to speaker (Nov 24); was "Biernes"
-      ["Byernis", "Friday", "bi-ER-nes"],
-      ["Sabadu", "Saturday", "sa-BA-du"],
-      ["Dominggu", "Sunday", "do-MING-gu"],
+      ["Byernis", "Friday", "bi-ER-nes", require("../../assets/audio/kapampangan/Byernis.m4a")],
+      ["Sabadu", "Saturday", "sa-BA-du", require("../../assets/audio/kapampangan/Sabadu.m4a")],
+      ["Dominggu", "Sunday", "do-MING-gu", require("../../assets/audio/kapampangan/Dominggu.m4a")],
     ]),
   },
   {

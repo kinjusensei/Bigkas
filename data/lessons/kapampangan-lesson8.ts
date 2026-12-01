@@ -97,7 +97,7 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "A. Common Animals",
     items: words([
-      ["Aso", "Dog", "a-so"],
+      ["Asu", "Dog", "a-su", require("../../assets/audio/kapampangan/Asu.m4a")],
       ["Pusa", "Cat", "pu-sa"],
       ["Ayup", "Animal", "a-yup"],
       ["Ibon", "Bird", "i-bon"],
@@ -107,7 +107,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Damulag", "Carabao / Water buffalo", "da-mu-lag"],
       ["Kambing", "Goat", "kam-bing"],
       ["Babi", "Pig", "ba-bi"],
-      ["Manuk", "Chicken", "ma-nuk"],
+      ["Manuk", "Chicken", "ma-nuk", require("../../assets/audio/kapampangan/Manuk.m4a")],
       ["Patu", "Duck", "pa-tu"],
       ["Ahas", "Snake", "a-has"],
       ["Pagung", "Turtle", "pa-gung"],
@@ -183,7 +183,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Mababa", "Low / Short", "ma-ba-ba"],
       ["Maganda", "Beautiful", "ma-gan-da"],
       ["Mabanglu", "Fragrant", "ma-bang-lu"],
-      ["Mayap", "Kind / Good", "ma-yap"],
+      ["Mayap", "Kind / Good", "ma-yap", require("../../assets/audio/kapampangan/Mayap.m4a")],
       ["Mapanganib", "Dangerous", "ma-pa-nga-nib"],
       ["Maamu", "Gentle / Tame", "ma-a-mu"],
       ["Maragasang", "Noisy", "ma-ra-ga-sang"],
