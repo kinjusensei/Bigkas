@@ -14,6 +14,7 @@ import {
 import { oldHouseStoryPracticeChapters } from "../data/story-practice/oldHouse.ts";
 import {
   COMPREHENSION_LABEL,
+  matchesFillAnswer,
   parsePracticeByType,
   percentOf,
   PRACTICE_TYPE_LABELS,
@@ -233,5 +234,26 @@ describe("story practice instructions", () => {
         }
       }
     }
+  });
+});
+
+describe("Two-meaning fill-in answers", () => {
+  test('"photo / picture" accepts either meaning or both', () => {
+    for (const typed of ["photo", "picture", "Photo / Picture", "photo/picture", " PICTURE. "]) {
+      assert.equal(matchesFillAnswer(typed, ["photo / picture"]), true, typed);
+    }
+  });
+
+  test("works without spaces and with acceptedAnswers lists", () => {
+    assert.equal(matchesFillAnswer("reversed", ["turned around/reversed"]), true);
+    assert.equal(matchesFillAnswer("turned around", ["turned around/reversed"]), true);
+    assert.equal(matchesFillAnswer("fog", ["mist", "mist / fog"]), true);
+  });
+
+  test("still refuses a wrong word, part of a word or an empty answer", () => {
+    assert.equal(matchesFillAnswer("drawing", ["photo / picture"]), false);
+    assert.equal(matchesFillAnswer("pict", ["photo / picture"]), false);
+    assert.equal(matchesFillAnswer("/", ["photo / picture"]), false);
+    assert.equal(matchesFillAnswer("", ["photo / picture"]), false);
   });
 });

@@ -111,9 +111,15 @@ export const normalizeAnswer = (value: string) =>
     .replace(/[̀-ͯ]/g, "")
     .replace(/[^a-z0-9]/g, "");
 
+// A two-meaning answer such as "photo / picture" accepts either part or both.
 export function matchesFillAnswer(input: string, accepted: string[]): boolean {
   const answer = normalizeAnswer(input);
-  return answer.length > 0 && accepted.some((a) => normalizeAnswer(a) === answer);
+  return (
+    answer.length > 0 &&
+    accepted
+      .flatMap((a) => [a, ...a.split("/")])
+      .some((a) => normalizeAnswer(a) === answer)
+  );
 }
 
 export function shuffled<T>(items: readonly T[]): T[] {
