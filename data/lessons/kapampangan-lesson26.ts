@@ -27,7 +27,7 @@ export const kapampanganLesson26: StructuredLesson = {
     { term: "Nung ating tiyaga, ating nilaga.", meaning: "Perseverance brings results.", audioUrl: require("../../assets/audio/kapampangan/nung ating tiyaga, atin nilaga.m4a") },
     { term: "Kabang ating bie, ating pag-asa.", meaning: "Do not lose hope.", audioUrl: require("../../assets/audio/kapampangan/kabang ating bie, ating pag asa.m4a") },
     { term: "Nung ating isinuksuk, ating adukut.", meaning: "Save for future needs.", audioUrl: require("../../assets/audio/kapampangan/nung ating isinuksuk, atin a dukut.m4a") },
-    { term: "Ing e biasang balikid king penibatan…", meaning: "Remember your origins." },
+    { term: "E me kakalingwan ing kekang penibatan.", meaning: "Remember your origins.", audioUrl: require("../../assets/audio/kapampangan/E me kakalingwan ing kekang penibatan.m4a") },
     { term: "Atyu king Diyos ing lunus, atyu king tau ing gawa.", meaning: "Take action and responsibility.", audioUrl: require("../../assets/audio/kapampangan/Atyu keng Diyos ing lunis, atyu keng Tau ing gawa.m4a") },
   ],
 
@@ -41,7 +41,7 @@ export const kapampanganLesson26: StructuredLesson = {
       { id: "1", term: "Nung ating tiyaga, ating nilaga.", answer: "Perseverance brings results." },
       { id: "2", term: "Kabang ating bie, ating pag-asa.", answer: "Do not lose hope." },
       { id: "3", term: "Nung ating isinuksuk, ating adukut.", answer: "Save for future needs." },
-      { id: "4", term: "Ing e biasang balikid king penibatan…", answer: "Remember your origins." },
+      { id: "4", term: "E me kakalingwan ing kekang penibatan.", answer: "Remember your origins." },
       { id: "5", term: "Atyu king Diyos ing lunus, atyu king tau ing gawa.", answer: "Take action and responsibility." },
     ],
     // From speaker questionnaire (Part 3): its unused English options.

@@ -27,7 +27,7 @@ export const kapampanganLesson29: StructuredLesson = {
     { term: "Ayus ka mu wari?", meaning: "Are you okay?", audioUrl: require("../../assets/audio/kapampangan/ayus kamu wari.m4a") },
     { term: "E ka migaganaka.", meaning: "Do not worry.", audioUrl: require("../../assets/audio/kapampangan/E ka migaganaka.m4a") },
     { term: "Maus kung saup.", meaning: "I will call for help.", audioUrl: require("../../assets/audio/kapampangan/Maus kung saup.m4a") },
-    { term: "Saguli mu, abalu ku pa.", meaning: "Wait, I will check first." },
+    { term: "Saguli mu, lawen ku pa.", meaning: "Wait, I will check first.", audioUrl: require("../../assets/audio/kapampangan/saguli mu lawen kupa.m4a") },
     { term: "Kailangan tamung kumilus agad.", meaning: "We need to act immediately.", audioUrl: require("../../assets/audio/kapampangan/kailangan tamu kumilus agad.m4a") },
   ],
 
@@ -41,7 +41,7 @@ export const kapampanganLesson29: StructuredLesson = {
       { id: "1", term: "Ayus ka mu wari?", answer: "Are you okay?" },
       { id: "2", term: "E ka migaganaka.", answer: "Do not worry." },
       { id: "3", term: "Maus kung saup.", answer: "I will call for help." },
-      { id: "4", term: "Saguli mu, abalu ku pa.", answer: "Wait, I will check first." },
+      { id: "4", term: "Saguli mu, lawen ku pa.", answer: "Wait, I will check first." },
       { id: "5", term: "Kailangan tamung kumilus agad.", answer: "We need to act immediately." },
     ],
     // From speaker questionnaire (Part 3): its unused English options.

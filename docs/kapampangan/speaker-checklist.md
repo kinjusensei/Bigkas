@@ -92,15 +92,17 @@ match. The app text hasn't been changed.
 | L30 | E malambat | E melambat |
 | L30 | E mu Yan ing dapat ikomsidera | E mu yan ing dapat ikonsidera. |
 
-## Recording says different words — re-record or change app text?
+## Changed to match speaker's recording
 
-Not connected: these recordings use different words from the app.
+The speaker confirmed these recordings are the correct Kapampangan. The app
+text (word list and matching pair) was changed to match, and the recordings
+are connected. The English is unchanged.
 
-| Lesson | Recording (file name) | App text |
-| ------ | --------------------- | -------- |
-| L26 | E me kakalingwan ing kekang penibatan | Ing e biasang balikid king penibatan… ("Remember your origins.") |
-| L27 | buri ku pu sabyan | Buri ku pung ipabalu na… ("I would like to inform you that") |
-| L29 | saguli mu lawen kupa | Saguli mu, abalu ku pa. ("Wait, I will check first.") |
+| Lesson | Recording (file name) | App text now | Was |
+| ------ | --------------------- | ------------ | --- |
+| L26 | E me kakalingwan ing kekang penibatan | E me kakalingwan ing kekang penibatan. ("Remember your origins.") | Ing e biasang balikid king penibatan… |
+| L27 | buri ku pu sabyan | Buri ku pu sabyan… ("I would like to inform you that") | Buri ku pung ipabalu na… |
+| L29 | saguli mu lawen kupa | Saguli mu, lawen ku pa. ("Wait, I will check first.") | Saguli mu, abalu ku pa. |
 
 ## Still to record
 

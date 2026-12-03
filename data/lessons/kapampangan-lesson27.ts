@@ -28,7 +28,7 @@ export const kapampanganLesson27: StructuredLesson = {
     { term: "Kaugnay kaniti…", meaning: "In connection with this", audioUrl: require("../../assets/audio/kapampangan/kaugnay kaniti.m4a") },
     { term: "Agpang king kekaming pisabyan…", meaning: "According to what we discussed", audioUrl: require("../../assets/audio/kapampangan/agpang king kekaming pisasabyan.m4a") },
     { term: "Aintindyan ku pu.", meaning: "I understand.", audioUrl: require("../../assets/audio/kapampangan/aintindian kupu.m4a") },
-    { term: "Buri ku pung ipabalu na…", meaning: "I would like to inform you that" },
+    { term: "Buri ku pu sabyan…", meaning: "I would like to inform you that", audioUrl: require("../../assets/audio/kapampangan/buri ku pu sabyan.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the
@@ -42,7 +42,7 @@ export const kapampanganLesson27: StructuredLesson = {
       { id: "2", term: "Kaugnay kaniti…", answer: "In connection with this" },
       { id: "3", term: "Agpang king kekaming pisabyan…", answer: "According to what we discussed" },
       { id: "4", term: "Aintindyan ku pu.", answer: "I understand." },
-      { id: "5", term: "Buri ku pung ipabalu na…", answer: "I would like to inform you that" },
+      { id: "5", term: "Buri ku pu sabyan…", answer: "I would like to inform you that" },
     ],
     // From speaker questionnaire (Part 3): its unused English options.
     distractors: ["I agree.", "In my opinion", "Could you repeat that?"],
