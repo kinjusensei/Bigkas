@@ -27,11 +27,11 @@ export const kapampanganLesson30: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "King pamagintindi ku", meaning: "As I understand it" },
-    { term: "E mu yan ing dapat ikonsidera.", meaning: "That is not the only thing that should be considered." },
-    { term: "Sige mu", meaning: "Go ahead / Keep going" },
-    { term: "E melambat", meaning: "Before long" },
-    { term: "Pasensya na ka.", meaning: "Excuse me / Please forgive me." },
+    { term: "King pamagintindi ku", meaning: "As I understand it", audioUrl: require("../../assets/audio/kapampangan/king pamagintindi ku.m4a") },
+    { term: "E mu yan ing dapat ikonsidera.", meaning: "That is not the only thing that should be considered.", audioUrl: require("../../assets/audio/kapampangan/E mu Yan ing dapat ikomsidera.m4a") },
+    { term: "Sige mu", meaning: "Go ahead / Keep going", audioUrl: require("../../assets/audio/kapampangan/Sige mu.m4a") },
+    { term: "E melambat", meaning: "Before long", audioUrl: require("../../assets/audio/kapampangan/E malambat.m4a") },
+    { term: "Pasensya na ka.", meaning: "Excuse me / Please forgive me.", audioUrl: require("../../assets/audio/kapampangan/pasensya naka.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

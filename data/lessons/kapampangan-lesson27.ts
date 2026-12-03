@@ -24,10 +24,10 @@ export const kapampanganLesson27: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Pasensya na pu king abala.", meaning: "I apologize for the inconvenience." },
-    { term: "Kaugnay kaniti…", meaning: "In connection with this" },
-    { term: "Agpang king kekaming pisabyan…", meaning: "According to what we discussed" },
-    { term: "Aintindyan ku pu.", meaning: "I understand." },
+    { term: "Pasensya na pu king abala.", meaning: "I apologize for the inconvenience.", audioUrl: require("../../assets/audio/kapampangan/pasensya napu king abala.m4a") },
+    { term: "Kaugnay kaniti…", meaning: "In connection with this", audioUrl: require("../../assets/audio/kapampangan/kaugnay kaniti.m4a") },
+    { term: "Agpang king kekaming pisabyan…", meaning: "According to what we discussed", audioUrl: require("../../assets/audio/kapampangan/agpang king kekaming pisasabyan.m4a") },
+    { term: "Aintindyan ku pu.", meaning: "I understand.", audioUrl: require("../../assets/audio/kapampangan/aintindian kupu.m4a") },
     { term: "Buri ku pung ipabalu na…", meaning: "I would like to inform you that" },
   ],
 

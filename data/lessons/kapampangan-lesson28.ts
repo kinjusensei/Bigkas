@@ -24,11 +24,11 @@ export const kapampanganLesson28: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "King mumuna", meaning: "At first" },
+    { term: "King mumuna", meaning: "At first", audioUrl: require("../../assets/audio/kapampangan/king mumuna.m4a") },
     { term: "Kaybat ning pilang oras", meaning: "After some time" },
-    { term: "Katuki niti", meaning: "Following this" },
-    { term: "King pamaglaun", meaning: "Later on" },
-    { term: "King kapupusan", meaning: "At the conclusion" },
+    { term: "Katuki niti", meaning: "Following this", audioUrl: require("../../assets/audio/kapampangan/katuki niti.m4a") },
+    { term: "King pamaglaun", meaning: "Later on", audioUrl: require("../../assets/audio/kapampangan/king pimaglaun.m4a") },
+    { term: "King kapupusan", meaning: "At the conclusion", audioUrl: require("../../assets/audio/kapampangan/king papupusan.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

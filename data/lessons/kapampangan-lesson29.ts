@@ -24,11 +24,11 @@ export const kapampanganLesson29: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Ayus ka mu wari?", meaning: "Are you okay?" },
-    { term: "E ka migaganaka.", meaning: "Do not worry." },
-    { term: "Maus kung saup.", meaning: "I will call for help." },
+    { term: "Ayus ka mu wari?", meaning: "Are you okay?", audioUrl: require("../../assets/audio/kapampangan/ayus kamu wari.m4a") },
+    { term: "E ka migaganaka.", meaning: "Do not worry.", audioUrl: require("../../assets/audio/kapampangan/E ka migaganaka.m4a") },
+    { term: "Maus kung saup.", meaning: "I will call for help.", audioUrl: require("../../assets/audio/kapampangan/Maus kung saup.m4a") },
     { term: "Saguli mu, abalu ku pa.", meaning: "Wait, I will check first." },
-    { term: "Kailangan tamung kumilus agad.", meaning: "We need to act immediately." },
+    { term: "Kailangan tamung kumilus agad.", meaning: "We need to act immediately.", audioUrl: require("../../assets/audio/kapampangan/kailangan tamu kumilus agad.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

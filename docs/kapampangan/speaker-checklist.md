@@ -68,6 +68,46 @@ and L13.
 
 Which spelling is right?
 
+## Recording wording differs from app text — which spelling is right?
+
+These recordings are connected, but the file name and the app text don't
+match. The app text hasn't been changed.
+
+| Lesson | Recording (file name) | App text |
+| ------ | --------------------- | -------- |
+| L25 | king kasalakuyan | King kasalukuyan |
+| L25 | king daratang a panahun | King daratang a panaun |
+| L25 | potang bengi | Pota bengi |
+| L26 | nung ating tiyaga, atin nilaga | Nung ating tiyaga, ating nilaga. |
+| L26 | nung ating isinuksuk, atin a dukut | Nung ating isinuksuk, ating adukut. |
+| L26 | Atyu keng Diyos ing lunis, atyu keng Tau ing gawa | Atyu king Diyos ing lunus, atyu king tau ing gawa. |
+| L27 | pasensya napu king abala | Pasensya na pu king abala. |
+| L27 | aintindian kupu | Aintindyan ku pu. |
+| L27 | agpang king kekaming pisasabyan | Agpang king kekaming pisabyan… |
+| L28 | king pimaglaun | King pamaglaun |
+| L28 | king papupusan | King kapupusan |
+| L29 | ayus kamu wari | Ayus ka mu wari? |
+| L29 | kailangan tamu kumilus agad | Kailangan tamung kumilus agad. |
+| L30 | pasensya naka | Pasensya na ka. |
+| L30 | E malambat | E melambat |
+| L30 | E mu Yan ing dapat ikomsidera | E mu yan ing dapat ikonsidera. |
+
+## Recording says different words — re-record or change app text?
+
+Not connected: these recordings use different words from the app.
+
+| Lesson | Recording (file name) | App text |
+| ------ | --------------------- | -------- |
+| L26 | E me kakalingwan ing kekang penibatan | Ing e biasang balikid king penibatan… ("Remember your origins.") |
+| L27 | buri ku pu sabyan | Buri ku pung ipabalu na… ("I would like to inform you that") |
+| L29 | saguli mu lawen kupa | Saguli mu, abalu ku pa. ("Wait, I will check first.") |
+
+## Still to record
+
+- L6 Danum ("Water")
+- L8 Pau ("Turtle")
+- L28 Kaybat ning pilang oras ("After some time")
+
 ## Advanced (Lessons 21–30)
 
 The full question list is docs/advanced-mode-kapampangan-questions.md.

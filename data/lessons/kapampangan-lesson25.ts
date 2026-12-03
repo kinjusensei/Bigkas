@@ -24,11 +24,11 @@ export const kapampanganLesson25: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "King kasalukuyan", meaning: "At present" },
-    { term: "King milabas", meaning: "Previously" },
-    { term: "King daratang a panaun", meaning: "In the future" },
-    { term: "Pota bengi", meaning: "Later tonight" },
-    { term: "Nandin", meaning: "Earlier" },
+    { term: "King kasalukuyan", meaning: "At present", audioUrl: require("../../assets/audio/kapampangan/king kasalakuyan.m4a") },
+    { term: "King milabas", meaning: "Previously", audioUrl: require("../../assets/audio/kapampangan/king milabas.m4a") },
+    { term: "King daratang a panaun", meaning: "In the future", audioUrl: require("../../assets/audio/kapampangan/king daratang a panahun.m4a") },
+    { term: "Pota bengi", meaning: "Later tonight", audioUrl: require("../../assets/audio/kapampangan/potang bengi.m4a") },
+    { term: "Nandin", meaning: "Earlier", audioUrl: require("../../assets/audio/kapampangan/nandin.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

@@ -24,11 +24,11 @@ export const kapampanganLesson26: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Nung ating tiyaga, ating nilaga.", meaning: "Perseverance brings results." },
-    { term: "Kabang ating bie, ating pag-asa.", meaning: "Do not lose hope." },
-    { term: "Nung ating isinuksuk, ating adukut.", meaning: "Save for future needs." },
+    { term: "Nung ating tiyaga, ating nilaga.", meaning: "Perseverance brings results.", audioUrl: require("../../assets/audio/kapampangan/nung ating tiyaga, atin nilaga.m4a") },
+    { term: "Kabang ating bie, ating pag-asa.", meaning: "Do not lose hope.", audioUrl: require("../../assets/audio/kapampangan/kabang ating bie, ating pag asa.m4a") },
+    { term: "Nung ating isinuksuk, ating adukut.", meaning: "Save for future needs.", audioUrl: require("../../assets/audio/kapampangan/nung ating isinuksuk, atin a dukut.m4a") },
     { term: "Ing e biasang balikid king penibatan…", meaning: "Remember your origins." },
-    { term: "Atyu king Diyos ing lunus, atyu king tau ing gawa.", meaning: "Take action and responsibility." },
+    { term: "Atyu king Diyos ing lunus, atyu king tau ing gawa.", meaning: "Take action and responsibility.", audioUrl: require("../../assets/audio/kapampangan/Atyu keng Diyos ing lunis, atyu keng Tau ing gawa.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

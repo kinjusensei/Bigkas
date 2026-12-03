@@ -28,7 +28,7 @@ export const kapampanganLesson23: StructuredLesson = {
     { term: "Akakit ke ing kekang sangkan.", meaning: "I see your reason.", audioUrl: require("../../assets/audio/kapampangan/akakit ke ing kekang sangkan.m4a") },
     { term: "Atin kung buring idagdag.", meaning: "I would like to add something.", audioUrl: require("../../assets/audio/kapampangan/atin kung buring idagdag.m4a") },
     { term: "Malyari ya muring lawan ini king aliwang paralan.", meaning: "This can also be viewed another way." },
-    { term: "Ikokonsidera ke ing kekang opinyun.", meaning: "I am considering your opinion." },
+    { term: "Ikokonsidera ke ing kekang opinyun.", meaning: "I am considering your opinion.", audioUrl: require("../../assets/audio/kapampangan/ikokonsidera ke ing kekang opinyun.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the

@@ -24,11 +24,11 @@ export const kapampanganLesson24: StructuredLesson = {
   vocabularyIntro: "Learn these Kapampangan expressions before the activities.",
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "King kabila ning", meaning: "Despite" },
+    { term: "King kabila ning", meaning: "Despite", audioUrl: require("../../assets/audio/kapampangan/king kabila ning.m4a") },
     { term: "Inya pin", meaning: "Therefore / As a result", audioUrl: require("../../assets/audio/kapampangan/inya pin.m4a") },
-    { term: "Kabang", meaning: "Whereas / While" },
-    { term: "Agyang", meaning: "Even though" },
-    { term: "Maging… o…", meaning: "Whether… or" },
+    { term: "Kabang", meaning: "Whereas / While", audioUrl: require("../../assets/audio/kapampangan/kabang.m4a") },
+    { term: "Agyang", meaning: "Even though", audioUrl: require("../../assets/audio/kapampangan/agyang.m4a") },
+    { term: "Maging… o…", meaning: "Whether… or", audioUrl: require("../../assets/audio/kapampangan/maging  O.m4a") },
   ],
 
   // Matching (5 pairs): the pairs follow the answer key's letters; the
