@@ -12,7 +12,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | bahay | bale | house | — | sadness, records, hole | Their new house was big, but some parts were old. |
-| 2 | Match Cards | bayan | balen | town | — | class, place, envelope | Mia and her family moved to a small town during the summer. |
+| 2 | Match Cards | bayan | balen | town | — | class, school, envelope | Mia and her family moved to a small town during the summer. |
 | 3 | Match Cards | trabaho | obra | job | — | message, feet, room | Her father had found a new job there. |
 | 4 | Match Cards | kalawanging | kalawangin | rusty | — | sad, serious, dangerous | The house had broken windows and a rusty gate. |
 | 5 | Speak It | halaman | tanaman | plants | — | — | Tall plants covered most of its front yard. |
@@ -63,7 +63,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | lolo | aput | grandfather | — | woman, shelf, mystery | Ethan explained that his grandfather often told him stories about the town. |
-| 2 | Match Cards | libro | libru | books | — | shelves, police, job | According to him, Lily was a quiet girl who loved reading books. |
+| 2 | Match Cards | libro | libru | books | — | shelves, stories, job | According to him, Lily was a quiet girl who loved reading books. |
 | 3 | Match Cards | pulis | pulis | police | — | community, date, smile | The police searched the neighborhood but found very little evidence. |
 | 4 | Match Cards | ebidensya | patunayan | evidence | — | ground, hallway, lid | The police searched the neighborhood but found very little evidence. |
 | 5 | Speak It | misteryo | misteryo | mysteries | — | — | Ethan smiled because he enjoyed solving mysteries. |
@@ -103,7 +103,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | 5 | Speak It | kahoy | gau | wood | — | — | Every step made the old wood creak beneath their feet. |
 | 6 | Translate | paa | bitis | feet | — | class, place, envelope | Every step made the old wood creak beneath their feet. |
 | 7 | Fill It In | silid | silid | room | room | — | However, she still felt that somebody had recently visited the room. |
-| 8 | Translate | kama | papag | bed | — | message, feet, room | Before leaving, Ethan noticed a photograph under the bed. |
+| 8 | Translate | kama | papag | bed | — | message, floor, hallway | Before leaving, Ethan noticed a photograph under the bed. |
 | 9 | Fill It In | muwebles | kasangkapan | furniture | furniture | — | Inside was a small bedroom filled with dusty furniture. |
 | 10 | Show It | — | — | — | — | — | — |
 
@@ -115,10 +115,10 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | buhok | buki | hair | — | class, place, envelope | The girl had long hair and a small smile. |
 | 2 | Match Cards | pangalan | lagyo | name | — | class, place, envelope | The name was Lily, followed by the date of the picture. |
-| 3 | Match Cards | kabinet | kabinet | cabinet | — | date, lid, risks | He found several books stacked inside a broken cabinet. |
+| 3 | Match Cards | kabinet | kabinet | cabinet | — | photograph, lid, risks | He found several books stacked inside a broken cabinet. |
 | 4 | Match Cards | kuwaderno | kuwaderno | notebook | — | leaves, station, case | Inside, they found an old notebook with a faded cover. |
 | 5 | Speak It | rosas | rosas | roses | — | — | The message said, "The truth is buried where the roses grow." |
-| 6 | Translate | mensahe | pamiadye | message | — | date, lid, risks | Mia opened it and discovered a strange message on one of its pages. |
+| 6 | Translate | mensahe | pamiadye | message | — | truth, lid, risks | Mia opened it and discovered a strange message on one of its pages. |
 | 7 | Fill It In | aklat | libru | books | books, book | — | He found several books stacked inside a broken cabinet. |
 | 8 | Translate | petsa | petsa | date | — | class, place, envelope | The name was Lily, followed by the date of the picture. |
 | 9 | Fill It In | takip | takap | cover | cover | — | Inside, they found an old notebook with a faded cover. |
@@ -154,7 +154,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | 5 | Speak It | kahon | kakaha | box | — | — | They tried turning the box upside down, but nothing happened. |
 | 6 | Translate | kalawanging | kalawangin | rusty | — | sad, serious, dangerous | She placed it on her desk and examined its rusty surface. |
 | 7 | Fill It In | muwebles | kasangkapan | furniture | furniture | — | They searched the bedroom again, looking carefully through the furniture. |
-| 8 | Translate | gintong | masulung | golden | — | nervous, rusty, dangerous | A small golden key was hidden inside it. |
+| 8 | Translate | gintong | masulung | golden | — | nervous, box, dangerous | A small golden key was hidden inside it. |
 | 9 | Fill It In | pahiwatig | patunayan | clue | clue, hint | — | Mia felt excited because they had found another important clue. |
 | 10 | Show It | — | — | — | — | — | — |
 
@@ -184,7 +184,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | 1 | Match Cards | lamesa | lamesa | table | — | neighbor, family, friend | A wooden table stood in the middle of the room. |
 | 2 | Match Cards | sobre | sobre | envelope | — | years, street, warning | On the table was an envelope with Lily's name written across it. |
 | 3 | Match Cards | makipot | makitid | narrow | — | rusty, sad, serious | Behind it was a narrow door covered in dust. |
-| 4 | Match Cards | hawakan | talanan | handle | — | corner, inside, door | Mia tried turning the handle, but it was stuck. |
+| 4 | Match Cards | hawakan | talanan | handle | — | corner, inside, furniture | Mia tried turning the handle, but it was stuck. |
 | 5 | Speak It | alikabok | alikabuk | dust | — | — | Behind it was a narrow door covered in dust. |
 | 6 | Translate | dingding | dingding | walls | — | letter, key, corner | Ethan checked the wooden walls for unusual marks. |
 | 7 | Fill It In | pinto | pasbul | door | door | — | Behind it was a narrow door covered in dust. |
@@ -216,7 +216,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | bintana | awang | windows | — | mystery, map, classroom | They looked through the windows but could not see anyone outside. |
-| 2 | Match Cards | sobre | sobre | envelope | — | years, street, warning | Mia followed him while holding the envelope. |
+| 2 | Match Cards | sobre | sobre | envelope | — | years, photographs, warning | Mia followed him while holding the envelope. |
 | 3 | Match Cards | dokumento | kasulatan | documents | — | fingers, noise, neighbor | Before leaving, she took pictures of the documents with her phone. |
 | 4 | Match Cards | panganib | panganib | risks | — | cans, cabinet, letter | Mia agreed because she did not want to take any unnecessary risks. |
 | 5 | Speak It | larawan | litratu | photographs | — | — | She hoped the photographs would help them understand the case. |
@@ -250,8 +250,8 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | guro | talaturu | teacher | — | date, envelope, officer | She explained that she had been Lily's teacher many years ago. |
-| 2 | Match Cards | kamay | gamat | hands | — | door, name, letters | Finally, she sat down and covered her face with her hands. |
-| 3 | Match Cards | larawan | litratu | photographs | — | staircase, class, hole | She also showed Clara the photographs of the hidden documents. |
+| 2 | Match Cards | kamay | gamat | hands | — | door, room, letters | Finally, she sat down and covered her face with her hands. |
+| 3 | Match Cards | larawan | litratu | photographs | — | staircase, family, hole | She also showed Clara the photographs of the hidden documents. |
 | 4 | Match Cards | klase | klase | class | — | weeds, sister, branches | Lily had often stayed after class to talk with her. |
 | 5 | Speak It | bahay | bale | house | — | — | He was Lily's older brother and had lived in the old house before the family moved away. |
 | 6 | Translate | bata | anak | children | — | window, clue, police | She warned the children to be careful if they continued investigating. |
@@ -271,7 +271,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | 3 | Match Cards | talaan | ulat | records | — | place, job, furniture | They searched old town records and found a photograph of the same building. |
 | 4 | Match Cards | kagubatan | kalawakan gau | forest | — | feet, shopkeeper, rooms | It showed a building beside a forest. |
 | 5 | Speak It | lamesa | lamesa | table | — | — | Ethan spread the map across a large table. |
-| 6 | Translate | gilid | gilid | edge | — | hands, map, pages | Mia noticed a small drawing near the edge of the paper. |
+| 6 | Translate | gilid | gilid | edge | — | hands, table, pages | Mia noticed a small drawing near the edge of the paper. |
 | 7 | Fill It In | mapa | mapa | map | map | — | Ethan spread the map across a large table. |
 | 8 | Translate | makipot | makitid | narrow | — | rusty, sad, serious | A narrow path connected the building to the old house. |
 | 9 | Fill It In | umaga | abak | morning | morning | — | They decided to visit the place the following morning. |
@@ -302,8 +302,8 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | talaarawan | talaarawan | diary | — | chair, marks, bed | Behind it was a small space containing an old diary. |
 | 2 | Match Cards | daliri | taliri | fingers | — | shop, corner, subjects | She knelt down and tried moving it with her fingers. |
-| 3 | Match Cards | tabla | tabla | board | — | phone, stories, plants | While searching the abandoned building, Mia noticed a wooden board that looked loose. |
-| 4 | Match Cards | pahina | bulung | pages | — | neighborhood, signatures, board | The first few pages contained stories about Lily's childhood. |
+| 3 | Match Cards | tabla | tabla | board | — | phone, books, plants | While searching the abandoned building, Mia noticed a wooden board that looked loose. |
+| 4 | Match Cards | pahina | bulung | pages | — | neighborhood, signatures, documents | The first few pages contained stories about Lily's childhood. |
 | 5 | Speak It | kapitbahay | kapitbahay | neighbor | — | — | Lily said that a kind neighbor had helped her escape. |
 | 6 | Translate | bayan | balen | town | — | life, week, money | She planned to travel to another town and start a new life. |
 | 7 | Fill It In | kuwento | kuwento | stories | stories, story | — | The first few pages contained stories about Lily's childhood. |
@@ -317,14 +317,14 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
-| 1 | Match Cards | daan | dalan | road | — | week, money, shop | They followed the forest path toward the main road. |
+| 1 | Match Cards | daan | dalan | road | — | week, money, forest | They followed the forest path toward the main road. |
 | 2 | Match Cards | tindahan | tindahan | shop | — | week, money, board | Mia and Ethan hurried toward a nearby shop. |
 | 3 | Match Cards | tindero | talatindahan | shopkeeper | — | photographs, box, week | They asked the shopkeeper to call the police. |
 | 4 | Match Cards | karapatan | karapatan | right | — | cans, cabinet, letter | Robert became angry and said they had no right to investigate his family. |
 | 5 | Speak It | ebidensya | patunayan | evidence | — | — | Mia was frightened, but she knew they could no longer keep the evidence to themselves. |
 | 6 | Translate | kotse | saken | car | — | class, place, envelope | Robert followed for a few steps but stopped when a passing car slowed down. |
 | 7 | Fill It In | talaarawan | talaarawan | diary | diary, journal | — | He demanded that they give him the diary. |
-| 8 | Translate | kapatid | kapatad | sister | — | weeds, secret, right | Mia asked why he wanted something that belonged to his sister. |
+| 8 | Translate | kapatid | kapatad | sister | — | weeds, secret, man | Mia asked why he wanted something that belonged to his sister. |
 | 9 | Fill It In | tulong | saup | help | help | — | She quickly stepped away and shouted for help. |
 | 10 | Show It | — | — | — | — | — | — |
 
@@ -335,7 +335,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | tindahan | tindahan | shop | — | week, money, board | Mrs. Clara arrived at the shop after receiving Mia's phone call. |
-| 2 | Match Cards | bata | anak | children | — | window, clue, police | She comforted the children and listened to everything they had experienced. |
+| 2 | Match Cards | bata | anak | children | — | window, clue, father | She comforted the children and listened to everything they had experienced. |
 | 3 | Match Cards | kuwento | kuwento | story | — | house, table, feet | Mrs. Clara said she did not know the full story. |
 | 4 | Match Cards | misteryo | misteryo | mystery | — | pages, ground, hallway | Mia felt relieved that they no longer had to face the mystery alone. |
 | 5 | Speak It | pera | salapi | money | — | — | She also revealed that their father had once been accused of stealing money. |
@@ -351,7 +351,7 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
-| 1 | Match Cards | istasyon | estasyon | station | — | weeds, papers, grandfather | The following morning, Mia, Ethan, and Mrs. Clara visited the police station. |
+| 1 | Match Cards | istasyon | estasyon | station | — | weeds, map, grandfather | The following morning, Mia, Ethan, and Mrs. Clara visited the police station. |
 | 2 | Match Cards | liham | sulat | letters | — | community, school, forest | They brought copies of the letters, photographs, and financial documents. |
 | 3 | Match Cards | kotse | saken | car | — | class, place, envelope | However, the officers discovered more papers hidden inside his car. |
 | 4 | Match Cards | imbestigasyon | paimanduan | investigation | — | documents, place, phone | The police also reopened the investigation into Lily's disappearance. |
@@ -368,14 +368,14 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
-| 1 | Match Cards | linggo | linggu | week | — | cabinet, life, money | A week passed after Mia and Ethan visited the police station. |
+| 1 | Match Cards | linggo | linggu | week | — | cabinet, letter, money | A week passed after Mia and Ethan visited the police station. |
 | 2 | Match Cards | sobre | sobre | envelope | — | years, street, warning | When Mia arrived, she found Clara holding a small envelope. |
 | 3 | Match Cards | kapitbahay | kapitbahay | neighbor | — | fingers, pages, mystery | A kind neighbor had helped her travel to another town. |
-| 4 | Match Cards | buhay | pabiayag | life | — | neighbor, documents, box | She had stayed away because she wanted to feel safe and build a new life. |
+| 4 | Match Cards | buhay | pabiayag | life | — | investigation, documents, box | She had stayed away because she wanted to feel safe and build a new life. |
 | 5 | Speak It | liham | sulat | letter | — | — | The letter had arrived from another town. |
 | 6 | Translate | kuwento | kuwento | story | — | house, table, feet | Clara promised to contact the police so Lily could share her story. |
 | 7 | Fill It In | hapon | ugtu | afternoon | afternoon | — | One afternoon, Mrs. Clara called Mia and asked her to visit. |
-| 8 | Translate | bayan | balen | town | — | life, week, money | The letter had arrived from another town. |
+| 8 | Translate | bayan | balen | town | — | station, police, money | The letter had arrived from another town. |
 | 9 | Fill It In | pangalan | lagyo | name | name | — | She had been living under a different name for many years. |
 | 10 | Show It | — | — | — | — | — | — |
 
@@ -403,13 +403,13 @@ For review with a native speaker. Generated from `data/story-practice/oldHouse.t
 | Q | Type | Tagalog | Kapampangan | English meaning | Accepted answers | Distractors | Sentence |
 |---|---|---|---|---|---|---|---|
 | 1 | Match Cards | aklatan | aklatan | library | — | friend, smile, garden | Lily agreed to turn it into a small public library. |
-| 2 | Match Cards | istante | estante | shelves | — | library, leaves, station | Mia and Ethan helped arrange the books on the shelves. |
+| 2 | Match Cards | istante | estante | shelves | — | documents, leaves, station | Mia and Ethan helped arrange the books on the shelves. |
 | 3 | Match Cards | bintana | awang | windows | — | mystery, map, classroom | Volunteers painted the walls and replaced the broken windows. |
 | 4 | Match Cards | dingding | dingding | walls | — | letter, key, corner | Volunteers painted the walls and replaced the broken windows. |
 | 5 | Speak It | silid | silid | rooms | — | — | Lily was happy to see children enjoying the rooms where she had once felt lonely. |
-| 6 | Translate | komunidad | komunidad | community | — | house, window, papers | She wanted to help the community and reconnect with people from her childhood. |
+| 6 | Translate | komunidad | komunidad | community | — | house, school, papers | She wanted to help the community and reconnect with people from her childhood. |
 | 7 | Fill It In | aklat | libru | books | books, book | — | Mrs. Clara donated several books that she had collected over the years. |
-| 8 | Translate | kalungkutan | lungkot | sadness | — | walls, evidence, bed | Mia realized that the house had not always been a place of sadness. |
+| 8 | Translate | kalungkutan | lungkot | sadness | — | secrets, evidence, bed | Mia realized that the house had not always been a place of sadness. |
 | 9 | Fill It In | katotohanan | katutuan | truth | truth | — | She learned that knowing the truth could help people heal. |
 | 10 | Show It | — | — | — | — | — | — |
 

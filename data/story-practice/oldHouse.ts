@@ -76,7 +76,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "bayan",
         kapampangan: "balen",
         acceptedAnswers: ["town"],
-        distractors: ["class", "place", "envelope"],
+        distractors: ["class", "school", "envelope"],
       },
       {
         sentence: 1,
@@ -319,7 +319,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "libro",
         kapampangan: "libru",
         acceptedAnswers: ["books", "book"],
-        distractors: ["shelves", "police", "job"],
+        distractors: ["shelves", "stories", "job"],
       },
       {
         sentence: 7,
@@ -529,7 +529,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "kama",
         kapampangan: "papag",
         acceptedAnswers: ["bed"],
-        distractors: ["message", "feet", "room"],
+        distractors: ["message", "floor", "hallway"],
       },
       {
         sentence: 11,
@@ -570,7 +570,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "kabinet",
         kapampangan: "kabinet",
         acceptedAnswers: ["cabinet"],
-        distractors: ["date", "lid", "risks"],
+        distractors: ["photograph", "lid", "risks"],
       },
       {
         sentence: 14,
@@ -594,7 +594,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "mensahe",
         kapampangan: "pamiadye",
         acceptedAnswers: ["message"],
-        distractors: ["date", "lid", "risks"],
+        distractors: ["truth", "lid", "risks"],
       },
       {
         sentence: 9,
@@ -772,7 +772,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "gintong",
         kapampangan: "masulung",
         acceptedAnswers: ["golden", "gold"],
-        distractors: ["nervous", "rusty", "dangerous"],
+        distractors: ["nervous", "box", "dangerous"],
       },
       {
         sentence: 15,
@@ -902,7 +902,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "hawakan",
         kapampangan: "talanan",
         acceptedAnswers: ["handle"],
-        distractors: ["corner", "inside", "door"],
+        distractors: ["corner", "inside", "furniture"],
       },
       {
         sentence: 6,
@@ -1048,7 +1048,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "sobre",
         kapampangan: "sobre",
         acceptedAnswers: ["envelope"],
-        distractors: ["years", "street", "warning"],
+        distractors: ["years", "photographs", "warning"],
       },
       {
         sentence: 9,
@@ -1210,7 +1210,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "kamay",
         kapampangan: "gamat",
         acceptedAnswers: ["hands", "hand"],
-        distractors: ["door", "name", "letters"],
+        distractors: ["door", "room", "letters"],
       },
       {
         sentence: 3,
@@ -1218,7 +1218,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "larawan",
         kapampangan: "litratu",
         acceptedAnswers: ["photographs", "photograph", "photo", "photos", "pictures"],
-        distractors: ["staircase", "class", "hole"],
+        distractors: ["staircase", "family", "hole"],
       },
       {
         sentence: 7,
@@ -1323,7 +1323,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "gilid",
         kapampangan: "gilid",
         acceptedAnswers: ["edge", "side"],
-        distractors: ["hands", "map", "pages"],
+        distractors: ["hands", "table", "pages"],
       },
       {
         sentence: 2,
@@ -1461,7 +1461,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "tabla",
         kapampangan: "tabla",
         acceptedAnswers: ["board"],
-        distractors: ["phone", "stories", "plants"],
+        distractors: ["phone", "books", "plants"],
       },
       {
         sentence: 5,
@@ -1469,7 +1469,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "pahina",
         kapampangan: "bulung",
         acceptedAnswers: ["pages", "page"],
-        distractors: ["neighborhood", "signatures", "board"],
+        distractors: ["neighborhood", "signatures", "documents"],
       },
       {
         sentence: 11,
@@ -1526,7 +1526,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "daan",
         kapampangan: "dalan",
         acceptedAnswers: ["road", "street"],
-        distractors: ["week", "money", "shop"],
+        distractors: ["week", "money", "forest"],
       },
       {
         sentence: 12,
@@ -1582,7 +1582,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "kapatid",
         kapampangan: "kapatad",
         acceptedAnswers: ["sister", "sibling"],
-        distractors: ["weeds", "secret", "right"],
+        distractors: ["weeds", "secret", "man"],
       },
       {
         sentence: 9,
@@ -1615,7 +1615,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "bata",
         kapampangan: "anak",
         acceptedAnswers: ["children", "kids", "child"],
-        distractors: ["window", "clue", "police"],
+        distractors: ["window", "clue", "father"],
       },
       {
         sentence: 9,
@@ -1688,7 +1688,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "istasyon",
         kapampangan: "estasyon",
         acceptedAnswers: ["station"],
-        distractors: ["weeds", "papers", "grandfather"],
+        distractors: ["weeds", "map", "grandfather"],
       },
       {
         sentence: 1,
@@ -1769,7 +1769,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "linggo",
         kapampangan: "linggu",
         acceptedAnswers: ["week"],
-        distractors: ["cabinet", "life", "money"],
+        distractors: ["cabinet", "letter", "money"],
       },
       {
         sentence: 4,
@@ -1793,7 +1793,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "buhay",
         kapampangan: "pabiayag",
         acceptedAnswers: ["life"],
-        distractors: ["neighbor", "documents", "box"],
+        distractors: ["investigation", "documents", "box"],
       },
       {
         sentence: 5,
@@ -1825,7 +1825,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "bayan",
         kapampangan: "balen",
         acceptedAnswers: ["town"],
-        distractors: ["life", "week", "money"],
+        distractors: ["station", "police", "money"],
       },
       {
         sentence: 9,
@@ -1939,7 +1939,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "istante",
         kapampangan: "estante",
         acceptedAnswers: ["shelves", "shelf"],
-        distractors: ["library", "leaves", "station"],
+        distractors: ["documents", "leaves", "station"],
       },
       {
         sentence: 7,
@@ -1971,7 +1971,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "komunidad",
         kapampangan: "komunidad",
         acceptedAnswers: ["community"],
-        distractors: ["house", "window", "papers"],
+        distractors: ["house", "school", "papers"],
       },
       {
         sentence: 9,
@@ -1987,7 +1987,7 @@ const writtenPractice: WrittenPractice[] = [
         tagalog: "kalungkutan",
         kapampangan: "lungkot",
         acceptedAnswers: ["sadness", "sorrow"],
-        distractors: ["walls", "evidence", "bed"],
+        distractors: ["secrets", "evidence", "bed"],
       },
       {
         sentence: 14,

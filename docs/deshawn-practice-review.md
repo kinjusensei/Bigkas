@@ -46,7 +46,7 @@ Kapampangan title: Ing Malating Baryu. Tagalog: Ang Munting Nayon. Waray: An Gut
 | 4 | Match Cards | mabait | mabait | buotan | kind | — | surprised, angry, large | A kind girl named Lily lived in a small house with her mother. | Draft |
 | 5 | Speak It | bulaklak | sampaga | bukad | flowers | — | — | Lily loved flowers, animals, and the stars in the sky. | Draft |
 | 6 | Translate | bahay | bale | balay | house | — | animal, journey, branch | A kind girl named Lily lived in a small house with her mother. | Draft |
-| 7 | Fill It In | langit | banua | langit | sky | sky, heaven | — | Lily loved flowers, animals, and the stars in the sky. | Draft |
+| 7 | Fill It In | langit | banua | kalangitan | sky | sky, heaven | — | Lily loved flowers, animals, and the stars in the sky. | Draft |
 | 8 | Translate | diwata | lara | diwata | fairy | — | bridge, friend, ground | She dreamed of meeting a real fairy someday. | Draft |
 | 9 | Fill It In | gabi | bengi | gab-i | night | night, evening, nighttime | — | Every night, she looked at the stars before going to sleep. | Draft |
 | 10 | Show It | — | — | — | — | — | — | — | Draft |
@@ -178,7 +178,7 @@ Kapampangan title: Ing Madalumdum a Bunduk. Tagalog: Ang Madilim na Bundok. Wara
 | 3 | Match Cards | tumpok | tumpuk | tambak | pile | — | river, flowers, friends | They soon saw a giant sleeping beside a pile of shiny stones. | Draft |
 | 4 | Match Cards | kumikinang | sisila | nasirak | glowing | — | goodbye, promised, help | Among the stones was a small star glowing with golden light. | Draft |
 | 5 | Speak It | bato | batu | bato | stones | — | — | They soon saw a giant sleeping beside a pile of shiny stones. | Draft |
-| 6 | Translate | daan | dalan | agianan | path | — | hands, house, light | Tall trees covered the path, and strange sounds came from the bushes. | Draft |
+| 6 | Translate | daan | dalan | agianan | path | — | mountain, house, light | Tall trees covered the path, and strange sounds came from the bushes. | Draft |
 | 7 | Fill It In | kamay | gamat | kamot | hand | hand, hands | — | Stella held Lily's hand to make her feel safe. | Draft |
 | 8 | Translate | ligtas | ligtas | luwas | safe | — | wide, lonely, silver | Stella held Lily's hand to make her feel safe. | Draft |
 | 9 | Fill It In | puno | tanaman | kahoy | trees | trees, tree | — | Tall trees covered the path, and strange sounds came from the bushes. | Draft |
@@ -269,7 +269,7 @@ Kapampangan title: Ing Panyalungat Pabalik Bale. Tagalog: Ang Paglalakbay Pauwi.
 | Q | Type | Tagalog | Kapampangan | Waray | English meaning | Accepted answers | Distractors | Sentence | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | Match Cards | nagpaalam | miki-paalam | nagpaalam | goodbye | — | asked, smile, thanked | Lily and Stella said goodbye to the friendly giant. | Draft |
-| 2 | Match Cards | kabutihan | kabaitan | pagkabuotan | kindness | — | forest, friend, ground | Stella told Lily that she would never forget her kindness. | Draft |
+| 2 | Match Cards | kabutihan | kabaitan | pagkabuotan | kindness | — | forest, giant, ground | Stella told Lily that she would never forget her kindness. | Draft |
 | 3 | Match Cards | paglalakbay | panyalungat | biyahe | journey | — | dark, face, fear | The white rabbit and the old turtle joined them on their journey. | Draft, check first |
 | 4 | Match Cards | malilimutan | kalinguan | makakalimtan | forget | — | promised, visit, touched | Stella told Lily that she would never forget her kindness. | Draft |
 | 5 | Speak It | kuneho | kunehu | kuneho | rabbit | — | — | The white rabbit and the old turtle joined them on their journey. | Draft |

@@ -495,7 +495,7 @@ export const deshawnPractice: DeshawnChapterPractice[] = [
       {
         english: "path",
         acceptedAnswers: ["path"],
-        distractors: ["hands", "house", "light"],
+        distractors: ["mountain", "house", "light"],
       },
       {
         english: "hand",
@@ -746,7 +746,7 @@ export const deshawnPractice: DeshawnChapterPractice[] = [
       {
         english: "kindness",
         acceptedAnswers: ["kindness"],
-        distractors: ["forest", "friend", "ground"],
+        distractors: ["forest", "giant", "ground"],
       },
       {
         english: "journey",
