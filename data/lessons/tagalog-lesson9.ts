@@ -101,7 +101,7 @@ const situationGroups: LessonExpressionGroup[] = [
     title: "A. Asking About People",
     items: words([
       ["Ano ang pangalan mo?", "What is your name?"],
-      ["Ilang taon ka na?", "How old are you?"],
+      ["Ilang taon ka na?", "How old are you?", undefined, require("../../assets/audio/Tagalog/ilang taon kana.aac")],
       ["Saan ka nakatira?", "Where do you live?", undefined, require("../../assets/audio/Tagalog/Saan ka nakatira.m4a")],
       ["Saan ka nagmula?", "Where are you from?"],
       ["Sino ang kaibigan mo?", "Who is your friend?"],
