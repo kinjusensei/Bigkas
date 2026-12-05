@@ -30,16 +30,31 @@ export const words = (
     audioUrl,
   }));
 
-// [text, meaning] → example sentences.
+// [text, meaning, recording?] → example sentences.
 export const sentences = (
-  rows: [text: string, meaning: string][],
-): LessonSentence[] => rows.map(([text, meaning]) => ({ text, meaning }));
+  rows: [text: string, meaning: string, audioUrl?: LessonAudioSource][],
+): LessonSentence[] =>
+  rows.map(([text, meaning, audioUrl]) => ({
+    text,
+    meaning,
+    ...(audioUrl !== undefined ? { audioUrl } : {}),
+  }));
 
-// [speaker, text, translation] → dialogue lines.
+// [speaker, text, translation, recording?] → dialogue lines.
 export const dialogue = (
-  rows: [speaker: string, text: string, translation?: string][],
+  rows: [
+    speaker: string,
+    text: string,
+    translation?: string,
+    audioUrl?: LessonAudioSource,
+  ][],
 ): LessonDialogueLine[] =>
-  rows.map(([speaker, text, translation]) => ({ speaker, text, translation }));
+  rows.map(([speaker, text, translation, audioUrl]) => ({
+    speaker,
+    text,
+    translation,
+    ...(audioUrl !== undefined ? { audioUrl } : {}),
+  }));
 
 const OPTION_KEYS = ["A", "B", "C", "D", "E"];
 
@@ -112,12 +127,13 @@ export const fills = (
     wordBank: heading.wordBank ?? [...new Set(rows.map((row) => row[1]))],
   }));
 
-// [text, meaning?] → speaking phrases numbered in order.
+// [text, meaning?, recording?] → speaking phrases numbered in order.
 export const phrases = (
-  rows: [text: string, meaning?: string][],
+  rows: [text: string, meaning?: string, audioUrl?: LessonAudioSource][],
 ): LessonSpeakingPhrase[] =>
-  rows.map(([text, meaning], index) => ({
+  rows.map(([text, meaning, audioUrl], index) => ({
     id: `${index + 1}`,
     text,
     meaning,
+    ...(audioUrl !== undefined ? { audioUrl } : {}),
   }));

@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Nais ko pong humingi ng karagdagang oras.",
       meaning: "I would like to request additional time.",
+      audioUrl: require("../../assets/audio/Tagalog/Nais ko pong humingi ng karagdagang oras..m4a"),
     },
     // Added for Advanced mode, from the table "C. Polite and Professional
     // Expressions"; to be confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Salamat po sa inyong paglilinaw.",
       meaning: "Thank you for your clarification.",
+      audioUrl: require("../../assets/audio/Tagalog/Salamat po sa inyong paglilinaw..m4a"),
     },
     // Added for Advanced mode, from the table "D. Expressions for Updates and
     // Responsibilities"; to be confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "May ilang bahagi pa pong kailangang baguhin.",
       meaning: "There are still some parts that need to be revised.",
+      audioUrl: require("../../assets/audio/Tagalog/May ilang bahagi pa pong kailangang baguhin..m4a"),
     },
     // Added for Advanced mode, from Dialogue 3; to be confirmed by the lesson
     // author. The English is added for Advanced mode (the lesson line has
@@ -45,6 +48,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Ipaalam mo sa akin kung may kailangan kang tulong.",
       meaning: "Let me know if you need help.",
+      audioUrl: require("../../assets/audio/Tagalog/Ipaalam mo sa akin kung may kailangan kang tulong..m4a"),
     },
   ],
 };
@@ -251,6 +255,7 @@ export const tagalogLesson27: StructuredLesson = {
           term: "Salamat po sa inyong paglilinaw.",
           meaning: "Thank you for your clarification.",
           usage: "Purpose: Expressing gratitude",
+          audioUrl: require("../../assets/audio/Tagalog/Salamat po sa inyong paglilinaw..m4a"),
         },
         {
           term: "Nais ko pong ipaalam na...",
@@ -317,10 +322,12 @@ export const tagalogLesson27: StructuredLesson = {
         {
           term: "May ilang bahagi pa pong kailangang baguhin.",
           meaning: "There are still some parts that need to be revised.",
+          audioUrl: require("../../assets/audio/Tagalog/May ilang bahagi pa pong kailangang baguhin..m4a"),
         },
         {
           term: "Nais ko pong humingi ng karagdagang oras.",
           meaning: "I would like to request additional time.",
+          audioUrl: require("../../assets/audio/Tagalog/Nais ko pong humingi ng karagdagang oras..m4a"),
         },
         {
           term: "Natukoy na po namin ang problema.",

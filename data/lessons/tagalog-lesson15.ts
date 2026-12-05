@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Malinis at maayos po ang ating silid-aralan.",
       meaning: "Our classroom is clean and organized.",
+      audioUrl: require("../../assets/audio/Tagalog/Malinis at maayos po ang ating silid-aralan..m4a"),
     },
     // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
     // lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Gusto ko ring matutong magluto ng adobo.",
       meaning: "I also want to learn how to cook adobo.",
+      audioUrl: require("../../assets/audio/Tagalog/Gusto ko ring matutong magluto ng adobo..m4a"),
     },
     // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
     // lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Tuturuan kita kapag may oras ako.",
       meaning: "I will teach you when I have time.",
+      audioUrl: require("../../assets/audio/Tagalog/Tuturuan kita kapag may oras ako..m4a"),
     },
   ],
 };
@@ -619,6 +622,7 @@ export const tagalogLesson15: StructuredLesson = {
           speaker: "Student",
           text: "Malinis at maayos po ang ating silid-aralan.",
           translation: "Our classroom is clean and organized.",
+          audioUrl: require("../../assets/audio/Tagalog/Malinis at maayos po ang ating silid-aralan..m4a"),
         },
         {
           speaker: "Teacher",
@@ -669,11 +673,13 @@ export const tagalogLesson15: StructuredLesson = {
           speaker: "Mia",
           text: "Gusto ko ring matutong magluto ng adobo.",
           translation: "I also want to learn how to cook adobo.",
+          audioUrl: require("../../assets/audio/Tagalog/Gusto ko ring matutong magluto ng adobo..m4a"),
         },
         {
           speaker: "Ella",
           text: "Tuturuan kita kapag may oras ako.",
           translation: "I will teach you when I have time.",
+          audioUrl: require("../../assets/audio/Tagalog/Tuturuan kita kapag may oras ako..m4a"),
         },
       ],
     },
@@ -709,6 +715,7 @@ export const tagalogLesson15: StructuredLesson = {
           speaker: "Liza",
           text: "Siyempre! Maaari kang sumama sa amin.",
           translation: "Of course! You can join us.",
+          audioUrl: require("../../assets/audio/Tagalog/Siyempre! Maaari kang sumama sa amin..m4a"),
         },
       ],
     },

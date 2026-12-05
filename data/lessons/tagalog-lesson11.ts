@@ -594,6 +594,7 @@ export const tagalogLesson11: StructuredLesson = {
         {
           term: "Kumusta ang araw mo?",
           meaning: "How is your day?",
+          audioUrl: require("../../assets/audio/Tagalog/Kumusta ang araw mo.m4a"),
         },
         {
           term: "Ano ang pinagkakaabalahan mo?",
@@ -656,6 +657,7 @@ export const tagalogLesson11: StructuredLesson = {
         {
           term: "Marami akong ginawa kahapon.",
           meaning: "I did many things yesterday.",
+          audioUrl: require("../../assets/audio/Tagalog/Marami akong ginawa kahapon..m4a"),
         },
         {
           term: "Kamakailan ay bumisita ako sa aking kaibigan.",
@@ -710,6 +712,7 @@ export const tagalogLesson11: StructuredLesson = {
         {
           term: "Gusto mo bang sumama sa amin?",
           meaning: "Would you like to come with us?",
+          audioUrl: require("../../assets/audio/Tagalog/Gusto mo bang sumama sa amin.m4a"),
         },
         {
           term: "Oo, sasama ako.",
@@ -1154,16 +1157,19 @@ export const tagalogLesson11: StructuredLesson = {
         id: "1",
         text: "Kumusta ang araw mo?",
         meaning: "How is your day?",
+        audioUrl: require("../../assets/audio/Tagalog/Kumusta ang araw mo.m4a"),
       },
       {
         id: "2",
         text: "Marami akong ginawa kahapon.",
         meaning: "I did many things yesterday.",
+        audioUrl: require("../../assets/audio/Tagalog/Marami akong ginawa kahapon..m4a"),
       },
       {
         id: "3",
         text: "Gusto mo bang sumama sa amin?",
         meaning: "Would you like to come with us?",
+        audioUrl: require("../../assets/audio/Tagalog/Gusto mo bang sumama sa amin.m4a"),
       },
     ],
   },

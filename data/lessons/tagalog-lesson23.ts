@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Tama ang iyong punto.",
       meaning: "Your point is correct.",
+      audioUrl: require("../../assets/audio/Tagalog/Tama ang iyong punto..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases (B. Expressing Partial
     // Agreement); to be confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Sang-ayon ako sa ideya, ngunit may ilang bagay na dapat isaalang-alang.",
       meaning: "I agree with the idea, but there are some things to consider.",
+      audioUrl: require("../../assets/audio/Tagalog/Sang-ayon ako sa ideya, ngunit may ilang bagay na dapat isaalang-alang..m4a"),
     },
     // Added for Advanced mode, from Conversation 2; to be confirmed by the
     // lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Maaari tayong magtakda ng malinaw na gawain at iskedyul para sa bawat isa.",
       meaning: "We can set clear tasks and schedules for everyone.",
+      audioUrl: require("../../assets/audio/Tagalog/Maaari tayong magtakda ng malinaw na gawain at iskedyul para sa bawat isa..m4a"),
     },
     // Added for Advanced mode, from Conversation 3; to be confirmed by the
     // lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Maaari nating pagsamahin ang dalawang paraan.",
       meaning: "We can combine both methods.",
+      audioUrl: require("../../assets/audio/Tagalog/Maaari nating pagsamahin ang dalawang paraan..m4a"),
     },
   ],
 };
@@ -198,6 +202,7 @@ export const tagalogLesson23: StructuredLesson = {
         {
           term: "Nauunawaan ko ang iyong punto.",
           meaning: "I understand your point.",
+          audioUrl: require("../../assets/audio/Tagalog/Nauunawaan ko ang iyong punto..m4a"),
         },
         {
           term: "May punto ka.",
@@ -561,6 +566,7 @@ export const tagalogLesson23: StructuredLesson = {
         {
           term: "Tama ang iyong punto.",
           meaning: "Your point is correct.",
+          audioUrl: require("../../assets/audio/Tagalog/Tama ang iyong punto..m4a"),
         },
         {
           term: "Iyan din ang aking pananaw.",
@@ -598,6 +604,7 @@ export const tagalogLesson23: StructuredLesson = {
         {
           term: "Sang-ayon ako sa ideya, ngunit may ilang bagay na dapat isaalang-alang.",
           meaning: "I agree with the idea, but there are some things to consider.",
+          audioUrl: require("../../assets/audio/Tagalog/Sang-ayon ako sa ideya, ngunit may ilang bagay na dapat isaalang-alang..m4a"),
         },
       ],
     },
@@ -729,6 +736,7 @@ export const tagalogLesson23: StructuredLesson = {
           speaker: "Ben",
           text: "Maaari tayong magtakda ng malinaw na gawain at iskedyul para sa bawat isa.",
           translation: "We can set clear tasks and schedules for everyone.",
+          audioUrl: require("../../assets/audio/Tagalog/Maaari tayong magtakda ng malinaw na gawain at iskedyul para sa bawat isa..m4a"),
         },
         {
           speaker: "Ana",

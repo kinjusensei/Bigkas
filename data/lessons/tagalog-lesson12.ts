@@ -465,6 +465,7 @@ export const tagalogLesson12: StructuredLesson = {
         {
           text: "Lumiko ka sa kanan.",
           meaning: "Turn right.",
+          audioUrl: require("../../assets/audio/Tagalog/Lumiko ka sa kanan..m4a"),
         },
         {
           text: "Lumiko ka sa kaliwa.",
@@ -514,6 +515,7 @@ export const tagalogLesson12: StructuredLesson = {
         {
           text: "Dumiretso ka sa pangunahing kalsada.",
           meaning: "Go straight along the main road.",
+          audioUrl: require("../../assets/audio/Tagalog/Dumiretso ka sa pangunahing kalsada..m4a"),
         },
         {
           text: "Lumiko ka sa kanan sa unang kanto.",
@@ -700,6 +702,7 @@ export const tagalogLesson12: StructuredLesson = {
         {
           term: "Lumiko ka sa kanan.",
           meaning: "Turn right.",
+          audioUrl: require("../../assets/audio/Tagalog/Lumiko ka sa kanan..m4a"),
         },
         {
           term: "Lumiko ka sa kaliwa.",
@@ -924,6 +927,7 @@ export const tagalogLesson12: StructuredLesson = {
           speaker: "Resident",
           text: "Walang anuman!",
           translation: "You're welcome!",
+          audioUrl: require("../../assets/audio/Tagalog/walang anuman.aac"),
         },
       ],
     },
@@ -1229,11 +1233,13 @@ export const tagalogLesson12: StructuredLesson = {
         id: "1",
         text: "Dumiretso ka sa pangunahing kalsada.",
         meaning: "Go straight along the main road.",
+        audioUrl: require("../../assets/audio/Tagalog/Dumiretso ka sa pangunahing kalsada..m4a"),
       },
       {
         id: "2",
         text: "Lumiko ka sa kanan.",
         meaning: "Turn right.",
+        audioUrl: require("../../assets/audio/Tagalog/Lumiko ka sa kanan..m4a"),
       },
       // Intermediate mode: meaning from assessment item 4's English; to be
       // confirmed by the lesson author.
@@ -1241,6 +1247,7 @@ export const tagalogLesson12: StructuredLesson = {
         id: "3",
         text: "Nasa tabi ng paaralan ang botika.",
         meaning: "The pharmacy is beside the school.",
+        audioUrl: require("../../assets/audio/Tagalog/Nasa tabi ng paaralan ang botika..m4a"),
       },
     ],
   },

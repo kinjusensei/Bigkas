@@ -92,7 +92,7 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Introducing Family Members",
     items: words([
-      ["Ito ang nanay ko.", "This is my mother."],
+      ["Ito ang nanay ko.", "This is my mother.", undefined, require("../../assets/audio/Tagalog/Ito ang nanay ko..m4a")],
       ["Ito ang tatay ko.", "This is my father."],
       ["Ito ang ate ko.", "This is my older sister."],
       ["Ito ang kuya ko.", "This is my older brother."],
@@ -481,7 +481,7 @@ export const tagalogLesson5: StructuredLesson = {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Ito ang nanay ko.", "This is my mother."],
+      ["Ito ang nanay ko.", "This is my mother.", require("../../assets/audio/Tagalog/Ito ang nanay ko..m4a")],
     ]),
   },
 

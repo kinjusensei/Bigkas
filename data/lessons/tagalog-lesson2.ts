@@ -22,19 +22,19 @@ const expressionGroups: LessonExpressionGroup[] = [
     title: "A. Expressions of Gratitude",
     items: [
       { term: "Salamat.", meaning: "Thank you." },
-      { term: "Maraming salamat.", meaning: "Thank you very much." },
-      { term: "Walang anuman.", meaning: "You're welcome." },
-      { term: "Salamat sa tulong mo.", meaning: "Thank you for your help." },
-      { term: "Salamat po.", meaning: "Thank you. (Respectful)" },
+      { term: "Maraming salamat.", meaning: "Thank you very much.", audioUrl: require("../../assets/audio/Tagalog/maraming salamat.aac") },
+      { term: "Walang anuman.", meaning: "You're welcome.", audioUrl: require("../../assets/audio/Tagalog/walang anuman.aac") },
+      { term: "Salamat sa tulong mo.", meaning: "Thank you for your help.", audioUrl: require("../../assets/audio/Tagalog/salamat sa tulong mo.aac") },
+      { term: "Salamat po.", meaning: "Thank you. (Respectful)", audioUrl: require("../../assets/audio/Tagalog/salamat po.aac") },
     ],
     examples: [
       [
         { speaker: "A", text: "Narito ang iyong libro." },
-        { speaker: "B", text: "Maraming salamat!" },
+        { speaker: "B", text: "Maraming salamat!", audioUrl: require("../../assets/audio/Tagalog/maraming salamat.aac") },
       ],
       [
         { speaker: "A", text: "Salamat po sa inyong tulong." },
-        { speaker: "B", text: "Walang anuman." },
+        { speaker: "B", text: "Walang anuman.", audioUrl: require("../../assets/audio/Tagalog/walang anuman.aac") },
       ],
     ],
   },
@@ -118,7 +118,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       { term: "Sandali lang.", meaning: "Just a moment." },
       { term: "Hindi ko alam.", meaning: "I don't know." },
       { term: "Naiintindihan ko.", meaning: "I understand." },
-      { term: "Hindi ko maintindihan.", meaning: "I don't understand." },
+      { term: "Hindi ko maintindihan.", meaning: "I don't understand.", audioUrl: require("../../assets/audio/Tagalog/Hindi ko maintindihan..m4a") },
       { term: "Totoo ba?", meaning: "Really? / Is that true?" },
       { term: "Talaga?", meaning: "Really?" },
       { term: "Ingat ka.", meaning: "Take care." },
@@ -141,7 +141,7 @@ const speaking: LessonSpeaking = {
   // item 4, since item 1 ("Maraming salamat.") repeats fill-in item 1.
   note: "Speaking Challenge: Try to pronounce each word clearly and naturally.",
   phrases: [
-    { id: "1", text: "Hindi ko maintindihan.", meaning: "I don't understand." },
+    { id: "1", text: "Hindi ko maintindihan.", meaning: "I don't understand.", audioUrl: require("../../assets/audio/Tagalog/Hindi ko maintindihan..m4a") },
   ],
 };
 
@@ -249,8 +249,8 @@ export const tagalogLesson2: StructuredLesson = {
           text: "Maaari mo ba akong pahiramin ng lapis?",
         },
         { speaker: "Ana", text: "Oo naman. Heto." },
-        { speaker: "Maria", text: "Maraming salamat!" },
-        { speaker: "Ana", text: "Walang anuman!" },
+        { speaker: "Maria", text: "Maraming salamat!", audioUrl: require("../../assets/audio/Tagalog/maraming salamat.aac") },
+        { speaker: "Ana", text: "Walang anuman!", audioUrl: require("../../assets/audio/Tagalog/walang anuman.aac") },
       ],
     },
     {

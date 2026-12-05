@@ -235,7 +235,7 @@ export const tagalogLesson10: StructuredLesson = {
         "Learners can introduce family members using familiar relationship words.",
       ],
       examples: sentences([
-        ["Ito ang nanay ko.", "This is my mother."],
+        ["Ito ang nanay ko.", "This is my mother.", require("../../assets/audio/Tagalog/Ito ang nanay ko..m4a")],
         ["Ito ang tatay ko.", "This is my father."],
         ["Siya ang ate ko.", "She is my older sister."],
         ["Siya ang kuya ko.", "He is my older brother."],
@@ -533,7 +533,7 @@ export const tagalogLesson10: StructuredLesson = {
       "Listen to the recorded words and sentences, then repeat them aloud.",
     note: "Focus on clear pronunciation of each syllable, proper pacing, correct use of siya and sila, and natural pronunciation of complete sentences.",
     phrases: phrases([
-      ["Ito ang kaibigan ko.", "This is my friend."],
+      ["Ito ang kaibigan ko.", "This is my friend.", require("../../assets/audio/Tagalog/Ito ang kaibigan ko..m4a")],
     ]),
   },
 

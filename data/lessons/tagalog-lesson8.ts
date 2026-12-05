@@ -92,7 +92,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Ulap", "Cloud", "u-lap"],
       ["Araw", "Sun", "a-raw"],
       ["Buwan", "Moon", "bu-wan"],
-      ["Bituin", "Star", "bi-tu-in"],
+      ["Bituin", "Star", "bi-tu-in", require("../../assets/audio/Tagalog/Bituin.m4a")],
       ["Ulan", "Rain", "u-lan"],
       ["Hangin", "Wind / Air", "ha-ngin"],
     ]),
@@ -465,7 +465,7 @@ export const tagalogLesson8: StructuredLesson = {
       "Listen to the recorded Filipino words and repeat them aloud.",
     note: "Pronounce each syllable clearly, avoid omitted or added syllables, and repeat the complete word at a natural speaking pace.",
     phrases: phrases([
-      ["Bituin", "Star"],
+      ["Bituin", "Star", require("../../assets/audio/Tagalog/Bituin.m4a")],
     ]),
   },
 

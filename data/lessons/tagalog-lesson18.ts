@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "May iba pa po ba kayong kailangan?",
       meaning: "Do you need anything else?",
+      audioUrl: require("../../assets/audio/Tagalog/May iba pa po ba kayong kailangan.m4a"),
     },
     // Added for Intermediate mode, from Conversation 2; to be confirmed by
     // the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Sakto po ang sukat.",
       meaning: "The size fits perfectly.",
+      audioUrl: require("../../assets/audio/Tagalog/Sakto po ang sukat..m4a"),
     },
     // Added for Intermediate mode, from Conversation 2; to be confirmed by
     // the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Nasa kaliwa po ang fitting room.",
       meaning: "The fitting room is on the left.",
+      audioUrl: require("../../assets/audio/Tagalog/Nasa kaliwa po ang fitting room..m4a"),
     },
   ],
 };
@@ -788,6 +791,7 @@ export const tagalogLesson18: StructuredLesson = {
         {
           text: "Salamat po.",
           meaning: "Thank you.",
+          audioUrl: require("../../assets/audio/Tagalog/salamat po.aac"),
         },
       ],
     },

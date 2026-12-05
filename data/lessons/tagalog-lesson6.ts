@@ -156,7 +156,7 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Talking About Food",
     items: words([
-      ["Ano ang gusto mong kainin?", "What do you want to eat?"],
+      ["Ano ang gusto mong kainin?", "What do you want to eat?", undefined, require("../../assets/audio/Tagalog/Ano ang gusto mong kainin.m4a")],
       ["Gusto ko ng adobo.", "I want adobo."],
       ["Ano ang paborito mong pagkain?", "What is your favorite food?"],
       ["Paborito ko ang sinigang.", "Sinigang is my favorite."],
@@ -420,7 +420,7 @@ export const tagalogLesson6: StructuredLesson = {
         ],
         ["Person B", "Tubig na lang, salamat.", "Just water, thank you."],
         ["Person A", "Heto ang tubig mo.", "Here is your water."],
-        ["Person B", "Maraming salamat!", "Thank you very much!"],
+        ["Person B", "Maraming salamat!", "Thank you very much!", require("../../assets/audio/Tagalog/maraming salamat.aac")],
       ]),
     },
   ],
@@ -551,7 +551,7 @@ export const tagalogLesson6: StructuredLesson = {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Ano ang gusto mong kainin?", "What do you want to eat?"],
+      ["Ano ang gusto mong kainin?", "What do you want to eat?", require("../../assets/audio/Tagalog/Ano ang gusto mong kainin.m4a")],
     ]),
   },
 

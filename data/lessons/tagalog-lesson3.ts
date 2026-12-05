@@ -1,5 +1,6 @@
 import {
     LessonAssessmentQuestion,
+    LessonAudioSource,
     LessonExpressionGroup,
     LessonFillBlankItem,
     LessonSpeaking,
@@ -16,12 +17,18 @@ import { arrange } from "./lessonHelpers";
 // every table).
 
 const numbers = (
-  rows: [number: string, tagalog: string, pronunciation?: string][],
+  rows: [
+    number: string,
+    tagalog: string,
+    pronunciation?: string,
+    audioUrl?: LessonAudioSource,
+  ][],
 ) =>
-  rows.map(([number, tagalog, pronunciation]) => ({
+  rows.map(([number, tagalog, pronunciation, audioUrl]) => ({
     term: tagalog,
     meaning: number,
     pronunciation,
+    ...(audioUrl !== undefined ? { audioUrl } : {}),
   }));
 
 // III. Vocabulary: Basic Numbers
@@ -29,16 +36,16 @@ const expressionGroups: LessonExpressionGroup[] = [
   {
     title: "A. Numbers 1–10",
     items: numbers([
-      ["1", "Isa", "i-sa"],
-      ["2", "Dalawa", "da-la-wa"],
-      ["3", "Tatlo", "tat-lo"],
-      ["4", "Apat", "a-pat"],
-      ["5", "Lima", "li-ma"],
-      ["6", "Anim", "a-nim"],
-      ["7", "Pito", "pi-to"],
-      ["8", "Walo", "wa-lo"],
-      ["9", "Siyam", "si-yam"],
-      ["10", "Sampu", "sam-pu"],
+      ["1", "Isa", "i-sa", require("../../assets/audio/Tagalog/isa.aac")],
+      ["2", "Dalawa", "da-la-wa", require("../../assets/audio/Tagalog/dalawa.aac")],
+      ["3", "Tatlo", "tat-lo", require("../../assets/audio/Tagalog/tatlo.aac")],
+      ["4", "Apat", "a-pat", require("../../assets/audio/Tagalog/apat.aac")],
+      ["5", "Lima", "li-ma", require("../../assets/audio/Tagalog/lima.aac")],
+      ["6", "Anim", "a-nim", require("../../assets/audio/Tagalog/anim.aac")],
+      ["7", "Pito", "pi-to", require("../../assets/audio/Tagalog/pito.aac")],
+      ["8", "Walo", "wa-lo", require("../../assets/audio/Tagalog/walo.aac")],
+      ["9", "Siyam", "si-yam", require("../../assets/audio/Tagalog/siyam.aac")],
+      ["10", "Sampu", "sam-pu", require("../../assets/audio/Tagalog/sampu.aac")],
     ]),
   },
   {
@@ -52,7 +59,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["16", "Labing-anim", "la-bing-a-nim"],
       ["17", "Labingpito", "la-bim-pi-to"],
       ["18", "Labingwalo", "la-bing-wa-lo"],
-      ["19", "Labinsiyam", "la-bin-si-yam"],
+      ["19", "Labinsiyam", "la-bin-si-yam", require("../../assets/audio/Tagalog/labing siyam.aac")],
       ["20", "Dalawampu", "da-la-wam-pu"],
     ]),
   },
@@ -111,7 +118,7 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Asking About Age",
     items: [
-      { term: "Ilang taon ka na?", meaning: "How old are you?" },
+      { term: "Ilang taon ka na?", meaning: "How old are you?", audioUrl: require("../../assets/audio/Tagalog/ilang taon kana.aac") },
       { term: "Ilang taon na siya?", meaning: "How old is he/she?" },
       {
         term: "Ako ay labingwalong taong gulang.",
@@ -121,7 +128,7 @@ const situationGroups: LessonExpressionGroup[] = [
     ],
     examples: [
       [
-        { speaker: "A", text: "Ilang taon ka na?" },
+        { speaker: "A", text: "Ilang taon ka na?", audioUrl: require("../../assets/audio/Tagalog/ilang taon kana.aac") },
         { speaker: "B", text: "Labingwalong taong gulang na ako. Ikaw?" },
         { speaker: "A", text: "Dalawampung taong gulang na ako." },
       ],
@@ -130,12 +137,13 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "B. Counting Objects",
     items: [
-      { term: "Ilan ito?", meaning: "How many are these?" },
+      { term: "Ilan ito?", meaning: "How many are these?", audioUrl: require("../../assets/audio/Tagalog/ilan ito.aac") },
       {
         term: "Ilang libro ang mayroon ka?",
         meaning: "How many books do you have?",
+        audioUrl: require("../../assets/audio/Tagalog/ilang libro ang mayroon ka.aac"),
       },
-      { term: "May tatlong lapis ako.", meaning: "I have three pencils." },
+      { term: "May tatlong lapis ako.", meaning: "I have three pencils.", audioUrl: require("../../assets/audio/Tagalog/may tatlong lapis ako.aac") },
       {
         term: "May limang upuan sa silid.",
         meaning: "There are five chairs in the room.",
@@ -164,7 +172,7 @@ const situationGroups: LessonExpressionGroup[] = [
         { speaker: "A", text: "Magkano po ang kuwaderno?" },
         { speaker: "B", text: "Dalawampung piso po." },
         { speaker: "A", text: "Heto po ang dalawampung piso." },
-        { speaker: "B", text: "Salamat po!" },
+        { speaker: "B", text: "Salamat po!", audioUrl: require("../../assets/audio/Tagalog/salamat po.aac") },
       ],
     ],
   },
@@ -259,6 +267,7 @@ const speaking: LessonSpeaking = {
       text: "Isa, dalawa, tatlo, apat, lima.",
       respelling: "i-sa, da-la-wa, tat-lo, a-pat, li-ma",
       meaning: "1, 2, 3, 4, 5",
+      audioUrl: require("../../assets/audio/Tagalog/Isa, dalawa, tatlo, apat, lima..m4a"),
     },
   ],
 };
@@ -352,7 +361,7 @@ export const tagalogLesson3: StructuredLesson = {
     {
       situation: "Situation 1: Asking About Age",
       lines: [
-        { speaker: "Maria", text: "Ilang taon ka na?" },
+        { speaker: "Maria", text: "Ilang taon ka na?", audioUrl: require("../../assets/audio/Tagalog/ilang taon kana.aac") },
         { speaker: "Ana", text: "Labingpitong taong gulang ako." },
         { speaker: "Maria", text: "Ako naman ay labingwalong taong gulang." },
         { speaker: "Ana", text: "Magkalapit lang pala ang edad natin!" },
@@ -366,7 +375,7 @@ export const tagalogLesson3: StructuredLesson = {
         { speaker: "Juan", text: "Pabili po ako ng dalawa." },
         { speaker: "Tindera", text: "Limampung piso lahat." },
         { speaker: "Juan", text: "Heto po ang pera." },
-        { speaker: "Tindera", text: "Salamat po!" },
+        { speaker: "Tindera", text: "Salamat po!", audioUrl: require("../../assets/audio/Tagalog/salamat po.aac") },
       ],
     },
     {

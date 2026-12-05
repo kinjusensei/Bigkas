@@ -72,7 +72,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Tatsulok", "Triangle", "taht-SOO-lok"],
       ["Oval", "Oval", "OH-val"],
       ["Diyamante", "Diamond", "dee-yah-MAHN-teh"],
-      ["Bituin", "Star", "bee-TOO-een"],
+      ["Bituin", "Star", "bee-TOO-een", require("../../assets/audio/Tagalog/Bituin.m4a")],
       ["Puso", "Heart", "POO-soh"],
       ["Gasuklay", "Crescent", "gah-soo-KLIE"],
       ["Pentagono", "Pentagon", "pehn-tah-GOH-noh"],
@@ -114,7 +114,7 @@ const expressionGroups: LessonExpressionGroup[] = [
       ["Barya", "Coin"],
       ["Kahon", "Box"],
       ["Bandila", "Flag"],
-      ["Bituin", "Star"],
+      ["Bituin", "Star", undefined, require("../../assets/audio/Tagalog/Bituin.m4a")],
     ]),
   },
 ];
@@ -135,7 +135,7 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "B. Asking About Shapes",
     items: words([
-      ["Anong hugis ito?", "What shape is this?"],
+      ["Anong hugis ito?", "What shape is this?", undefined, require("../../assets/audio/Tagalog/Anong hugis ito.m4a")],
       ["Bilog ang hugis nito.", "Its shape is round."],
       ["Ano ang hugis ng bola?", "What is the shape of a ball?"],
       ["Kuwadrado ang hugis ng kahon.", "The box is square-shaped."],
@@ -287,7 +287,7 @@ export const tagalogLesson7: StructuredLesson = {
     {
       situation: "Conversation 2: Identifying Shapes",
       lines: dialogue([
-        ["Person A", "Anong hugis ito?", "What shape is this?"],
+        ["Person A", "Anong hugis ito?", "What shape is this?", require("../../assets/audio/Tagalog/Anong hugis ito.m4a")],
         ["Person B", "Tatsulok ang hugis nito.", "It is triangular."],
         ["Person A", "Ilang gilid mayroon ito?", "How many sides does it have?"],
         ["Person B", "Mayroon itong tatlong gilid.", "It has three sides."],
@@ -436,7 +436,7 @@ export const tagalogLesson7: StructuredLesson = {
     title: "Listening and Pronunciation",
     instructions: "Listen to the recorded words and repeat them aloud.",
     phrases: phrases([
-      ["Anong hugis ito?", "What shape is this?"],
+      ["Anong hugis ito?", "What shape is this?", require("../../assets/audio/Tagalog/Anong hugis ito.m4a")],
     ]),
   },
 

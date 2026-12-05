@@ -24,6 +24,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Noong Biyernes, sumali ako sa isang paligsahan sa aming paaralan.",
       meaning: "On Friday, I joined a contest at our school.",
+      audioUrl: require("../../assets/audio/Tagalog/Noong Biyernes, sumali ako sa isang paligsahan sa aming paaralan..m4a"),
     },
     // Added for Advanced mode, from Dialogue 2; to be confirmed by the lesson
     // author. The English is added for Advanced mode (the lesson line has
@@ -32,6 +33,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Hindi ko namalayang tumigil na pala ang ulan.",
       meaning: "I did not notice that the rain had already stopped.",
+      audioUrl: require("../../assets/audio/Tagalog/Hindi ko namalayang tumigil na pala ang ulan..m4a"),
     },
     // Added for Advanced mode, from Dialogue 3; to be confirmed by the lesson
     // author. The English is added for Advanced mode (the lesson line has
@@ -40,6 +42,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Ang kuwento ay tungkol sa isang lalaking kilala sa pagiging tamad.",
       meaning: "The story is about a man known for being lazy.",
+      audioUrl: require("../../assets/audio/Tagalog/Ang kuwento ay tungkol sa isang lalaking kilala sa pagiging tamad..m4a"),
     },
     // Added for Advanced mode, from Dialogue 2; to be confirmed by the lesson
     // author. The English is added for Advanced mode (the lesson line has
@@ -48,6 +51,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Alam mo ba ang nangyari kahapon?",
       meaning: "Do you know what happened yesterday?",
+      audioUrl: require("../../assets/audio/Tagalog/Alam mo ba ang nangyari kahapon.m4a"),
     },
   ],
 };
@@ -709,6 +713,7 @@ export const tagalogLesson28: StructuredLesson = {
         {
           speaker: "Mia",
           text: "Noong Biyernes, sumali ako sa isang paligsahan sa aming paaralan.",
+          audioUrl: require("../../assets/audio/Tagalog/Noong Biyernes, sumali ako sa isang paligsahan sa aming paaralan..m4a"),
         },
         {
           speaker: "Lara",
@@ -734,6 +739,7 @@ export const tagalogLesson28: StructuredLesson = {
         {
           speaker: "Carlo",
           text: "Alam mo ba ang nangyari kahapon?",
+          audioUrl: require("../../assets/audio/Tagalog/Alam mo ba ang nangyari kahapon.m4a"),
         },
         {
           speaker: "Jessa",

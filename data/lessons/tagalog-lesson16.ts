@@ -30,6 +30,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Tatapusin ko muna ang proyekto namin bago ako sumama.",
       meaning: "I will finish our project first before joining you.",
+      audioUrl: require("../../assets/audio/Tagalog/Tatapusin ko muna ang proyekto namin bago ako sumama..m4a"),
     },
     // Added for Intermediate mode, from Conversation 3; to be confirmed by
     // the lesson author.
@@ -37,6 +38,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Naiintindihan ko, ngunit kailangan mo pa rin itong ipasa.",
       meaning: "I understand, but you still need to submit it.",
+      audioUrl: require("../../assets/audio/Tagalog/Naiintindihan ko, ngunit kailangan mo pa rin itong ipasa..m4a"),
     },
   ],
 };
@@ -581,6 +583,7 @@ export const tagalogLesson16: StructuredLesson = {
           speaker: "Carlo",
           text: "Tatapusin ko muna ang proyekto namin bago ako sumama.",
           translation: "I will finish our project first before joining you.",
+          audioUrl: require("../../assets/audio/Tagalog/Tatapusin ko muna ang proyekto namin bago ako sumama..m4a"),
         },
         {
           speaker: "Lia",
@@ -611,6 +614,7 @@ export const tagalogLesson16: StructuredLesson = {
           speaker: "Teacher",
           text: "Naiintindihan ko, ngunit kailangan mo pa rin itong ipasa.",
           translation: "I understand, but you still need to submit it.",
+          audioUrl: require("../../assets/audio/Tagalog/Naiintindihan ko, ngunit kailangan mo pa rin itong ipasa..m4a"),
         },
         {
           speaker: "Student",

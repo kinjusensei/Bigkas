@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ang aklat na hiniram ko sa silid-aklatan ay lubhang kapaki-pakinabang.",
       meaning: "The book I borrowed from the library is very useful.",
+      audioUrl: require("../../assets/audio/Tagalog/Ang aklat na hiniram ko sa silid-aklatan ay lubhang kapaki-pakinabang..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Sa kabila ng mga suliranin, ipinagpatuloy nila ang kanilang pananaliksik.",
       meaning: "Despite the problems, they continued their research.",
+      audioUrl: require("../../assets/audio/Tagalog/Sa kabila ng mga suliranin, ipinagpatuloy nila ang kanilang pananaliksik..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Nag-aral siya nang mabuti upang makapasa sa pagsusulit.",
       meaning: "He studied hard in order to pass the examination.",
+      audioUrl: require("../../assets/audio/Tagalog/Nag-aral siya nang mabuti upang makapasa sa pagsusulit..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Kung magtutulungan tayo, mas mabilis nating matatapos ang proyekto.",
       meaning: "If we work together, we can finish the project faster.",
+      audioUrl: require("../../assets/audio/Tagalog/Kung magtutulungan tayo, mas mabilis nating matatapos ang proyekto..m4a"),
     },
   ],
 };
@@ -690,6 +694,7 @@ export const tagalogLesson24: StructuredLesson = {
         {
           term: "Kung magtutulungan tayo, mas mabilis nating matatapos ang proyekto.",
           meaning: "If we work together, we can finish the project faster.",
+          audioUrl: require("../../assets/audio/Tagalog/Kung magtutulungan tayo, mas mabilis nating matatapos ang proyekto..m4a"),
         },
         {
           term: "Hindi lamang siya mahusay magsalita kundi mahusay din siyang magsulat.",
@@ -698,14 +703,17 @@ export const tagalogLesson24: StructuredLesson = {
         {
           term: "Nag-aral siya nang mabuti upang makapasa sa pagsusulit.",
           meaning: "He studied hard in order to pass the examination.",
+          audioUrl: require("../../assets/audio/Tagalog/Nag-aral siya nang mabuti upang makapasa sa pagsusulit..m4a"),
         },
         {
           term: "Ang aklat na hiniram ko sa silid-aklatan ay lubhang kapaki-pakinabang.",
           meaning: "The book I borrowed from the library is very useful.",
+          audioUrl: require("../../assets/audio/Tagalog/Ang aklat na hiniram ko sa silid-aklatan ay lubhang kapaki-pakinabang..m4a"),
         },
         {
           term: "Sa kabila ng mga suliranin, ipinagpatuloy nila ang kanilang pananaliksik.",
           meaning: "Despite the problems, they continued their research.",
+          audioUrl: require("../../assets/audio/Tagalog/Sa kabila ng mga suliranin, ipinagpatuloy nila ang kanilang pananaliksik..m4a"),
         },
         {
           term: "Hindi natuloy ang programa dahil sa masamang panahon.",
@@ -714,6 +722,7 @@ export const tagalogLesson24: StructuredLesson = {
         {
           term: "Samantalang naghahanda ang mga guro, inaayos naman ng mga mag-aaral ang silid.",
           meaning: "While the teachers are preparing, the students are arranging the room.",
+          audioUrl: require("../../assets/audio/Tagalog/Samantalang naghahanda ang mga guro, inaayos naman ng mga mag-aaral ang silid..m4a"),
         },
         {
           term: "Kung hindi natin pag-iigihan ang ating gawain, maaaring hindi natin makamit ang inaasahang resulta.",

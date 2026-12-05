@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Nagpapasalamat din ako sa mga taong tumulong sa akin.",
       meaning: "I am also grateful to the people who helped me.",
+      audioUrl: require("../../assets/audio/Tagalog/Nagpapasalamat din ako sa mga taong tumulong sa akin..m4a"),
     },
     // Added for Advanced mode, from Lesson 22 (review), Useful Phrases (C.
     // Giving Examples); to be confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Gaya ng pagbabasa, nakatutulong din ang pagsusulat sa pagkatuto.",
       meaning: "Like reading, writing also helps in learning.",
+      audioUrl: require("../../assets/audio/Tagalog/Gaya ng pagbabasa, nakatutulong din ang pagsusulat sa pagkatuto..m4a"),
     },
     // Added for Advanced mode, from Lesson 24 (review), Useful Phrases and
     // Sentences; to be confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Samantalang naghahanda ang mga guro, inaayos naman ng mga mag-aaral ang silid.",
       meaning: "While the teachers are preparing, the students are arranging the room.",
+      audioUrl: require("../../assets/audio/Tagalog/Samantalang naghahanda ang mga guro, inaayos naman ng mga mag-aaral ang silid..m4a"),
     },
     // Added for Advanced mode, from Lesson 26 (review), table "C. Common
     // Filipino Proverbs"; to be confirmed by the lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Kapag may itinanim, may aanihin.",
       meaning: "Whatever is planted will eventually be harvested.",
+      audioUrl: require("../../assets/audio/Tagalog/Kapag may itinanim, may aanihin..m4a"),
     },
   ],
 };
@@ -152,10 +156,12 @@ export const tagalogLesson30: StructuredLesson = {
         {
           term: "Maraming salamat.",
           meaning: "Thank you very much.",
+          audioUrl: require("../../assets/audio/Tagalog/maraming salamat.aac"),
         },
         {
           term: "Walang anuman.",
           meaning: "You're welcome.",
+          audioUrl: require("../../assets/audio/Tagalog/walang anuman.aac"),
         },
         {
           term: "Paumanhin po.",

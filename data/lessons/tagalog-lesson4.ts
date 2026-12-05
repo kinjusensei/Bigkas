@@ -112,7 +112,7 @@ const situationGroups: LessonExpressionGroup[] = [
   {
     title: "A. Asking About the Day",
     items: words([
-      ["Anong araw ngayon?", "What day is it today?"],
+      ["Anong araw ngayon?", "What day is it today?", undefined, require("../../assets/audio/Tagalog/Anong araw ngayon.m4a")],
       ["Lunes ngayon.", "Today is Monday."],
       ["Anong araw bukas?", "What day is tomorrow?"],
       ["Martes bukas.", "Tomorrow is Tuesday."],
@@ -308,7 +308,7 @@ export const tagalogLesson4: StructuredLesson = {
     {
       situation: "Conversation 1: Asking About the Day",
       lines: dialogue([
-        ["Person A", "Anong araw ngayon?", "What day is it today?"],
+        ["Person A", "Anong araw ngayon?", "What day is it today?", require("../../assets/audio/Tagalog/Anong araw ngayon.m4a")],
         ["Person B", "Miyerkules ngayon.", "Today is Wednesday."],
         ["Person A", "Anong araw bukas?", "What day is tomorrow?"],
         ["Person B", "Huwebes bukas.", "Tomorrow is Thursday."],
@@ -492,7 +492,7 @@ export const tagalogLesson4: StructuredLesson = {
     title: "Listening and Pronunciation",
     instructions:
       "Listen to the recorded words and phrases, then repeat them aloud.",
-    phrases: phrases([["Anong araw ngayon?", "What day is it today?"]]),
+    phrases: phrases([["Anong araw ngayon?", "What day is it today?", require("../../assets/audio/Tagalog/Anong araw ngayon.m4a")]]),
   },
 
   // V. Practice (no answer key in the document).

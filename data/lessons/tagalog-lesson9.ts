@@ -84,6 +84,7 @@ const expressionGroups: LessonExpressionGroup[] = [
         "Hindi ko maintindihan",
         "I do not understand",
         "hin-di ko ma-in-tin-di-han",
+        require("../../assets/audio/Tagalog/Hindi ko maintindihan..m4a"),
       ],
       [
         "Pakiulit, pakiusap",
@@ -101,7 +102,7 @@ const situationGroups: LessonExpressionGroup[] = [
     items: words([
       ["Ano ang pangalan mo?", "What is your name?"],
       ["Ilang taon ka na?", "How old are you?"],
-      ["Saan ka nakatira?", "Where do you live?"],
+      ["Saan ka nakatira?", "Where do you live?", undefined, require("../../assets/audio/Tagalog/Saan ka nakatira.m4a")],
       ["Saan ka nagmula?", "Where are you from?"],
       ["Sino ang kaibigan mo?", "Who is your friend?"],
       ["Ano ang trabaho mo?", "What is your job?"],
@@ -217,7 +218,7 @@ export const tagalogLesson9: StructuredLesson = {
         ["Ano ang pangalan mo?", "What is your name?"],
         ["Sino ang guro mo?", "Who is your teacher?"],
         ["Saan ang paaralan?", "Where is the school?"],
-        ["Saan ka nakatira?", "Where do you live?"],
+        ["Saan ka nakatira?", "Where do you live?", require("../../assets/audio/Tagalog/Saan ka nakatira.m4a")],
         ["Bakit ka umiiyak?", "Why are you crying?"],
         ["Paano ka pumunta rito?", "How did you get here?"],
         ["May alaga ka bang aso?", "Do you have a pet dog?"],
@@ -508,7 +509,7 @@ export const tagalogLesson9: StructuredLesson = {
       "Listen to each recorded question and choose or say an appropriate answer.",
     note: "Listen carefully to the complete question, identify the question word, understand what information is being requested, and respond using a complete Filipino sentence at a natural pace.",
     phrases: phrases([
-      ["Saan ka nakatira?", "Where do you live?"],
+      ["Saan ka nakatira?", "Where do you live?", require("../../assets/audio/Tagalog/Saan ka nakatira.m4a")],
     ]),
   },
 

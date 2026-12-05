@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ano ang karaniwan mong ginagawa sa umaga?",
       meaning: "What do you usually do in the morning?",
+      audioUrl: require("../../assets/audio/Tagalog/Ano ang karaniwan mong ginagawa sa umaga.m4a"),
     },
     // Added for Intermediate mode, from Conversation 1; to be confirmed by
     // the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Nagsisipilyo ako, naliligo, at kumakain ng almusal.",
       meaning: "I brush my teeth, take a bath, and eat breakfast.",
+      audioUrl: require("../../assets/audio/Tagalog/Nagsisipilyo ako, naliligo, at kumakain ng almusal..m4a"),
     },
     // Added for Intermediate mode, from E. Useful Expressions; to be
     // confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Marami akong ginagawa ngayon.",
       meaning: "I have a lot to do right now.",
+      audioUrl: require("../../assets/audio/Tagalog/Marami akong ginagawa ngayon..m4a"),
     },
   ],
 };
@@ -433,6 +436,7 @@ export const tagalogLesson19: StructuredLesson = {
         {
           term: "Ano ang karaniwan mong ginagawa sa umaga?",
           meaning: "What do you usually do in the morning?",
+          audioUrl: require("../../assets/audio/Tagalog/Ano ang karaniwan mong ginagawa sa umaga.m4a"),
         },
         {
           term: "Gaano kadalas kang mag-ehersisyo?",
@@ -453,6 +457,7 @@ export const tagalogLesson19: StructuredLesson = {
         {
           term: "Marami akong ginagawa ngayon.",
           meaning: "I have a lot to do right now.",
+          audioUrl: require("../../assets/audio/Tagalog/Marami akong ginagawa ngayon..m4a"),
         },
         {
           term: "Pagkatapos nito, magpapahinga ako.",
@@ -828,6 +833,7 @@ export const tagalogLesson19: StructuredLesson = {
           speaker: "Mark",
           text: "Nagsisipilyo ako, naliligo, at kumakain ng almusal.",
           translation: "I brush my teeth, take a bath, and eat breakfast.",
+          audioUrl: require("../../assets/audio/Tagalog/Nagsisipilyo ako, naliligo, at kumakain ng almusal..m4a"),
         },
         {
           speaker: "Ana",

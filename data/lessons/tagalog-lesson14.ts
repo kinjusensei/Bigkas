@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ano ang ginagawa mo tuwing umaga?",
       meaning: "What do you do every morning?",
+      audioUrl: require("../../assets/audio/Tagalog/Ano ang ginagawa mo tuwing umaga.m4a"),
     },
     // Added for Intermediate mode, from Dialogue 1; to be confirmed by the
     // lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Gumigising ako nang maaga at naghahanda ng almusal.",
       meaning: "I wake up early and prepare breakfast.",
+      audioUrl: require("../../assets/audio/Tagalog/Gumigising ako nang maaga at naghahanda ng almusal..m4a"),
     },
     // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
     // lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Siyempre! Maaari kang sumama sa amin.",
       meaning: "Of course! You can join us.",
+      audioUrl: require("../../assets/audio/Tagalog/Siyempre! Maaari kang sumama sa amin..m4a"),
     },
   ],
 };
@@ -722,11 +725,13 @@ export const tagalogLesson14: StructuredLesson = {
           speaker: "Marco",
           text: "Ano ang ginagawa mo tuwing umaga?",
           translation: "What do you do every morning?",
+          audioUrl: require("../../assets/audio/Tagalog/Ano ang ginagawa mo tuwing umaga.m4a"),
         },
         {
           speaker: "Lea",
           text: "Gumigising ako nang maaga at naghahanda ng almusal.",
           translation: "I wake up early and prepare breakfast.",
+          audioUrl: require("../../assets/audio/Tagalog/Gumigising ako nang maaga at naghahanda ng almusal..m4a"),
         },
         {
           speaker: "Marco",
@@ -777,6 +782,7 @@ export const tagalogLesson14: StructuredLesson = {
           speaker: "Paolo",
           text: "Siyempre! Maaari kang sumama sa amin.",
           translation: "Of course! You can join us.",
+          audioUrl: require("../../assets/audio/Tagalog/Siyempre! Maaari kang sumama sa amin..m4a"),
         },
         {
           speaker: "Nina",

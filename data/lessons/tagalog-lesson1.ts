@@ -269,9 +269,9 @@ export const tagalogLesson1: StructuredLesson = {
     { text: "Ang pangalan ko ay Ana.", meaning: "My name is Ana." },
     { text: "Ano ang pangalan mo?", meaning: "What is your name?" },
     { text: "Taga-saan ka?", meaning: "Where are you from?" },
-    { text: "Taga-Angeles City ako.", meaning: "I am from Angeles City." },
+    { text: "Taga-Angeles City ako.", meaning: "I am from Angeles City.", audioUrl: require("../../assets/audio/Tagalog/taga Angeles City ako.aac") },
     { text: "Ikinagagalak kitang makilala.", meaning: "Nice to meet you." },
-    { text: "Ilang taon ka na?", meaning: "How old are you?" },
+    { text: "Ilang taon ka na?", meaning: "How old are you?", audioUrl: require("../../assets/audio/Tagalog/ilang taon kana.aac") },
     { text: "Ako ay 19 taong gulang.", meaning: "I am 19 years old." },
   ],
 

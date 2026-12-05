@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Hindi ko po inaasahan ang nangyari.",
       meaning: "I did not expect what happened.",
+      audioUrl: require("../../assets/audio/Tagalog/Hindi ko po inaasahan ang nangyari..m4a"),
     },
     // Added for Advanced mode, from the table "C. Explaining Problems"; to be
     // confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Maaari po ba nating pag-usapan ito?",
       meaning: "Can we discuss this?",
+      audioUrl: require("../../assets/audio/Tagalog/Maaari po ba nating pag-usapan ito.m4a"),
     },
     // Added for Advanced mode, from Situation 4; to be confirmed by the
     // lesson author. The English is added for Advanced mode (the lesson line
@@ -38,6 +40,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Kulay itim po ito at may maliit na pulang disenyo sa harap.",
       meaning: "It is black and has a small red design on the front.",
+      audioUrl: require("../../assets/audio/Tagalog/Kulay itim po ito at may maliit na pulang disenyo sa harap..m4a"),
     },
     // Added for Advanced mode, from the table "E. Ending a Conversation"; to
     // be confirmed by the lesson author.
@@ -45,6 +48,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Sana ay magkita tayong muli.",
       meaning: "I hope we meet again.",
+      audioUrl: require("../../assets/audio/Tagalog/Sana ay magkita tayong muli..m4a"),
     },
   ],
 };
@@ -208,10 +212,12 @@ export const tagalogLesson29: StructuredLesson = {
         {
           term: "Hindi ko po inaasahan ang nangyari.",
           meaning: "I did not expect what happened.",
+          audioUrl: require("../../assets/audio/Tagalog/Hindi ko po inaasahan ang nangyari..m4a"),
         },
         {
           term: "Maaari po ba nating pag-usapan ito?",
           meaning: "Can we discuss this?",
+          audioUrl: require("../../assets/audio/Tagalog/Maaari po ba nating pag-usapan ito.m4a"),
         },
         {
           term: "Nais ko pong ipaliwanag ang sitwasyon.",
@@ -282,6 +288,7 @@ export const tagalogLesson29: StructuredLesson = {
         {
           term: "Sana ay magkita tayong muli.",
           meaning: "I hope we meet again.",
+          audioUrl: require("../../assets/audio/Tagalog/Sana ay magkita tayong muli..m4a"),
         },
       ],
     },
@@ -572,6 +579,7 @@ export const tagalogLesson29: StructuredLesson = {
         {
           speaker: "Student",
           text: "Kulay itim po ito at may maliit na pulang disenyo sa harap.",
+          audioUrl: require("../../assets/audio/Tagalog/Kulay itim po ito at may maliit na pulang disenyo sa harap..m4a"),
         },
         {
           speaker: "Security Personnel",

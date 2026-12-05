@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Sa palagay ko, magandang ideya ito.",
       meaning: "In my opinion, this is a good idea.",
+      audioUrl: require("../../assets/audio/Tagalog/Sa palagay ko, magandang ideya ito..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases (A. Expressing
     // Personal Opinions); to be confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Kung ako ang tatanungin, pipiliin ko ang unang opsyon.",
       meaning: "If you ask me, I would choose the first option.",
+      audioUrl: require("../../assets/audio/Tagalog/Kung ako ang tatanungin, pipiliin ko ang unang opsyon..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases (D. Responding to
     // Different Perspectives); to be confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Nauunawaan ko ang iyong punto.",
       meaning: "I understand your point.",
+      audioUrl: require("../../assets/audio/Tagalog/Nauunawaan ko ang iyong punto..m4a"),
     },
     // Added for Advanced mode, from Conversation 2; to be confirmed by the
     // lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Masaya at magaan ang pakiramdam ko.",
       meaning: "I feel happy and relieved.",
+      audioUrl: require("../../assets/audio/Tagalog/Masaya at magaan ang pakiramdam ko..m4a"),
     },
   ],
 };
@@ -570,6 +574,7 @@ export const tagalogLesson21: StructuredLesson = {
         {
           term: "Sa palagay ko, magandang ideya ito.",
           meaning: "In my opinion, this is a good idea.",
+          audioUrl: require("../../assets/audio/Tagalog/Sa palagay ko, magandang ideya ito..m4a"),
         },
         {
           term: "Para sa akin, mahalaga ang edukasyon.",
@@ -586,6 +591,7 @@ export const tagalogLesson21: StructuredLesson = {
         {
           term: "Kung ako ang tatanungin, pipiliin ko ang unang opsyon.",
           meaning: "If you ask me, I would choose the first option.",
+          audioUrl: require("../../assets/audio/Tagalog/Kung ako ang tatanungin, pipiliin ko ang unang opsyon..m4a"),
         },
       ],
     },
@@ -641,6 +647,7 @@ export const tagalogLesson21: StructuredLesson = {
         {
           term: "Nauunawaan ko ang iyong punto.",
           meaning: "I understand your point.",
+          audioUrl: require("../../assets/audio/Tagalog/Nauunawaan ko ang iyong punto..m4a"),
         },
         {
           term: "May punto ka rin naman.",

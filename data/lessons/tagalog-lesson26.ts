@@ -24,6 +24,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ako rin ay nagtitipid para sa mga susunod na pangangailangan.",
       meaning: "I am also saving up for future needs.",
+      audioUrl: require("../../assets/audio/Tagalog/Ako rin ay nagtitipid para sa mga susunod na pangangailangan..m4a"),
     },
     // Added for Advanced mode, from Conversation 2; to be confirmed by the
     // lesson author. The English is added for Advanced mode (the lesson line
@@ -32,6 +33,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Kailangan ko lang talagang pagbutihin ang pag-aaral ko.",
       meaning: "I just really need to improve my studying.",
+      audioUrl: require("../../assets/audio/Tagalog/Kailangan ko lang talagang pagbutihin ang pag-aaral ko..m4a"),
     },
     // Added for Advanced mode, from Conversation 3; to be confirmed by the
     // lesson author. The English is added for Advanced mode (the lesson line
@@ -40,6 +42,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Kailangan niyang maging responsable dahil umaasa sa kaniya ang buong pangkat.",
       meaning: "He needs to be responsible because the whole group depends on him.",
+      audioUrl: require("../../assets/audio/Tagalog/Kailangan niyang maging responsable dahil umaasa sa kaniya ang buong pangkat..m4a"),
     },
     // Added for Advanced mode, from Conversation 2; to be confirmed by the
     // lesson author. The English is added for Advanced mode (the lesson line
@@ -48,6 +51,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Patuloy ka lang sa pagsasanay.",
       meaning: "Just keep on practicing.",
+      audioUrl: require("../../assets/audio/Tagalog/Patuloy ka lang sa pagsasanay..m4a"),
     },
   ],
 };
@@ -288,6 +292,7 @@ export const tagalogLesson26: StructuredLesson = {
           term: "Kapag may itinanim, may aanihin.",
           meaning: "Whatever is planted will eventually be harvested.",
           usage: "Actions have consequences.",
+          audioUrl: require("../../assets/audio/Tagalog/Kapag may itinanim, may aanihin..m4a"),
         },
         {
           term: "Aanhin pa ang damo kung patay na ang kabayo?",

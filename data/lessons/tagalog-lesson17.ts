@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ano po ang available na ulam?",
       meaning: "What viands are available?",
+      audioUrl: require("../../assets/audio/Tagalog/Ano po ang available na ulam.m4a"),
     },
     // Added for Intermediate mode, from Conversation 1; to be confirmed by
     // the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Walumpung piso po, kasama na ang kanin.",
       meaning: "Eighty pesos, including rice.",
+      audioUrl: require("../../assets/audio/Tagalog/Walumpung piso po, kasama na ang kanin..m4a"),
     },
     // Added for Intermediate mode, from Conversation 2; to be confirmed by
     // the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Isang sinigang na baboy at isang kare-kare po.",
       meaning: "One pork sinigang and one kare-kare, please.",
+      audioUrl: require("../../assets/audio/Tagalog/Isang sinigang na baboy at isang kare-kare po..m4a"),
     },
   ],
 };
@@ -415,6 +418,7 @@ export const tagalogLesson17: StructuredLesson = {
         {
           text: "Ano po ang available na ulam?",
           meaning: "What viands are available?",
+          audioUrl: require("../../assets/audio/Tagalog/Ano po ang available na ulam.m4a"),
         },
       ],
     },
@@ -770,6 +774,7 @@ export const tagalogLesson17: StructuredLesson = {
           speaker: "Staff",
           text: "Walumpung piso po, kasama na ang kanin.",
           translation: "Eighty pesos, including rice.",
+          audioUrl: require("../../assets/audio/Tagalog/Walumpung piso po, kasama na ang kanin..m4a"),
         },
         {
           speaker: "Customer",

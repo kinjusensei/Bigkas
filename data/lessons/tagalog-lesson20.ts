@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Mukhang masaya siyang kasama.",
       meaning: "She seems like someone who is fun to be with.",
+      audioUrl: require("../../assets/audio/Tagalog/Mukhang masaya siyang kasama..m4a"),
     },
     // Added for Intermediate mode, from Conversation 2; to be confirmed by
     // the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Mas gusto ko ang parke sa sentro dahil mas malawak ito.",
       meaning: "I prefer the park in the town center because it is more spacious.",
+      audioUrl: require("../../assets/audio/Tagalog/Mas gusto ko ang parke sa sentro dahil mas malawak ito..m4a"),
     },
     // Added for Intermediate mode, from Conversation 3; to be confirmed by
     // the lesson author.
@@ -872,6 +874,7 @@ export const tagalogLesson20: StructuredLesson = {
           speaker: "Ana",
           text: "Mukhang masaya siyang kasama.",
           translation: "She seems like someone who is fun to be with.",
+          audioUrl: require("../../assets/audio/Tagalog/Mukhang masaya siyang kasama..m4a"),
         },
         {
           speaker: "Ben",
@@ -902,6 +905,7 @@ export const tagalogLesson20: StructuredLesson = {
           speaker: "Dina",
           text: "Mas gusto ko ang parke sa sentro dahil mas malawak ito.",
           translation: "I prefer the park in the town center because it is more spacious.",
+          audioUrl: require("../../assets/audio/Tagalog/Mas gusto ko ang parke sa sentro dahil mas malawak ito..m4a"),
         },
         {
           speaker: "Carlo",

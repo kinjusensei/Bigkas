@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Nag-aaral siya ngayon sa silid-aklatan.",
       meaning: "He/She is studying in the library now.",
+      audioUrl: require("../../assets/audio/Tagalog/Nag-aaral siya ngayon sa silid-aklatan..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Maghahanda kami ng mga kagamitan mamaya.",
       meaning: "We will prepare the materials later.",
+      audioUrl: require("../../assets/audio/Tagalog/Maghahanda kami ng mga kagamitan mamaya..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Binibili niya ang mga kailangan para sa proyekto.",
       meaning: "He/She is buying the things needed for the project.",
+      audioUrl: require("../../assets/audio/Tagalog/Binibili niya ang mga kailangan para sa proyekto..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases and Sentences; to be
     // confirmed by the lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Ibibili niya ng pagkain ang kaniyang pamilya.",
       meaning: "He/She will buy food for the family.",
+      audioUrl: require("../../assets/audio/Tagalog/Ibibili niya ng pagkain ang kaniyang pamilya..m4a"),
     },
   ],
 };
@@ -870,6 +874,7 @@ export const tagalogLesson25: StructuredLesson = {
         {
           term: "Nag-aaral siya ngayon sa silid-aklatan.",
           meaning: "He/She is studying in the library now.",
+          audioUrl: require("../../assets/audio/Tagalog/Nag-aaral siya ngayon sa silid-aklatan..m4a"),
         },
         {
           term: "Mag-aaral kami bukas para sa aming proyekto.",
@@ -886,6 +891,7 @@ export const tagalogLesson25: StructuredLesson = {
         {
           term: "Maghahanda kami ng mga kagamitan mamaya.",
           meaning: "We will prepare the materials later.",
+          audioUrl: require("../../assets/audio/Tagalog/Maghahanda kami ng mga kagamitan mamaya..m4a"),
         },
         {
           term: "Binili ni Ana ang bagong aklat.",
@@ -894,10 +900,12 @@ export const tagalogLesson25: StructuredLesson = {
         {
           term: "Binibili niya ang mga kailangan para sa proyekto.",
           meaning: "He/She is buying the things needed for the project.",
+          audioUrl: require("../../assets/audio/Tagalog/Binibili niya ang mga kailangan para sa proyekto..m4a"),
         },
         {
           term: "Ibibili niya ng pagkain ang kaniyang pamilya.",
           meaning: "He/She will buy food for the family.",
+          audioUrl: require("../../assets/audio/Tagalog/Ibibili niya ng pagkain ang kaniyang pamilya..m4a"),
         },
         {
           term: "Natapos na namin ang aming gawain.",

@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Medyo kinakabahan ako, ngunit naniniwala akong magandang pagkakataon ito para matuto.",
       meaning: "I am a little nervous, but I believe this is a good opportunity to learn.",
+      audioUrl: require("../../assets/audio/Tagalog/Medyo kinakabahan ako, ngunit naniniwala akong magandang pagkakataon ito para matuto..m4a"),
     },
     // Added for Advanced mode, from Conversation 1; to be confirmed by the
     // lesson author.
@@ -30,6 +31,7 @@ const speaking: LessonSpeaking = {
       id: "2",
       text: "Umaasa akong magkaroon ng bagong karanasan at matuto mula sa ibang kalahok.",
       meaning: "I hope to gain new experiences and learn from the other participants.",
+      audioUrl: require("../../assets/audio/Tagalog/Umaasa akong magkaroon ng bagong karanasan at matuto mula sa ibang kalahok..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases (B. Explaining How
     // Something Works); to be confirmed by the lesson author.
@@ -37,6 +39,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Gumagana ito sa pamamagitan ng pagkonekta sa internet.",
       meaning: "It works by connecting to the internet.",
+      audioUrl: require("../../assets/audio/Tagalog/Gumagana ito sa pamamagitan ng pagkonekta sa internet..m4a"),
     },
     // Added for Advanced mode, from the Useful Phrases (C. Giving Examples);
     // to be confirmed by the lesson author.
@@ -44,6 +47,7 @@ const speaking: LessonSpeaking = {
       id: "4",
       text: "Halimbawa, maaaring gumamit ng mga larawan sa pagtuturo.",
       meaning: "For example, pictures can be used in teaching.",
+      audioUrl: require("../../assets/audio/Tagalog/Halimbawa, maaaring gumamit ng mga larawan sa pagtuturo..m4a"),
     },
   ],
 };
@@ -579,6 +583,7 @@ export const tagalogLesson22: StructuredLesson = {
         {
           term: "Gumagana ito sa pamamagitan ng pagkonekta sa internet.",
           meaning: "It works by connecting to the internet.",
+          audioUrl: require("../../assets/audio/Tagalog/Gumagana ito sa pamamagitan ng pagkonekta sa internet..m4a"),
         },
         {
           term: "Una, kailangang buksan ang aplikasyon.",
@@ -604,6 +609,7 @@ export const tagalogLesson22: StructuredLesson = {
         {
           term: "Halimbawa, maaaring gumamit ng mga larawan sa pagtuturo.",
           meaning: "For example, pictures can be used in teaching.",
+          audioUrl: require("../../assets/audio/Tagalog/Halimbawa, maaaring gumamit ng mga larawan sa pagtuturo..m4a"),
         },
         {
           term: "Isa na rito ang paggamit ng mga lokal na wika.",
@@ -616,6 +622,7 @@ export const tagalogLesson22: StructuredLesson = {
         {
           term: "Gaya ng pagbabasa, nakatutulong din ang pagsusulat sa pagkatuto.",
           meaning: "Like reading, writing also helps in learning.",
+          audioUrl: require("../../assets/audio/Tagalog/Gaya ng pagbabasa, nakatutulong din ang pagsusulat sa pagkatuto..m4a"),
         },
       ],
     },
@@ -664,6 +671,7 @@ export const tagalogLesson22: StructuredLesson = {
           speaker: "Noel",
           text: "Medyo kinakabahan ako, ngunit naniniwala akong magandang pagkakataon ito para matuto.",
           translation: "I am a little nervous, but I believe this is a good opportunity to learn.",
+          audioUrl: require("../../assets/audio/Tagalog/Medyo kinakabahan ako, ngunit naniniwala akong magandang pagkakataon ito para matuto..m4a"),
         },
         {
           speaker: "Mara",
@@ -674,6 +682,7 @@ export const tagalogLesson22: StructuredLesson = {
           speaker: "Noel",
           text: "Umaasa akong magkaroon ng bagong karanasan at matuto mula sa ibang kalahok.",
           translation: "I hope to gain new experiences and learn from the other participants.",
+          audioUrl: require("../../assets/audio/Tagalog/Umaasa akong magkaroon ng bagong karanasan at matuto mula sa ibang kalahok..m4a"),
         },
       ],
     },

@@ -23,6 +23,7 @@ const speaking: LessonSpeaking = {
       id: "1",
       text: "Ano-ano po ang mga kinakailangang dokumento?",
       meaning: "What are the required documents?",
+      audioUrl: require("../../assets/audio/Tagalog/Ano-ano po ang mga kinakailangang dokumento.m4a"),
     },
     // Added for Intermediate mode, from Dialogue 2; to be confirmed by the
     // lesson author.
@@ -37,6 +38,7 @@ const speaking: LessonSpeaking = {
       id: "3",
       text: "Salamat po sa inyong oras.",
       meaning: "Thank you for your time.",
+      audioUrl: require("../../assets/audio/Tagalog/Salamat po sa inyong oras..m4a"),
     },
   ],
 };
@@ -721,6 +723,7 @@ export const tagalogLesson13: StructuredLesson = {
           speaker: "Student",
           text: "Ano-ano po ang mga kinakailangang dokumento?",
           translation: "What are the required documents?",
+          audioUrl: require("../../assets/audio/Tagalog/Ano-ano po ang mga kinakailangang dokumento.m4a"),
         },
         {
           speaker: "Staff",
@@ -801,6 +804,7 @@ export const tagalogLesson13: StructuredLesson = {
           speaker: "Mika",
           text: "Salamat po sa inyong oras.",
           translation: "Thank you for your time.",
+          audioUrl: require("../../assets/audio/Tagalog/Salamat po sa inyong oras..m4a"),
         },
       ],
     },
