@@ -352,7 +352,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "Good as well. What do you do every morning?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/aga.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Aga.aac"),
     },
     {
       term: "Kulop",
@@ -366,7 +366,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "I rest in the afternoon.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kulop.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Kulop.aac"),
     },
     {
       term: "Gab-i",
@@ -385,7 +385,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "Yes, sometimes I read my lessons.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/gab-i.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Gab-i.aac"),
     },
     {
       term: "Gab-i",
@@ -404,7 +404,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "What do you do at night?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/gab-i.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Gab-i.aac"),
     },
     {
       term: "Yana",
@@ -418,7 +418,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "I do not have time today.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Buwas",
@@ -437,7 +437,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "I prepare my things for tomorrow.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
     },
     {
       term: "Kahapon",
@@ -558,6 +558,7 @@ export const warayLesson19: StructuredLesson = {
       meaning: "Later",
       pronunciation: "ha ur-hi",
       usage: "A time expression.",
+      audioUrl: require("../../assets/audio/waray/L11 Ha urhi.aac"),
     },
     {
       term: "Yana",
@@ -571,7 +572,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "I do not have time today.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
   ],
   patterns: [
@@ -788,6 +789,7 @@ export const warayLesson19: StructuredLesson = {
           speaker: "Ana",
           text: "Kumusta an imo adlaw?",
           translation: "How is your day?",
+          audioUrl: require("../../assets/audio/waray/L11 Kumusta an imo adlaw.aac"),
         },
         {
           speaker: "Ben",
@@ -992,6 +994,7 @@ export const warayLesson19: StructuredLesson = {
         {
           text: "Buwas",
           meaning: "Tomorrow",
+          audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
         },
         {
           text: "Kahapon",

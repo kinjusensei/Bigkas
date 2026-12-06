@@ -299,7 +299,7 @@ export const warayLesson14: StructuredLesson = {
     { term: "Hira", meaning: "They" },
     { term: "Kita", meaning: "We (including the listener)" },
     { term: "Kamo", meaning: "You (plural)" },
-    { term: "Hiya", meaning: "He / She" },
+    { term: "Hiya", meaning: "He / She", audioUrl: require("../../assets/audio/waray/L05 Hiya.aac") },
   ],
   greetings: [
     {
@@ -422,7 +422,7 @@ export const warayLesson14: StructuredLesson = {
           speaker: "Ben",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
       situation: "Ana and Ben: Talking About School Activities.",
@@ -459,7 +459,7 @@ export const warayLesson14: StructuredLesson = {
           speaker: "Rosa",
           text: "Damo nga salamat.",
           translation: "Thank you very much.",
-          audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L02 Damo nga salamat.aac"),
         },
       ],
       situation: "Maria and Rosa: Talking About Daily Activities.",

@@ -417,7 +417,7 @@ export const warayLesson25: StructuredLesson = {
           translation: "I am studying for our examination.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Buwas",
@@ -436,7 +436,7 @@ export const warayLesson25: StructuredLesson = {
           translation: "I will go to my grandparents' house.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
     },
     {
       term: "Yana",
@@ -455,7 +455,7 @@ export const warayLesson25: StructuredLesson = {
           translation: "I am studying for our examination.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Kanina",
@@ -482,6 +482,7 @@ export const warayLesson25: StructuredLesson = {
           translation: "She will cook later.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L11 Ha urhi.aac"),
     },
     {
       term: "Kada adlaw",
@@ -572,6 +573,7 @@ export const warayLesson25: StructuredLesson = {
       meaning: "Not yet",
       pronunciation: "wa-ray pa",
       usage: "An expression related to action and time.",
+      audioUrl: require("../../assets/audio/waray/L11 Waray pa.aac"),
     },
     {
       term: "Gihapon / pa",
@@ -616,6 +618,7 @@ export const warayLesson25: StructuredLesson = {
       meaning: "Sometimes",
       pronunciation: "u-sa-hay",
       usage: "An expression related to action and time.",
+      audioUrl: require("../../assets/audio/waray/L11 Usahay.aac"),
     },
     {
       term: "Kasagaran",

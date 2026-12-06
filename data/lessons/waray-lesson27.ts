@@ -355,7 +355,7 @@ export const warayLesson27: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson27.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Eskwelahan", meaning: "School" },
+    { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac") },
     { term: "Buruhaton", meaning: "Task" },
     { term: "Pakiana", meaning: "Question" },
     { term: "Asaynment", meaning: "Assignment" },
@@ -607,7 +607,7 @@ export const warayLesson27: StructuredLesson = {
     {
       text: "Pasayloa ako.",
       meaning: "Excuse me.",
-      audioUrl: require("../../assets/audio/Lesson Waray/pasayloa ako.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Pasayloa ako.aac"),
     },
     {
       text: "Pwede ba ako magpakiana?",
@@ -768,7 +768,7 @@ export const warayLesson27: StructuredLesson = {
           speaker: "Employee",
           text: "Maupay nga aga.",
           translation: "Good morning.",
-          audioUrl: require("../../assets/audio/Lesson Waray/maupaya nga aga.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Maupay nga aga.aac"),
         },
         {
           speaker: "Supervisor",

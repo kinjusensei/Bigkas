@@ -290,12 +290,14 @@ export const warayLesson11: StructuredLesson = {
         id: "2",
         text: "Waray pa.",
         meaning: "Not yet.",
+        audioUrl: require("../../assets/audio/waray/L11 Waray pa.aac"),
       },
       // From speaker questionnaire (Part 2), item #12: Invite someone to eat by saying, “Let's eat” in Waray.
       {
         id: "3",
         text: "Mangaon na kita.",
         meaning: "Let's eat",
+        audioUrl: require("../../assets/audio/waray/L11 Mangaon na kita.aac"),
       },
     ],
   },
@@ -312,11 +314,11 @@ export const warayLesson11: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson11.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Usahay", meaning: "Sometimes" },
-    { term: "Pag-amping", meaning: "Take care" },
-    { term: "Hulat anay", meaning: "Wait a moment" },
-    { term: "Mangaon na kita", meaning: "Let's eat" },
-    { term: "Waray pa", meaning: "Not yet" },
+    { term: "Usahay", meaning: "Sometimes", audioUrl: require("../../assets/audio/waray/L11 Usahay.aac") },
+    { term: "Pag-amping", meaning: "Take care", audioUrl: require("../../assets/audio/waray/L11 Pag-amping.aac") },
+    { term: "Hulat anay", meaning: "Wait a moment", audioUrl: require("../../assets/audio/waray/L11 Hulat anay.aac") },
+    { term: "Mangaon na kita", meaning: "Let's eat", audioUrl: require("../../assets/audio/waray/L11 Mangaon na kita.aac") },
+    { term: "Waray pa", meaning: "Not yet", audioUrl: require("../../assets/audio/waray/L11 Waray pa.aac") },
   ],
   greetings: [
     {
@@ -362,6 +364,7 @@ export const warayLesson11: StructuredLesson = {
       meaning: "Sometimes",
       pronunciation: "oo-sah-HAI",
       usage: "A time and frequency expression.",
+      audioUrl: require("../../assets/audio/waray/L11 Usahay.aac"),
     },
     {
       term: "Pirme",
@@ -398,7 +401,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "I am just resting.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Ha urhi",
@@ -417,6 +420,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "Great! See you later.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L11 Ha urhi.aac"),
     },
     {
       term: "Kanina",
@@ -442,7 +446,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "See you tomorrow.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
     },
     {
       term: "Na",
@@ -469,6 +473,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "I have not gone yet.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L11 Waray pa.aac"),
     },
     {
       term: "Kumusta an imo adlaw?",
@@ -487,6 +492,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "How was your day?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L11 Kumusta an imo adlaw.aac"),
     },
     {
       term: "Ano an imo ginbubuhat?",
@@ -561,13 +567,14 @@ export const warayLesson11: StructuredLesson = {
       meaning: "Let's eat",
       pronunciation: "mah-ngah-OHN nah KEE-tah",
       usage: "A conversation expression.",
+      audioUrl: require("../../assets/audio/waray/L11 Mangaon na kita.aac"),
     },
     {
       term: "Hulat anay",
       meaning: "Wait a moment",
       pronunciation: "HOO-laht AH-nai",
       usage: "A conversation expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/hulat anay.aac"),
+      audioUrl: require("../../assets/audio/waray/L11 Hulat anay.aac"),
     },
     {
       term: "Kitaay kita ha urhi",
@@ -604,6 +611,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "Okay, take care!",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L11 Pag-amping.aac"),
     },
   ],
   patterns: [
@@ -638,6 +646,7 @@ export const warayLesson11: StructuredLesson = {
       text: "Kumusta an imo adlaw?",
       meaning: "How was your day?",
       pronunciation: "koo-MOOS-tah ahn EE-moh AHD-lahw",
+      audioUrl: require("../../assets/audio/waray/L11 Kumusta an imo adlaw.aac"),
     },
     {
       text: "Ano an imo ginbuhat yana nga adlaw?",
@@ -678,6 +687,7 @@ export const warayLesson11: StructuredLesson = {
       text: "Waray pa.",
       meaning: "Not yet.",
       pronunciation: "wah-RAI pah",
+      audioUrl: require("../../assets/audio/waray/L11 Waray pa.aac"),
     },
     {
       text: "Oo, kinaon na ako.",
@@ -807,6 +817,7 @@ export const warayLesson11: StructuredLesson = {
           speaker: "Ana",
           text: "Kumusta an imo adlaw?",
           translation: "How was your day?",
+          audioUrl: require("../../assets/audio/waray/L11 Kumusta an imo adlaw.aac"),
         },
         {
           speaker: "Maria",
@@ -945,6 +956,7 @@ export const warayLesson11: StructuredLesson = {
         {
           text: "Kumusta an imo adlaw?",
           meaning: "How was your day?",
+          audioUrl: require("../../assets/audio/waray/L11 Kumusta an imo adlaw.aac"),
         },
         {
           text: "Kumusta ka yana?",
@@ -1061,6 +1073,7 @@ export const warayLesson11: StructuredLesson = {
         {
           text: "Mangaon na kita.",
           meaning: "Let's eat.",
+          audioUrl: require("../../assets/audio/waray/L11 Mangaon na kita.aac"),
         },
         {
           text: "Mag-upod kita.",

@@ -291,13 +291,14 @@ export const warayLesson10: StructuredLesson = {
           translation: "Okay.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L05 Sangkay.aac"),
     },
     {
       term: "Pamilya",
       meaning: "Family",
       pronunciation: "pah-MEEL-yah",
       usage: "From this lesson's word list: people and relationships.",
-      audioUrl: require("../../assets/audio/Lesson Waray/pamilya.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac"),
     },
     {
       term: "Tatay",
@@ -311,7 +312,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "This is my father.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/tatay.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Tatay.aac"),
     },
     {
       term: "Nanay",
@@ -330,7 +331,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "This is my mother.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/nanay.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Nanay.aac"),
     },
     {
       term: "Bugto",
@@ -344,7 +345,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "This is my brother/sister. / This is my brother or sister.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/bugto.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
     },
     {
       term: "Magurang",
@@ -464,7 +465,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is my friend, Daniel.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/hiya.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Hiya.aac"),
     },
     {
       term: "Akon",
@@ -561,6 +562,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "I am happy to meet you.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L01 Ngaran.aac"),
     },
     {
       term: "Gihapon",
@@ -573,7 +575,7 @@ export const warayLesson10: StructuredLesson = {
       meaning: "Together",
       pronunciation: "mahg-OO-pod",
       usage: "Used when introducing people.",
-      audioUrl: require("../../assets/audio/Lesson Waray/mag-upod.aac"),
+      audioUrl: require("../../assets/audio/waray/L11 Mag-upod.aac"),
     },
     {
       term: "Kilala",
@@ -610,6 +612,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L10 Buotan.aac"),
     },
     {
       term: "Mahigalaon",
@@ -659,6 +662,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L10 Maduruto.aac"),
     },
     {
       term: "Bata",
@@ -684,6 +688,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He or she is happy.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac"),
     },
     {
       term: "Matahom",
@@ -734,7 +739,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is my friend, Daniel.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/hiya.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Hiya.aac"),
     },
     {
       term: "Akon",
@@ -831,6 +836,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "I am happy to meet you.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L01 Ngaran.aac"),
     },
     {
       term: "Gihapon",
@@ -843,7 +849,7 @@ export const warayLesson10: StructuredLesson = {
       meaning: "Together",
       pronunciation: "mahg-OO-pod",
       usage: "Used when introducing people.",
-      audioUrl: require("../../assets/audio/Lesson Waray/mag-upod.aac"),
+      audioUrl: require("../../assets/audio/waray/L11 Mag-upod.aac"),
     },
     {
       term: "Kilala",

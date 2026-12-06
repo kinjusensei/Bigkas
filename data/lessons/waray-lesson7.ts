@@ -276,6 +276,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "And this one?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Pula.aac"),
     },
     {
       term: "Asul",
@@ -294,6 +295,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "This is blue.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Asul.aac"),
     },
     {
       term: "Dilaw",
@@ -338,6 +340,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "My bag is black.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Itom.aac"),
     },
     {
       term: "Puti",
@@ -430,6 +433,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "This is a square.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Kwadrado.aac"),
     },
     {
       term: "Rektanggulo",
@@ -604,6 +608,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",
@@ -622,6 +627,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "Nice!",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Gutiay.aac"),
     },
     {
       term: "Bag-o",
@@ -756,6 +762,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",
@@ -774,6 +781,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "Nice!",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Gutiay.aac"),
     },
     {
       term: "Bag-o",
@@ -957,7 +965,7 @@ export const warayLesson7: StructuredLesson = {
           speaker: "Ana",
           text: "Salamat!",
           translation: "Thank you!",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
       situation: "Ana and Ben: Asking About Colors.",
@@ -1020,6 +1028,7 @@ export const warayLesson7: StructuredLesson = {
           speaker: "Liza",
           text: "Maupay!",
           translation: "Nice!",
+          audioUrl: require("../../assets/audio/waray/L10 Maupay.aac"),
         },
       ],
       situation: "Liza and Mark: Describing Objects.",
@@ -1035,10 +1044,12 @@ export const warayLesson7: StructuredLesson = {
         {
           text: "Pula",
           meaning: "Red",
+          audioUrl: require("../../assets/audio/waray/L07 Pula.aac"),
         },
         {
           text: "Asul",
           meaning: "Blue",
+          audioUrl: require("../../assets/audio/waray/L07 Asul.aac"),
         },
         {
           text: "Dilaw",
@@ -1051,6 +1062,7 @@ export const warayLesson7: StructuredLesson = {
         {
           text: "Itom",
           meaning: "Black",
+          audioUrl: require("../../assets/audio/waray/L07 Itom.aac"),
         },
         {
           text: "Puti",
@@ -1115,6 +1127,7 @@ export const warayLesson7: StructuredLesson = {
         {
           text: "Kuwadrado",
           meaning: "Square",
+          audioUrl: require("../../assets/audio/waray/L07 Kwadrado.aac"),
         },
         {
           text: "Rektanggulo",

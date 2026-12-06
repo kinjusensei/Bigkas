@@ -264,7 +264,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Your family is lovely.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pamilya.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac"),
     },
     {
       term: "Tatay",
@@ -283,7 +283,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "This is my father.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/tatay.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Tatay.aac"),
     },
     {
       term: "Nanay",
@@ -302,7 +302,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "This is my mother.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/nanay.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Nanay.aac"),
     },
     {
       term: "Kag-anak",
@@ -382,7 +382,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Yes, I have two siblings.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/bugto.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
     },
     {
       term: "Magurang",
@@ -560,7 +560,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "It is nice for the family to be together.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/mag-upod.aac"),
+      audioUrl: require("../../assets/audio/waray/L11 Mag-upod.aac"),
     },
     {
       term: "Akon",
@@ -746,7 +746,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "It is nice for the family to be together.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/mag-upod.aac"),
+      audioUrl: require("../../assets/audio/waray/L11 Mag-upod.aac"),
     },
   ],
   patterns: [
@@ -953,6 +953,7 @@ export const warayLesson5: StructuredLesson = {
           speaker: "Mia",
           text: "Maupay!",
           translation: "Nice!",
+          audioUrl: require("../../assets/audio/waray/L10 Maupay.aac"),
         },
       ],
       situation: "Mia and Carlo: Asking About Siblings.",
@@ -999,10 +1000,12 @@ export const warayLesson5: StructuredLesson = {
         {
           text: "Tatay",
           meaning: "Father",
+          audioUrl: require("../../assets/audio/waray/L05 Tatay.aac"),
         },
         {
           text: "Nanay",
           meaning: "Mother",
+          audioUrl: require("../../assets/audio/waray/L05 Nanay.aac"),
         },
         {
           text: "Anak",
@@ -1011,6 +1014,7 @@ export const warayLesson5: StructuredLesson = {
         {
           text: "Bugto",
           meaning: "Sibling",
+          audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
         },
         {
           text: "Lolo",

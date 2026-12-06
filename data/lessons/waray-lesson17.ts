@@ -306,7 +306,7 @@ export const warayLesson17: StructuredLesson = {
         id: "3",
         text: "Damo nga salamat.",
         meaning: "Thank you very much.",
-        audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
+        audioUrl: require("../../assets/audio/waray/L02 Damo nga salamat.aac"),
       },
     ],
   },
@@ -323,9 +323,9 @@ export const warayLesson17: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson17.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Kan-on", meaning: "Cooked rice" },
-    { term: "Isda", meaning: "Fish" },
-    { term: "Tubig", meaning: "Water" },
+    { term: "Kan-on", meaning: "Cooked rice", audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac") },
+    { term: "Isda", meaning: "Fish", audioUrl: require("../../assets/audio/waray/L06 Isda.aac") },
+    { term: "Tubig", meaning: "Water", audioUrl: require("../../assets/audio/waray/L06 Tubig.aac") },
     { term: "Restawrant", meaning: "Restaurant" },
     { term: "Bayranan", meaning: "Bill" },
   ],
@@ -347,6 +347,7 @@ export const warayLesson17: StructuredLesson = {
           translation: "Just water, please.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Tubig.aac"),
     },
     {
       term: "Gatas",
@@ -581,7 +582,7 @@ export const warayLesson17: StructuredLesson = {
     {
       text: "Pira?",
       meaning: "How many?",
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       text: "Pira ini nga pagkaon?",
@@ -602,7 +603,7 @@ export const warayLesson17: StructuredLesson = {
     {
       text: "Damo nga salamat",
       meaning: "Thank you very much",
-      audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Damo nga salamat.aac"),
     },
     {
       text: "Hulat anay, alayon",
@@ -649,7 +650,7 @@ export const warayLesson17: StructuredLesson = {
           speaker: "Customer",
           text: "Maupay nga aga.",
           translation: "Good morning.",
-          audioUrl: require("../../assets/audio/Lesson Waray/maupaya nga aga.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Maupay nga aga.aac"),
         },
         {
           speaker: "Server",
@@ -763,13 +764,13 @@ export const warayLesson17: StructuredLesson = {
           speaker: "Carlo",
           text: "Damo nga salamat.",
           translation: "Thank you very much.",
-          audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L02 Damo nga salamat.aac"),
         },
         {
           speaker: "Server",
           text: "Waray sapayan.",
           translation: "You're welcome.",
-          audioUrl: require("../../assets/audio/Lesson Waray/waray sapayan.aac"),
+          audioUrl: require("../../assets/audio/waray/L02 Waray sapayan.aac"),
         },
       ],
       situation: "Carlo and Mark and Server: Asking for the Bill.",

@@ -323,8 +323,8 @@ export const warayLesson20: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson20.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Buotan", meaning: "Kind" },
-    { term: "Mahusay", meaning: "Beautiful" },
+    { term: "Buotan", meaning: "Kind", audioUrl: require("../../assets/audio/waray/L10 Buotan.aac") },
+    { term: "Mahusay", meaning: "Beautiful", audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac") },
     { term: "Mahal", meaning: "Expensive" },
     { term: "Mabug-at", meaning: "Heavy" },
     { term: "Halapad", meaning: "Wide" },
@@ -442,6 +442,7 @@ export const warayLesson20: StructuredLesson = {
           translation: "The market is far.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L12 Hirayo.aac"),
     },
     {
       term: "Hirani",
@@ -460,6 +461,7 @@ export const warayLesson20: StructuredLesson = {
           translation: "Is there a beach nearby?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L12 Hirani.aac"),
     },
     {
       term: "Mapaso",
@@ -658,6 +660,7 @@ export const warayLesson20: StructuredLesson = {
           translation: "That bag is bigger.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L09 Hain.aac"),
     },
     {
       term: "Ano an hitsura hini?",
@@ -1082,7 +1085,7 @@ export const warayLesson20: StructuredLesson = {
           speaker: "Resident",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
     },

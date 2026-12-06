@@ -302,12 +302,14 @@ export const warayLesson8: StructuredLesson = {
           translation: "The bird is flying.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L08 Tamsi.aac"),
     },
     {
       term: "Manok",
       meaning: "Chicken",
       pronunciation: "MA-nok",
       usage: "A common animal.",
+      audioUrl: require("../../assets/audio/waray/L06 Manok.aac"),
     },
     {
       term: "Pato",
@@ -425,6 +427,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The fish is in the water.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Isda.aac"),
     },
     {
       term: "Pating",
@@ -510,6 +513,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "Yes, there are many trees and flowers.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L08 Kahoy.aac"),
     },
     {
       term: "Bulak",
@@ -553,6 +557,7 @@ export const warayLesson8: StructuredLesson = {
       meaning: "Root",
       pronunciation: "GA-mut",
       usage: "From this lesson's word list: plants and flowers.",
+      audioUrl: require("../../assets/audio/waray/L08 Gamut.aac"),
     },
     {
       term: "Prutas",
@@ -596,7 +601,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The sun is shining.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 adlaw.aac"),
     },
     {
       term: "Bulan",
@@ -647,6 +652,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The sea is beautiful.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L08 Dagat.aac"),
     },
     {
       term: "Salog",
@@ -666,6 +672,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The mountain is big.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L08 Bukid.aac"),
     },
     {
       term: "Kagurangan",
@@ -684,6 +691,7 @@ export const warayLesson8: StructuredLesson = {
       meaning: "Stone",
       pronunciation: "BA-to",
       usage: "From this lesson's word list: elements of nature.",
+      audioUrl: require("../../assets/audio/waray/L08 Bato.aac"),
     },
     {
       term: "Kalayo",
@@ -703,6 +711,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The dog is big.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",
@@ -721,6 +730,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "Is it small?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Gutiay.aac"),
     },
     {
       term: "Malaksi",
@@ -763,6 +773,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "It is a beautiful animal.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac"),
     },
     {
       term: "Makusog",
@@ -822,6 +833,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The dog is big.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",
@@ -840,6 +852,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "Is it small?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L07 Gutiay.aac"),
     },
     {
       term: "Malaksi",
@@ -882,6 +895,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "It is a beautiful animal.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac"),
     },
     {
       term: "Makusog",
@@ -1193,6 +1207,7 @@ export const warayLesson8: StructuredLesson = {
         {
           text: "Manok",
           meaning: "Chicken",
+          audioUrl: require("../../assets/audio/waray/L06 Manok.aac"),
         },
         {
           text: "Baka",
@@ -1209,10 +1224,12 @@ export const warayLesson8: StructuredLesson = {
         {
           text: "Isda",
           meaning: "Fish",
+          audioUrl: require("../../assets/audio/waray/L06 Isda.aac"),
         },
         {
           text: "Tamsi",
           meaning: "Bird",
+          audioUrl: require("../../assets/audio/waray/L08 Tamsi.aac"),
         },
       ],
     },
@@ -1273,6 +1290,7 @@ export const warayLesson8: StructuredLesson = {
         {
           text: "Kahoy",
           meaning: "Tree",
+          audioUrl: require("../../assets/audio/waray/L08 Kahoy.aac"),
         },
         {
           text: "Bulak",

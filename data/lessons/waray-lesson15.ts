@@ -320,8 +320,8 @@ export const warayLesson15: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
     { term: "Nagbabasa", meaning: "Is reading" },
-    { term: "Malipayon", meaning: "Happy" },
-    { term: "Dako", meaning: "Big" },
+    { term: "Malipayon", meaning: "Happy", audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac") },
+    { term: "Dako", meaning: "Big", audioUrl: require("../../assets/audio/waray/L07 Dako.aac") },
     { term: "Hin libro", meaning: "A book" },
     { term: "An balay", meaning: "The house" },
   ],

@@ -710,6 +710,7 @@ export const warayLesson24: StructuredLesson = {
       meaning: "Sometimes",
       pronunciation: "u-sa-hay",
       usage: "An expression for adding details.",
+      audioUrl: require("../../assets/audio/waray/L11 Usahay.aac"),
     },
     {
       term: "Kasagaran",

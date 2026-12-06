@@ -300,7 +300,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "Okay, just one.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/usa.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Usa.aac"),
     },
     {
       term: "Duha",
@@ -319,7 +319,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "Ah, there is a two-year difference between us.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/duha.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Duha.aac"),
     },
     {
       term: "Tulo",
@@ -333,7 +333,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "Three books",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/tulo.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Tulo.aac"),
     },
     {
       term: "Upat",
@@ -347,7 +347,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "Four people",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/upat.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Upat.aac"),
     },
     {
       term: "Lima",
@@ -366,35 +366,35 @@ export const warayLesson3: StructuredLesson = {
           translation: "There are five pencils.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/lima.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Lima.aac"),
     },
     {
       term: "Unom",
       meaning: "Six",
       pronunciation: "u-nom",
       usage: "Number: 6",
-      audioUrl: require("../../assets/audio/Lesson Waray/unom.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Unom.aac"),
     },
     {
       term: "Pito",
       meaning: "Seven",
       pronunciation: "pi-to",
       usage: "Number: 7",
-      audioUrl: require("../../assets/audio/Lesson Waray/pito.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pito.aac"),
     },
     {
       term: "Walo",
       meaning: "Eight",
       pronunciation: "wa-lo",
       usage: "Number: 8",
-      audioUrl: require("../../assets/audio/Lesson Waray/walo.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Walo.aac"),
     },
     {
       term: "Siyam",
       meaning: "Nine",
       pronunciation: "si-yam",
       usage: "Number: 9",
-      audioUrl: require("../../assets/audio/Lesson Waray/siyam.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Siyam.aac"),
     },
     {
       term: "Napulo",
@@ -408,7 +408,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "Ten students",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/napulo.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Napulo.aac"),
     },
     {
       term: "Onse",
@@ -628,7 +628,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "I am eighteen years old. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       term: "Pira?",
@@ -647,7 +647,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "I am eighteen years old. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       term: "Edad",
@@ -754,7 +754,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "I am eighteen years old. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       term: "Pira?",
@@ -773,7 +773,7 @@ export const warayLesson3: StructuredLesson = {
           translation: "I am eighteen years old. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       term: "Edad",
@@ -889,7 +889,7 @@ export const warayLesson3: StructuredLesson = {
     {
       text: "Pira?",
       meaning: "How many?",
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       text: "Pira hira?",
@@ -1039,7 +1039,7 @@ export const warayLesson3: StructuredLesson = {
           speaker: "Juan",
           text: "Salamat!",
           translation: "Thank you!",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
       situation: "Asking about quantities. Counting objects. Using numbers in simple exchanges.",
@@ -1077,7 +1077,7 @@ export const warayLesson3: StructuredLesson = {
           speaker: "Vendor",
           text: "Salamat!",
           translation: "Thank you!",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
       situation: "Asking about prices. Understanding number expressions. Using numbers while shopping.",

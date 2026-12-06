@@ -394,6 +394,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "I agree with that. In my opinion, we need to consider each student's situation.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       term: "Nauyon ako ha imo",

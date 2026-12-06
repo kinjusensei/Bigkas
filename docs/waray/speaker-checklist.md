@@ -438,3 +438,16 @@ Same word tested in two lessons:
 - L27 #2 and L30 #5 have the same prompt ("Which expression means “Can you
   help me?”"). L30 #19 ("What does “Matahom an lugar” mean?") is the same
   prompt as Intermediate L20.
+
+# Recordings vs app text
+
+New recordings in assets/audio/waray whose words differ from the app text.
+They are not connected; the app text was not changed.
+
+- Pwede vs Puydi (L2, L12, L27): recording says Puydi
+  ("L02 Puydi mo ba ako buligan.aac"; the app sentence is "Pwede mo ba ako
+  buligan?").
+- singbahan vs Simbahan (L12): recording says Simbahan ("L12 Simbahan.aac";
+  the app has "singbahan").
+- An akon ngaran hi Ana (app) vs hi Maria (recording) ("L01 An akon ngaran hi
+  Maria.aac").

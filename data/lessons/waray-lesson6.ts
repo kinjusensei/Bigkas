@@ -258,12 +258,14 @@ export const warayLesson6: StructuredLesson = {
           translation: "I want rice and fish.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac"),
     },
     {
       term: "Bugas",
       meaning: "Uncooked rice",
       pronunciation: "BU-gas",
       usage: "A common food.",
+      audioUrl: require("../../assets/audio/waray/L06 Bugas.aac"),
     },
     {
       term: "Tinapay",
@@ -288,6 +290,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Do you also want vegetables?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Isda.aac"),
     },
     {
       term: "Karne",
@@ -312,6 +315,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Yes, there is still rice and chicken.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Manok.aac"),
     },
     {
       term: "Baboy",
@@ -367,6 +371,7 @@ export const warayLesson6: StructuredLesson = {
       meaning: "Salt",
       pronunciation: "A-sin",
       usage: "A common food.",
+      audioUrl: require("../../assets/audio/waray/L06 Asin.aac"),
     },
     {
       term: "Asukar",
@@ -379,6 +384,7 @@ export const warayLesson6: StructuredLesson = {
       meaning: "Oil",
       pronunciation: "LA-na",
       usage: "A common food.",
+      audioUrl: require("../../assets/audio/waray/L06 Lana.aac"),
     },
     {
       term: "Saging",
@@ -472,6 +478,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I bought tomatoes.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Kamatis.aac"),
     },
     {
       term: "Sibuyas",
@@ -538,6 +545,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I want water.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Tubig.aac"),
     },
     {
       term: "Gatas",
@@ -645,6 +653,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
     },
     {
       term: "Kumaon",
@@ -797,6 +806,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
     },
     {
       term: "Kumaon",
@@ -1139,14 +1149,17 @@ export const warayLesson6: StructuredLesson = {
         {
           text: "Kan-on",
           meaning: "Cooked rice",
+          audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac"),
         },
         {
           text: "Isda",
           meaning: "Fish",
+          audioUrl: require("../../assets/audio/waray/L06 Isda.aac"),
         },
         {
           text: "Manok",
           meaning: "Chicken",
+          audioUrl: require("../../assets/audio/waray/L06 Manok.aac"),
         },
         {
           text: "Itlog",

@@ -375,6 +375,7 @@ export const warayLesson28: StructuredLesson = {
       meaning: "Happy",
       pronunciation: "Ma-li-pa-yon",
       usage: "From this lesson's word list: descriptive vocabulary.",
+      audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac"),
     },
     {
       term: "Nasusubo",
@@ -417,6 +418,7 @@ export const warayLesson28: StructuredLesson = {
       meaning: "Quiet",
       pronunciation: "Hi-lom",
       usage: "From this lesson's word list: descriptive vocabulary.",
+      audioUrl: require("../../assets/audio/waray/L10 Hilom.aac"),
     },
     {
       term: "Matawo",

@@ -310,7 +310,7 @@ export const warayLesson18: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson18.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Merkado", meaning: "Market" },
+    { term: "Merkado", meaning: "Market", audioUrl: require("../../assets/audio/waray/L12 Merkado.aac") },
     { term: "Sukli", meaning: "Change" },
     { term: "Barato", meaning: "Inexpensive" },
     { term: "Mahal", meaning: "Expensive" },
@@ -334,7 +334,7 @@ export const warayLesson18: StructuredLesson = {
           translation: "This is two hundred pesos.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/pira.aac"),
+      audioUrl: require("../../assets/audio/waray/L03 Pira.aac"),
     },
     {
       term: "Ini",
@@ -553,7 +553,7 @@ export const warayLesson18: StructuredLesson = {
     {
       text: "Salamat.",
       meaning: "Thank you.",
-      audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
     },
     {
       text: "Pira an presyo hini nga bado?",
@@ -641,7 +641,7 @@ export const warayLesson18: StructuredLesson = {
           speaker: "Customer",
           text: "Maupay nga aga.",
           translation: "Good morning.",
-          audioUrl: require("../../assets/audio/Lesson Waray/maupaya nga aga.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Maupay nga aga.aac"),
         },
         {
           speaker: "Seller",
@@ -688,7 +688,7 @@ export const warayLesson18: StructuredLesson = {
           speaker: "Seller",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
     },
@@ -700,7 +700,7 @@ export const warayLesson18: StructuredLesson = {
           speaker: "Customer",
           text: "Maupay nga aga.",
           translation: "Good morning.",
-          audioUrl: require("../../assets/audio/Lesson Waray/maupaya nga aga.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Maupay nga aga.aac"),
         },
         {
           speaker: "Seller",
@@ -752,7 +752,7 @@ export const warayLesson18: StructuredLesson = {
           speaker: "Customer",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
     },
@@ -804,7 +804,7 @@ export const warayLesson18: StructuredLesson = {
           speaker: "Customer",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/Lesson Waray/salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
       instructions: "The number expressions in these dialogues are examples. Learners should also recognize that prices and number forms may be expressed differently by individual speakers.",
@@ -1005,6 +1005,7 @@ export const warayLesson18: StructuredLesson = {
         {
           text: "Salamat.",
           meaning: "Thank you.",
+          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
         },
       ],
     },

@@ -443,7 +443,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "It is Monday today.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 adlaw.aac"),
     },
     {
       term: "Semana",
@@ -496,7 +496,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "Do we have class today?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Buwas",
@@ -515,7 +515,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "Yes, I will go.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
     },
     {
       term: "Kahapon",
@@ -615,7 +615,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "At seven in the morning.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/aga.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Aga.aac"),
     },
     {
       term: "Kulop",
@@ -634,14 +634,14 @@ export const warayLesson4: StructuredLesson = {
           translation: "At three in the afternoon.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kulop.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Kulop.aac"),
     },
     {
       term: "Gab-i",
       meaning: "Evening / Night",
       pronunciation: "GAB-i",
       usage: "From this lesson's word list: time vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/gab-i.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Gab-i.aac"),
     },
     {
       term: "Sayo",
@@ -673,13 +673,14 @@ export const warayLesson4: StructuredLesson = {
           translation: "Yes, we have class.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Ha urhi",
       meaning: "Later",
       pronunciation: "ha UR-hi",
       usage: "From this lesson's word list: time vocabulary.",
+      audioUrl: require("../../assets/audio/waray/L11 Ha urhi.aac"),
     },
     {
       term: "Antes",
@@ -719,7 +720,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "It is Monday today.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Alas-una",
@@ -850,7 +851,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "It is Monday today.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 adlaw.aac"),
     },
     {
       term: "Semana",
@@ -903,7 +904,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "Do we have class today?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/yana.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Yana.aac"),
     },
     {
       term: "Buwas",
@@ -922,7 +923,7 @@ export const warayLesson4: StructuredLesson = {
           translation: "Yes, I will go.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/buwas.aac"),
+      audioUrl: require("../../assets/audio/waray/L04 Buwas.aac"),
     },
     {
       term: "Kahapon",

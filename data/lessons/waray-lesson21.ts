@@ -380,7 +380,7 @@ export const warayLesson21: StructuredLesson = {
     { term: "Nalilipay", meaning: "Happy" },
     { term: "Nasusubo", meaning: "Sad" },
     { term: "Nabababaraka", meaning: "Worried" },
-    { term: "Nauyon ako", meaning: "I agree" },
+    { term: "Nauyon ako", meaning: "I agree", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
     { term: "Tungod kay", meaning: "Because" },
   ],
   greetings: [
@@ -480,6 +480,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I agree with you.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       term: "Diri ako nauyon",
@@ -560,7 +561,7 @@ export const warayLesson21: StructuredLesson = {
       meaning: "Perhaps / Maybe",
       pronunciation: "ba-ngin",
       usage: "An expression for giving opinions.",
-      audioUrl: require("../../assets/audio/Lesson Waray/bangin.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Bangin.aac"),
     },
     {
       term: "Tinuod?",
@@ -760,6 +761,7 @@ export const warayLesson21: StructuredLesson = {
     {
       text: "Nauyon ako.",
       meaning: "I agree.",
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       text: "Diri ako nauyon.",
@@ -1094,6 +1096,7 @@ export const warayLesson21: StructuredLesson = {
         {
           text: "Nauyon ako.",
           meaning: "I agree.",
+          audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
         },
         {
           text: "Diri ako nauyon.",

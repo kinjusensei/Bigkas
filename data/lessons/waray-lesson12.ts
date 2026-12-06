@@ -304,11 +304,11 @@ export const warayLesson12: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson12.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Hirani", meaning: "Near" },
-    { term: "Hirayo", meaning: "Far" },
-    { term: "Luyo", meaning: "Behind" },
-    { term: "Tuo", meaning: "Right" },
-    { term: "Wala", meaning: "Left" },
+    { term: "Hirani", meaning: "Near", audioUrl: require("../../assets/audio/waray/L12 Hirani.aac") },
+    { term: "Hirayo", meaning: "Far", audioUrl: require("../../assets/audio/waray/L12 Hirayo.aac") },
+    { term: "Luyo", meaning: "Behind", audioUrl: require("../../assets/audio/waray/L12 Luyo.aac") },
+    { term: "Tuo", meaning: "Right", audioUrl: require("../../assets/audio/waray/L12 Tuo.aac") },
+    { term: "Wala", meaning: "Left", audioUrl: require("../../assets/audio/waray/L12 Wala.aac") },
   ],
   greetings: [
     {
@@ -474,6 +474,7 @@ export const warayLesson12: StructuredLesson = {
       text: "Diretso la.",
       meaning: "Go straight ahead. / Just go straight.",
       pronunciation: "dee-REHT-soh lah",
+      audioUrl: require("../../assets/audio/waray/L12 Diretso la.aac"),
     },
     {
       text: "Liko ha tuo.",
@@ -624,13 +625,13 @@ export const warayLesson12: StructuredLesson = {
           speaker: "Mark",
           text: "Damo nga salamat!",
           translation: "Thank you very much!",
-          audioUrl: require("../../assets/audio/Lesson Waray/damo nga salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L02 Damo nga salamat.aac"),
         },
         {
           speaker: "Resident",
           text: "Waray sapayan.",
           translation: "You're welcome.",
-          audioUrl: require("../../assets/audio/Lesson Waray/waray sapayan.aac"),
+          audioUrl: require("../../assets/audio/waray/L02 Waray sapayan.aac"),
         },
       ],
       situation: "Mark and Resident: Finding the Market.",
@@ -800,6 +801,7 @@ export const warayLesson12: StructuredLesson = {
         {
           text: "Diretso la.",
           meaning: "Just go straight.",
+          audioUrl: require("../../assets/audio/waray/L12 Diretso la.aac"),
         },
         {
           text: "Liko ha tuo.",
