@@ -109,10 +109,10 @@ export const warayLesson1: StructuredLesson = {
     instructions: "Match each Waray expression with its English meaning.",
     pairs: [
       { id: "1", term: "Maupay nga kulop", answer: "Good afternoon" },
-      { id: "2", term: "Salamat", answer: "Thank you" },
+      { id: "2", term: "Salamat", answer: "Thank you", audioUrl: require("../../assets/audio/waray/L01 Salamat.aac") },
       { id: "3", term: "Kumusta ka?", answer: "How are you?" },
       { id: "4", term: "Maupay nga gab-i", answer: "Good evening" },
-      { id: "5", term: "Makadi na ako", answer: "Goodbye" },
+      { id: "5", term: "Makadi na ako", answer: "Goodbye", audioUrl: require("../../assets/audio/waray/L01 Makadi na ako.aac") },
     ],
     distractors: ["Good morning","You're welcome","I am fine","Where are you from?"],
   },
@@ -366,7 +366,7 @@ export const warayLesson1: StructuredLesson = {
           translation: "I'm fine. Thank you. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
     },
     {
       term: "Damo nga salamat.",
@@ -408,7 +408,7 @@ export const warayLesson1: StructuredLesson = {
           translation: "No, I am not okay.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/diri.aac"),
+      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
     },
     {
       term: "Alayon",
@@ -792,7 +792,7 @@ export const warayLesson1: StructuredLesson = {
           translation: "I'm fine. Thank you. And you?",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
     },
     {
       term: "Damo nga salamat.",
@@ -834,7 +834,7 @@ export const warayLesson1: StructuredLesson = {
           translation: "No, I am not okay.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/diri.aac"),
+      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
     },
     {
       term: "Alayon",

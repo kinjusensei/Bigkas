@@ -68,7 +68,7 @@ export const warayLesson30: StructuredLesson = {
     // From speaker questionnaire (Part 3), item #1.
     { term: "Salamat", meaning: "Thank you", audioUrl: require("../../assets/audio/waray/L30 Salamat.aac") },
     { term: "Bugto", meaning: "Sibling", audioUrl: require("../../assets/audio/waray/L30 Bugto.aac") },
-    { term: "Kan-on", meaning: "Cooked rice", audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac") },
+    { term: "Kan-on", meaning: "Cooked rice", audioUrl: require("../../assets/audio/waray/L30 Kan-on.aac") },
     { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac") },
     { term: "Kakulop", meaning: "Yesterday", audioUrl: require("../../assets/audio/waray/L30 Kakulop.aac") },
   ],
@@ -79,10 +79,10 @@ export const warayLesson30: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      { id: "1", term: "Salamat", answer: "Thank you" },
-      { id: "2", term: "Bugto", answer: "Sibling" },
-      { id: "3", term: "Kan-on", answer: "Cooked rice" },
-      { id: "4", term: "Eskwelahan", answer: "School" },
+      { id: "1", term: "Salamat", answer: "Thank you", audioUrl: require("../../assets/audio/waray/L30 Salamat.aac") },
+      { id: "2", term: "Bugto", answer: "Sibling", audioUrl: require("../../assets/audio/waray/L30 Bugto.aac") },
+      { id: "3", term: "Kan-on", answer: "Cooked rice", audioUrl: require("../../assets/audio/waray/L30 Kan-on.aac") },
+      { id: "4", term: "Eskwelahan", answer: "School", audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac") },
       { id: "5", term: "Kakulop", answer: "Yesterday" },
     ],
     // From speaker questionnaire (Part 3): its extra options.
@@ -123,7 +123,7 @@ export const warayLesson30: StructuredLesson = {
         prompt: "Which expression means “I agree”?",
         options: [
           { key: "A", text: "Diri ako nauyon." },
-          { key: "B", text: "Nauyon ako." },
+          { key: "B", text: "Nauyon ako.", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
           { key: "C", text: "Nabababaraka ako." },
           { key: "D", text: "Nasusubo ako." },
         ],
@@ -134,7 +134,7 @@ export const warayLesson30: StructuredLesson = {
         id: 4,
         prompt: "Which expression means “Can you help me?”",
         options: [
-          { key: "A", text: "Puydi mo ba ako buligan?" },
+          { key: "A", text: "Puydi mo ba ako buligan?", audioUrl: require("../../assets/audio/waray/L02 Puydi mo ba ako buligan.aac") },
           { key: "B", text: "Pira an imo edad?" },
           { key: "C", text: "Hain an eskwelahan?" },
           { key: "D", text: "Ano an imo ngaran?" },
@@ -255,7 +255,7 @@ export const warayLesson30: StructuredLesson = {
           { key: "A", text: "Kami" },
           { key: "B", text: "Kita" },
           { key: "C", text: "Hira" },
-          { key: "D", text: "Hiya" },
+          { key: "D", text: "Hiya", audioUrl: require("../../assets/audio/waray/L05 Hiya.aac") },
         ],
         answerKey: "B",
       },
@@ -267,7 +267,7 @@ export const warayLesson30: StructuredLesson = {
           { key: "A", text: "Ngan" },
           { key: "B", text: "Pero" },
           { key: "C", text: "Kay" },
-          { key: "D", text: "Kon" },
+          { key: "D", text: "Kun", audioUrl: require("../../assets/audio/waray/kun.aac") },
         ],
         answerKey: "B",
       },

@@ -121,8 +121,8 @@ export const warayLesson5: StructuredLesson = {
         prompt: "What is the Waray word for family?",
         options: [
           { key: "A", text: "Balay" },
-          { key: "B", text: "Pamilya" },
-          { key: "C", text: "Bugto" },
+          { key: "B", text: "Pamilya", audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac") },
+          { key: "C", text: "Bugto", audioUrl: require("../../assets/audio/waray/L05 Bugto.aac") },
           { key: "D", text: "Kapamilya" },
         ],
         answerKey: "B",
@@ -264,7 +264,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Your family is lovely.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/pamilya.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac"),
     },
     {
       term: "Tatay",
@@ -382,7 +382,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Yes, I have two siblings.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L30 Bugto.aac"),
+      audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
     },
     {
       term: "Magurang",
@@ -1014,7 +1014,7 @@ export const warayLesson5: StructuredLesson = {
         {
           text: "Bugto",
           meaning: "Sibling",
-          audioUrl: require("../../assets/audio/waray/L30 Bugto.aac"),
+          audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
         },
         {
           text: "Lolo",

@@ -4,6 +4,8 @@ import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { LessonMatchActivity } from "../../types/structuredLesson";
 import { buildChips } from "../../utils/distractors";
 import { LESSON_COLORS, lessonStyles, MIN_TOUCH } from "./lessonStyles";
+import SpeakerButton from "./SpeakerButton";
+import type { LessonAudio } from "./useLessonAudio";
 
 export type MatchState = {
   // pair id → chosen answer
@@ -54,6 +56,8 @@ type Props = {
   // Easy only: wrong rows can be cleared and matched again. Otherwise a
   // checked activity locks and shows the right answers.
   retry?: boolean;
+  // Plays terms that have a recording (speaker button on the row).
+  audio?: LessonAudio;
 };
 
 // Step 6 — tap a Tagalog row, then an answer chip. Used chips are
@@ -65,6 +69,7 @@ export default function MatchSection({
   state,
   onChange,
   retry = true,
+  audio,
 }: Props) {
   // Older saved states may lack chips; build them so the list is never empty.
   const answers = state.chips?.length ? state.chips : matchChipsFor(activity);
@@ -158,6 +163,18 @@ export default function MatchSection({
               }
             >
               <Text style={styles.rowTerm}>{pair.term}</Text>
+              {audio && pair.audioUrl ? (
+                <SpeakerButton
+                  playing={audio.playingKey === `match-${pair.id}`}
+                  onPress={() =>
+                    audio.play(`match-${pair.id}`, {
+                      text: pair.term,
+                      audioUrl: pair.audioUrl,
+                    })
+                  }
+                  label={`Play ${pair.term}`}
+                />
+              ) : null}
               {answer ? (
                 <View style={[styles.answerTag, wrong && styles.answerTagWrong]}>
                   <Ionicons
@@ -183,6 +200,9 @@ export default function MatchSection({
           );
         })}
       </View>
+      {audio?.notice ? (
+        <Text style={lessonStyles.notice}>{audio.notice}</Text>
+      ) : null}
 
       <View>
         <Text style={lessonStyles.label}>ANSWERS</Text>

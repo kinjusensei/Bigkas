@@ -48,8 +48,8 @@ export const warayLesson10: StructuredLesson = {
         prompt: "Which Waray pronoun can refer to both “he” and “she”?",
         options: [
           { key: "A", text: "Ako" },
-          { key: "B", text: "Ikaw" },
-          { key: "C", text: "Hiya" },
+          { key: "B", text: "Ikaw", audioUrl: require("../../assets/audio/waray/ikaw.aac") },
+          { key: "C", text: "Hiya", audioUrl: require("../../assets/audio/waray/L05 Hiya.aac") },
           { key: "D", text: "Hira" },
         ],
         answerKey: "C",
@@ -110,7 +110,7 @@ export const warayLesson10: StructuredLesson = {
     pairs: [
       { id: "1", term: "Sangkay", answer: "Friend" },
       { id: "2", term: "Iroy/Nanay", answer: "Mother" },
-      { id: "3", term: "Bugto", answer: "Brother or sister" },
+      { id: "3", term: "Bugto", answer: "Brother or sister", audioUrl: require("../../assets/audio/waray/L05 Bugto.aac") },
       { id: "4", term: "Klasmet", answer: "Classmate" },
       { id: "5", term: "Amay/Tatay", answer: "Father" },
     ],
@@ -141,7 +141,7 @@ export const warayLesson10: StructuredLesson = {
         options: [
           { key: "A", text: "Sangkay" },
           { key: "B", text: "Magurang" },
-          { key: "C", text: "Bugto" },
+          { key: "C", text: "Bugto", audioUrl: require("../../assets/audio/waray/L05 Bugto.aac") },
           { key: "D", text: "Klasmet" },
         ],
         answerKey: "C",
@@ -612,7 +612,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/buotan.aac"),
+      audioUrl: require("../../assets/audio/waray/L10 Buotan.aac"),
     },
     {
       term: "Mahigalaon",
@@ -662,7 +662,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/Maduruto.aac"),
+      audioUrl: require("../../assets/audio/waray/L10 Maduruto.aac"),
     },
     {
       term: "Bata",
@@ -688,7 +688,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He or she is happy.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/malipayon.aac"),
+      audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac"),
     },
     {
       term: "Matahom",

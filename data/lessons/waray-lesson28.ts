@@ -126,7 +126,7 @@ export const warayLesson28: StructuredLesson = {
         situation: "You start telling about your school trip. Say what you did at the very start: getting your things ready.",
         sentence: "______, nag-andam kami han amon mga gamit.",
         answer: "Siyahan",
-        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
+        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha katapusan","Buwas","Kakulop","Yana"],
       },
       // From speaker questionnaire (Part 3), item #7.
       // Choices: this lesson's shared word bank.
@@ -137,7 +137,7 @@ export const warayLesson28: StructuredLesson = {
         situation: "Continue the story: once your things were ready, say what came after that.",
         sentence: "______, kinadto kami ha eskwelahan.",
         answer: "Katapos hito",
-        wordBank: ["Siyahan","Katapos hito","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
+        wordBank: ["Siyahan","Katapos hito","Tigda","Ha katapusan","Buwas","Kakulop","Yana"],
       },
       // From speaker questionnaire (Part 3), item #8.
       // Choices: this lesson's shared word bank.
@@ -147,8 +147,8 @@ export const warayLesson28: StructuredLesson = {
         id: "3",
         situation: "End the story: say how the day finished.",
         sentence: "______, inuli kami katapos han amon klase.",
-        answer: "Ha kataposan",
-        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha kataposan","Buwas","Kakulop","Yana"],
+        answer: "Ha katapusan",
+        wordBank: ["Siyahan","Katapos hito","Sunod","Tigda","Ha katapusan","Buwas","Kakulop","Yana"],
       },
     ],
   },
@@ -294,7 +294,7 @@ export const warayLesson28: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #4.
       {
         id: 3,
-        prompt: "What does “Ha kataposan” mean?",
+        prompt: "What does “Ha katapusan” mean?",
         options: [
           { key: "A", text: "At the beginning" },
           { key: "B", text: "Suddenly" },
@@ -345,8 +345,9 @@ export const warayLesson28: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #16: Say: “Finally...”
       {
         id: "4",
-        text: "Ha kataposan...",
+        text: "Ha katapusan...",
         meaning: "Finally...",
+        audioUrl: require("../../assets/audio/waray/ha katapusan.aac"),
       },
     ],
   },
@@ -482,7 +483,7 @@ export const warayLesson28: StructuredLesson = {
         "Siyahan...",
         "Katapos hito...",
         "Sunod...",
-        "Ha kataposan...",
+        "Ha katapusan...",
       ],
     },
   ],
@@ -537,8 +538,9 @@ export const warayLesson28: StructuredLesson = {
       meaning: "While that was happening...",
     },
     {
-      text: "Ha kataposan...",
+      text: "Ha katapusan...",
       meaning: "Finally...",
+      audioUrl: require("../../assets/audio/waray/ha katapusan.aac"),
     },
     {
       text: "Amo ito an paagi han pagkahitabo hito.",
@@ -713,7 +715,7 @@ export const warayLesson28: StructuredLesson = {
             right: "Introduces an unexpected event.",
           },
           {
-            left: "Ha kataposan",
+            left: "Ha katapusan",
             right: "Introduces the final event.",
           },
         ],
@@ -777,7 +779,7 @@ export const warayLesson28: StructuredLesson = {
             right: "Because · Nalipay ako kay nakita ko an akon mga sangkay.",
           },
           {
-            left: "Kon",
+            left: "Kun",
             right: "If / When · Kon may panahon ako, kinadto ako ha ira.",
           },
           {

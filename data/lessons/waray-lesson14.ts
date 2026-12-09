@@ -127,7 +127,7 @@ export const warayLesson14: StructuredLesson = {
         options: [
           { key: "A", text: "Mag-aram" },
           { key: "B", text: "Magluto" },
-          { key: "C", text: "Magsurat" },
+          { key: "C", text: "Magsurat", audioUrl: require("../../assets/audio/waray/magsurat.aac") },
           { key: "D", text: "Maturog" },
         ],
         answerKey: "C",

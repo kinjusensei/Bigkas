@@ -1260,6 +1260,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
           </View>
           <AssessmentSection
             assessment={choiceAsAssessment}
+            audio={audio}
             state={choiceState}
             practice
             onSelect={(key) =>
@@ -1272,6 +1273,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
       {step === "match" && matchActivity ? (
         <MatchSection
           activity={matchActivity}
+          audio={audio}
           state={matchState}
           onChange={setMatchState}
           retry={retryRules.inLessonRetry}
@@ -1303,6 +1305,7 @@ export default function StructuredLessonFlow({ lesson, onExit }: Props) {
         <>
           <AssessmentSection
             assessment={assessment}
+            audio={audio}
             state={assessmentState}
             onSelect={(key) =>
               setAssessmentState({ ...assessmentState, selected: key })

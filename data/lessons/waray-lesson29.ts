@@ -131,7 +131,7 @@ export const warayLesson29: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #2.
       {
         id: 1,
-        prompt: "What does “Pira an pasahi?” mean?",
+        prompt: "What does “Pira an pamasahi?” mean?",
         options: [
           { key: "A", text: "How much is the fare?" },
           { key: "B", text: "Where is the terminal?" },
@@ -170,7 +170,7 @@ export const warayLesson29: StructuredLesson = {
         prompt: "Which expression is appropriate when meeting someone new?",
         options: [
           { key: "A", text: "Nalilipay ako nga makilala ka." },
-          { key: "B", text: "Pira an pasahi?" },
+          { key: "B", text: "Pira an pamasahi?", audioUrl: require("../../assets/audio/waray/L29 Pira an pamasahi.aac") },
           { key: "C", text: "Hain an ospital?" },
           { key: "D", text: "May aksidente nga nahitabo." },
         ],
@@ -192,7 +192,7 @@ export const warayLesson29: StructuredLesson = {
         situation: "[A: Good afternoon! Are you new here? B: Yes, I am just new here. …]",
         sentence: "A: Maupay nga kulop! Bag-o ka ba dinhi? B: Oo, bag-o pa la ako dinhi. ______",
         answer: "Nalilipay ako nga makilala ka.",
-        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pamasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
       // From speaker questionnaire (Part 3), item #7.
       // Choices: this lesson's shared word bank.
@@ -202,7 +202,7 @@ export const warayLesson29: StructuredLesson = {
         situation: "[A: Would you like to join us at the program? B: …]",
         sentence: "A: Karuyag mo ba umupod ha amon ha programa? B: ______",
         answer: "Sige, maupod ako.",
-        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pamasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
       // From speaker questionnaire (Part 3), item #8.
       // Choices: this lesson's shared word bank.
@@ -212,7 +212,7 @@ export const warayLesson29: StructuredLesson = {
         situation: "[A: What happened? B: I lost my wallet. …]",
         sentence: "A: Ano an nahitabo? B: Nawara an akon pitaka. ______",
         answer: "Kinahanglan ko hin bulig.",
-        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
+        wordBank: ["Hain an pinakahirani nga ospital?","Sige, maupod ako.","Pira an pamasahi?","Kinahanglan ko hin bulig.","Nalilipay ako nga makilala ka.","Hain an terminal?","Maupay nga gab-i","Diri ako maaram."],
       },
     ],
   },
@@ -331,8 +331,9 @@ export const warayLesson29: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #13: Say: “How much is the fare?”
       {
         id: "1",
-        text: "Pira an pasahi?",
+        text: "Pira an pamasahi?",
         meaning: "How much is the fare?",
+        audioUrl: require("../../assets/audio/waray/L29 Pira an pamasahi.aac"),
       },
       // From speaker questionnaire (Part 3), item #14: Say: “Where is the nearest hospital?”
       {

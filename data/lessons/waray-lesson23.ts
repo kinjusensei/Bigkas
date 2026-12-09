@@ -614,10 +614,11 @@ export const warayLesson23: StructuredLesson = {
       usage: "An expression for respectful discussion.",
     },
     {
-      term: "Tugoti ako nga magsaysay",
+      term: "Tuguti ako nga magsaysay",
       meaning: "Let me explain",
-      pronunciation: "tu-go-ti a-ko nga mag-say-say",
+      pronunciation: "tu-gu-ti a-ko nga mag-say-say",
       usage: "An expression for respectful discussion.",
+      audioUrl: require("../../assets/audio/waray/tuguti ako nga magsaysay.aac"),
     },
     {
       term: "May pakiana ako",

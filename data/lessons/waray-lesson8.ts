@@ -119,7 +119,7 @@ export const warayLesson8: StructuredLesson = {
         prompt: "What is the Waray word for wood?",
         options: [
           { key: "A", text: "Kahoy" },
-          { key: "B", text: "Bukad" },
+          { key: "B", text: "Bukad", audioUrl: require("../../assets/audio/waray/L08 Bukad.aac") },
           { key: "C", text: "Dahon" },
           { key: "D", text: "Gamut" },
         ],

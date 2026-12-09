@@ -118,7 +118,7 @@ export const warayLesson7: StructuredLesson = {
         id: 1,
         prompt: "What is the Waray word for a circle?",
         options: [
-          { key: "A", text: "Lidong" },
+          { key: "A", text: "Lidong", audioUrl: require("../../assets/audio/waray/L07 Lidong.aac") },
           { key: "B", text: "Kuwadrado" },
           { key: "C", text: "Trayanggulo" },
           { key: "D", text: "Rektanggulo" },
@@ -145,7 +145,7 @@ export const warayLesson7: StructuredLesson = {
           { key: "A", text: "Oblong" },
           { key: "B", text: "Trayanggulo" },
           { key: "C", text: "Kuwadrado" },
-          { key: "D", text: "Lidong" },
+          { key: "D", text: "Lidong", audioUrl: require("../../assets/audio/waray/L07 Lidong.aac") },
         ],
         answerKey: "B",
       },
@@ -242,9 +242,9 @@ export const warayLesson7: StructuredLesson = {
   selfIntroIntro: "Use these patterns and phrases from the lesson.",
   vocabulary: [
     {
-      term: "Kolor",
+      term: "Kulor",
       meaning: "Color",
-      pronunciation: "ko-LOR",
+      pronunciation: "ku-LOR",
       usage: "From this lesson's word list: colors.",
       example: [
         {
@@ -258,6 +258,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "This is red.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kulor.aac"),
     },
     {
       term: "Pula",
@@ -609,7 +610,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/dako.aac"),
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",
@@ -765,7 +766,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/dako.aac"),
+      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
     },
     {
       term: "Gutiay",

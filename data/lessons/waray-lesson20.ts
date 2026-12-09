@@ -136,8 +136,8 @@ export const warayLesson20: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      { id: "1", term: "Buotan", answer: "Kind" },
-      { id: "2", term: "Mahusay", answer: "Beautiful" },
+      { id: "1", term: "Buotan", answer: "Kind", audioUrl: require("../../assets/audio/waray/L10 Buotan.aac") },
+      { id: "2", term: "Mahusay", answer: "Beautiful", audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac") },
       { id: "3", term: "Mahal", answer: "Expensive" },
       { id: "4", term: "Mabug-at", answer: "Heavy" },
       { id: "5", term: "Halapad", answer: "Wide" },
@@ -155,10 +155,10 @@ export const warayLesson20: StructuredLesson = {
         id: 1,
         prompt: "Which Waray word means “hardworking”?",
         options: [
-          { key: "A", text: "Hubya" },
+          { key: "A", text: "Hubya", audioUrl: require("../../assets/audio/waray/hubya.aac") },
           { key: "B", text: "Mauyatom / Maduruto" },
           { key: "C", text: "Awawon" },
-          { key: "D", text: "Hilom" },
+          { key: "D", text: "Hilom", audioUrl: require("../../assets/audio/waray/L10 Hilom.aac") },
         ],
         answerKey: "B",
       },
@@ -179,9 +179,9 @@ export const warayLesson20: StructuredLesson = {
         id: 3,
         prompt: "Which word means “near”?",
         options: [
-          { key: "A", text: "Hirayo" },
+          { key: "A", text: "Hirayo", audioUrl: require("../../assets/audio/waray/L12 Hirayo.aac") },
           { key: "B", text: "Halapad" },
-          { key: "C", text: "Hirani" },
+          { key: "C", text: "Hirani", audioUrl: require("../../assets/audio/waray/L12 Hirani.aac") },
           { key: "D", text: "Halipot" },
         ],
         answerKey: "C",
@@ -724,9 +724,9 @@ export const warayLesson20: StructuredLesson = {
       ],
     },
     {
-      term: "Pariho",
+      term: "Pareho",
       meaning: "Same",
-      pronunciation: "pa-ri-ho",
+      pronunciation: "pa-re-ho",
       usage: "A descriptive question words and expression.",
       example: [
         {
@@ -735,6 +735,7 @@ export const warayLesson20: StructuredLesson = {
           translation: "They are similar. / They are alike.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pareho.aac"),
     },
     {
       term: "Mas",

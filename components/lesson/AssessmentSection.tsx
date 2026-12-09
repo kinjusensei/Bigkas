@@ -3,6 +3,8 @@ import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 import { LessonAssessment } from "../../types/structuredLesson";
 import { LESSON_COLORS, lessonStyles } from "./lessonStyles";
+import SpeakerButton from "./SpeakerButton";
+import type { LessonAudio } from "./useLessonAudio";
 
 export type AssessmentState = {
   index: number;
@@ -51,6 +53,8 @@ type Props = {
   // After a failed attempt: replay straight away (Easy, Intermediate) or
   // restart the lesson from the beginning first (Advanced).
   onFailure?: "replay" | "restart-lesson";
+  // Plays options that have a recording (speaker button beside them).
+  audio?: LessonAudio;
 };
 
 // Splits 'Which expression means "Good morning"?' so the quoted part can
@@ -68,6 +72,7 @@ export default function AssessmentSection({
   onSelect,
   practice = false,
   onFailure = "replay",
+  audio,
 }: Props) {
   const total = assessment.questions.length;
 
@@ -208,6 +213,20 @@ export default function AssessmentSection({
                 </Text>
               </View>
               <Text style={styles.optionText}>{option.text}</Text>
+              {audio && option.audioUrl ? (
+                <SpeakerButton
+                  playing={
+                    audio.playingKey === `option-${question.id}-${option.key}`
+                  }
+                  onPress={() =>
+                    audio.play(`option-${question.id}-${option.key}`, {
+                      text: option.text,
+                      audioUrl: option.audioUrl,
+                    })
+                  }
+                  label={`Play ${option.text}`}
+                />
+              ) : null}
               {showCorrect ? (
                 <Ionicons
                   name="checkmark-circle"
@@ -226,6 +245,9 @@ export default function AssessmentSection({
           );
         })}
       </View>
+      {audio?.notice ? (
+        <Text style={lessonStyles.notice}>{audio.notice}</Text>
+      ) : null}
 
       {practice ? null : (
         <Text style={lessonStyles.notice}>

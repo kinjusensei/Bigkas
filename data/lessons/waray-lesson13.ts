@@ -51,7 +51,7 @@ export const warayLesson13: StructuredLesson = {
         prompt: "Which Waray word means “answer”?",
         options: [
           { key: "A", text: "Baton" },
-          { key: "B", text: "Pakiana" },
+          { key: "B", text: "Pakiana", audioUrl: require("../../assets/audio/waray/pakiana.aac") },
           { key: "C", text: "Rason" },
           { key: "D", text: "Presyo" },
         ],
@@ -117,9 +117,9 @@ export const warayLesson13: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      { id: "1", term: "Pakiana", answer: "Question" },
+      { id: "1", term: "Pakiana", answer: "Question", audioUrl: require("../../assets/audio/waray/pakiana.aac") },
       { id: "2", term: "Baton", answer: "Answer" },
-      { id: "3", term: "Kahulogan", answer: "Meaning" },
+      { id: "3", term: "Kahulugan", answer: "Meaning", audioUrl: require("../../assets/audio/waray/kahulugan.aac") },
       { id: "4", term: "Presyo", answer: "Price" },
       { id: "5", term: "Pagsaysay", answer: "Explanation" },
     ],
@@ -249,7 +249,7 @@ export const warayLesson13: StructuredLesson = {
         display: "Ano an rason?",
         meaning: "What is the reason?",
         situation: "Your class trip has been cancelled, and nobody has said why. Ask your teacher about it.",
-        distractors: ["kahulogan","hini","pira"],
+        distractors: ["kahulugan","hini","pira"],
       },
       // From speaker questionnaire (Part 2), item #9.
       // Status: developer-written situation, to confirm.
@@ -305,9 +305,9 @@ export const warayLesson13: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson13.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Pakiana", meaning: "Question" },
+    { term: "Pakiana", meaning: "Question", audioUrl: require("../../assets/audio/waray/pakiana.aac") },
     { term: "Baton", meaning: "Answer", audioUrl: require("../../assets/audio/waray/baton.aac") },
-    { term: "Kahulogan", meaning: "Meaning" },
+    { term: "Kahulugan", meaning: "Meaning", audioUrl: require("../../assets/audio/waray/kahulugan.aac") },
     { term: "Presyo", meaning: "Price", audioUrl: require("../../assets/audio/waray/presyo.aac") },
     { term: "Pagsaysay", meaning: "Explanation", audioUrl: require("../../assets/audio/waray/pagsaysay.aac") },
   ],
@@ -615,10 +615,11 @@ export const warayLesson13: StructuredLesson = {
       audioUrl: require("../../assets/audio/Lesson Waray/kulang.aac"),
     },
     {
-      term: "Pariho",
+      term: "Pareho",
       meaning: "Same",
-      pronunciation: "pah-REE-hoh",
+      pronunciation: "pah-REH-hoh",
       usage: "From this lesson's word list: useful response words.",
+      audioUrl: require("../../assets/audio/waray/pareho.aac"),
     },
     {
       term: "Iba",

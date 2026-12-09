@@ -118,7 +118,7 @@ export const warayLesson2: StructuredLesson = {
     pairs: [
       { id: "1", term: "Waray sapayan", answer: "You're welcome" },
       { id: "2", term: "Diri ako maaram", answer: "I don't know" },
-      { id: "3", term: "Nauyon ako", answer: "I agree" },
+      { id: "3", term: "Nauyon ako", answer: "I agree", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
       { id: "4", term: "Pasayloa ako", answer: "I'm sorry" },
       { id: "5", term: "Hulat anay", answer: "Wait a moment" },
     ],
@@ -137,7 +137,7 @@ export const warayLesson2: StructuredLesson = {
         options: [
           { key: "A", text: "Diri ako maaram." },
           { key: "B", text: "Diri ak nakakasabot." },
-          { key: "C", text: "Nakasabot ak." },
+          { key: "C", text: "Nakasabot ak.", audioUrl: require("../../assets/audio/waray/L02 Nakasabot ak.aac") },
           { key: "D", text: "Pasayloa ako." },
         ],
         answerKey: "C",
@@ -148,7 +148,7 @@ export const warayLesson2: StructuredLesson = {
         prompt: "Your friend asks if you agree with their statement. You agree. What should you say?",
         options: [
           { key: "A", text: "Diri ako nauyon." },
-          { key: "B", text: "Oo, nauyon ako." },
+          { key: "B", text: "Oo, nauyon ako.", audioUrl: require("../../assets/audio/waray/L02 Oo nauyon ako.aac") },
           { key: "C", text: "Diri ako maaram." },
           { key: "D", text: "Pasayloa ako." },
         ],
@@ -383,7 +383,7 @@ export const warayLesson2: StructuredLesson = {
       meaning: "I agree.",
       pronunciation: "na-u-yon a-ko",
       usage: "From this lesson's word list: basic responses.",
-      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       term: "Alayon",
@@ -397,7 +397,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Please speak slowly.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/alayon.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Alayon.aac"),
     },
     {
       term: "Salamat",
@@ -796,7 +796,7 @@ export const warayLesson2: StructuredLesson = {
       meaning: "I agree.",
       pronunciation: "na-u-yon a-ko",
       usage: "From this lesson's word list: basic responses.",
-      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       term: "Alayon",
@@ -810,7 +810,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Please speak slowly.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/alayon.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Alayon.aac"),
     },
     {
       term: "Salamat",
@@ -1132,7 +1132,7 @@ export const warayLesson2: StructuredLesson = {
     {
       text: "Nauyon ako.",
       meaning: "I agree.",
-      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
     },
     {
       text: "Diri ako nauyon.",

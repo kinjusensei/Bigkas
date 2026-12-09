@@ -51,9 +51,9 @@ export const warayLesson16: StructuredLesson = {
       items: [
         "Nag-aadal ako. May eksam kami. (kay)",
         "Karuyag niya kumadto. Waray hiya panahon. (pero)",
-        "May panahon ako. Magbabasa ako. (kon)",
+        "May panahon ako. Magbabasa ako. (kun)",
         "Nagbabasa ako. Nagsusurat ako. (ngan)",
-        "Kapoy hiya. Nagpapadayon hiya. (bisan kon)",
+        "Kapoy hiya. Nagpapadayon hiya. (bisan kun)",
       ],
     },
     {
@@ -116,7 +116,7 @@ export const warayLesson16: StructuredLesson = {
         prompt: "Which Waray word is used to express contrast, similar to “but”?",
         options: [
           { key: "A", text: "Kay" },
-          { key: "B", text: "Kon" },
+          { key: "B", text: "Kun", audioUrl: require("../../assets/audio/waray/kun.aac") },
           { key: "C", text: "Pero" },
           { key: "D", text: "Ngan" },
         ],
@@ -125,7 +125,7 @@ export const warayLesson16: StructuredLesson = {
       // From speaker questionnaire (Part 2), item #4.
       {
         id: 3,
-        prompt: "What does “Kon” mean in a conditional sentence?",
+        prompt: "What does “Kun” mean in a conditional sentence?",
         options: [
           { key: "A", text: "Because" },
           { key: "B", text: "If" },
@@ -140,7 +140,7 @@ export const warayLesson16: StructuredLesson = {
         prompt: "Which expression means “even if” or “although”?",
         options: [
           { key: "A", text: "Tungod kay" },
-          { key: "B", text: "Bisan kon" },
+          { key: "B", text: "Bisan kun", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
           { key: "C", text: "Kay ano" },
           { key: "D", text: "Pero" },
         ],
@@ -186,8 +186,8 @@ export const warayLesson16: StructuredLesson = {
       { id: "1", term: "Ngan", answer: "And" },
       { id: "2", term: "Pero", answer: "But" },
       { id: "3", term: "Kay", answer: "Because" },
-      { id: "4", term: "Kon", answer: "If" },
-      { id: "5", term: "Bisan kon", answer: "Although / Even if" },
+      { id: "4", term: "Kun", answer: "If", audioUrl: require("../../assets/audio/waray/kun.aac") },
+      { id: "5", term: "Bisan kun", answer: "Although / Even if", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
     ],
     // From speaker questionnaire (Part 2): its extra options.
     distractors: ["Or","Also","Due to"],
@@ -324,8 +324,8 @@ export const warayLesson16: StructuredLesson = {
     { term: "Ngan", meaning: "And", audioUrl: require("../../assets/audio/waray/ngan.aac") },
     { term: "Pero", meaning: "But", audioUrl: require("../../assets/audio/waray/pero.aac") },
     { term: "Kay", meaning: "Because", audioUrl: require("../../assets/audio/waray/kay.aac") },
-    { term: "Kon", meaning: "If" },
-    { term: "Bisan kon", meaning: "Although / Even if" },
+    { term: "Kun", meaning: "If", audioUrl: require("../../assets/audio/waray/kun.aac") },
+    { term: "Bisan kun", meaning: "Although / Even if", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
   ],
   greetings: [
     {
@@ -409,9 +409,9 @@ export const warayLesson16: StructuredLesson = {
       audioUrl: require("../../assets/audio/waray/tungod kay.aac"),
     },
     {
-      term: "Kon",
+      term: "Kun",
       meaning: "If",
-      pronunciation: "Kon",
+      pronunciation: "Kun",
       usage: "From this lesson's word list: basic connectors.",
       example: [
         {
@@ -425,11 +425,12 @@ export const warayLesson16: StructuredLesson = {
           translation: "If you want, we can study together.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kun.aac"),
     },
     {
-      term: "Bisan kon",
+      term: "Bisan kun",
       meaning: "Although / Even though",
-      pronunciation: "Bi-san kon",
+      pronunciation: "Bi-san kun",
       usage: "From this lesson's word list: basic connectors.",
       example: [
         {
@@ -443,6 +444,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "Okay. Even if we do not go to the beach, we can talk at home.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/bisan kun.aac"),
     },
     {
       term: "Gihapon",

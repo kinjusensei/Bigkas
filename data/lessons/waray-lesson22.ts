@@ -71,7 +71,7 @@ export const warayLesson22: StructuredLesson = {
         prompt: "Which expression means “For example”?",
         options: [
           { key: "A", text: "Tungod kay" },
-          { key: "B", text: "Ha kataposan" },
+          { key: "B", text: "Ha katapusan", audioUrl: require("../../assets/audio/waray/ha katapusan.aac") },
           { key: "C", text: "Pananglitan" },
           { key: "D", text: "Salit" },
         ],
@@ -185,7 +185,7 @@ export const warayLesson22: StructuredLesson = {
         situation: "Your mother asks why you lay down as soon as you got home. Give the reason.",
         sentence: "Nagpahuway ako ______ kapoy ako.",
         answer: "Kay",
-        wordBank: ["Kay","Salit","Pananglitan","Siyahan","Ha kataposan","Diri","Sugad han"],
+        wordBank: ["Kay","Salit","Pananglitan","Siyahan","Ha katapusan","Diri","Sugad han"],
       },
       // From speaker questionnaire (Part 3), item #7.
       // Choices: this lesson's shared word bank.
@@ -195,7 +195,7 @@ export const warayLesson22: StructuredLesson = {
         situation: "You come home with damp clothes. Say what the weather did and what it led to.",
         sentence: "Nag-uran, ______ nabasa an akon bado.",
         answer: "Salit",
-        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha kataposan","Diri","Sugad han"],
+        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha katapusan","Diri","Sugad han"],
       },
       // From speaker questionnaire (Part 3), item #8.
       // Choices: this lesson's shared word bank.
@@ -206,7 +206,7 @@ export const warayLesson22: StructuredLesson = {
         situation: "Your group is listing good ways to spend free time. Offer one example.",
         sentence: "______, mahimo kita magbasa hin libro.",
         answer: "Pananglitan",
-        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha kataposan","Diri","Sugad han"],
+        wordBank: ["Kay","Salit","Pananglitan","Tungod kay","Siyahan","Ha katapusan","Diri","Sugad han"],
       },
     ],
   },
@@ -248,7 +248,7 @@ export const warayLesson22: StructuredLesson = {
           { key: "A", text: "Pananglitan" },
           { key: "B", text: "Salit" },
           { key: "C", text: "Siyahan" },
-          { key: "D", text: "Diri" },
+          { key: "D", text: "Diri", audioUrl: require("../../assets/audio/waray/L01 Diri.aac") },
         ],
         answerKey: "B",
       },
@@ -374,8 +374,9 @@ export const warayLesson22: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #16: Say: “Let me explain.”
       {
         id: "4",
-        text: "Tugoti ako nga magsaysay.",
+        text: "Tuguti ako nga magsaysay.",
         meaning: "Let me explain.",
+        audioUrl: require("../../assets/audio/waray/tuguti ako nga magsaysay.aac"),
       },
     ],
   },
@@ -479,8 +480,9 @@ export const warayLesson22: StructuredLesson = {
       example: [
         {
           speaker: "",
-          text: "Tugoti ako nga magsaysay.",
+          text: "Tuguti ako nga magsaysay.",
           translation: "Let me explain.",
+          audioUrl: require("../../assets/audio/waray/tuguti ako nga magsaysay.aac"),
         },
       ],
     },
@@ -693,10 +695,11 @@ export const warayLesson22: StructuredLesson = {
       usage: "An expression for providing examples and details.",
     },
     {
-      term: "Ha kataposan",
+      term: "Ha katapusan",
       meaning: "Finally",
-      pronunciation: "ha ka-ta-po-san",
+      pronunciation: "ha ka-ta-pu-san",
       usage: "An expression for providing examples and details.",
+      audioUrl: require("../../assets/audio/waray/ha katapusan.aac"),
     },
     {
       term: "Detalye",
@@ -848,9 +851,10 @@ export const warayLesson22: StructuredLesson = {
       pronunciation: "a-mo i-to an a-kon ka-ru-yag sing-on",
     },
     {
-      text: "Tugoti ako nga magsaysay.",
+      text: "Tuguti ako nga magsaysay.",
       meaning: "Let me explain.",
       pronunciation: "tu-go-ti a-ko nga mag-say-say",
+      audioUrl: require("../../assets/audio/waray/tuguti ako nga magsaysay.aac"),
     },
     {
       text: "Mahimo ka ba maghatag hin pananglitan?",
@@ -1141,7 +1145,7 @@ export const warayLesson22: StructuredLesson = {
             right: "In addition",
           },
           {
-            left: "Ha kataposan",
+            left: "Ha katapusan",
             right: "Finally",
           },
         ],

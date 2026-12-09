@@ -249,8 +249,8 @@ export const warayLesson17: StructuredLesson = {
         id: 1,
         prompt: "What is the Waray word for “uncooked rice”?",
         options: [
-          { key: "A", text: "Kan-on" },
-          { key: "B", text: "Bugas" },
+          { key: "A", text: "Kan-on", audioUrl: require("../../assets/audio/waray/kan-on.aac") },
+          { key: "B", text: "Bugas", audioUrl: require("../../assets/audio/waray/bugas.aac") },
           { key: "C", text: "Tinapay" },
           { key: "D", text: "Sabaw" },
         ],

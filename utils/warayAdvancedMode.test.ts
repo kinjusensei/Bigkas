@@ -128,8 +128,8 @@ const FILL_LEFT_OUT: Record<number, { sentence: string; left: string[] }[]> = {
   22: [{ sentence: "Nagpahuway ako ______ kapoy ako.", left: ["Tungod kay"] }],
   24: [
     { sentence: "Nag-aaram ako ______ nagbabasa hin mga libro kada adlaw.", left: ["Samtang", "O"] },
-    { sentence: "______ may panahon ako, magbabasa ako hin libro.", left: ["Bisan kon"] },
-    { sentence: "______ makuri an leksyon, magpapadayon ako pag-aram.", left: ["Kon"] },
+    { sentence: "______ may panahon ako, magbabasa ako hin libro.", left: ["Bisan kun"] },
+    { sentence: "______ makuri an leksyon, magpapadayon ako pag-aram.", left: ["Kun"] },
   ],
   28: [{ sentence: "______, kinadto kami ha eskwelahan.", left: ["Sunod"] }],
   30: [{ sentence: "Nagbabasa ako hin libro ______.", left: ["Kakulop"] }],
@@ -142,7 +142,7 @@ const LONG_OR_SHORT_ARRANGE: Record<string, number> = {
   "Nagluluto hiya.": 2, // L25 #10
   "Mag-aaram kami buwas.": 3, // L25 #11
   "Maupay an iya buot.": 4, // L26 #9
-  "Marig-on an iya buot.": 4, // L26 #10
+  "Marig-on an iya batasan.": 4, // L26 #10
   "Ayaw kawad-i hin paglaom.": 4, // L26 #11
   "Ipasa ko ito buwas.": 4, // L27 #11
   "Salamat ha imo bulig.": 4, // L27 #12
@@ -168,13 +168,13 @@ const REPEAT_EXCEPTIONS: Record<number, string[]> = {
     "husto ka", "you are right", "nauyon ako ha imo opinyon",
     "nauyon ako kay nakakabulig ito ha mga estudyante",
   ],
-  24: ["ngan", "pero", "kon", "samtang", "while", "bisan kon", "even if"],
+  24: ["ngan", "pero", "kun", "samtang", "while", "bisan kun", "even if"],
   25: ["mag-aaram", "mag-aaram kami buwas"],
-  26: ["maupay an buot niya", "he/she is kind-hearted", "marig-on an iya buot", "mapailubon hiya", "ayaw kawad-i hin paglaom"],
+  26: ["maupay an batasan niya", "he/she is kind-hearted", "marig-on an iya batasan", "mapailubon hiya", "ayaw kawad-i hin paglaom"],
   27: ["eskwelahan", "school", "pakiana", "question", "natapos ko na an akon trabaho", "puydi ba ako magpakiana", "mahimo mo ba ini igsaysay"],
-  28: ["siyahan", "usa ka adlaw", "ha kataposan"],
+  28: ["siyahan", "usa ka adlaw", "ha katapusan"],
   29: [
-    "pira an pasahi", "kinahanglan ko hin bulig", "nalilipay ako nga makilala ka",
+    "pira an pamasahi", "kinahanglan ko hin bulig", "nalilipay ako nga makilala ka",
     "sige, maupod ako", "alayon, buligi ako", "hain an pinakahirani nga ospital",
   ],
 };

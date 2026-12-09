@@ -159,9 +159,9 @@ export const warayLesson15: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 2), item #1.
     pairs: [
-      { id: "1", term: "Nagbabasa", answer: "Is reading" },
-      { id: "2", term: "Malipayon", answer: "Happy" },
-      { id: "3", term: "Dako", answer: "Big" },
+      { id: "1", term: "Nagbabasa", answer: "Is reading", audioUrl: require("../../assets/audio/waray/nagbabasa.aac") },
+      { id: "2", term: "Malipayon", answer: "Happy", audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac") },
+      { id: "3", term: "Dako", answer: "Big", audioUrl: require("../../assets/audio/waray/L07 Dako.aac") },
       { id: "4", term: "Hin libro", answer: "A book" },
       { id: "5", term: "An balay", answer: "The house" },
     ],
@@ -204,7 +204,7 @@ export const warayLesson15: StructuredLesson = {
         options: [
           { key: "A", text: "Ngan" },
           { key: "B", text: "Kay" },
-          { key: "C", text: "Diri" },
+          { key: "C", text: "Diri", audioUrl: require("../../assets/audio/waray/L01 Diri.aac") },
           { key: "D", text: "Pero" },
         ],
         answerKey: "C",
@@ -214,7 +214,7 @@ export const warayLesson15: StructuredLesson = {
         id: 4,
         prompt: "Which word is commonly used to form yes-or-no questions?",
         options: [
-          { key: "A", text: "Ba" },
+          { key: "A", text: "Ba", audioUrl: require("../../assets/audio/waray/ba.aac") },
           { key: "B", text: "Ngan" },
           { key: "C", text: "Kay" },
           { key: "D", text: "Salit" },
@@ -261,7 +261,7 @@ export const warayLesson15: StructuredLesson = {
           { key: "A", text: "Pero" },
           { key: "B", text: "Kay" },
           { key: "C", text: "Ngan" },
-          { key: "D", text: "Kon" },
+          { key: "D", text: "Kun", audioUrl: require("../../assets/audio/waray/kun.aac") },
         ],
         answerKey: "C",
       },
@@ -319,7 +319,7 @@ export const warayLesson15: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson15.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Nagbabasa", meaning: "Is reading" },
+    { term: "Nagbabasa", meaning: "Is reading", audioUrl: require("../../assets/audio/waray/nagbabasa.aac") },
     { term: "Malipayon", meaning: "Happy", audioUrl: require("../../assets/audio/waray/malipayon.aac") },
     { term: "Dako", meaning: "Big", audioUrl: require("../../assets/audio/waray/dako.aac") },
     { term: "Hin libro", meaning: "A book", audioUrl: require("../../assets/audio/waray/hin libro.aac") },
@@ -373,9 +373,9 @@ export const warayLesson15: StructuredLesson = {
       ],
     },
     {
-      term: "Kon",
+      term: "Kun",
       meaning: "If",
-      pronunciation: "Kon",
+      pronunciation: "Kun",
       usage: "A common connecting word.",
       example: [
         {
@@ -384,6 +384,7 @@ export const warayLesson15: StructuredLesson = {
           translation: "If I have time, I will read.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kun.aac"),
     },
     {
       term: "O",
@@ -834,6 +835,7 @@ export const warayLesson15: StructuredLesson = {
         {
           text: "Nagbabasa",
           meaning: "action",
+          audioUrl: require("../../assets/audio/waray/nagbabasa.aac"),
         },
         {
           text: "Ako",

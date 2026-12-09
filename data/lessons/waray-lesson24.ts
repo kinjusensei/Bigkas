@@ -111,8 +111,8 @@ export const warayLesson24: StructuredLesson = {
         "Nag-aadal ako. Nagbabasa ako. Use: ngan",
         "Karuyag niya umupod. Waray hiya panahon. Use: pero",
         "Nagluluto hi Nanay. Naglilimpyo hi Tatay. Use: samtang",
-        "May panahon ako. Makadto ako ha library. Use: kon",
-        "Makuri an buruhaton. Magpapadayon kami. Use: bisan kon",
+        "May panahon ako. Makadto ako ha library. Use: kun",
+        "Makuri an buruhaton. Magpapadayon kami. Use: bisan kun",
       ],
     },
     {
@@ -166,9 +166,9 @@ export const warayLesson24: StructuredLesson = {
     pairs: [
       { id: "1", term: "Ngan", answer: "And" },
       { id: "2", term: "Pero", answer: "But" },
-      { id: "3", term: "Kon", answer: "If" },
+      { id: "3", term: "Kun", answer: "If", audioUrl: require("../../assets/audio/waray/kun.aac") },
       { id: "4", term: "Samtang", answer: "While" },
-      { id: "5", term: "Bisan kon", answer: "Even if" },
+      { id: "5", term: "Bisan kun", answer: "Even if", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
     ],
     // From speaker questionnaire (Part 3): its extra options.
     distractors: ["Therefore","Finally","Because"],
@@ -208,7 +208,7 @@ export const warayLesson24: StructuredLesson = {
         id: 1,
         prompt: "Which expression introduces a condition?",
         options: [
-          { key: "A", text: "Kon" },
+          { key: "A", text: "Kun", audioUrl: require("../../assets/audio/waray/kun.aac") },
           { key: "B", text: "Ngan" },
           { key: "C", text: "Pero" },
           { key: "D", text: "Salit" },
@@ -233,7 +233,7 @@ export const warayLesson24: StructuredLesson = {
         prompt: "Which expression means “Even if”?",
         options: [
           { key: "A", text: "Ngan" },
-          { key: "B", text: "Bisan kon" },
+          { key: "B", text: "Bisan kun", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
           { key: "C", text: "Pero" },
           { key: "D", text: "O" },
         ],
@@ -247,7 +247,7 @@ export const warayLesson24: StructuredLesson = {
           { key: "A", text: "Ngan" },
           { key: "B", text: "Pero" },
           { key: "C", text: "O" },
-          { key: "D", text: "Kon" },
+          { key: "D", text: "Kun", audioUrl: require("../../assets/audio/waray/kun.aac") },
         ],
         answerKey: "B",
       },
@@ -268,7 +268,7 @@ export const warayLesson24: StructuredLesson = {
         situation: "A new classmate asks about your daily habits. Say you do both things every day.",
         sentence: "Nag-aaram ako ______ nagbabasa hin mga libro kada adlaw.",
         answer: "Ngan",
-        wordBank: ["Ngan","Pero","Kon","Bisan kon","Salit","Dugang pa"],
+        wordBank: ["Ngan","Pero","Kun","Bisan kun","Salit","Dugang pa"],
       },
       // From speaker questionnaire (Part 3), item #7.
       // Choices: this lesson's shared word bank.
@@ -278,8 +278,8 @@ export const warayLesson24: StructuredLesson = {
         id: "2",
         situation: "A friend asks about your weekend plans. Say what you'll do on the condition that you're free.",
         sentence: "______ may panahon ako, magbabasa ako hin libro.",
-        answer: "Kon",
-        wordBank: ["Ngan","Pero","Kon","Samtang","Salit","Dugang pa","O"],
+        answer: "Kun",
+        wordBank: ["Ngan","Pero","Kun","Samtang","Salit","Dugang pa","O"],
       },
       // From speaker questionnaire (Part 3), item #8.
       // Choices: this lesson's shared word bank.
@@ -289,8 +289,8 @@ export const warayLesson24: StructuredLesson = {
         id: "3",
         situation: "The lesson is hard, but that won't stop you. Say you'll keep studying despite the difficulty.",
         sentence: "______ makuri an leksyon, magpapadayon ako pag-aram.",
-        answer: "Bisan kon",
-        wordBank: ["Ngan","Pero","Bisan kon","Samtang","Salit","Dugang pa","O"],
+        answer: "Bisan kun",
+        wordBank: ["Ngan","Pero","Bisan kun","Samtang","Salit","Dugang pa","O"],
       },
     ],
   },
@@ -400,9 +400,9 @@ export const warayLesson24: StructuredLesson = {
     // From speaker questionnaire (Part 3), item #1.
     { term: "Ngan", meaning: "And", audioUrl: require("../../assets/audio/waray/ngan.aac") },
     { term: "Pero", meaning: "But", audioUrl: require("../../assets/audio/waray/pero.aac") },
-    { term: "Kon", meaning: "If" },
+    { term: "Kun", meaning: "If", audioUrl: require("../../assets/audio/waray/kun.aac") },
     { term: "Samtang", meaning: "While", audioUrl: require("../../assets/audio/waray/samtang.aac") },
-    { term: "Bisan kon", meaning: "Even if" },
+    { term: "Bisan kun", meaning: "Even if", audioUrl: require("../../assets/audio/waray/bisan kun.aac") },
   ],
   greetings: [
     {
@@ -479,9 +479,9 @@ export const warayLesson24: StructuredLesson = {
       audioUrl: require("../../assets/audio/waray/tungod kay.aac"),
     },
     {
-      term: "Kon",
+      term: "Kun",
       meaning: "If",
-      pronunciation: "kon",
+      pronunciation: "kun",
       usage: "A connecting expression.",
       example: [
         {
@@ -495,11 +495,12 @@ export const warayLesson24: StructuredLesson = {
           translation: "That is a good method.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kun.aac"),
     },
     {
-      term: "Bisan kon",
+      term: "Bisan kun",
       meaning: "Even if",
-      pronunciation: "bi-san kon",
+      pronunciation: "bi-san kun",
       usage: "A connecting expression.",
       example: [
         {
@@ -513,6 +514,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "Even if we have many tasks, we can finish this if we make a good plan.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/bisan kun.aac"),
     },
     {
       term: "Bisan pa",
@@ -896,10 +898,11 @@ export const warayLesson24: StructuredLesson = {
       usage: "An expression for organizing ideas.",
     },
     {
-      term: "Ha kataposan",
+      term: "Ha katapusan",
       meaning: "Finally",
-      pronunciation: "ha ka-ta-po-san",
+      pronunciation: "ha ka-ta-pu-san",
       usage: "An expression for organizing ideas.",
+      audioUrl: require("../../assets/audio/waray/ha katapusan.aac"),
     },
     {
       term: "Ha kabug-osan",

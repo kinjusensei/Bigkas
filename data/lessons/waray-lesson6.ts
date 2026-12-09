@@ -265,7 +265,7 @@ export const warayLesson6: StructuredLesson = {
       meaning: "Uncooked rice",
       pronunciation: "BU-gas",
       usage: "A common food.",
-      audioUrl: require("../../assets/audio/waray/bugas.aac"),
+      audioUrl: require("../../assets/audio/waray/L06 Bugas.aac"),
     },
     {
       term: "Tinapay",
@@ -653,7 +653,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
     },
     {
       term: "Kumaon",
@@ -808,7 +808,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
     },
     {
       term: "Kumaon",

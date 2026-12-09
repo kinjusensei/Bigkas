@@ -50,7 +50,7 @@ export const warayLesson26: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #17.
       {
         id: 1,
-        prompt: "What does “Maupay an buot niya” communicate?",
+        prompt: "What does “Maupay an batasan niya” communicate?",
         options: [
           { key: "A", text: "He/She is kind-hearted." },
           { key: "B", text: "He/She is physically strong." },
@@ -64,8 +64,8 @@ export const warayLesson26: StructuredLesson = {
         id: 2,
         prompt: "Which statement is primarily literal?",
         options: [
-          { key: "A", text: "Maupay an buot niya." },
-          { key: "B", text: "Marig-on an iya buot." },
+          { key: "A", text: "Maupay an batasan niya.", audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac") },
+          { key: "B", text: "Marig-on an iya batasan.", audioUrl: require("../../assets/audio/waray/L26 Marig-on an iya batasan.aac") },
           { key: "C", text: "Dako an balay." },
           { key: "D", text: "Ayaw kawad-i hin paglaom." },
         ],
@@ -155,7 +155,7 @@ export const warayLesson26: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #5.
       {
         id: 4,
-        prompt: "What does “Marig-on an iya buot” suggest?",
+        prompt: "What does “Marig-on an iya batasan” suggest?",
         options: [
           { key: "A", text: "The person is determined or strong-willed." },
           { key: "B", text: "The person is physically tall." },
@@ -181,7 +181,7 @@ export const warayLesson26: StructuredLesson = {
         situation: "[I am sad because I did not pass the exam. Dina: …]",
         sentence: "Nasusubo ako kay waray ako makapasar ha eksam. Dina: ______",
         answer: "Ayaw kawad-i hin paglaom",
-        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
+        wordBank: ["Maupay an batasan niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya batasan","Maluya an buot","Dako an balay","Itom an bag"],
       },
       // From speaker questionnaire (Part 3), item #7.
       // Choices: this lesson's shared word bank.
@@ -191,8 +191,8 @@ export const warayLesson26: StructuredLesson = {
         id: "2",
         situation: "[What can you say about Ana? Ben: … because she always helps others.]",
         sentence: "Ano an imo masisiring kan Ana? Ben: ______ kay pirme hiya nabulig ha iba.",
-        answer: "Maupay an buot niya",
-        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
+        answer: "Maupay an batasan niya",
+        wordBank: ["Maupay an batasan niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya batasan","Maluya an buot","Dako an balay","Itom an bag"],
       },
       // From speaker questionnaire (Part 3), item #8.
       // Choices: this lesson's shared word bank.
@@ -203,7 +203,7 @@ export const warayLesson26: StructuredLesson = {
         situation: "[I am not sure what I will choose. Ben: …]",
         sentence: "Diri ako sigurado kon ano an akon pipilion. Ben: ______",
         answer: "Hunahunaa anay hin maupay",
-        wordBank: ["Maupay an buot niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya buot","Maluya an buot","Dako an balay","Itom an bag"],
+        wordBank: ["Maupay an batasan niya","Ayaw kawad-i hin paglaom","Mapailubon hiya","Hunahunaa anay hin maupay","Marig-on an iya batasan","Maluya an buot","Dako an balay","Itom an bag"],
       },
     ],
   },
@@ -242,8 +242,8 @@ export const warayLesson26: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      { id: "1", term: "Maupay an buot niya.", answer: "He/She is kind-hearted." },
-      { id: "2", term: "Marig-on an iya buot.", answer: "He/She is strong-willed." },
+      { id: "1", term: "Maupay an batasan niya.", answer: "He/She is kind-hearted.", audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac") },
+      { id: "2", term: "Marig-on an iya batasan.", answer: "He/She is strong-willed.", audioUrl: require("../../assets/audio/waray/L26 Marig-on an iya batasan.aac") },
       { id: "3", term: "Maluya an iya buot.", answer: "He/She feels discouraged." },
       { id: "4", term: "Mapailubon hiya.", answer: "He/She is patient." },
       { id: "5", term: "Damo an iya naeksperyensyahan.", answer: "He/She has experienced many things." },
@@ -277,9 +277,9 @@ export const warayLesson26: StructuredLesson = {
       // Status: developer-written situation, to confirm.
       {
         id: "2",
-        words: ["marig-on","an","iya","buot"],
-        answer: ["marig-on","an","iya","buot"],
-        display: "Marig-on an iya buot.",
+        words: ["marig-on","an","iya","batasan"],
+        answer: ["marig-on","an","iya","batasan"],
+        display: "Marig-on an iya batasan.",
         meaning: "He/She is strong-willed.",
         situation: "Your cousin never gives up, even after failing many times. Describe their determination.",
         distractors: ["mapailubon"],
@@ -321,8 +321,9 @@ export const warayLesson26: StructuredLesson = {
       // From speaker questionnaire (Part 3), item #13: Say: “He/She is kind-hearted.”
       {
         id: "1",
-        text: "Maupay an buot niya.",
+        text: "Maupay an batasan niya.",
         meaning: "He/She is kind-hearted.",
+        audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac"),
       },
       // From speaker questionnaire (Part 3), item #14: Say: “Do not lose hope.”
       {
@@ -359,8 +360,8 @@ export const warayLesson26: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson26.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Maupay an buot niya.", meaning: "He/She is kind-hearted." },
-    { term: "Marig-on an iya buot.", meaning: "He/She is strong-willed." },
+    { term: "Maupay an batasan niya.", meaning: "He/She is kind-hearted.", audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac") },
+    { term: "Marig-on an iya batasan.", meaning: "He/She is strong-willed.", audioUrl: require("../../assets/audio/waray/L26 Marig-on an iya batasan.aac") },
     { term: "Maluya an iya buot.", meaning: "He/She feels discouraged." },
     { term: "Mapailubon hiya.", meaning: "He/She is patient.", audioUrl: require("../../assets/audio/waray/L26 Mapailubon hiya.aac") },
     { term: "Damo an iya naeksperyensyahan.", meaning: "He/She has experienced many things." },
@@ -385,10 +386,11 @@ export const warayLesson26: StructuredLesson = {
       usage: "From this lesson's vocabulary list.",
     },
     {
-      term: "Kahulogan",
+      term: "Kahulugan",
       meaning: "Meaning",
-      pronunciation: "Ka-hu-lo-gan",
+      pronunciation: "Ka-hu-lu-gan",
       usage: "From this lesson's vocabulary list.",
+      audioUrl: require("../../assets/audio/waray/kahulugan.aac"),
     },
     {
       term: "Literal nga kahulogan",
@@ -446,8 +448,9 @@ export const warayLesson26: StructuredLesson = {
       example: [
         {
           speaker: "",
-          text: "Maupay an buot niya.",
+          text: "Maupay an batasan niya.",
           translation: "He/She is kind-hearted. · Describing a helpful person.",
+          audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac"),
         },
       ],
     },
@@ -502,19 +505,21 @@ export const warayLesson26: StructuredLesson = {
       label: "Pattern 2: Describing Someone",
       pattern: "Word + an iya buot.",
       examples: [
-        "Marig-on an iya buot.",
+        "Marig-on an iya batasan.",
         "Maluya an iya buot.",
       ],
     },
   ],
   sentences: [
     {
-      text: "Maupay an buot niya.",
+      text: "Maupay an batasan niya.",
       meaning: "He/She is kind-hearted. · Describing a helpful person.",
+      audioUrl: require("../../assets/audio/waray/L26 Maupay an batasan niya.aac"),
     },
     {
-      text: "Marig-on an iya buot.",
+      text: "Marig-on an iya batasan.",
       meaning: "He/She is strong-willed. · Describing someone who does not easily give up.",
+      audioUrl: require("../../assets/audio/waray/L26 Marig-on an iya batasan.aac"),
     },
     {
       text: "Maluya an iya buot.",
@@ -703,11 +708,11 @@ export const warayLesson26: StructuredLesson = {
         rightHeading: "English Meaning · Example Situation",
         rows: [
           {
-            left: "Maupay an buot niya.",
+            left: "Maupay an batasan niya.",
             right: "He/She is kind-hearted. · Describing a helpful person.",
           },
           {
-            left: "Marig-on an iya buot.",
+            left: "Marig-on an iya batasan.",
             right: "He/She is strong-willed. · Describing someone who does not easily give up.",
           },
           {

@@ -58,8 +58,8 @@ export const warayLesson18: StructuredLesson = {
         prompt: "What is the Waray word for “seller”?",
         options: [
           { key: "A", text: "Parapamalit" },
-          { key: "B", text: "Parabaligya" },
-          { key: "C", text: "Kustomer" },
+          { key: "B", text: "Parag-baligya", audioUrl: require("../../assets/audio/waray/parag-baligya.aac") },
+          { key: "C", text: "Kustomer", audioUrl: require("../../assets/audio/waray/kustomer.aac") },
           { key: "D", text: "Kautangan" },
         ],
         answerKey: "B",
@@ -156,8 +156,8 @@ export const warayLesson18: StructuredLesson = {
         id: 2,
         prompt: "Which Waray word means “change” in a payment transaction?",
         options: [
-          { key: "A", text: "Bayad" },
-          { key: "B", text: "Kwarta" },
+          { key: "A", text: "Bayad", audioUrl: require("../../assets/audio/waray/bayad.aac") },
+          { key: "B", text: "Kwarta", audioUrl: require("../../assets/audio/waray/kwarta.aac") },
           { key: "C", text: "Presyo" },
           { key: "D", text: "Sukli" },
         ],

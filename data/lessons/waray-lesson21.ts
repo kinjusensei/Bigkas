@@ -146,8 +146,8 @@ export const warayLesson21: StructuredLesson = {
     pairs: [
       { id: "1", term: "Nalilipay", answer: "Happy" },
       { id: "2", term: "Nasusubo", answer: "Sad" },
-      { id: "3", term: "Nabababaraka", answer: "Worried" },
-      { id: "4", term: "Nauyon ako", answer: "I agree" },
+      { id: "3", term: "Nababaraka", answer: "Worried", audioUrl: require("../../assets/audio/waray/nababaraka.aac") },
+      { id: "4", term: "Nauyon ako", answer: "I agree", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
       { id: "5", term: "Tungod kay", answer: "Because" },
     ],
     // From speaker questionnaire (Part 3): its extra options.
@@ -175,7 +175,7 @@ export const warayLesson21: StructuredLesson = {
         id: 2,
         prompt: "Which expression means “I disagree”?",
         options: [
-          { key: "A", text: "Nauyon ako." },
+          { key: "A", text: "Nauyon ako.", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
           { key: "B", text: "Nasusubo ako." },
           { key: "C", text: "Diri ako nauyon." },
           { key: "D", text: "Nabababaraka ako." },
@@ -379,7 +379,7 @@ export const warayLesson21: StructuredLesson = {
     // From speaker questionnaire (Part 3), item #1.
     { term: "Nalilipay", meaning: "Happy", audioUrl: require("../../assets/audio/waray/nalilipay.aac") },
     { term: "Nasusubo", meaning: "Sad", audioUrl: require("../../assets/audio/waray/nasusubo.aac") },
-    { term: "Nabababaraka", meaning: "Worried" },
+    { term: "Nababaraka", meaning: "Worried", audioUrl: require("../../assets/audio/waray/nababaraka.aac") },
     { term: "Nauyon ako", meaning: "I agree", audioUrl: require("../../assets/audio/waray/nauyon ako.aac") },
     { term: "Tungod kay", meaning: "Because", audioUrl: require("../../assets/audio/waray/tungod kay.aac") },
   ],
@@ -453,9 +453,9 @@ export const warayLesson21: StructuredLesson = {
       ],
     },
     {
-      term: "Natoo ako nga...",
+      term: "Natuod ako nga...",
       meaning: "I believe",
-      pronunciation: "na-to-o a-ko nga",
+      pronunciation: "na-tu-od a-ko nga",
       usage: "An expression for giving opinions.",
       example: [
         {
@@ -464,6 +464,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I believe that education is important.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/natuod ako.aac"),
     },
     {
       term: "Nauyon ako",
@@ -660,10 +661,11 @@ export const warayLesson21: StructuredLesson = {
       usage: "From this lesson's word list: responses during conversations.",
     },
     {
-      term: "Tugoti ako nga magsaysay",
+      term: "Tuguti ako nga magsaysay",
       meaning: "Let me explain",
-      pronunciation: "tu-go-ti a-ko nga mag-say-say",
+      pronunciation: "tu-gu-ti a-ko nga mag-say-say",
       usage: "From this lesson's word list: responses during conversations.",
+      audioUrl: require("../../assets/audio/waray/tuguti ako nga magsaysay.aac"),
     },
   ],
   patterns: [

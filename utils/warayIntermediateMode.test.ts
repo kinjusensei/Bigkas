@@ -116,7 +116,7 @@ const REPEAT_EXCEPTIONS: Record<number, string[]> = {
   // "we," is the quoted word in #2 and #13 (Kita / Kami).
   14: ["kita", "kami", "we,"],
   16: [
-    "ngan", "and", "pero", "but", "kon", "if", "bisan kon",
+    "ngan", "and", "pero", "but", "kun", "if", "bisan kun",
     "nag-aaram ako kay may eksam kami buwas",
     "karuyag ko kumadto, pero waray ako panahon",
   ],

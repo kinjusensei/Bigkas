@@ -93,6 +93,8 @@ export interface LessonMatchPair {
   id: string;
   term: string;
   answer: string;
+  // Recording of the term; when set, the row shows a speaker button.
+  audioUrl?: LessonAudioSource;
 }
 
 export interface LessonMatchActivity {
@@ -107,6 +109,8 @@ export interface LessonMatchActivity {
 export interface LessonAssessmentOption {
   key: string;
   text: string;
+  // Recording of the option; when set, the option shows a speaker button.
+  audioUrl?: LessonAudioSource;
 }
 
 export interface LessonAssessmentQuestion {

@@ -142,7 +142,7 @@ export const warayLesson25: StructuredLesson = {
     // From speaker questionnaire (Part 3), item #1.
     pairs: [
       { id: "1", term: "Magbasa", answer: "To read" },
-      { id: "2", term: "Magsurat", answer: "To write" },
+      { id: "2", term: "Magsurat", answer: "To write", audioUrl: require("../../assets/audio/waray/L25 Magsurat.aac") },
       { id: "3", term: "Magluto", answer: "To cook" },
       { id: "4", term: "Maglimpyo", answer: "To clean" },
       { id: "5", term: "Mag-aaram", answer: "To study" },
@@ -376,7 +376,7 @@ export const warayLesson25: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
     { term: "Magbasa", meaning: "To read", audioUrl: require("../../assets/audio/waray/magbasa.aac") },
-    { term: "Magsurat", meaning: "To write" },
+    { term: "Magsurat", meaning: "To write", audioUrl: require("../../assets/audio/waray/L25 Magsurat.aac") },
     { term: "Magluto", meaning: "To cook", audioUrl: require("../../assets/audio/waray/magluto.aac") },
     { term: "Maglimpyo", meaning: "To clean" },
     { term: "Mag-aaram", meaning: "To study" },

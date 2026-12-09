@@ -14,6 +14,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { DialectTermAnnotation, StoryDialect } from "../../../data/storyData";
+import { storyWordAudio } from "../../../data/stories/storyWordAudio";
 
 // Migrated from expo-av (deprecated, removed in a coming SDK) to
 // expo-audio. createAudioPlayer is the imperative API, which is what
@@ -43,10 +44,10 @@ const DIALECT_LABELS: Record<StoryDialect, string> = {
 type PlaybackAvailability = "recording" | "tts" | "unavailable";
 
 function getPlaybackAvailability(
-  term: DialectTermAnnotation,
+  audioUrl: DialectTermAnnotation["audioUrl"],
   dialect: StoryDialect,
 ): PlaybackAvailability {
-  if (term.audioUrl) return "recording";
+  if (audioUrl) return "recording";
   if (TTS_LOCALE_BY_DIALECT[dialect]) return "tts";
   return "unavailable";
 }
@@ -108,15 +109,17 @@ export default function TermExplanationModal({
 
   if (!term) return null;
 
-  const availability = getPlaybackAvailability(term, dialect);
+  // The word's own recording, else a shared one for that word.
+  const audioUrl = term.audioUrl ?? storyWordAudio(dialect, term.dialect);
+  const availability = getPlaybackAvailability(audioUrl, dialect);
 
   const handleSpeakerPress = async () => {
     if (isPlaying || availability === "unavailable") return;
     setIsPlaying(true);
 
     try {
-      if (availability === "recording" && term.audioUrl) {
-        const player = createAudioPlayer(term.audioUrl);
+      if (availability === "recording" && audioUrl) {
+        const player = createAudioPlayer(audioUrl);
 
         // expo-audio players created this way are NOT auto-released,
         // so remove() has to be called explicitly or the native player

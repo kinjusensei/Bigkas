@@ -51,7 +51,7 @@ export const warayLesson27: StructuredLesson = {
         id: 1,
         prompt: "What is the Waray word for “school”?",
         options: [
-          { key: "A", text: "Eskwelahan" },
+          { key: "A", text: "Eskwelahan", audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac") },
           { key: "B", text: "Ospital" },
           { key: "C", text: "Merkado" },
           { key: "D", text: "Balay" },
@@ -116,9 +116,9 @@ export const warayLesson27: StructuredLesson = {
     instructions: "Match each Waray word or expression with its correct English meaning.",
     // From speaker questionnaire (Part 3), item #1.
     pairs: [
-      { id: "1", term: "Eskwelahan", answer: "School" },
+      { id: "1", term: "Eskwelahan", answer: "School", audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac") },
       { id: "2", term: "Buruhaton", answer: "Task" },
-      { id: "3", term: "Pakiana", answer: "Question" },
+      { id: "3", term: "Pakiana", answer: "Question", audioUrl: require("../../assets/audio/waray/L27 Pakiana.aac") },
       { id: "4", term: "Asaynment", answer: "Assignment" },
       { id: "5", term: "Iskedyul", answer: "Schedule" },
     ],
@@ -135,7 +135,7 @@ export const warayLesson27: StructuredLesson = {
         id: 1,
         prompt: "Which expression means “Can you help me?”",
         options: [
-          { key: "A", text: "Puydi mo ba ako buligan?" },
+          { key: "A", text: "Puydi mo ba ako buligan?", audioUrl: require("../../assets/audio/waray/L27 Puydi mo ba ako buligan.aac") },
           { key: "B", text: "Pira na an imo edad?" },
           { key: "C", text: "Hain an imo balay?" },
           { key: "D", text: "Ano an imo ngaran?" },
@@ -358,7 +358,7 @@ export const warayLesson27: StructuredLesson = {
     // From speaker questionnaire (Part 3), item #1.
     { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac") },
     { term: "Buruhaton", meaning: "Task", audioUrl: require("../../assets/audio/waray/L27 Buruhaton.aac") },
-    { term: "Pakiana", meaning: "Question" },
+    { term: "Pakiana", meaning: "Question", audioUrl: require("../../assets/audio/waray/L27 Pakiana.aac") },
     { term: "Asaynment", meaning: "Assignment", audioUrl: require("../../assets/audio/waray/L27 Asaynment.aac") },
     { term: "Iskedyul", meaning: "Schedule", audioUrl: require("../../assets/audio/waray/L27 Iskedyul.aac") },
   ],
