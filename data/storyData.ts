@@ -19,6 +19,7 @@ import {
   oldHouseChapters,
 } from "./stories/oldHouse.ts";
 import { kapampanganVocabularyByChapter } from "./story-practice/kapampangan.ts";
+import { applyLessonHighlights } from "./stories/lessonHighlights.ts";
 import { tagalogStoryPracticeChapters } from "./story-practice/tagalog.ts";
 
 // English prose is written ONCE and shared by all three dialects.
@@ -2665,11 +2666,16 @@ export function getChaptersForDialect(dialect: StoryDialect): StoryChapter[] {
     // Story practice must have its own progress namespace. The Dashboard
     // Lessons game uses the unprefixed IDs, while Story uses story_* IDs.
     lessonId: `story_${chapter.byDialect[dialect].lessonId}`,
-    terms:
+    // Lesson words are added (and some highlights dropped) per chapter in
+    // stories/lessonHighlights.ts.
+    terms: applyLessonHighlights(
+      dialect,
+      chapter.id,
       dialect === "kapampangan"
         ? (kapampanganVocabularyByChapter[chapter.id] ??
-          chapter.byDialect[dialect].terms)
+            chapter.byDialect[dialect].terms)
         : chapter.byDialect[dialect].terms,
+    ),
     translations: chapter.byDialect[dialect].translations,
     needsReview: chapter.byDialect[dialect].needsReview,
   }));

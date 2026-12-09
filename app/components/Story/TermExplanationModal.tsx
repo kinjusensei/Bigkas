@@ -110,7 +110,7 @@ export default function TermExplanationModal({
   if (!term) return null;
 
   // The word's own recording, else a shared one for that word.
-  const audioUrl = term.audioUrl ?? storyWordAudio(dialect, term.dialect);
+  const audioUrl = term.audioUrl ?? storyWordAudio(dialect, term);
   const availability = getPlaybackAvailability(audioUrl, dialect);
 
   const handleSpeakerPress = async () => {

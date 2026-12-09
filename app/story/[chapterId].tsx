@@ -311,8 +311,10 @@ function StoryChapterScreen() {
             setSelectedTerm,
             dialectTerms,
             index,
-            // Deshawn highlights only its 9 practice words per chapter.
-            !chapter.lessonId.includes("_deshawn_"),
+            // Every story highlights exactly its chapter terms (practice and
+            // lesson words, data/stories/lessonHighlights.ts). The shared
+            // Waray list still supplies recordings for those words.
+            false,
           )
         : renderAnnotatedParagraph(
             translated!,
