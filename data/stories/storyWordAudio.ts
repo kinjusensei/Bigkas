@@ -165,6 +165,7 @@ export const STORY_WORD_AUDIO: Partial<
     traynta: require("../../assets/audio/Lesson Waray/traynta.aac"),
     tuig: require("../../assets/audio/Lesson Waray/tuig.aac"),
     tulo: require("../../assets/audio/waray/L03 Tulo.aac"),
+    "tungod kay": require("../../assets/audio/waray/tungod kay.aac"),
     unom: require("../../assets/audio/waray/L03 Unom.aac"),
     upat: require("../../assets/audio/waray/L03 Upat.aac"),
     urhi: require("../../assets/audio/Lesson Waray/urhi.aac"),
