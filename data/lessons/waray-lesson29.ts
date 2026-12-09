@@ -345,12 +345,14 @@ export const warayLesson29: StructuredLesson = {
         id: "3",
         text: "Karuyag mo ba umupod ha amon?",
         meaning: "Would you like to join us?",
+        audioUrl: require("../../assets/audio/waray/L29 Karuyag mo ba umupod ha amon.aac"),
       },
       // From speaker questionnaire (Part 3), item #16: Say: “Please help me!”
       {
         id: "4",
         text: "Alayon, buligi ako!",
         meaning: "Please help me!",
+        audioUrl: require("../../assets/audio/waray/L29 Alayon buligi ako.aac"),
       },
     ],
   },
@@ -370,7 +372,7 @@ export const warayLesson29: StructuredLesson = {
     { term: "Biyahe", meaning: "Travel" },
     { term: "Pasahero", meaning: "Passenger" },
     { term: "Pasahi", meaning: "Fare" },
-    { term: "Ospital", meaning: "Hospital" },
+    { term: "Ospital", meaning: "Hospital", audioUrl: require("../../assets/audio/waray/L29 Ospital.aac") },
     { term: "Bulig", meaning: "Help" },
   ],
   greetings: [
@@ -518,6 +520,7 @@ export const warayLesson29: StructuredLesson = {
     {
       text: "Alayon, buligi ako!",
       meaning: "Please help me!",
+      audioUrl: require("../../assets/audio/waray/L29 Alayon buligi ako.aac"),
     },
     {
       text: "Kinahanglan ko hin bulig.",
@@ -568,6 +571,7 @@ export const warayLesson29: StructuredLesson = {
     {
       text: "Karuyag mo ba umupod ha amon?",
       meaning: "Would you like to join us?",
+      audioUrl: require("../../assets/audio/waray/L29 Karuyag mo ba umupod ha amon.aac"),
     },
     {
       text: "Salamat ha pag-imbitar ha akon.",

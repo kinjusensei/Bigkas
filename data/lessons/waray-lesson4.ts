@@ -570,7 +570,7 @@ export const warayLesson4: StructuredLesson = {
       meaning: "Every day",
       pronunciation: "KA-da AD-law",
       usage: "A common calendar expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
     {
       term: "Oras",
@@ -701,7 +701,7 @@ export const warayLesson4: StructuredLesson = {
       meaning: "Schedule",
       pronunciation: "is-ke-DYUL",
       usage: "From this lesson's word list: time vocabulary.",
-      audioUrl: require("../../assets/audio/Lesson Waray/iskedyul.aac"),
+      audioUrl: require("../../assets/audio/waray/L27 Iskedyul.aac"),
     },
     {
       term: "Yana",
@@ -978,7 +978,7 @@ export const warayLesson4: StructuredLesson = {
       meaning: "Every day",
       pronunciation: "KA-da AD-law",
       usage: "A common calendar expression.",
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
   ],
   patterns: [

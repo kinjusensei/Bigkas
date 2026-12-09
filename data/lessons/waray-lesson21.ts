@@ -377,11 +377,11 @@ export const warayLesson21: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson21.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Nalilipay", meaning: "Happy" },
-    { term: "Nasusubo", meaning: "Sad" },
+    { term: "Nalilipay", meaning: "Happy", audioUrl: require("../../assets/audio/waray/nalilipay.aac") },
+    { term: "Nasusubo", meaning: "Sad", audioUrl: require("../../assets/audio/waray/nasusubo.aac") },
     { term: "Nabababaraka", meaning: "Worried" },
-    { term: "Nauyon ako", meaning: "I agree", audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac") },
-    { term: "Tungod kay", meaning: "Because" },
+    { term: "Nauyon ako", meaning: "I agree", audioUrl: require("../../assets/audio/waray/nauyon ako.aac") },
+    { term: "Tungod kay", meaning: "Because", audioUrl: require("../../assets/audio/waray/tungod kay.aac") },
   ],
   greetings: [
     {
@@ -401,6 +401,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I understand your opinion, but I prefer studying alone.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/opinyon.aac"),
     },
     {
       term: "Hunahuna",
@@ -425,6 +426,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "Why?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/para ha akon.aac"),
     },
     {
       term: "Ha akon paghunahuna",
@@ -480,7 +482,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I agree with you.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       term: "Diri ako nauyon",
@@ -494,6 +496,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I disagree with that idea.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac"),
     },
     {
       term: "Mas karuyag ko",
@@ -605,6 +608,7 @@ export const warayLesson21: StructuredLesson = {
           translation: "I understand your opinion, but I prefer studying alone.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       term: "Diri ko nasasabtan",
@@ -761,11 +765,12 @@ export const warayLesson21: StructuredLesson = {
     {
       text: "Nauyon ako.",
       meaning: "I agree.",
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       text: "Diri ako nauyon.",
       meaning: "I disagree.",
+      audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac"),
     },
     {
       text: "Nauyon ako ha imo opinyon.",
@@ -782,6 +787,7 @@ export const warayLesson21: StructuredLesson = {
     {
       text: "Iba an akon opinyon.",
       meaning: "I have a different opinion.",
+      audioUrl: require("../../assets/audio/waray/iba an akon opinyon.aac"),
     },
     {
       text: "Ginrirespeto ko an imo opinyon.",
@@ -1096,11 +1102,12 @@ export const warayLesson21: StructuredLesson = {
         {
           text: "Nauyon ako.",
           meaning: "I agree.",
-          audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+          audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
         },
         {
           text: "Diri ako nauyon.",
           meaning: "I disagree.",
+          audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac"),
         },
         {
           text: "Nasasabtan ko an imo opinyon.",
@@ -1109,6 +1116,7 @@ export const warayLesson21: StructuredLesson = {
         {
           text: "Iba an akon opinyon.",
           meaning: "I have a different opinion.",
+          audioUrl: require("../../assets/audio/waray/iba an akon opinyon.aac"),
         },
       ],
       table: {

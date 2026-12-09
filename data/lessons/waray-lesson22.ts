@@ -392,10 +392,10 @@ export const warayLesson22: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson22.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Hinungdan", meaning: "Cause or reason" },
-    { term: "Salit", meaning: "Therefore / So" },
-    { term: "Pananglitan", meaning: "For example" },
-    { term: "Pagsaysay", meaning: "Explanation" },
+    { term: "Hinungdan", meaning: "Cause or reason", audioUrl: require("../../assets/audio/waray/hinungdan.aac") },
+    { term: "Salit", meaning: "Therefore / So", audioUrl: require("../../assets/audio/waray/salit.aac") },
+    { term: "Pananglitan", meaning: "For example", audioUrl: require("../../assets/audio/waray/pananglitan.aac") },
+    { term: "Pagsaysay", meaning: "Explanation", audioUrl: require("../../assets/audio/waray/pagsaysay.aac") },
     { term: "Katuyoan", meaning: "Purpose" },
   ],
   greetings: [
@@ -416,12 +416,14 @@ export const warayLesson22: StructuredLesson = {
           translation: "I did not attend school because I was sick.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kay.aac"),
     },
     {
       term: "Tungod kay",
       meaning: "Because / Due to the fact that",
       pronunciation: "tung-od kay",
       usage: "An expression for giving reasons.",
+      audioUrl: require("../../assets/audio/waray/tungod kay.aac"),
     },
     {
       term: "Rason",
@@ -440,6 +442,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "Do you have another reason?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/rason.aac"),
     },
     {
       term: "Katuyoan",
@@ -452,6 +455,7 @@ export const warayLesson22: StructuredLesson = {
       meaning: "Cause",
       pronunciation: "hi-nung-dan",
       usage: "An expression for giving reasons.",
+      audioUrl: require("../../assets/audio/waray/hinungdan.aac"),
     },
     {
       term: "Pagsaysay",
@@ -465,6 +469,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "I understand your explanation.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pagsaysay.aac"),
     },
     {
       term: "Magsaysay",
@@ -515,6 +520,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "We need water because it is hot.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/L26 Kinahanglan.aac"),
     },
     {
       term: "Kinahanglanon",
@@ -539,6 +545,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "The traffic was heavy, so I was delayed.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/salit.aac"),
     },
     {
       term: "Sugad nga resulta",
@@ -588,6 +595,7 @@ export const warayLesson22: StructuredLesson = {
       meaning: "Happened",
       pronunciation: "na-hi-ta-bo",
       usage: "An expression for showing results.",
+      audioUrl: require("../../assets/audio/waray/L28 Nahitabo.aac"),
     },
     {
       term: "Pagbag-o",
@@ -618,6 +626,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "Can you give an example?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pananglitan.aac"),
     },
     {
       term: "Sugad han",
@@ -631,6 +640,7 @@ export const warayLesson22: StructuredLesson = {
           translation: "There are many Philippine languages, such as Waray and Kapampangan.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/sugad han.aac"),
     },
     {
       term: "Ha espisipiko nga paagi",
@@ -643,6 +653,7 @@ export const warayLesson22: StructuredLesson = {
       meaning: "In addition",
       pronunciation: "du-gang pa",
       usage: "An expression for providing examples and details.",
+      audioUrl: require("../../assets/audio/waray/dugang pa.aac"),
     },
     {
       term: "Gihapon / liwat",
@@ -673,6 +684,7 @@ export const warayLesson22: StructuredLesson = {
       meaning: "First",
       pronunciation: "si-ya-han",
       usage: "An expression for providing examples and details.",
+      audioUrl: require("../../assets/audio/waray/siyahan.aac"),
     },
     {
       term: "Sunod",
@@ -812,6 +824,7 @@ export const warayLesson22: StructuredLesson = {
       text: "Mahimo mo ba igsaysay?",
       meaning: "Can you explain?",
       pronunciation: "ma-hi-mo mo ba ig-say-say",
+      audioUrl: require("../../assets/audio/waray/mahimo mo ba igsaysay.aac"),
     },
     {
       text: "Alayon, igsaysay utro.",
@@ -1004,6 +1017,7 @@ export const warayLesson22: StructuredLesson = {
           speaker: "Ana",
           text: "Nasasabtan ko.",
           translation: "I understand.",
+          audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
         },
         {
           speaker: "Ben",
@@ -1154,6 +1168,7 @@ export const warayLesson22: StructuredLesson = {
         {
           text: "Mahimo mo ba igsaysay?",
           meaning: "Can you explain?",
+          audioUrl: require("../../assets/audio/waray/mahimo mo ba igsaysay.aac"),
         },
         {
           text: "Alayon, igsaysay utro.",

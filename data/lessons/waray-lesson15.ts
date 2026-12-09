@@ -320,10 +320,10 @@ export const warayLesson15: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
     { term: "Nagbabasa", meaning: "Is reading" },
-    { term: "Malipayon", meaning: "Happy", audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac") },
-    { term: "Dako", meaning: "Big", audioUrl: require("../../assets/audio/waray/L07 Dako.aac") },
-    { term: "Hin libro", meaning: "A book" },
-    { term: "An balay", meaning: "The house" },
+    { term: "Malipayon", meaning: "Happy", audioUrl: require("../../assets/audio/waray/malipayon.aac") },
+    { term: "Dako", meaning: "Big", audioUrl: require("../../assets/audio/waray/dako.aac") },
+    { term: "Hin libro", meaning: "A book", audioUrl: require("../../assets/audio/waray/hin libro.aac") },
+    { term: "An balay", meaning: "The house", audioUrl: require("../../assets/audio/waray/an balay.aac") },
   ],
   greetings: [
     {
@@ -338,6 +338,7 @@ export const warayLesson15: StructuredLesson = {
           translation: "I am reading and writing.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/ngan.aac"),
     },
     {
       term: "Pero",
@@ -351,6 +352,7 @@ export const warayLesson15: StructuredLesson = {
           translation: "I want to eat, but there is no food yet.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pero.aac"),
     },
     {
       term: "Kay / Tungod kay",
@@ -388,6 +390,7 @@ export const warayLesson15: StructuredLesson = {
       meaning: "Or",
       pronunciation: "O",
       usage: "A common connecting word.",
+      audioUrl: require("../../assets/audio/waray/o.aac"),
     },
     {
       term: "Gihapon",
@@ -835,10 +838,12 @@ export const warayLesson15: StructuredLesson = {
         {
           text: "Ako",
           meaning: "person performing the action",
+          audioUrl: require("../../assets/audio/waray/ako.aac"),
         },
         {
           text: "Hin libro",
           meaning: "object or thing being read",
+          audioUrl: require("../../assets/audio/waray/hin libro.aac"),
         },
       ],
     },

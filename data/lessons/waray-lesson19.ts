@@ -328,10 +328,10 @@ export const warayLesson19: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson19.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Mata", meaning: "To wake up" },
-    { term: "Magluto", meaning: "To cook" },
+    { term: "Mata", meaning: "To wake up", audioUrl: require("../../assets/audio/waray/mata.aac") },
+    { term: "Magluto", meaning: "To cook", audioUrl: require("../../assets/audio/waray/magluto.aac") },
     { term: "Pahuway", meaning: "To rest" },
-    { term: "Mag-aram", meaning: "To study" },
+    { term: "Mag-aram", meaning: "To study", audioUrl: require("../../assets/audio/waray/mag-aram.aac") },
     { term: "Maglakat", meaning: "To walk" },
   ],
   greetings: [
@@ -489,7 +489,7 @@ export const warayLesson19: StructuredLesson = {
           translation: "What do you do every day?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
     {
       term: "Kada aga",

@@ -333,6 +333,7 @@ export const warayLesson27: StructuredLesson = {
         id: "3",
         text: "Natapos ko na an akon trabaho.",
         meaning: "I have finished my work.",
+        audioUrl: require("../../assets/audio/waray/L27 Natapos ko na an akon trabaho.aac"),
       },
       // From speaker questionnaire (Part 3), item #16: Say: “When is the deadline?”
       {
@@ -355,11 +356,11 @@ export const warayLesson27: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson27.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac") },
-    { term: "Buruhaton", meaning: "Task" },
+    { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac") },
+    { term: "Buruhaton", meaning: "Task", audioUrl: require("../../assets/audio/waray/L27 Buruhaton.aac") },
     { term: "Pakiana", meaning: "Question" },
-    { term: "Asaynment", meaning: "Assignment" },
-    { term: "Iskedyul", meaning: "Schedule" },
+    { term: "Asaynment", meaning: "Assignment", audioUrl: require("../../assets/audio/waray/L27 Asaynment.aac") },
+    { term: "Iskedyul", meaning: "Schedule", audioUrl: require("../../assets/audio/waray/L27 Iskedyul.aac") },
   ],
   greetings: [
     {
@@ -579,6 +580,7 @@ export const warayLesson27: StructuredLesson = {
     {
       text: "Natapos ko na an akon trabaho.",
       meaning: "I have finished my work.",
+      audioUrl: require("../../assets/audio/waray/L27 Natapos ko na an akon trabaho.aac"),
     },
     {
       text: "Gintatrabaho ko pa an report.",

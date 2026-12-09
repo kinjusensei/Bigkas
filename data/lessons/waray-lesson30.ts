@@ -66,11 +66,11 @@ export const warayLesson30: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson30.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Salamat", meaning: "Thank you", audioUrl: require("../../assets/audio/waray/L01 Salamat.aac") },
-    { term: "Bugto", meaning: "Sibling", audioUrl: require("../../assets/audio/waray/L05 Bugto.aac") },
+    { term: "Salamat", meaning: "Thank you", audioUrl: require("../../assets/audio/waray/L30 Salamat.aac") },
+    { term: "Bugto", meaning: "Sibling", audioUrl: require("../../assets/audio/waray/L30 Bugto.aac") },
     { term: "Kan-on", meaning: "Cooked rice", audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac") },
-    { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac") },
-    { term: "Kakulop", meaning: "Yesterday", audioUrl: require("../../assets/audio/waray/L04 Kakulap.aac") },
+    { term: "Eskwelahan", meaning: "School", audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac") },
+    { term: "Kakulop", meaning: "Yesterday", audioUrl: require("../../assets/audio/waray/L30 Kakulop.aac") },
   ],
   // Matching (5 pairs): from the speaker questionnaire (Part 3), item #1;
   // its extra options are the distractors.

@@ -298,7 +298,7 @@ export const warayLesson10: StructuredLesson = {
       meaning: "Family",
       pronunciation: "pah-MEEL-yah",
       usage: "From this lesson's word list: people and relationships.",
-      audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac"),
+      audioUrl: require("../../assets/audio/waray/pamilya.aac"),
     },
     {
       term: "Tatay",
@@ -345,7 +345,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "This is my brother/sister. / This is my brother or sister.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Bugto.aac"),
     },
     {
       term: "Magurang",
@@ -465,7 +465,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is my friend, Daniel.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L05 Hiya.aac"),
+      audioUrl: require("../../assets/audio/waray/hiya.aac"),
     },
     {
       term: "Akon",
@@ -612,7 +612,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L10 Buotan.aac"),
+      audioUrl: require("../../assets/audio/waray/buotan.aac"),
     },
     {
       term: "Mahigalaon",
@@ -662,7 +662,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is kind and hardworking.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L10 Maduruto.aac"),
+      audioUrl: require("../../assets/audio/waray/Maduruto.aac"),
     },
     {
       term: "Bata",
@@ -688,13 +688,14 @@ export const warayLesson10: StructuredLesson = {
           translation: "He or she is happy.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac"),
+      audioUrl: require("../../assets/audio/waray/malipayon.aac"),
     },
     {
       term: "Matahom",
       meaning: "Beautiful",
       pronunciation: "mah-tah-HOHM",
       usage: "From this lesson's word list: descriptive words.",
+      audioUrl: require("../../assets/audio/waray/matahom.aac"),
     },
   ],
   greetings: [
@@ -739,7 +740,7 @@ export const warayLesson10: StructuredLesson = {
           translation: "He is my friend, Daniel.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L05 Hiya.aac"),
+      audioUrl: require("../../assets/audio/waray/hiya.aac"),
     },
     {
       term: "Akon",

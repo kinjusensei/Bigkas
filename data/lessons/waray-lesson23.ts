@@ -371,9 +371,9 @@ export const warayLesson23: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
     { term: "Nauyon ako ha imo", meaning: "I agree with you" },
-    { term: "Diri ako nauyon", meaning: "I disagree" },
+    { term: "Diri ako nauyon", meaning: "I disagree", audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac") },
     { term: "Iba an akon panhunahuna", meaning: "I have a different opinion" },
-    { term: "Husto ka", meaning: "You are right" },
+    { term: "Husto ka", meaning: "You are right", audioUrl: require("../../assets/audio/waray/husto ka.aac") },
     { term: "Nasasabtan ko an imo punto", meaning: "I understand your point" },
   ],
   greetings: [
@@ -394,7 +394,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "I agree with that. In my opinion, we need to consider each student's situation.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       term: "Nauyon ako ha imo",
@@ -486,6 +486,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "You are right. But online learning also has advantages.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/husto ka.aac"),
     },
     {
       term: "Pariho an akon panhunahuna",
@@ -511,6 +512,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "I do not agree with that idea.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac"),
     },
     {
       term: "Diri ako nauyon ha imo",
@@ -585,6 +587,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "I do not completely agree with you.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/para ha akon.aac"),
     },
     {
       term: "Ha akon pagsabot",
@@ -659,6 +662,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "I agree with your opinion.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/opinyon.aac"),
     },
     {
       term: "Ideya",
@@ -690,6 +694,7 @@ export const warayLesson23: StructuredLesson = {
           translation: "One reason is that it saves time.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/rason.aac"),
     },
     {
       term: "Ebidensya",

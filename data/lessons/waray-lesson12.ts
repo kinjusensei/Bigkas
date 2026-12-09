@@ -304,8 +304,8 @@ export const warayLesson12: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson12.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Hirani", meaning: "Near", audioUrl: require("../../assets/audio/waray/L12 Hirani.aac") },
-    { term: "Hirayo", meaning: "Far", audioUrl: require("../../assets/audio/waray/L12 Hirayo.aac") },
+    { term: "Hirani", meaning: "Near", audioUrl: require("../../assets/audio/waray/hirani.aac") },
+    { term: "Hirayo", meaning: "Far", audioUrl: require("../../assets/audio/waray/hirayo.aac") },
     { term: "Luyo", meaning: "Behind", audioUrl: require("../../assets/audio/waray/L12 Luyo.aac") },
     { term: "Tuo", meaning: "Right", audioUrl: require("../../assets/audio/waray/L12 Tuo.aac") },
     { term: "Wala", meaning: "Left", audioUrl: require("../../assets/audio/waray/L12 Wala.aac") },

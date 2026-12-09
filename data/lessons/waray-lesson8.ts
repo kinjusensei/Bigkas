@@ -711,7 +711,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The dog is big.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
+      audioUrl: require("../../assets/audio/waray/dako.aac"),
     },
     {
       term: "Gutiay",
@@ -773,7 +773,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "It is a beautiful animal.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac"),
+      audioUrl: require("../../assets/audio/waray/mahusay.aac"),
     },
     {
       term: "Makusog",
@@ -818,6 +818,7 @@ export const warayLesson8: StructuredLesson = {
       meaning: "Clean",
       pronunciation: "LIM-pyo",
       usage: "From this lesson's word list: describing animals and nature.",
+      audioUrl: require("../../assets/audio/waray/limpyo.aac"),
     },
   ],
   greetings: [
@@ -833,7 +834,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "The dog is big.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
+      audioUrl: require("../../assets/audio/waray/dako.aac"),
     },
     {
       term: "Gutiay",
@@ -895,7 +896,7 @@ export const warayLesson8: StructuredLesson = {
           translation: "It is a beautiful animal.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L10 Mahusay.aac"),
+      audioUrl: require("../../assets/audio/waray/mahusay.aac"),
     },
     {
       term: "Makusog",
@@ -940,6 +941,7 @@ export const warayLesson8: StructuredLesson = {
       meaning: "Clean",
       pronunciation: "LIM-pyo",
       usage: "From this lesson's word list: describing animals and nature.",
+      audioUrl: require("../../assets/audio/waray/limpyo.aac"),
     },
   ],
   patterns: [

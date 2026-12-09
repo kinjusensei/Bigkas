@@ -375,9 +375,9 @@ export const warayLesson25: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson25.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Magbasa", meaning: "To read" },
+    { term: "Magbasa", meaning: "To read", audioUrl: require("../../assets/audio/waray/magbasa.aac") },
     { term: "Magsurat", meaning: "To write" },
-    { term: "Magluto", meaning: "To cook" },
+    { term: "Magluto", meaning: "To cook", audioUrl: require("../../assets/audio/waray/magluto.aac") },
     { term: "Maglimpyo", meaning: "To clean" },
     { term: "Mag-aaram", meaning: "To study" },
   ],
@@ -496,7 +496,7 @@ export const warayLesson25: StructuredLesson = {
           translation: "I study every day.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
     {
       term: "Kada aga",
@@ -625,12 +625,14 @@ export const warayLesson25: StructuredLesson = {
       meaning: "Usually",
       pronunciation: "ka-sa-ga-ran",
       usage: "An expression related to action and time.",
+      audioUrl: require("../../assets/audio/waray/kasagaran.aac"),
     },
     {
       term: "Pirme",
       meaning: "Always",
       pronunciation: "pir-me",
       usage: "An expression related to action and time.",
+      audioUrl: require("../../assets/audio/waray/pirme.aac"),
     },
     {
       term: "Diri gud",

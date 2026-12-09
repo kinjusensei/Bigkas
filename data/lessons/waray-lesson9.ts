@@ -466,7 +466,7 @@ export const warayLesson9: StructuredLesson = {
           translation: "It is near the church.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac"),
     },
     {
       term: "Sangkay",
@@ -499,7 +499,7 @@ export const warayLesson9: StructuredLesson = {
       meaning: "Food",
       pronunciation: "pahg-kah-OHN",
       usage: "A common words used in question.",
-      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
     },
     {
       term: "Tubig",
@@ -601,7 +601,7 @@ export const warayLesson9: StructuredLesson = {
           translation: "Why aren't you going today?",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
+      audioUrl: require("../../assets/audio/waray/diri.aac"),
     },
     {
       term: "Maaram ako",
@@ -622,6 +622,7 @@ export const warayLesson9: StructuredLesson = {
       meaning: "I understand",
       pronunciation: "nah-sah-SAHB-tahn koh",
       usage: "From this lesson's word list: short answers and responses.",
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       term: "Diri ko nasasabtan",
@@ -848,7 +849,7 @@ export const warayLesson9: StructuredLesson = {
           translation: "It is near the church.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L12 Eskwelahan.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Eskwelahan.aac"),
     },
     {
       term: "Sangkay",
@@ -881,7 +882,7 @@ export const warayLesson9: StructuredLesson = {
       meaning: "Food",
       pronunciation: "pahg-kah-OHN",
       usage: "A common words used in question.",
-      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
     },
     {
       term: "Tubig",
@@ -983,7 +984,7 @@ export const warayLesson9: StructuredLesson = {
           translation: "Why aren't you going today?",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
+      audioUrl: require("../../assets/audio/waray/diri.aac"),
     },
     {
       term: "Maaram ako",
@@ -1004,6 +1005,7 @@ export const warayLesson9: StructuredLesson = {
       meaning: "I understand",
       pronunciation: "nah-sah-SAHB-tahn koh",
       usage: "From this lesson's word list: short answers and responses.",
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       term: "Diri ko nasasabtan",

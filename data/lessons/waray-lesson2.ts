@@ -304,7 +304,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "What? I don't understand.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
+      audioUrl: require("../../assets/audio/waray/diri.aac"),
     },
     {
       term: "Sige",
@@ -383,7 +383,7 @@ export const warayLesson2: StructuredLesson = {
       meaning: "I agree.",
       pronunciation: "na-u-yon a-ko",
       usage: "From this lesson's word list: basic responses.",
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       term: "Alayon",
@@ -397,7 +397,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Please speak slowly.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L02 Alayon.aac"),
+      audioUrl: require("../../assets/audio/waray/alayon.aac"),
     },
     {
       term: "Salamat",
@@ -416,7 +416,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Thank you very much!",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
     },
     {
       term: "Damo nga salamat",
@@ -510,6 +510,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Ah, I understand now.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       term: "Diri ko nasasabtan.",
@@ -624,7 +625,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "What? I don't understand.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kita.aac"),
+      audioUrl: require("../../assets/audio/waray/kita.aac"),
     },
     {
       term: "Pamati",
@@ -716,7 +717,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "What? I don't understand.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Diri.aac"),
+      audioUrl: require("../../assets/audio/waray/diri.aac"),
     },
     {
       term: "Sige",
@@ -795,7 +796,7 @@ export const warayLesson2: StructuredLesson = {
       meaning: "I agree.",
       pronunciation: "na-u-yon a-ko",
       usage: "From this lesson's word list: basic responses.",
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       term: "Alayon",
@@ -809,7 +810,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Please speak slowly.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L02 Alayon.aac"),
+      audioUrl: require("../../assets/audio/waray/alayon.aac"),
     },
     {
       term: "Salamat",
@@ -828,7 +829,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Thank you very much!",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
     },
     {
       term: "Damo nga salamat",
@@ -922,6 +923,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "Ah, I understand now.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       term: "Diri ko nasasabtan.",
@@ -1036,7 +1038,7 @@ export const warayLesson2: StructuredLesson = {
           translation: "What? I don't understand.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kita.aac"),
+      audioUrl: require("../../assets/audio/waray/kita.aac"),
     },
     {
       term: "Pamati",
@@ -1130,11 +1132,12 @@ export const warayLesson2: StructuredLesson = {
     {
       text: "Nauyon ako.",
       meaning: "I agree.",
-      audioUrl: require("../../assets/audio/waray/L02 Nauyon ako.aac"),
+      audioUrl: require("../../assets/audio/waray/nauyon ako.aac"),
     },
     {
       text: "Diri ako nauyon.",
       meaning: "I don't agree.",
+      audioUrl: require("../../assets/audio/waray/diri ako nauyon.aac"),
     },
     {
       text: "Tinuod ito.",
@@ -1206,6 +1209,7 @@ export const warayLesson2: StructuredLesson = {
     {
       text: "Alayon, buligi ako.",
       meaning: "Please help me.",
+      audioUrl: require("../../assets/audio/waray/L29 Alayon buligi ako.aac"),
     },
     {
       text: "Kinahanglan ko hin bulig.",

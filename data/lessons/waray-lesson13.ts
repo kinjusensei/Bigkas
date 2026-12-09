@@ -306,10 +306,10 @@ export const warayLesson13: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
     { term: "Pakiana", meaning: "Question" },
-    { term: "Baton", meaning: "Answer" },
+    { term: "Baton", meaning: "Answer", audioUrl: require("../../assets/audio/waray/baton.aac") },
     { term: "Kahulogan", meaning: "Meaning" },
-    { term: "Presyo", meaning: "Price" },
-    { term: "Pagsaysay", meaning: "Explanation" },
+    { term: "Presyo", meaning: "Price", audioUrl: require("../../assets/audio/waray/presyo.aac") },
+    { term: "Pagsaysay", meaning: "Explanation", audioUrl: require("../../assets/audio/waray/pagsaysay.aac") },
   ],
   greetings: [
     {
@@ -471,6 +471,7 @@ export const warayLesson13: StructuredLesson = {
           translation: "You need to read the questions first, then answer them.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/mahimo mo ba igsaysay.aac"),
     },
     {
       term: "Mahimo mo ba utrahon?",
@@ -527,12 +528,14 @@ export const warayLesson13: StructuredLesson = {
           translation: "Because I have a class.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kay.aac"),
     },
     {
       term: "Salit",
       meaning: "Therefore / So",
       pronunciation: "sah-LEET",
       usage: "From this lesson's word list: useful response words.",
+      audioUrl: require("../../assets/audio/waray/salit.aac"),
     },
     {
       term: "Gihapon",

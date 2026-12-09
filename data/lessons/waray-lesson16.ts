@@ -321,9 +321,9 @@ export const warayLesson16: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson16.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Ngan", meaning: "And" },
-    { term: "Pero", meaning: "But" },
-    { term: "Kay", meaning: "Because" },
+    { term: "Ngan", meaning: "And", audioUrl: require("../../assets/audio/waray/ngan.aac") },
+    { term: "Pero", meaning: "But", audioUrl: require("../../assets/audio/waray/pero.aac") },
+    { term: "Kay", meaning: "Because", audioUrl: require("../../assets/audio/waray/kay.aac") },
     { term: "Kon", meaning: "If" },
     { term: "Bisan kon", meaning: "Although / Even if" },
   ],
@@ -340,6 +340,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "I am reading and writing.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/ngan.aac"),
     },
     {
       term: "Pero",
@@ -358,6 +359,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "Yes, but I need to continue.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pero.aac"),
     },
     {
       term: "O",
@@ -371,6 +373,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "Do you want water or juice?",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/o.aac"),
     },
     {
       term: "Kay",
@@ -389,6 +392,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "I am studying because we have an exam tomorrow.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kay.aac"),
     },
     {
       term: "Tungod kay",
@@ -402,6 +406,7 @@ export const warayLesson16: StructuredLesson = {
           translation: "We did not go because it rained.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/tungod kay.aac"),
     },
     {
       term: "Kon",

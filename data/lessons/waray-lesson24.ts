@@ -398,10 +398,10 @@ export const warayLesson24: StructuredLesson = {
   // earlier list is in docs/advanced-mode-removed/waray-lesson24.md.
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
-    { term: "Ngan", meaning: "And" },
-    { term: "Pero", meaning: "But" },
+    { term: "Ngan", meaning: "And", audioUrl: require("../../assets/audio/waray/ngan.aac") },
+    { term: "Pero", meaning: "But", audioUrl: require("../../assets/audio/waray/pero.aac") },
     { term: "Kon", meaning: "If" },
-    { term: "Samtang", meaning: "While" },
+    { term: "Samtang", meaning: "While", audioUrl: require("../../assets/audio/waray/samtang.aac") },
     { term: "Bisan kon", meaning: "Even if" },
   ],
   greetings: [
@@ -422,6 +422,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "I read books and make notes.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/ngan.aac"),
     },
     {
       term: "Pero",
@@ -435,6 +436,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "I want to go, but I do not have enough time.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/pero.aac"),
     },
     {
       term: "O",
@@ -448,6 +450,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "We can study at home or at the library.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/o.aac"),
     },
     {
       term: "Kay",
@@ -466,12 +469,14 @@ export const warayLesson24: StructuredLesson = {
           translation: "Yes, because remembering is easier for me when I study regularly.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/kay.aac"),
     },
     {
       term: "Tungod kay",
       meaning: "Because / Due to the fact that",
       pronunciation: "tung-od kay",
       usage: "A connecting expression.",
+      audioUrl: require("../../assets/audio/waray/tungod kay.aac"),
     },
     {
       term: "Kon",
@@ -532,6 +537,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "No, there were not many people, so we were able to rest well.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/salit.aac"),
     },
     {
       term: "Gihapon / liwat",
@@ -581,6 +587,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "That is a good idea. In addition, we need to review the result before submitting it.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/dugang pa.aac"),
     },
     {
       term: "Nga",
@@ -653,6 +660,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "I can prepare the document while you do the research.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/samtang.aac"),
     },
     {
       term: "Antes",
@@ -703,7 +711,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "Do you study every day?",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
     {
       term: "Usahay",
@@ -717,12 +725,14 @@ export const warayLesson24: StructuredLesson = {
       meaning: "Usually",
       pronunciation: "ka-sa-ga-ran",
       usage: "An expression for adding details.",
+      audioUrl: require("../../assets/audio/waray/kasagaran.aac"),
     },
     {
       term: "Pirme",
       meaning: "Always",
       pronunciation: "pir-me",
       usage: "An expression for adding details.",
+      audioUrl: require("../../assets/audio/waray/pirme.aac"),
     },
     {
       term: "Urosa",
@@ -747,6 +757,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "It was beautiful and peaceful.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/matahom.aac"),
     },
     {
       term: "Importante",
@@ -857,6 +868,7 @@ export const warayLesson24: StructuredLesson = {
           translation: "I agree. First, we need to divide the tasks.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/siyahan.aac"),
     },
     {
       term: "Sunod",
@@ -875,6 +887,7 @@ export const warayLesson24: StructuredLesson = {
       meaning: "For example",
       pronunciation: "pa-nang-li-tan",
       usage: "An expression for organizing ideas.",
+      audioUrl: require("../../assets/audio/waray/pananglitan.aac"),
     },
     {
       term: "Ha luyo nga bahin",
@@ -1161,18 +1174,22 @@ export const warayLesson24: StructuredLesson = {
         {
           text: "Ngan",
           meaning: "and",
+          audioUrl: require("../../assets/audio/waray/ngan.aac"),
         },
         {
           text: "Pero",
           meaning: "but",
+          audioUrl: require("../../assets/audio/waray/pero.aac"),
         },
         {
           text: "O",
           meaning: "or",
+          audioUrl: require("../../assets/audio/waray/o.aac"),
         },
         {
           text: "Samtang",
           meaning: "while",
+          audioUrl: require("../../assets/audio/waray/samtang.aac"),
         },
       ],
     },
@@ -1239,6 +1256,7 @@ export const warayLesson24: StructuredLesson = {
         {
           text: "Pero",
           meaning: "but",
+          audioUrl: require("../../assets/audio/waray/pero.aac"),
         },
         {
           text: "Kondi",

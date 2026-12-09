@@ -265,7 +265,7 @@ export const warayLesson6: StructuredLesson = {
       meaning: "Uncooked rice",
       pronunciation: "BU-gas",
       usage: "A common food.",
-      audioUrl: require("../../assets/audio/waray/L06 Bugas.aac"),
+      audioUrl: require("../../assets/audio/waray/bugas.aac"),
     },
     {
       term: "Tinapay",
@@ -653,7 +653,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
     },
     {
       term: "Kumaon",
@@ -716,6 +716,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I am hungry.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/gutom.aac"),
     },
     {
       term: "Uhaw",
@@ -747,6 +748,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I am already full.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/busog.aac"),
     },
   ],
   greetings: [
@@ -806,7 +808,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "Our food is delicious.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L06 Pagkaon.aac"),
+      audioUrl: require("../../assets/audio/waray/pagkaon.aac"),
     },
     {
       term: "Kumaon",
@@ -869,6 +871,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I am hungry.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/gutom.aac"),
     },
     {
       term: "Uhaw",
@@ -900,6 +903,7 @@ export const warayLesson6: StructuredLesson = {
           translation: "I am already full.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/busog.aac"),
     },
   ],
   patterns: [

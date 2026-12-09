@@ -264,7 +264,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Your family is lovely.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L05 Pamilya.aac"),
+      audioUrl: require("../../assets/audio/waray/pamilya.aac"),
     },
     {
       term: "Tatay",
@@ -382,7 +382,7 @@ export const warayLesson5: StructuredLesson = {
           translation: "Yes, I have two siblings.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
+      audioUrl: require("../../assets/audio/waray/L30 Bugto.aac"),
     },
     {
       term: "Magurang",
@@ -1014,7 +1014,7 @@ export const warayLesson5: StructuredLesson = {
         {
           text: "Bugto",
           meaning: "Sibling",
-          audioUrl: require("../../assets/audio/waray/L05 Bugto.aac"),
+          audioUrl: require("../../assets/audio/waray/L30 Bugto.aac"),
         },
         {
           text: "Lolo",

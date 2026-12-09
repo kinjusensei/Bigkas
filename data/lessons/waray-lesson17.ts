@@ -326,7 +326,7 @@ export const warayLesson17: StructuredLesson = {
     { term: "Kan-on", meaning: "Cooked rice", audioUrl: require("../../assets/audio/waray/L06 Kan-on.aac") },
     { term: "Isda", meaning: "Fish", audioUrl: require("../../assets/audio/waray/L06 Isda.aac") },
     { term: "Tubig", meaning: "Water", audioUrl: require("../../assets/audio/waray/L06 Tubig.aac") },
-    { term: "Restawrant", meaning: "Restaurant" },
+    { term: "Restawrant", meaning: "Restaurant", audioUrl: require("../../assets/audio/waray/restawrant.aac") },
     { term: "Bayranan", meaning: "Bill" },
   ],
   greetings: [

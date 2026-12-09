@@ -333,7 +333,7 @@ export const warayLesson11: StructuredLesson = {
           translation: "I study every day.",
         },
       ],
-      audioUrl: require("../../assets/audio/Lesson Waray/kada adlaw.aac"),
+      audioUrl: require("../../assets/audio/waray/kada adlaw.aac"),
     },
     {
       term: "Kada aga",
@@ -371,12 +371,14 @@ export const warayLesson11: StructuredLesson = {
       meaning: "Always",
       pronunciation: "PEER-meh",
       usage: "A time and frequency expression.",
+      audioUrl: require("../../assets/audio/waray/pirme.aac"),
     },
     {
       term: "Kasagaran",
       meaning: "Usually",
       pronunciation: "kah-sah-gah-RAHN",
       usage: "A time and frequency expression.",
+      audioUrl: require("../../assets/audio/waray/kasagaran.aac"),
     },
     {
       term: "Agsob",
@@ -413,6 +415,7 @@ export const warayLesson11: StructuredLesson = {
           speaker: "A",
           text: "Sige, maupod ako.",
           translation: "Okay, I will come along.",
+          audioUrl: require("../../assets/audio/waray/L29 Sige maupod ako.aac"),
         },
         {
           speaker: "B",
@@ -776,6 +779,7 @@ export const warayLesson11: StructuredLesson = {
     {
       text: "Sige, maupod ako.",
       meaning: "Okay, I will come along.",
+      audioUrl: require("../../assets/audio/waray/L29 Sige maupod ako.aac"),
     },
     {
       text: "Pasayloa ako, busy ako yana.",
@@ -788,6 +792,7 @@ export const warayLesson11: StructuredLesson = {
     {
       text: "Nasasabtan ko.",
       meaning: "I understand.",
+      audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
     },
     {
       text: "Diri ko nasasabtan.",
@@ -885,6 +890,7 @@ export const warayLesson11: StructuredLesson = {
           speaker: "Ben",
           text: "Sige, maupod ako.",
           translation: "Okay, I will come along.",
+          audioUrl: require("../../assets/audio/waray/L29 Sige maupod ako.aac"),
         },
         {
           speaker: "Carlo",
@@ -1098,6 +1104,7 @@ export const warayLesson11: StructuredLesson = {
         {
           text: "Sige, maupod ako.",
           meaning: "Okay, I will come along.",
+          audioUrl: require("../../assets/audio/waray/L29 Sige maupod ako.aac"),
         },
         {
           text: "Pasayloa ako, busy ako yana.",
@@ -1130,6 +1137,7 @@ export const warayLesson11: StructuredLesson = {
         {
           text: "Nasasabtan ko.",
           meaning: "I understand.",
+          audioUrl: require("../../assets/audio/waray/nasasabtan ko.aac"),
         },
         {
           text: "Diri ko nasasabtan.",

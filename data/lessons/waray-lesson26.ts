@@ -329,12 +329,14 @@ export const warayLesson26: StructuredLesson = {
         id: "2",
         text: "Ayaw kawad-i hin paglaom.",
         meaning: "Do not lose hope.",
+        audioUrl: require("../../assets/audio/waray/L26 Ayaw kawad-i hin paglaom.aac"),
       },
       // From speaker questionnaire (Part 3), item #15: Say: “He/She is patient.”
       {
         id: "3",
         text: "Mapailubon hiya.",
         meaning: "He/She is patient.",
+        audioUrl: require("../../assets/audio/waray/L26 Mapailubon hiya.aac"),
       },
       // From speaker questionnaire (Part 3), item #16: Say: “Think carefully about your decision first.”
       {
@@ -360,7 +362,7 @@ export const warayLesson26: StructuredLesson = {
     { term: "Maupay an buot niya.", meaning: "He/She is kind-hearted." },
     { term: "Marig-on an iya buot.", meaning: "He/She is strong-willed." },
     { term: "Maluya an iya buot.", meaning: "He/She feels discouraged." },
-    { term: "Mapailubon hiya.", meaning: "He/She is patient." },
+    { term: "Mapailubon hiya.", meaning: "He/She is patient.", audioUrl: require("../../assets/audio/waray/L26 Mapailubon hiya.aac") },
     { term: "Damo an iya naeksperyensyahan.", meaning: "He/She has experienced many things." },
   ],
   greetings: [
@@ -521,6 +523,7 @@ export const warayLesson26: StructuredLesson = {
     {
       text: "Mapailubon hiya.",
       meaning: "He/She is patient. · Describing someone who remains calm while waiting.",
+      audioUrl: require("../../assets/audio/waray/L26 Mapailubon hiya.aac"),
     },
     {
       text: "Diri hiya basta-basta nawawad-an hin paglaom.",
@@ -578,6 +581,7 @@ export const warayLesson26: StructuredLesson = {
           speaker: "Dina",
           text: "Ayaw kawad-i hin paglaom.",
           translation: "Do not lose hope.",
+          audioUrl: require("../../assets/audio/waray/L26 Ayaw kawad-i hin paglaom.aac"),
         },
         {
           speaker: "Carlo",

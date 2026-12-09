@@ -295,11 +295,11 @@ export const warayLesson14: StructuredLesson = {
   // earlier list is in docs/intermediate-mode-removed/waray-lesson14.md.
   vocabulary: [
     // From speaker questionnaire (Part 2), item #1.
-    { term: "Ako", meaning: "I" },
-    { term: "Hira", meaning: "They" },
-    { term: "Kita", meaning: "We (including the listener)" },
-    { term: "Kamo", meaning: "You (plural)" },
-    { term: "Hiya", meaning: "He / She", audioUrl: require("../../assets/audio/waray/L05 Hiya.aac") },
+    { term: "Ako", meaning: "I", audioUrl: require("../../assets/audio/waray/ako.aac") },
+    { term: "Hira", meaning: "They", audioUrl: require("../../assets/audio/waray/hira.aac") },
+    { term: "Kita", meaning: "We (including the listener)", audioUrl: require("../../assets/audio/waray/kita.aac") },
+    { term: "Kamo", meaning: "You (plural)", audioUrl: require("../../assets/audio/waray/kamo.aac") },
+    { term: "Hiya", meaning: "He / She", audioUrl: require("../../assets/audio/waray/hiya.aac") },
   ],
   greetings: [
     {
@@ -422,7 +422,7 @@ export const warayLesson14: StructuredLesson = {
           speaker: "Ben",
           text: "Salamat.",
           translation: "Thank you.",
-          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
         },
       ],
       situation: "Ana and Ben: Talking About School Activities.",
@@ -486,6 +486,7 @@ export const warayLesson14: StructuredLesson = {
           speaker: "Mark",
           text: "Sige, maupod ako.",
           translation: "Okay, I'll come along.",
+          audioUrl: require("../../assets/audio/waray/L29 Sige maupod ako.aac"),
         },
         {
           speaker: "Carlo",

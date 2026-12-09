@@ -520,6 +520,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "The book is small.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/libro.aac"),
     },
     {
       term: "Bag",
@@ -608,7 +609,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
+      audioUrl: require("../../assets/audio/waray/dako.aac"),
     },
     {
       term: "Gutiay",
@@ -634,6 +635,7 @@ export const warayLesson7: StructuredLesson = {
       meaning: "New",
       pronunciation: "ba-GO",
       usage: "A common objects and describing word.",
+      audioUrl: require("../../assets/audio/waray/bag-o.aac"),
     },
     {
       term: "Daan",
@@ -674,6 +676,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "The book is small.",
         },
       ],
+      audioUrl: require("../../assets/audio/waray/libro.aac"),
     },
     {
       term: "Bag",
@@ -762,7 +765,7 @@ export const warayLesson7: StructuredLesson = {
           translation: "No, it is small.",
         },
       ],
-      audioUrl: require("../../assets/audio/waray/L07 Dako.aac"),
+      audioUrl: require("../../assets/audio/waray/dako.aac"),
     },
     {
       term: "Gutiay",
@@ -788,6 +791,7 @@ export const warayLesson7: StructuredLesson = {
       meaning: "New",
       pronunciation: "ba-GO",
       usage: "A common objects and describing word.",
+      audioUrl: require("../../assets/audio/waray/bag-o.aac"),
     },
     {
       term: "Daan",
@@ -965,7 +969,7 @@ export const warayLesson7: StructuredLesson = {
           speaker: "Ana",
           text: "Salamat!",
           translation: "Thank you!",
-          audioUrl: require("../../assets/audio/waray/L01 Salamat.aac"),
+          audioUrl: require("../../assets/audio/waray/L30 Salamat.aac"),
         },
       ],
       situation: "Ana and Ben: Asking About Colors.",

@@ -364,7 +364,7 @@ export const warayLesson28: StructuredLesson = {
   vocabulary: [
     // From speaker questionnaire (Part 3), item #1.
     { term: "Istorya", meaning: "Story" },
-    { term: "Pagsaysay", meaning: "Narration" },
+    { term: "Pagsaysay", meaning: "Narration", audioUrl: require("../../assets/audio/waray/pagsaysay.aac") },
     { term: "Hitabo", meaning: "Event" },
     { term: "Tinikangan", meaning: "Beginning" },
     { term: "Kataposan", meaning: "Ending" },
@@ -375,13 +375,14 @@ export const warayLesson28: StructuredLesson = {
       meaning: "Happy",
       pronunciation: "Ma-li-pa-yon",
       usage: "From this lesson's word list: descriptive vocabulary.",
-      audioUrl: require("../../assets/audio/waray/L10 Malipayon.aac"),
+      audioUrl: require("../../assets/audio/waray/malipayon.aac"),
     },
     {
       term: "Nasusubo",
       meaning: "Sad",
       pronunciation: "Na-su-su-bo",
       usage: "From this lesson's word list: descriptive vocabulary.",
+      audioUrl: require("../../assets/audio/waray/nasusubo.aac"),
     },
     {
       term: "Nahahadlok",
@@ -412,13 +413,14 @@ export const warayLesson28: StructuredLesson = {
       meaning: "Beautiful",
       pronunciation: "Ma-ta-hom",
       usage: "From this lesson's word list: descriptive vocabulary.",
+      audioUrl: require("../../assets/audio/waray/matahom.aac"),
     },
     {
       term: "Hilom",
       meaning: "Quiet",
       pronunciation: "Hi-lom",
       usage: "From this lesson's word list: descriptive vocabulary.",
-      audioUrl: require("../../assets/audio/waray/L10 Hilom.aac"),
+      audioUrl: require("../../assets/audio/waray/hilom.aac"),
     },
     {
       term: "Matawo",
@@ -512,6 +514,7 @@ export const warayLesson28: StructuredLesson = {
     {
       text: "Siyahan...",
       meaning: "First...",
+      audioUrl: require("../../assets/audio/waray/siyahan.aac"),
     },
     {
       text: "Katapos hito...",
