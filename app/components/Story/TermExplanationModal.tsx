@@ -1,5 +1,5 @@
 import { Ionicons } from "@expo/vector-icons";
-import { createAudioPlayer } from "expo-audio";
+import { createAudioPlayer, type AudioPlayer } from "expo-audio";
 import * as Speech from "expo-speech";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -15,42 +15,50 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import { DialectTermAnnotation, StoryDialect } from "../../../data/storyData";
 import { storyWordAudio } from "../../../data/stories/storyWordAudio";
+import {
+  pickFilipinoVoice,
+  showsDisabledSpeaker,
+  storyWordPlayback,
+  storyWordSpeechText,
+} from "../../../utils/storyWordPlayback";
 
 // Migrated from expo-av (deprecated, removed in a coming SDK) to
 // expo-audio. createAudioPlayer is the imperative API, which is what
 // this needs — playback is kicked off from a press handler, not tied
 // to component render, so the useAudioPlayer hook doesn't fit.
 //
-// Terms without an `audioUrl` show the unavailable-audio notice below.
+// Words with no recording use text-to-speech in Tagalog only (when the
+// device has a Filipino voice); otherwise the popup says audio is not available.
 //
 // Shown as a card pinned to the bottom of the reader (not a full-screen
 // modal), so the chapter stays readable behind it.
 
-// Device TTS language support: Filipino/Tagalog is supported by
-// Android's speech engine; Kapampangan and Waray are not on any major
-// TTS provider's list. Null means "no TTS — recorded audio only".
-const TTS_LOCALE_BY_DIALECT: Record<StoryDialect, string | null> = {
-  tagalog: "fil-PH",
-  kapampangan: null,
-  waray: null,
-};
+// Text-to-speech: Tagalog words without a recording only, with a Filipino
+// voice (utils/storyWordPlayback.ts). The device's voices are checked once;
+// with no Filipino voice those words show no speaker button.
+type FilipinoVoice = { language: string; voice: string } | null;
+let filipinoVoiceCheck: Promise<FilipinoVoice> | null = null;
+
+function checkFilipinoVoice(): Promise<FilipinoVoice> {
+  filipinoVoiceCheck ??= Speech.getAvailableVoicesAsync()
+    .then((voices) => {
+      // An empty list can mean the speech engine isn't ready yet: check
+      // again next time instead of remembering "no voice".
+      if (voices.length === 0) filipinoVoiceCheck = null;
+      return pickFilipinoVoice(voices);
+    })
+    .catch(() => {
+      filipinoVoiceCheck = null;
+      return null;
+    });
+  return filipinoVoiceCheck;
+}
 
 const DIALECT_LABELS: Record<StoryDialect, string> = {
   tagalog: "Tagalog",
   kapampangan: "Kapampangan",
   waray: "Waray",
 };
-
-type PlaybackAvailability = "recording" | "tts" | "unavailable";
-
-function getPlaybackAvailability(
-  audioUrl: DialectTermAnnotation["audioUrl"],
-  dialect: StoryDialect,
-): PlaybackAvailability {
-  if (audioUrl) return "recording";
-  if (TTS_LOCALE_BY_DIALECT[dialect]) return "tts";
-  return "unavailable";
-}
 
 type Props = {
   term: DialectTermAnnotation | null;
@@ -74,6 +82,11 @@ export default function TermExplanationModal({
 }: Props) {
   const insets = useSafeAreaInsets();
   const [isPlaying, setIsPlaying] = useState(false);
+  // undefined while checking, null when the device has no Filipino voice.
+  const [filipinoVoice, setFilipinoVoice] = useState<
+    FilipinoVoice | undefined
+  >(undefined);
+  const playerRef = useRef<AudioPlayer | null>(null);
   const appear = useRef(new Animated.Value(0)).current;
   const isOpen = !!term;
 
@@ -107,19 +120,61 @@ export default function TermExplanationModal({
     if (!isOpen) onHeightChange?.(0);
   }, [isOpen, onHeightChange]);
 
+  // Check the device's voices the first time a Tagalog word opens.
+  useEffect(() => {
+    if (!isOpen || dialect !== "tagalog") return;
+    let active = true;
+    checkFilipinoVoice().then((voice) => {
+      if (active) setFilipinoVoice(voice);
+    });
+    return () => {
+      active = false;
+    };
+  }, [isOpen, dialect]);
+
+  // Stops whatever is playing: speech and the recording player.
+  const stopPlayback = () => {
+    Speech.stop().catch(() => {});
+    const player = playerRef.current;
+    playerRef.current = null;
+    if (player) {
+      try {
+        player.pause();
+        player.remove();
+      } catch {
+        // already released
+      }
+    }
+    setIsPlaying(false);
+  };
+
+  // Closing the popup or tapping another word stops the old one.
+  useEffect(() => stopPlayback, [term]); // eslint-disable-line react-hooks/exhaustive-deps
+
   if (!term) return null;
 
   // The word's own recording, else a shared one for that word.
   const audioUrl = term.audioUrl ?? storyWordAudio(dialect, term);
-  const availability = getPlaybackAvailability(audioUrl, dialect);
+  const playback = storyWordPlayback(
+    dialect,
+    !!audioUrl,
+    filipinoVoice === undefined ? null : !!filipinoVoice,
+  );
+  const showSpeaker = playback !== "none" || showsDisabledSpeaker(dialect);
+  // Tagalog: say nothing while the voice check is still running.
+  const showUnavailable =
+    playback === "none" && (dialect !== "tagalog" || filipinoVoice !== undefined);
 
   const handleSpeakerPress = async () => {
-    if (isPlaying || availability === "unavailable") return;
+    if (isPlaying || playback === "none") return;
+    // Never a recording and speech at the same time.
+    stopPlayback();
     setIsPlaying(true);
 
     try {
-      if (availability === "recording" && audioUrl) {
+      if (playback === "recording" && audioUrl) {
         const player = createAudioPlayer(audioUrl);
+        playerRef.current = player;
 
         // expo-audio players created this way are NOT auto-released,
         // so remove() has to be called explicitly or the native player
@@ -129,8 +184,11 @@ export default function TermExplanationModal({
           (status) => {
             if (status.didJustFinish) {
               subscription.remove();
-              player.remove();
-              setIsPlaying(false);
+              if (playerRef.current === player) {
+                playerRef.current = null;
+                player.remove();
+                setIsPlaying(false);
+              }
             }
           },
         );
@@ -139,10 +197,10 @@ export default function TermExplanationModal({
         return;
       }
 
-      const locale = TTS_LOCALE_BY_DIALECT[dialect];
-      if (locale) {
-        Speech.speak(term.dialect, {
-          language: locale,
+      if (playback === "tts" && filipinoVoice) {
+        Speech.speak(storyWordSpeechText(term), {
+          language: filipinoVoice.language,
+          voice: filipinoVoice.voice,
           onDone: () => setIsPlaying(false),
           onStopped: () => setIsPlaying(false),
           onError: () => setIsPlaying(false),
@@ -202,28 +260,30 @@ export default function TermExplanationModal({
       <View style={styles.wordRow}>
         <Text style={styles.word}>{term.dialect}</Text>
 
-        <TouchableOpacity
-          style={[
-            styles.speakerButton,
-            availability === "unavailable" && styles.speakerButtonDisabled,
-          ]}
-          onPress={handleSpeakerPress}
-          disabled={availability === "unavailable" || isPlaying}
-          accessibilityRole="button"
-          accessibilityLabel="Listen to pronunciation"
-          accessibilityState={{
-            disabled: availability === "unavailable" || isPlaying,
-          }}
-        >
-          <Ionicons
-            name={isPlaying ? "volume-high" : "volume-high-outline"}
-            size={22}
-            color="#4A3FA0"
-          />
-        </TouchableOpacity>
+        {showSpeaker ? (
+          <TouchableOpacity
+            style={[
+              styles.speakerButton,
+              playback === "none" && styles.speakerButtonDisabled,
+            ]}
+            onPress={handleSpeakerPress}
+            disabled={playback === "none" || isPlaying}
+            accessibilityRole="button"
+            accessibilityLabel="Listen to pronunciation"
+            accessibilityState={{
+              disabled: playback === "none" || isPlaying,
+            }}
+          >
+            <Ionicons
+              name={isPlaying ? "volume-high" : "volume-high-outline"}
+              size={22}
+              color="#4A3FA0"
+            />
+          </TouchableOpacity>
+        ) : null}
       </View>
 
-      {availability === "unavailable" && (
+      {showUnavailable && (
         <Text style={styles.unavailableNote}>
           Pronunciation audio not available yet.
         </Text>
